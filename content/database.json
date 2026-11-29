@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-24",
+ "generated": "2026-11-29",
  "source": "https://edstokenizedsecuritiesrails.com/database",
  "license": "CC BY 4.0",
  "records": [
@@ -11,7 +11,7 @@
    "structure": "NY UCC Article 8 security entitlements; selected names also tokenized 1:1 on Solana as separate instruments",
    "chains": "Solana",
    "who_can_buy": "Eligible verified Backpack users in supported regions; not US, UK, UAE, Japan or Backpack EU",
-   "last_checked": "2026-11-19"
+   "last_checked": "2026-11-25"
   },
   {
    "name": "bStocks",
@@ -21,7 +21,7 @@
    "structure": "Certificates over Shares (FSMR Sch.1 para 92); beneficial interest, not direct share ownership",
    "chains": "BNB Smart Chain",
    "who_can_buy": "Offer made only in ADGM; not to US persons (Reg S)",
-   "last_checked": "2026-11-21"
+   "last_checked": "2026-11-26"
   },
   {
    "name": "Coinbase Tokenized Stocks",
@@ -41,7 +41,7 @@
    "structure": "Derivative tracking the price of the underlying",
    "chains": "unknown",
    "who_can_buy": "Eligible users in the EEA and other approved jurisdictions",
-   "last_checked": "2026-10-25"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Dinari dShares",
@@ -61,7 +61,7 @@
    "structure": "Blockchain-native equity",
    "chains": "Provenance",
    "who_can_buy": "unknown",
-   "last_checked": "2026-10-25"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Ondo Stocks (Ondo Global Markets)",
@@ -91,7 +91,7 @@
    "structure": "Debt securities",
    "chains": "Robinhood Chain",
    "who_can_buy": "Not US, Canada, UK, Switzerland; other restrictions apply",
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-11-25"
   },
   {
    "name": "Securitize (issuer-sponsored shares)",
@@ -101,7 +101,7 @@
    "structure": "Securitize Stocks: UCC Article 8 security entitlements, 1:1 backed, via Securitize's broker-dealer; also issuer-sponsored shares",
    "chains": "Algorand (Exodus), Ethereum (per Zerion, secondary), Solana (per Zerion, secondary), Avalanche (per Zerion, secondary), XLayer (OKXICE TSV tokenizer role)",
    "who_can_buy": "Eligible investors in the United States, the European Union and other permitted jurisdictions (Securitize, 2 Nov 2026)",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-11-25"
   },
   {
    "name": "Superstate Opening Bell",
@@ -112,6 +112,16 @@
    "chains": "Ethereum, Solana",
    "who_can_buy": "KYC-verified investors in self-custody wallets",
    "last_checked": "2026-11-18"
+  },
+  {
+   "name": "Twin Assets",
+   "type": "Issuer",
+   "url": "https://edstokenizedsecuritiesrails.com/issuers/twin-assets",
+   "jurisdiction": "Bermuda",
+   "structure": "Tokens that provide economic exposure to a reference financial asset (such as a US stock or ETF); they do not confer ownership or other rights over the underlying asset",
+   "chains": "Twin's token terms say Twin Token operates on blockchains Twin designates on its website from time to time (unnamed in the terms)",
+   "who_can_buy": "Eligible institutional or corporate partners only; not offered directly to retail customers; not offered or sold in the United States or to US persons",
+   "last_checked": "2026-11-27"
   },
   {
    "name": "WisdomTree tokenized funds",
@@ -151,7 +161,7 @@
    "structure": "Non-custodial lending protocol; Equities Hub is an isolated V4 liquidity hub for tokenized-equity collateral; Horizon is a separate, licensed Aave Labs instance forked from V3.3 for permissioned RWA collateral",
    "chains": "Base (Equities Hub), Ethereum (Horizon)",
    "who_can_buy": "Equities Hub access is limited to users in eligible jurisdictions outside the U.S., per Aave Labs; Horizon RWA collateral is limited to issuer-allowlisted qualified users, while stablecoin supply is permissionless",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-11-25"
   },
   {
    "name": "Bitget",
@@ -241,7 +251,7 @@
    "structure": "Permissioned AMM (Uniswap v4 hook)",
    "chains": "XLayer",
    "who_can_buy": "Eligible U.S.-based OKX Inc. customers who complete identity verification, activate a CeDeFi Wallet and complete OKX Inc. onboarding; access is subject to geographic and other eligibility requirements, and uses soulbound tokens per the TSV notice",
-   "last_checked": "2026-11-24"
+   "last_checked": "2026-11-25"
   },
   {
    "name": "Prometheum",
@@ -311,7 +321,7 @@
    "structure": "Transfer agent keeping the official onchain shareholder register (issuer-sponsored shares)",
    "chains": "Canton",
    "who_can_buy": "unknown",
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-11-27"
   },
   {
    "name": "tZERO",
@@ -351,7 +361,7 @@
    "structure": "B2B infrastructure for compliant digital securities",
    "chains": "unknown",
    "who_can_buy": "unknown",
-   "last_checked": "2026-10-27"
+   "last_checked": "2026-11-29"
   }
  ]
 }

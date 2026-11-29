@@ -1,7 +1,7 @@
 ---
 title: What changed
 description: Weekly headlines on tokenized securities, with a note on what each change means for holders.
-last_checked: '2026-11-24'
+last_checked: '2026-11-29'
 ---
 
 Weekly changes in tokenized securities, newest first. Each headline links to its changelog entry and sources; where the sources support it, a line says what the change means for people who hold the tokens.
@@ -12,6 +12,14 @@ Grouped by week (weeks start Monday), newest first.
 A free weekly email with these headlines. [[subscribe|Subscribe]].
 
 ## Week of 23 Nov 2026
+- **[Source re-check of Figure OPEN, Coinbase B20, Crypto.com Tokenized Stocks and Zerohash](/changelog/2026-11-29-source-recheck-figure-b20)**
+- **[Reg SHO off-hours locate relief, Injective TSV order-book comment, IAC 3 Dec panel, ECB Tokenisation Reference Model, CSA Project Tokenization, MAS tokenised-deposit guide, Twin Assets](/changelog/2026-11-27-regsho-injective-iac-ecb-trm-csa-mas-twin)**
+  - *What this means for holders:* Twin Assets tokens provide economic exposure only and do not confer ownership, voting or dividend rights in the underlying US stocks or ETFs; they are offered to eligible institutional partners, not to retail customers or to US persons. See [[issuers/twin-assets|Twin Assets]].
+- **[Fairmint TSV LLC is the fifth TSV notice](/changelog/2026-11-27-fairmint-fifth-tsv-notice)**
+- **[Voting-rights FAQ, weekend stock-token loans, bStocks on the comparison page, tokenized vs CFD vs perp, weekend-collateral note](/changelog/2026-11-26-audience-faqs-voting-weekend-loans-bstocks-cfd)**
+  - *What this means for holders:* Whether a stock token carries voting rights depends on its structure: tracker certificates and similar instruments typically do not; some security entitlements pass votes through under the product terms; issuer-sponsored tokens follow the share itself. See [[topics/corporate-actions-and-dividends#do-stock-tokens-come-with-voting-rights|Do stock tokens come with voting rights?]].
+- **[RHJ prospectus supplement, ECB DLT Pilot collateral, CMU DAP, Backpack RFQ, SNB ledger, HINC live, CNBC objections](/changelog/2026-11-25-rhj-supplement-ecb-collateral-cmu-dap)**
+  - *What this means for holders:* Ordinary holders of Robinhood Stock Tokens still redeem for cash and are not entitled to the underlying shares; only an Authorised Participant may request in-kind delivery on an Investor Redemption Option, and the issuer may decline. See [[issuers/robinhood-stock-tokens|Robinhood Stock Tokens]].
 - **[OKXICE TSV's first 24 hours of trading](/changelog/2026-11-24-okxice-tsv-first-24-hours)**
   - *What this means for holders:* OKXICE's six launch pools recorded 3,314 trades worth about USD 2.55 million in the first 24 hours after the noon ET launch, with just over half of that dollar volume outside regular U.S. market hours. See [[analyses/okxice-tsv-first-24-hours|OKXICE TSV's first 24 hours]] and [[platforms-venues/okxice-tsv|OKXICE TSV]].
 - **[OKXICE TSV public data API](/changelog/2026-11-23-okxice-tsv-public-data-api)**
@@ -20,7 +28,7 @@ A free weekly email with these headlines. [[subscribe|Subscribe]].
   - *What this means for holders:* OKX said its Tokenized Securities Venue opened at noon ET on 23 Nov 2026 for eligible U.S. customers, starting with six Securitize-tokenized stocks paired with USDC. See [[platforms-venues/okxice-tsv|OKXICE TSV]].
 - **[Aave Equities Hub, SPCXc, proposed ANTc listing, and Horizon](/changelog/2026-11-23-aave-equities-hub-horizon)**
   - *What this means for holders:* Some Coinbase stock tokens can be posted as collateral to borrow USDC on Aave's Equities Hub, for eligible non-U.S. users; weekend prices are held at the last 24/5 Chainlink print. A proposed ANTc listing and proposed collateral-factor cuts were not stated as executed as of 23 Nov 2026. See [[platforms-venues/aave|Aave]] and [[issuers/coinbase-tokenized-stocks|Coinbase tokenized stocks]].
-- Database: 9 headline field updates across issuer, venue and token records.
+- Database: 20 headline field updates across issuer, venue and token records.
 
 ## Week of 16 Nov 2026
 - **[Anthropic timeline keeps the swimlane and drops the dated table](/changelog/2026-11-22-anthropic-timeline-table-removed)**

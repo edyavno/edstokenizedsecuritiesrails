@@ -8,14 +8,14 @@ who_can_buy: Eligible U.S.-based OKX Inc. customers who complete identity verifi
 num_assets: 6 Tokenized NMS Stocks at launch (COIN, SECZ, MSTR, BTGO, HOOD, CRCL), each paired with USDC; 113 assets confirmed for a rolling rollout (OKX, 23 Nov 2026)
 structure_short: TSV, permissioned AMM
 who_can_buy_short: Eligible US OKX customers
-last_checked: '2026-11-24'
+last_checked: '2026-11-25'
 title: OKXICE TSV
 tags:
 - platforms-venues
 type: venue
 chain: XLayer
 status: Live; launched 2026-11-23 at noon ET, per OKX
-last_updated: '2026-11-24'
+last_updated: '2026-11-25'
 description: OKXICE is the first onchain venue to publish plans under the SEC's Innovation Exemption, using Uniswap pools.
 ---
 
@@ -24,7 +24,7 @@ description: OKXICE is the first onchain venue to publish plans under the SEC's 
 > **Jurisdiction:** United States (TSV Exemption)  
 > **Chain:** XLayer  
 > **Status:** Live; launched 2026-11-23 at noon ET, per OKX  
-> **Last updated:** 2026-11-24  
+> **Last updated:** 2026-11-25  
 
 | Field | Value |
 |---|---|
@@ -95,6 +95,8 @@ CoinDesk tallied objections from 56 of the 62 companies on the original list, wh
 
 Applied Optoelectronics is the one issuer in this record to have given an on-the-record reason. A spokesperson previously told Fortune that the framework's potential impact on the stock's pricing, liquidity and volatility remained unclear, and that the company was concerned investors might mistakenly believe it sponsored or endorsed the offering: "At this stage, we don't see a clear benefit to AOI or our shareholders that justifies these uncertainties" ([Fortune](https://fortune.com/2026/11/05/apple-home-depot-list-objectors-tokenized-stock-plan-nyse-owner/), 5 Nov 2026). Fortune's own objector counts in that article differ from the 5 Nov notice and are not used here.
 
+A 23 Nov 2026 CNBC article, citing people involved in talks with some of the companies, reported that the 30-day objection window left issuers little time to decide. Seth Ginns, chief investment officer at Franklin Templeton's crypto arm, told CNBC the high number of rejections reflected that window falling during earnings season and the midterms, and that issuers were asking for time rather than closing the door. Ran Grushkowsky, CEO of MassPay, said some of his clients' concern was how 24/7 trading would affect the timing of corporate announcements ([CNBC](https://www.cnbc.com/2026/11/23/tokenized-stocks-face-pushback-as-nyse-nasdaq-pivot-for-a-new-market-.html)). This page keeps the 20 Nov notice's count of 67 and does not use the article's own objector counts.
+
 OKXICE's public notice of 30 Oct 2026 lists **50** issuers that objected, up from 38 on 28 Oct. New since 28 Oct: CrowdStrike, Corning, Micron, IREN, USA Rare Earth, Bloom Energy, NIKE, NVIDIA, Palo Alto Networks, Costco, Reddit and Hewlett Packard Enterprise. That notice also gave no trading start date ([OKXICE notice, 30 Oct](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf)).
 
 OKXICE's public notice of 28 Oct 2026 lists **38** issuers that objected, up from 22 on 23 Oct. New since 23 Oct: IBM, IonQ, Oracle, Intel, JPMorgan, AMD, Applied Materials, Coca-Cola, Adobe, Dell, Sandisk, Eli Lilly, Carnival, Arcos Dorados, Walmart and Cigna. That notice also gave no trading start date ([OKXICE notice, 28 Oct](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.28.pdf)).
@@ -133,5 +135,6 @@ Public originals for the facts on this page.
 - <https://fortune.com/2026/11/05/apple-home-depot-list-objectors-tokenized-stock-plan-nyse-owner/>
 - <https://ir.theice.com/press/news-details/2026/ICE-Makes-Investment-in-OKX-Establishing-Strategic-Relationship/>
 - <https://medium.com/securitize/the-tsv-stack-you-bring-execution-and-liquidity-we-bring-the-stock-b2cb64c744ed>
+- <https://www.cnbc.com/2026/11/23/tokenized-stocks-face-pushback-as-nyse-nasdaq-pivot-for-a-new-market-.html>
 
-*Last checked 2026-11-24. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-11-25. Headline fields only; `unknown` means not yet verified from a source.*

@@ -3,7 +3,7 @@ title: Legal taxonomy of tokenized securities
 type: concept
 tags:
 - concepts
-last_checked: '2026-11-18'
+last_checked: '2026-11-26'
 sources:
 - https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities
 - https://www.sidley.com/en/insights/newsupdates/2026/01/sec-staff-unveils-a-playbook-for-tokenized-securities
@@ -19,6 +19,15 @@ sources:
 - https://docs.base.org/build-on-base/integrate-defi/list-tokenized-stocks
 - https://robinhood.com/eu/en/support/articles/stock-tokens-faq/
 - https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf
+- https://www.okx.com/en-us/learn/okxice-tsv-launch-going-live
+- https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf
+- https://www.fca.org.uk/firms/contract-for-differences
+- https://www.fca.org.uk/publication/policy/ps19-18.pdf
+- https://www.esma.europa.eu/press-news/esma-news/esma-adopts-final-product-intervention-measures-cfds-and-binary-options
+- https://www.esma.europa.eu/investor-corner/product-intervention
+- https://hyperliquid.gitbook.io/hyperliquid-docs/hyperliquid-improvement-proposals-hips/hip-3-builder-deployed-perpetuals
+- https://docs.trade.xyz/architecture
+- https://docs.ostium.com/protocol/how-ostium-works
 description: The SEC sorts tokenized stocks into a few legal types. This page explains each one, because the type decides what you actually own.
 ---
 
@@ -57,7 +66,21 @@ Examples from issuer documents, not a complete list:
 
 Issuer-sponsored tokens, where the token *is* the registered share, are listed on the implementations table. For a side-by-side of models, what a holder can redeem into, and a four-model lens, see [[comparisons/implementations-by-model]]. This is reference information, not legal advice.
 
+For the related question of whether a holder can vote, see [[topics/corporate-actions-and-dividends#do-stock-tokens-come-with-voting-rights|Do stock tokens come with voting rights?]].
+
 See also [[comparisons/implementations-by-model|implementations compared by model]].
+
+## How is a tokenized stock different from a CFD or a perp?
+
+They are different legal products. A tokenized stock is a security — or a certificate or note that is itself a security — whose rights depend on how it is built. A contract for difference (CFD) is a leveraged derivative that pays the difference in an underlying price; it does not give you the share. An equity perpetual ("perp") is a cash-settled futures-style contract with no share custody.
+
+**Tokenized stocks.** The SEC staff's 28 Jan 2026 statement sorts them into issuer-sponsored tokens, custodial [[concepts/glossary#security-entitlement|security entitlements]], and synthetic or linked instruments such as notes or security-based swaps. The staff says the format does not change legal obligations, and a third-party token "may or may not confer upon the holder of the crypto asset any rights as a holder of the underlying security" ([SEC staff statement](https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities)). Some widely traded tokens are tracker certificates, structured notes or debt securities rather than the share itself; see [[#is-a-stock-token-a-real-share]] and [[topics/corporate-actions-and-dividends#do-stock-tokens-come-with-voting-rights|Do stock tokens come with voting rights?]].
+
+**CFDs.** In the UK, the FCA's rules on retail CFDs (including spread betting and rolling spot FX) are in COBS 22.5, finalized in Policy Statement PS19/18. They require firms that offer CFDs and CFD-like options to retail consumers to limit leverage to between 30:1 and 2:1 depending on the underlying, close out a position when funds fall to 50% of the margin needed to maintain it, protect clients from losing more than the funds in the account, stop offering inducements, and give a standardized risk warning ([FCA CFD page](https://www.fca.org.uk/firms/contract-for-differences); [PS19/18, July 2019](https://www.fca.org.uk/publication/policy/ps19-18.pdf)). The FCA's CFD page describing those expectations was last updated 13 June 2025. In the EU, ESMA adopted temporary product-intervention measures on retail CFDs in 2018, including leverage limits (5:1 for individual equities), a 50% margin close-out, and negative-balance protection ([ESMA, 1 June 2018](https://www.esma.europa.eu/press-news/esma-news/esma-adopts-final-product-intervention-measures-cfds-and-binary-options)). Those ESMA measures were temporary (up to three months, and renewable). National competent authorities later adopted their own measures, which "replaced ESMA's prior temporary measures" ([ESMA, Product intervention](https://www.esma.europa.eu/investor-corner/product-intervention)).
+
+**Perps.** Equity [[concepts/glossary#perpetual-future|perpetual futures]] on venues such as Hyperliquid HIP-3 (including trade[XYZ]) and Ostium are synthetic contracts. They have no share custody and are cash-settled; there is no redemption into a share ([Hyperliquid HIP-3](https://hyperliquid.gitbook.io/hyperliquid-docs/hyperliquid-improvement-proposals-hips/hip-3-builder-deployed-perpetuals); [trade[XYZ]](https://docs.trade.xyz/architecture); [Ostium](https://docs.ostium.com/protocol/how-ostium-works)). See [[platforms-venues/hyperliquid-equity-perps|Equity perps]].
+
+A tokenized stock that is a tracker certificate or structured note can be economically closer to a derivative than to a registered share, but it is still the instrument described in its own documents, not a CFD or a perp. This is reference information, not legal advice.
 
 ## Sources
 Public originals for the facts on this page.
@@ -76,3 +99,11 @@ Public originals for the facts on this page.
 - <https://docs.base.org/build-on-base/integrate-defi/list-tokenized-stocks>
 - <https://robinhood.com/eu/en/support/articles/stock-tokens-faq/>
 - <https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf>
+- <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf>
+- <https://www.fca.org.uk/firms/contract-for-differences>
+- <https://www.fca.org.uk/publication/policy/ps19-18.pdf>
+- <https://www.esma.europa.eu/press-news/esma-news/esma-adopts-final-product-intervention-measures-cfds-and-binary-options>
+- <https://www.esma.europa.eu/investor-corner/product-intervention>
+- <https://hyperliquid.gitbook.io/hyperliquid-docs/hyperliquid-improvement-proposals-hips/hip-3-builder-deployed-perpetuals>
+- <https://docs.trade.xyz/architecture>
+- <https://docs.ostium.com/protocol/how-ostium-works>

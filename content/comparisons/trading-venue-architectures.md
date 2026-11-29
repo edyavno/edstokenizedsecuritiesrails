@@ -5,7 +5,7 @@ description: 'How tokenized-stock venues are built, side by side: legal form of 
 tags:
 - comparisons
 - build
-last_checked: '2026-11-20'
+last_checked: '2026-11-27'
 sources:
 - https://21x.eu/smart-contracts-and-the-role-of-regulated-market-infrastructures/
 - https://group.boerse-stuttgart.com/en/seturion/
@@ -29,6 +29,9 @@ sources:
 - https://www.broadridge.com/press-release/2026/broadridge-to-enable-institutional-trading-of-dtcc-tokenized-securities
 - https://www.globenewswire.com/news-release/2026/11/20/3407521/0/en/fairmint-announces-plans-for-fairmint-tsv-a-venue-connecting-amms-to-issuer-sponsored-tokenized-shares-with-tradecraft-as-first-amm.html
 - https://www.sec.gov/about/divisions-offices/division-trading-markets/innovation-exemption
+- https://x.com/Backpack/status/2125212578670637316
+- https://docs.backpack.exchange/#section/Stock-Trading/Deferred-settlement
+- https://www.fairmint.com/tokenized-securities-venue/notice/
 ---
 
 *In plain English: the same tokenized stock can trade in very different ways. This table shows, venue by venue, what you actually hold, who holds the share, how orders meet and what pays for them.*
@@ -40,8 +43,9 @@ Details and sources are on each linked page; the design patterns are explained w
 |---|---|---|---|
 | Onchain order book | [[platforms-venues/21x\|21X]] | Smart-contract order book | Same transaction, against a stablecoin |
 | Offchain match, onchain settle | [[platforms-venues/seturion\|Seturion]], [[issuers/dinari\|Dinari]] | Venue or broker systems | Onchain settlement layer |
-| Permissioned AMM pool | [[platforms-venues/okxice-tsv\|OKXICE TSV]], [[platforms-venues/tsv-llc\|TSV LLC]], [[platforms-venues/formation-securities\|Formation Securities]], [[infrastructure/fairmint\|Fairmint TSV]] (announced plans, not live) | Pool of allowlisted liquidity | Atomic swap in the pool |
+| Permissioned AMM pool | [[platforms-venues/okxice-tsv\|OKXICE TSV]], [[platforms-venues/tsv-llc\|TSV LLC]], [[platforms-venues/formation-securities\|Formation Securities]], [[infrastructure/fairmint\|Fairmint TSV]] (notice filed 23 Nov 2026, not live) | Pool of allowlisted liquidity | Atomic swap in the pool |
 | Issuer RFQ | JTX routing to [[issuers/ondo-global-markets\|Ondo]], [[issuers/backpack\|Backpack]], [[issuers/xstocks-backed\|xStocks]] | Quote from the issuer or its market maker | Onchain swap at the quoted price |
+| Venue RFQ with competing makers | [[issuers/backpack\|Backpack]] (24 Nov 2026) | Outside makers compete with the executing broker on the venue's own stock order flow | Immediate settlement for public-API makers who already hold inventory; deferred settlement for the broker ([Backpack docs](https://docs.backpack.exchange/#section/Stock-Trading/Deferred-settlement)) |
 | P2P escrow (OTC) | Swarm open dOTC | Maker offer, taker fill | Escrow contract releases both legs |
 | Perps engine | [[platforms-venues/hyperliquid-equity-perps\|HIP-3, Ostium]] | Perp order book or oracle-priced pool | Stablecoin margin, no shares |
 | Exchange, same book | [[platforms-venues/nasdaq-tokenized-securities\|Nasdaq]] | Existing exchange order book | DTC settlement |
@@ -60,7 +64,7 @@ Securitize's 12 Nov 2026 comment letter on the [[concepts/innovation-exemption|I
 | [[issuers/xstocks-backed\|Kraken / xStocks]] | Jersey tracker certificates | see page | Exchanges and Solana DeFi | Venue-dependent | Solana, Ethereum, TON, Ink, X Layer (Payward, 11 Nov 2026); OP Mainnet native (Optimism, 12 Nov 2026) | see page | Non-US eligible persons | Multiplier | see page |
 | [[issuers/robinhood-stock-tokens\|Robinhood]] | Debt securities | US custody partner | RFQ, AMMs and Lighter on Robinhood Chain | see page | Robinhood Chain | see page | Not US, Canada, UK, Switzerland | Reinvested via multiplier | see page |
 | [[issuers/dinari\|Dinari]] | Custodial dShares (US: secondary ledger) | Qualified custody | Dinari Financial Network order book (Avalanche L1) ([Dinari](https://dinari.com/blog/dinari-launches-the-dinari-financial-network-an-omni-chain-orderbook-powered-by-avalanche)) | unknown | Ethereum, Arbitrum, Avalanche, Base, HyperEVM, HyperCore, Plume | see page | Broker-dealer KYC; US tokens non-transferable | Cash dividends; proxy voting via Broadridge | see page |
-| [[issuers/backpack\|Backpack]] | Art. 8 entitlement plus separate 1:1 token | RQD Clearing and Atomic Vault Securities | Backpack platform; also quotes into JTX RFQ | USD | Solana | Selected names 24/7 | Backpack KYC; not US/UK/UAE/Japan/EU | Cash dividends on the entitlement | unknown |
+| [[issuers/backpack\|Backpack]] | Art. 8 entitlement plus separate 1:1 token | RQD Clearing and Atomic Vault Securities | Backpack platform RFQ: from 24 Nov 2026, third-party makers can compete with the executing broker on all stock order flow ([Backpack on X](https://x.com/Backpack/status/2125212578670637316); [docs](https://docs.backpack.exchange/#section/Stock-Trading/Deferred-settlement)); also quotes into JTX RFQ | USD | Solana | Selected names 24/7 | Backpack KYC; not US/UK/UAE/Japan/EU | Cash dividends on the entitlement | unknown |
 | [[platforms-venues/hyperliquid-equity-perps\|Hyperliquid HIP-3]] | Synthetic perp | None (no shares) | HyperCore order book | Deployer's chosen quote asset (collateral) | Hyperliquid | Set by deployer (trading sessions) | unknown | None | Deployer-set (e.g. trade[XYZ] relayers, ~3 s) |
 | [[platforms-venues/hyperliquid-equity-perps\|Ostium]] | Synthetic perp | None; USDC in vault | Oracle-priced, hedged offchain ([Ostium](https://docs.ostium.com/protocol/how-ostium-works)) | USDC | Arbitrum | unknown | unknown | None | In-house consensus oracle |
 | Swarm open dOTC | Tokenized RWAs (SX1155) | Escrow contract during trade | P2P maker/taker offers ([GitHub](https://github.com/SwarmMarkets/open-dotc)) | Counter-asset in the offer | Ethereum, Polygon, Base, BNB Chain | unknown | Offer-level counterparty restrictions | unknown | Allowlisted price feeds |
@@ -69,10 +73,10 @@ Securitize's 12 Nov 2026 comment letter on the [[concepts/innovation-exemption|I
 | [[platforms-venues/tsv-llc\|TSV LLC / Tradecraft]] | Issuer-sponsored shares (CNTN) | Register kept by [[infrastructure/fairmint\|Fairmint]] | Permissioned AMM pool on Tradecraft ([CNTN release](https://www.prnewswire.com/news-releases/first-trades-of-tokenized-us-equity-under-sec-innovation-exemption-executed-on-the-canton-network-302929795.html)) | USDC or SBC | Canton | Designed 24/7 with required stoppages | Transfer-agent-verified holders and wallets | Same rights as Nasdaq holders (issuer claim) | Pool price; Alpaca market data for caps |
 | [[platforms-venues/nasdaq-tokenized-securities\|Nasdaq]] | Same security, tokenized form | DTC | Same order book, same priority | Cash via DTC | unknown | unknown | DTC Pilot eligible participants | Same as the share | n/a |
 | [[platforms-venues/formation-securities\|Formation Securities]] | Tokenized NMS Stock (issuer-sponsored or third-party tokenizer) | None at venue (non-custodial) | Permissioned concentrated-liquidity AMM (licensed Orca) plus offchain router ([Formation notice](https://www.formationsecurities.com/notice.pdf)) | Non-security crypto asset or tokenized MMF | Solana | 24/7, subject to required stoppages | KYC/KYB, sanctions and wallet screening, plus tokenizer approval; Token-2022 transfer hook | Tokenizer, reviewed by the TSV; not at the venue | None for pricing (pool formula); third-party market data for halts and volume caps |
-| [[infrastructure/fairmint\|Fairmint TSV]] (announced plans, not live) | Issuer-sponsored shares recorded by Fairmint TA (planned) | Register kept by Fairmint TA (planned) | Permissioned AMM; Tradecraft named as first AMM (planned) | unknown | Canton first, Ethereum planned | unknown | Fairmint TA would verify holders (planned) | unknown | unknown |
+| [[infrastructure/fairmint\|Fairmint TSV]] (notice filed 23 Nov 2026, not live) | Issuer-sponsored shares recorded by Fairmint TA (planned) | Register kept by Fairmint TA (planned) | Permissioned AMM; Tradecraft named as first AMM (planned) | unknown | Canton first, Ethereum planned | unknown | Fairmint TA would verify holders (planned) | unknown | unknown |
 
 ## Reading the table
-- The Fairmint TSV row is an announced plan (20 Nov 2026), not a live venue; as of 2:59 PM ET that day it did not appear on the SEC's list of filed TSV notices ([GlobeNewswire](https://www.globenewswire.com/news-release/2026/11/20/3407521/0/en/fairmint-announces-plans-for-fairmint-tsv-a-venue-connecting-amms-to-issuer-sponsored-tokenized-shares-with-tradecraft-as-first-amm.html); [SEC](https://www.sec.gov/about/divisions-offices/division-trading-markets/innovation-exemption)).
+- The Fairmint TSV row is not a live venue. Fairmint TSV LLC published a notice on 23 Nov 2026, and the SEC lists it as the fifth written notice of intent to operate as a TSV, with a 23 Nov 2026 submission date ([SEC](https://www.sec.gov/about/divisions-offices/division-trading-markets/innovation-exemption); [Fairmint notice](https://www.fairmint.com/tokenized-securities-venue/notice/)). The notice says operations have not commenced and that trading will not begin until at least 30 calendar days after the notice is published.
 - Dated, attributed trading-volume figures — which are not like-for-like and are not a league table — are in [[comparisons/reported-trading-volume-by-venue|Reported trading volume by venue]].
 - **Who holds the share** matters more than the chain: the rows run from no share at all (perps), through broker or entitlement custody, to the company's own register (TSV LLC/CNTN).
 - **Hours** on most onchain venues follow either the venue's own design (24/7 pools and order books) or the underlying market's sessions (e.g. Ondo's four US sessions plus an Off-Hours session for selected assets, with halts during corporate actions: [Ondo docs](https://docs.ondo.finance/ondo-stocks/market-hours-and-trading-availability)).
@@ -99,3 +103,5 @@ Public originals for the facts on this page.
 - <https://www.broadridge.com/press-release/2026/broadridge-to-enable-institutional-trading-of-dtcc-tokenized-securities>
 - <https://www.globenewswire.com/news-release/2026/11/20/3407521/0/en/fairmint-announces-plans-for-fairmint-tsv-a-venue-connecting-amms-to-issuer-sponsored-tokenized-shares-with-tradecraft-as-first-amm.html>
 - <https://www.sec.gov/about/divisions-offices/division-trading-markets/innovation-exemption>
+- <https://docs.backpack.exchange/#section/Stock-Trading/Deferred-settlement>
+- <https://www.fairmint.com/tokenized-securities-venue/notice/>

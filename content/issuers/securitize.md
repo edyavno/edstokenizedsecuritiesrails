@@ -13,7 +13,7 @@ who_can_buy: Eligible investors in the United States, the European Union and oth
 num_assets: More than 50 U.S. equities (Securitize, 19 Nov 2026); 25 on 2 Nov 2026
 structure_short: Security entitlements + issuer shares
 who_can_buy_short: Issuer-specific
-last_checked: '2026-11-23'
+last_checked: '2026-11-25'
 title: Securitize (issuer-sponsored shares)
 tags:
 - issuers
@@ -25,7 +25,7 @@ chain:
 - Avalanche (per Zerion, secondary)
 - XLayer (OKXICE TSV tokenizer role)
 status: live (Securitize Stocks launched 2026-10-08)
-last_updated: '2026-11-23'
+last_updated: '2026-11-25'
 description: Securitize acts as transfer agent and tokenization platform for funds and companies that issue tokens.
 ---
 
@@ -34,7 +34,7 @@ description: Securitize acts as transfer agent and tokenization platform for fun
 > **Jurisdiction:** unknown  
 > **Chain:** Algorand (Exodus), Ethereum (per Zerion, secondary), Solana (per Zerion, secondary), Avalanche (per Zerion, secondary), XLayer (OKXICE TSV tokenizer role)  
 > **Status:** live (Securitize Stocks launched 2026-10-08)  
-> **Last updated:** 2026-11-23  
+> **Last updated:** 2026-11-25  
 
 | Field | Value |
 |---|---|
@@ -55,7 +55,7 @@ On 17 Nov 2026 Securitize said it had completed its acquisition of River One (Ri
 ## What are Securitize Stocks?
 Securitize Stocks, launched on 8 Oct 2026, are UCC Article 8 security entitlements to US stocks, 1:1 backed, held through Securitize's broker-dealer.
 
-They launched on [[concepts/glossary#solana|Solana]], settled in USDC, through Securitize's [[concepts/glossary#broker-dealer|broker-dealer]]; Jump makes markets on the PropAMM; conversion to direct registration where available; an NYSE venue was planned in that launch release ([PR Newswire](https://www.prnewswire.com/news-releases/securitize-launches-global-onchain-trading-of-us-stocks-with-security-entitlements-302902107.html); [RQD](https://rqdclearing.com/securitize-launches-global-onchain-trading-of-u-s-stocks-with-security-entitlements/)). The structure is called a convertible [[concepts/glossary#entitlement-token|entitlement token]] (CET). Securitize says it is open to eligible investors in the US, EU and other permitted jurisdictions, the backing shares will not be lent out, and lending and collateral use on markets like Aave is planned ([PR Newswire](https://www.prnewswire.com/news-releases/securitize-launches-global-onchain-trading-of-us-stocks-with-security-entitlements-302902107.html)). Official Aave sources reviewed on 23 Nov 2026 still do not list Securitize stock entitlement tokens as Aave collateral. Separately, Aave Labs said on 2 Nov 2026 that the community approved HINC, a Neuberger Berman high-yield fund token administered by Securitize, for [[platforms-venues/aave#aave-horizon|Aave Horizon]] through a Snapshot vote; whether that listing was then activated is not stated, and HINC is not a Securitize Stocks entitlement token ([Aave Labs October 2026 update](https://governance.aave.com/t/al-development-update-october-2026/25979); [HINC ARFC](https://governance.aave.com/t/arfc-onboard-hinc-neuberger-securitize-high-income-tokenized-fund-to-aave-horizon/25500)). CoinDesk reported 12 companies at launch ([CoinDesk](https://www.coindesk.com/business/2026/10/08/securitize-brings-apple-nvidia-and-tesla-to-solana-with-nyse-trading-in-the-works), news). A 2 Nov 2026 Securitize release says a second wave adds 13 security-entitlement tokens on Solana, bringing the total offering to 25 stocks for eligible investors in the United States, the European Union and other permitted jurisdictions. The 13 names added are Arista Networks (ANET), Flex Ltd. (FLEX), Exxon Mobil (XOM), GameStop (GME), Johnson & Johnson (JNJ), Lockheed Martin (LMT), Lumentum (LITE), Merck & Co. (MRK), Salesforce (CRM), Seagate Technology (STX), Texas Instruments (TXN), The Walt Disney Company (DIS) and Uber Technologies (UBER). The release says those join the original 12 launched in October: AAPL, MSFT, NVDA, GOOG, TSLA, META, AMZN, NFLX, CRCL, SPCX, MSTR and PLTR ([Securitize](https://investors.securitize.io/news/news-details/2026/Securitize-Expands-Onchain-U-S--Stock-Offering-to-25-Equities/default.aspx)).
+They launched on [[concepts/glossary#solana|Solana]], settled in USDC, through Securitize's [[concepts/glossary#broker-dealer|broker-dealer]]; Jump makes markets on the PropAMM; conversion to direct registration where available; an NYSE venue was planned in that launch release ([PR Newswire](https://www.prnewswire.com/news-releases/securitize-launches-global-onchain-trading-of-us-stocks-with-security-entitlements-302902107.html); [RQD](https://rqdclearing.com/securitize-launches-global-onchain-trading-of-u-s-stocks-with-security-entitlements/)). The structure is called a convertible [[concepts/glossary#entitlement-token|entitlement token]] (CET). Securitize says it is open to eligible investors in the US, EU and other permitted jurisdictions, the backing shares will not be lent out, and lending and collateral use on markets like Aave is planned ([PR Newswire](https://www.prnewswire.com/news-releases/securitize-launches-global-onchain-trading-of-us-stocks-with-security-entitlements-302902107.html)). Official Aave sources reviewed on 23 Nov 2026 still do not list Securitize stock entitlement tokens as Aave collateral. Separately, on 24 Nov 2026 Securitize said HINC, a Neuberger Berman high-yield fund token it administers, "is live on @aave Horizon" and that eligible investors can use it as collateral to borrow USDC, GHO and RLUSD; HINC is not a Securitize Stocks entitlement token ([Securitize on X](https://x.com/Securitize/status/2125228557848723756); [HINC ARFC](https://governance.aave.com/t/arfc-onboard-hinc-neuberger-securitize-high-income-tokenized-fund-to-aave-horizon/25500)). CoinDesk reported 12 companies at launch ([CoinDesk](https://www.coindesk.com/business/2026/10/08/securitize-brings-apple-nvidia-and-tesla-to-solana-with-nyse-trading-in-the-works), news). A 2 Nov 2026 Securitize release says a second wave adds 13 security-entitlement tokens on Solana, bringing the total offering to 25 stocks for eligible investors in the United States, the European Union and other permitted jurisdictions. The 13 names added are Arista Networks (ANET), Flex Ltd. (FLEX), Exxon Mobil (XOM), GameStop (GME), Johnson & Johnson (JNJ), Lockheed Martin (LMT), Lumentum (LITE), Merck & Co. (MRK), Salesforce (CRM), Seagate Technology (STX), Texas Instruments (TXN), The Walt Disney Company (DIS) and Uber Technologies (UBER). The release says those join the original 12 launched in October: AAPL, MSFT, NVDA, GOOG, TSLA, META, AMZN, NFLX, CRCL, SPCX, MSTR and PLTR ([Securitize](https://investors.securitize.io/news/news-details/2026/Securitize-Expands-Onchain-U-S--Stock-Offering-to-25-Equities/default.aspx)).
 
 Securitize's Q3 2026 10-Q says its broker-dealer, Securitize Markets, received FINRA approval to custody tokenized securities after SEC staff's December 2025 custody statement ([10-Q](https://www.sec.gov/Archives/edgar/data/2094496/000162828026073910/secz-20260930.htm)).
 
@@ -130,4 +130,4 @@ Public originals for the facts on this page.
 - <https://governance.aave.com/t/al-development-update-october-2026/25979>
 - <https://governance.aave.com/t/arfc-onboard-hinc-neuberger-securitize-high-income-tokenized-fund-to-aave-horizon/25500>
 
-*Last checked 2026-11-23. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-11-25. Headline fields only; `unknown` means not yet verified from a source.*

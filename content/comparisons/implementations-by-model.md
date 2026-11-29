@@ -3,7 +3,7 @@ title: Implementations compared by model
 type: comparison
 tags:
 - comparisons
-last_checked: '2026-11-21'
+last_checked: '2026-11-25'
 sources:
 - https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities
 - https://www.kraken.com/ipo/anthropic
@@ -69,6 +69,7 @@ sources:
 - https://www.bitget.com/support/articles/12560603901105
 - https://www.bitget.com/spotlight/ipo-prime
 - https://www.bitget.com/price/anthropic-tokenized-stock-reality
+- https://cdn.robinhood.com/assets/robinhood/legal/rhj_base_prospectus_supplement_09_november_2026.pdf
 description: A side-by-side table of tokenized stock projects, grouped by legal model, including what a holder can redeem the token into.
 ---
 
@@ -87,7 +88,7 @@ Classification follows the [[concepts/legal-taxonomy|SEC staff taxonomy]]. Detai
 | [[issuers/backpack\|Backpack Securities]] | Custodial entitlement + token | Art. 8 entitlement at the broker; separate 1:1 Solana token | 1:1 into the underlying entitlement by depositing the token to a Backpack account ([Backpack](https://learn.backpack.exchange/articles/what-is-backpack-securities)). |
 | [[infrastructure/dtcc-tokenization-pilot\|DTC Tokenized Entitlements]] | Custodial entitlement (post-trade) | DTC participants; NAL | Conversion orders via UI/API, Monday–Friday 2 a.m.–6 p.m. ET, targeting 15 minutes or less ([DTCC At-a-Glance](https://communications.dtcc.com/rs/669-QIL-921/images/DTCC%20Tokenization%20Service%20At-a-Glance.pdf)). |
 | [[issuers/ondo-global-markets\|Ondo Stocks]] | Synthetic / note | BVI SPV notes; economic exposure | Direct platform redeem with Ondo for USDon or USDC; notes, not title to the share ([investing and redeeming](https://docs.ondo.finance/ondo-stocks/investing-and-redeeming); [legal](https://docs.ondo.finance/ondo-stocks/legal-and-regulatory)). $1 minimum; KYC. Ondo also says approved institutions can use an in-kind conversion through Alpaca's ITN that returns shares rather than cash ([Ondo](https://ondo.finance/blog/ondo-stocks-as-collateral-on-spout)). |
-| [[issuers/robinhood-stock-tokens\|Robinhood Stock Tokens]] | Synthetic / debt security | Jersey issuer; no rights in underlying | Jersey Stock Tokens: cash only; the prospectus excludes physical delivery of the underlying ([base prospectus, 25 June 2026](https://cdn.robinhood.com/assets/robinhood/legal/rhj_base_prospectus.pdf)). Ordinary holders generally sell on the secondary market; direct issuer redemption only in limited no-AP or issuer-notice cases, plus KYC/AML. EU Classic Stock Tokens (separate product): cannot redeem for shares; sell back to Robinhood Europe in the app for EUR (0.10% FX fee, €1 minimum) ([KID, 1 July 2026](https://cdn.robinhood.com/assets/robinhood/legal/stock_tokens_kid_eu.pdf); [EU FAQ](https://robinhood.com/eu/en/support/articles/stock-tokens-faq/)). |
+| [[issuers/robinhood-stock-tokens\|Robinhood Stock Tokens]] | Synthetic / debt security | Jersey issuer; no rights in underlying | Jersey Stock Tokens: ordinary holders receive cash and are not entitled to physical delivery of the underlying. On an Investor Redemption Option the issuer may, in its discretion and with the custodian's agreement, deliver the underlying in kind to an Authorised Participant instead of cash ([supplement, 9 Nov 2026](https://cdn.robinhood.com/assets/robinhood/legal/rhj_base_prospectus_supplement_09_november_2026.pdf)). Ordinary holders generally sell on the secondary market; direct issuer redemption only in limited no-AP or issuer-notice cases, plus KYC/AML. EU Classic Stock Tokens (separate product): cannot redeem for shares; sell back to Robinhood Europe in the app for EUR (0.10% FX fee, €1 minimum) ([KID, 1 July 2026](https://cdn.robinhood.com/assets/robinhood/legal/stock_tokens_kid_eu.pdf); [EU FAQ](https://robinhood.com/eu/en/support/articles/stock-tokens-faq/)). |
 | [[issuers/bstocks\|bStocks]] | Synthetic / certificate | ADGM certificates over shares | 1:1 conversion between supported stock holdings and bStocks (per Binance announcement, via Zerion) ([Binance](https://www.binance.com/my-MM/square/post/332985202800018)). |
 | [[issuers/xstocks-backed\|xStocks]] | Backed tracker | Jersey issuer; multiplier | After KYC, redeem with the issuer for USDC, USDG or USDT ($5,000 minimum stated for direct issuer flow; fees currently 0) or in-kind shares into an Alpaca brokerage account via xPort ([FAQ](https://docs.xstocks.fi/docs/frequently-asked-questions); [Market Flow](https://docs.xstocks.fi/docs/issuance-and-redemption/market-flow); [xPort](https://docs.xstocks.fi/docs/issuance-and-redemption/in-kind-flow-xport)). Tracker certificates, not shareholder rights. Most users exit on secondary markets. |
 | [[platforms-venues/hyperliquid-equity-perps\|Equity perps (HIP-3, Ostium)]] | Synthetic derivative | Perpetual futures; cash margin, no share held | N/A — cash-settled perpetual; no share held ([Ostium](https://docs.ostium.com/protocol/how-ostium-works); [[platforms-venues/hyperliquid-equity-perps\|equity perps]]). |
@@ -224,7 +225,6 @@ Public originals for the facts on this page.
 - <https://crypto.news/tokenized-anthropic-stock-solana-backpack-securities/>
 - <https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm>
 - <https://support.claude.com/en/articles/13704655-unauthorized-anthropic-stock-sales-and-investment-scams>
-- <https://support.claude.com/en/articles/17889756-anthropic-ipo-international-retail-brokers-and-selling-agents>
 - <https://docs.trade.xyz/perpetuals/markets/pre-ipo-perpetuals.md>
 - <https://support.kraken.com/articles/pre-ipo-perpetual-futures-faq>
 - <https://investors.securitize.io/news/news-details/2026/Securitize-Tokenizes-Anthropic-Stock-Onchain-on-First-Day-of-Public-Trading/default.aspx>
@@ -247,3 +247,4 @@ Public originals for the facts on this page.
 - <https://www.bitget.com/support/articles/12560603901105>
 - <https://www.bitget.com/spotlight/ipo-prime>
 - <https://www.bitget.com/price/anthropic-tokenized-stock-reality>
+- <https://cdn.robinhood.com/assets/robinhood/legal/rhj_base_prospectus_supplement_09_november_2026.pdf>
