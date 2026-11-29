@@ -8,14 +8,14 @@ who_can_buy: Eligible verified Backpack users in supported regions; not US, UK, 
 num_assets: unknown
 structure_short: Entitlements + 1:1 tokens
 who_can_buy_short: Non-US eligible users
-last_checked: '2026-11-19'
+last_checked: '2026-11-25'
 title: Backpack Securities
 tags:
 - issuers
 type: issuer
 chain: Solana
 status: Live; tokens accepted as Kamino collateral from 4 Nov 2026
-last_updated: '2026-11-19'
+last_updated: '2026-11-25'
 description: on Backpack you own a real share through a brokerage-style entitlement. You can also turn selected stocks into a separate 1:1 token on Solana and back again.
 ---
 
@@ -24,7 +24,7 @@ description: on Backpack you own a real share through a brokerage-style entitlem
 > **Jurisdiction:** unknown  
 > **Chain:** Solana  
 > **Status:** Live; tokens accepted as Kamino collateral from 4 Nov 2026  
-> **Last updated:** 2026-11-19  
+> **Last updated:** 2026-11-25  
 
 | Field | Value |
 |---|---|
@@ -48,6 +48,7 @@ Backpack Securities holds customers' US stocks and ETFs as [[concepts/glossary#s
 ## Where the tokens are used
 - **Collateral:** since 4 Nov 2026 the tokens (starting with MU, SKHY, SPCX and SNDK) can back USDC loans in an isolated Backpack Market on Kamino, with liquidation risk even when the underlying market is closed ([Business Wire](https://www.businesswire.com/news/home/20261104930970/en/Kamino-and-Backpack-Securities-Expand-Credit-for-Tokenized-U.S.-Equities)).
 - **RFQ quotes:** Backpack is named among the issuers quoting into JTX's request-for-quote swaps on Solana ([SolanaFloor](https://solanafloor.com/news/jtx-equities-discoverability-rfq-execution-1650-tokenized-stocks), Jito-affiliated outlet).
+- **Backpack RFQ for stocks (24 Nov 2026):** Backpack said traders can compete directly with its executing broker by providing two-sided quotes for all stock order flow, combining native liquidity with traditional-finance liquidity ([Backpack on X](https://x.com/Backpack/status/2125212578670637316)). Its docs say third-party makers can quote stock-market RFQs through the public API if they hold the inventory to deliver, and that those API quotes settle immediately on acceptance; deferred settlement quoting, where acceptance is binding and settlement follows, is used by the exchange broker and is not available over the public API ([Backpack docs](https://docs.backpack.exchange/#section/Stock-Trading/Deferred-settlement)).
 
 Separately from its stock tokens, Backpack said on 16 Nov 2026 that the CFTC approved its US derivatives exchange (DCM) and clearing house (DCO), for crypto perpetual futures, not tokenized stocks ([Backpack](https://learn.backpack.exchange/blog/backpack-receives-landmark-cftc-approval); [CFTC Chairman Selig's statement](https://www.cftc.gov/PressRoom/SpeechesTestimony/seligstatement111626), which does not name the firm).
 
@@ -73,5 +74,6 @@ Public originals for the facts on this page.
 - <https://docs.sunrise.xyz/equities/backpack-securities>
 - <https://support.backpack.exchange/backpack-securities/tokenized-securities/conversion-flow>
 - <https://crypto.news/tokenized-anthropic-stock-solana-backpack-securities/>
+- <https://docs.backpack.exchange/#section/Stock-Trading/Deferred-settlement>
 
-*Last checked 2026-11-19. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-11-25. Headline fields only; `unknown` means not yet verified from a source.*

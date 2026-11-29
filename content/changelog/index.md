@@ -1,11 +1,16 @@
 ---
 title: Changelog
-last_checked: '2026-11-24'
+last_checked: '2026-11-29'
 description: Public changes, every entry in the vault as of each publish. See What changed for the week-by-week view.
 ---
 
 Public changes, every entry in the vault as of each publish. See [[whats-changed|What changed]] for the week-by-week view.
 
+- [2026-11-29: Source re-check of Figure OPEN, Coinbase B20, Crypto.com Tokenized Stocks and Zerohash](/changelog/2026-11-29-source-recheck-figure-b20)
+- [2026-11-27: Reg SHO off-hours locate relief, Injective TSV order-book comment, IAC 3 Dec panel, ECB Tokenisation Reference Model, CSA Project Tokenization, MAS tokenised-deposit guide, Twin Assets](/changelog/2026-11-27-regsho-injective-iac-ecb-trm-csa-mas-twin)
+- [2026-11-27: Fairmint TSV LLC is the fifth TSV notice](/changelog/2026-11-27-fairmint-fifth-tsv-notice)
+- [2026-11-26: Voting-rights FAQ, weekend stock-token loans, bStocks on the comparison page, tokenized vs CFD vs perp, weekend-collateral note](/changelog/2026-11-26-audience-faqs-voting-weekend-loans-bstocks-cfd)
+- [2026-11-25: RHJ prospectus supplement, ECB DLT Pilot collateral, CMU DAP, Backpack RFQ, SNB ledger, HINC live, CNBC objections](/changelog/2026-11-25-rhj-supplement-ecb-collateral-cmu-dap)
 - [2026-11-24: OKXICE TSV's first 24 hours of trading](/changelog/2026-11-24-okxice-tsv-first-24-hours)
 - [2026-11-23: OKXICE TSV public data API](/changelog/2026-11-23-okxice-tsv-public-data-api)
 - [2026-11-23: OKXICE TSV launched](/changelog/2026-11-23-okxice-tsv-launch)

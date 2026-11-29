@@ -10,7 +10,7 @@ who_can_buy: Equities Hub access is limited to users in eligible jurisdictions o
 num_assets: Eight Coinbase B20 tokens treated as live Equities Hub reserves in LlamaRisk's 23 Nov 2026 collateral-factor ARFC (the original seven plus SPCXc); Horizon's live collateral set is not fully inventoried from the sources in this ingest
 structure_short: Lending protocol (Equities Hub + Horizon)
 who_can_buy_short: Equities Hub, eligible non-US; Horizon collateral, issuer-allowlisted
-last_checked: '2026-11-23'
+last_checked: '2026-11-25'
 title: Aave
 tags:
 - platforms-venues
@@ -19,7 +19,7 @@ chain:
 - Base (Equities Hub)
 - Ethereum (Horizon)
 status: Equities Hub live on Base from 25 Sep 2026, per Aave Labs; Horizon live on Ethereum from 26 Aug 2025, per Aave Labs. Several 2026 listing and parameter items below are open proposals, not executed changes.
-last_updated: '2026-11-23'
+last_updated: '2026-11-25'
 description: Aave runs a Base lending market where some Coinbase stock tokens can be posted as collateral to borrow USDC, and a separate Ethereum market, Horizon, where…
 ---
 
@@ -28,7 +28,7 @@ description: Aave runs a Base lending market where some Coinbase stock tokens ca
 > **Jurisdiction:** unknown  
 > **Chain:** Base (Equities Hub), Ethereum (Horizon)  
 > **Status:** Equities Hub live on Base from 25 Sep 2026, per Aave Labs; Horizon live on Ethereum from 26 Aug 2025, per Aave Labs. Several 2026 listing and parameter items below are open proposals, not executed changes.  
-> **Last updated:** 2026-11-23  
+> **Last updated:** 2026-11-25  
 
 | Field | Value |
 |---|---|
@@ -82,7 +82,7 @@ Aave Labs launched Horizon on 26 Aug 2025 as a lending market on Ethereum, built
 
 A 24 Feb 2026 Aave Labs post says Horizon lets qualified investors borrow stablecoins against "tokenized securities or tokenized real-world assets," and that partners can let qualified users borrow against RWAs, "including tokenized stocks and ETFs as they are added." That is a stated design, not a statement that those stocks or ETFs are already listed ([Aave](https://aave.com/blog/horizon-built-for-institutions)). From 14 Aug 2026, Aave Labs said new Horizon assets go through standard DAO governance rather than the earlier delegated listing model ([Horizon onboarding process](https://governance.aave.com/t/update-on-aave-horizon-asset-onboarding-process/25481)).
 
-On 18 Aug 2026, Securitize proposed onboarding HINC, the tokenized share class of the Neuberger Securitize High Income Tokenized Fund, as supply-only Horizon collateral. HINC is a permissioned Securitize DS Protocol fund token, not a Securitize Stocks entitlement token. LlamaRisk's 15 Sep 2026 assessment supported listing, with proposed parameters including 55% LTV, 67% liquidation threshold and an 8% liquidation bonus, and said two pre-activation conditions remained (a timelock on the token's `MASTER` upgrade role, and formal liquidator SLAs) ([HINC ARFC](https://governance.aave.com/t/arfc-onboard-hinc-neuberger-securitize-high-income-tokenized-fund-to-aave-horizon/25500)). Aave Labs' 2 Nov 2026 October update said the community approved HINC and mWIN through Snapshot votes ([Aave Labs October 2026 update](https://governance.aave.com/t/al-development-update-october-2026/25979)). Whether HINC was subsequently activated on Horizon is not stated in the sources reviewed.
+On 18 Aug 2026, Securitize proposed onboarding HINC, the tokenized share class of the Neuberger Securitize High Income Tokenized Fund, as supply-only Horizon collateral. HINC is a permissioned Securitize DS Protocol fund token, not a Securitize Stocks entitlement token. LlamaRisk's 15 Sep 2026 assessment supported listing, with proposed parameters including 55% LTV, 67% liquidation threshold and an 8% liquidation bonus, and said two pre-activation conditions remained (a timelock on the token's `MASTER` upgrade role, and formal liquidator SLAs) ([HINC ARFC](https://governance.aave.com/t/arfc-onboard-hinc-neuberger-securitize-high-income-tokenized-fund-to-aave-horizon/25500)). Aave Labs' 2 Nov 2026 October update said the community approved HINC and mWIN through Snapshot votes ([Aave Labs October 2026 update](https://governance.aave.com/t/al-development-update-october-2026/25979)). On 24 Nov 2026 Securitize said HINC "is live on @aave Horizon" and that eligible investors can use it as collateral to borrow USDC, GHO and RLUSD ([Securitize on X](https://x.com/Securitize/status/2125228557848723756)). That post does not itself repeat the ARFC's supply-only wording.
 
 Official Aave blog, docs and governance sources reviewed on 23 Nov 2026 do not list [[issuers/securitize|Securitize]] stock entitlement tokens, [[issuers/xstocks-backed|xStocks]], [[issuers/backpack|Backpack]] or [[issuers/ondo-global-markets|Ondo]] equities as Aave collateral. Securitize's own stock-token launch materials still describe lending on markets like Aave as planned; see the Securitize page.
 
@@ -96,6 +96,7 @@ On 29 Jun 2026, before the Equities Hub launched, Aave Labs published a research
 - Weekend and holiday prices are held at the last Chainlink 24/5 print, so a gap at the reopen can move a position's health in one step ([Aave](https://aave.com/blog/coinbase-tokenized-stocks)).
 - A liquidator that seizes Coinbase B20 tokens is, in LlamaRisk's assessment, an unvested holder and may not be able to redeem until vesting is completed ([B20 assessments](https://governance.aave.com/t/coinbase-b20-equities-on-base-assessments/25690)).
 - Proposed additions, including ANTc, and proposed collateral-factor cuts were not stated as executed as of 23 Nov 2026.
+- Securitize said on 24 Nov 2026 that HINC, a tokenized high-yield fund, is live as collateral on Horizon, and that eligible investors can borrow USDC, GHO and RLUSD against it ([Securitize on X](https://x.com/Securitize/status/2125228557848723756)).
 
 *Reference information only, not investment advice.*
 
@@ -118,4 +119,4 @@ Public originals for the facts on this page.
 - <https://governance.aave.com/t/al-development-update-october-2026/25979>
 - <https://governance.aave.com/t/aave-labs-180-day-report/26342>
 
-*Last checked 2026-11-23. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-11-25. Headline fields only; `unknown` means not yet verified from a source.*

@@ -189,7 +189,6 @@ Built from the wiki pages in `pages_used` and the raw captures they cite, retrie
 Public originals for the facts on this page.
 
 - <https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm>
-- <https://support.claude.com/en/articles/17889756-anthropic-ipo-international-retail-brokers-and-selling-agents>
 - <https://support.claude.com/en/articles/13704655-unauthorized-anthropic-stock-sales-and-investment-scams>
 - <https://www.nasdaq.com/newsroom/anthropic-marks-ipo-at-nasdaq>
 - <https://www.nasdaq.com/market-activity/stocks/ant/historical>

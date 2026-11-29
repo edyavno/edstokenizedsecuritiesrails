@@ -1,10 +1,10 @@
 ---
-title: 'Tokenized stocks compared: xStocks vs Ondo vs Robinhood vs Dinari vs Securitize'
+title: 'Tokenized stocks compared: xStocks vs Ondo vs Robinhood vs Dinari vs Securitize vs bStocks'
 type: comparison
-description: 'Five stock-token products side by side: what you legally hold, who can buy, what you can redeem into, chains, and the main limits, with a source on every row.'
+description: 'Six stock-token products side by side: what you legally hold, who can buy, what you can redeem into, chains, and the main limits, with a source on every row.'
 tags:
 - comparisons
-last_checked: '2026-11-17'
+last_checked: '2026-11-26'
 published: '2026-11-17'
 sources:
 - https://docs.xstocks.fi/docs/frequently-asked-questions
@@ -18,6 +18,7 @@ sources:
 - https://docs.ondo.finance/partner-docs/tokens
 - https://ondo.finance/blog/ondo-stocks-as-collateral-on-spout
 - https://cdn.robinhood.com/assets/robinhood/legal/rhj_base_prospectus.pdf
+- https://cdn.robinhood.com/assets/robinhood/legal/rhj_base_prospectus_supplement_09_november_2026.pdf
 - https://docs.robinhood.com/chain/stock-tokens/
 - https://docs.robinhood.com/chain/stock-token-apis/
 - https://dinari.com/blog/dinari-launches-724-tokenized-stocks-available-to-u-s-investors-and-businesses
@@ -27,19 +28,22 @@ sources:
 - https://www.prnewswire.com/news-releases/securitize-launches-global-onchain-trading-of-us-stocks-with-security-entitlements-302902107.html
 - https://investors.securitize.io/news/news-details/2026/Securitize-Expands-Onchain-U-S--Stock-Offering-to-25-Equities/default.aspx
 - https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities
+- https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf
+- https://www.adgm.com/globalassets/market-disclosure/content/anouncement/admission-of-securities-to-the-official-list--btech-holdings-limited_06_12_2026_18-11-40.pdf
 ---
 
-*Updated 17 Nov 2026.*
+*Updated 26 Nov 2026.*
 
-A token named after Apple or Nvidia can be five very different products. Among the five compared here, only Dinari dShares and Securitize Stocks give the holder a claim on the share itself; xStocks, Ondo Stocks and Robinhood Stock Tokens are issuer debt or note-style instruments that track the price without shareholder rights. Only Dinari is open to ordinary US investors today, and only xStocks and Securitize document a route out into real shares for regular holders. The table answers the practical questions in one place, and every row links to the issuer's own documents.
+A token named after Apple or Nvidia can be six very different products. Among the six compared here, Dinari dShares and Securitize Stocks give the holder a claim on the share itself; xStocks, Ondo Stocks and Robinhood Stock Tokens are issuer debt or note-style instruments that track the price without shareholder rights; and bStocks are ADGM certificates over shares that can be redeemed into the underlying but do not carry voting rights or the same ownership rights as the share. Only Dinari is open to ordinary US investors today among the offshore and onshore products in this table (Securitize Stocks are also available to eligible US investors). Routes out into the underlying share are documented for xStocks (via xPort), Securitize (direct registration, where available) and bStocks (a Redemption Order into a sub-account in the redemption agent's Alpaca omnibus account). The table answers the practical questions in one place, and every row links to the issuer's own documents.
 
 | Option | Best for | Cost / fees | Key strength | Key limitation | Source |
 |---|---|---|---|---|---|
 | [[issuers/xstocks-backed\|xStocks]] (Backed Assets (JE) Limited, Jersey) | Eligible non-US holders who want a widely listed, self-custody token on many chains | Direct issuer redemption: $5,000 minimum, fees currently 0 | Redeem for stablecoins, or in kind into an Alpaca brokerage account via xPort | A tracker certificate: no voting or other shareholder rights; not offered in the US, Canada, the UK or Australia | [xStocks FAQ](https://docs.xstocks.fi/docs/frequently-asked-questions); [xPort](https://docs.xstocks.fi/docs/issuance-and-redemption/in-kind-flow-xport); [Kraken FAQ](https://support.kraken.com/articles/xstocks-faq) |
 | [[issuers/ondo-global-markets\|Ondo Stocks]] (Ondo Global Markets (BVI) Limited) | Eligible non-US users who want the largest catalog and small tickets | Mint and redeem from $1; other fees: unknown | 452 tokenized stocks and ETFs on Ondo's registry (10 Nov 2026) | Structured notes, "not direct title" to the shares; redemption pays USDon or USDC, not a share, for ordinary users | [Ondo overview](https://docs.ondo.finance/ondo-stocks/overview); [investing and redeeming](https://docs.ondo.finance/ondo-stocks/investing-and-redeeming); [token registry](https://docs.ondo.finance/partner-docs/tokens) |
-| [[issuers/robinhood-stock-tokens\|Robinhood Stock Tokens]] (Robinhood Assets (Jersey) Limited) | Non-US users already on Robinhood Chain or Robinhood Wallet | unknown | Transferable ERC-20 tokens; 190+ names | Debt securities with no rights in the underlying; cash only, physical delivery excluded; not US, Canada, UK or Switzerland | [Base prospectus, 25 June 2026](https://cdn.robinhood.com/assets/robinhood/legal/rhj_base_prospectus.pdf); [Robinhood docs](https://docs.robinhood.com/chain/stock-tokens/) |
+| [[issuers/robinhood-stock-tokens\|Robinhood Stock Tokens]] (Robinhood Assets (Jersey) Limited) | Non-US users already on Robinhood Chain or Robinhood Wallet | unknown | Transferable ERC-20 tokens; 190+ names | Debt securities with no rights in the underlying; ordinary holders receive cash and are not entitled to physical delivery; an Authorised Participant may receive in-kind delivery on an Investor Redemption Option at the issuer's discretion; not US, Canada, UK or Switzerland | [Base prospectus, 25 June 2026](https://cdn.robinhood.com/assets/robinhood/legal/rhj_base_prospectus.pdf); [supplement, 9 Nov 2026](https://cdn.robinhood.com/assets/robinhood/legal/rhj_base_prospectus_supplement_09_november_2026.pdf); [Robinhood docs](https://docs.robinhood.com/chain/stock-tokens/) |
 | [[issuers/dinari\|Dinari dShares]] (Dinari Inc. and Dinari Securities LLC, US) | Eligible US investors who want tokenized US stocks bought with USDC | unknown | Open to eligible US investors since 4 Aug 2026; cash dividends; proxy voting through Broadridge | US tokens are currently non-transferable; exit is a sale for stablecoin, with no in-kind delivery found in issuer docs | [Dinari launch](https://dinari.com/blog/dinari-launches-724-tokenized-stocks-available-to-u-s-investors-and-businesses); [US docs](https://docs.dinari.com/docs/us); [Broadridge](https://www.broadridge.com/press-release/2026/broadridge-brings-proxy-voting-to-dinaris-dshares-tokenized-us-equities) |
 | [[issuers/securitize\|Securitize Stocks]] (Securitize broker-dealer) | Eligible US and EU investors who want a legal entitlement to the share | unknown | UCC Article 8 security entitlement, 1:1 backed; conversion to direct registration where available | 25 equities (2 Nov 2026), a much smaller catalog | [Securitize launch](https://www.prnewswire.com/news-releases/securitize-launches-global-onchain-trading-of-us-stocks-with-security-entitlements-302902107.html); [Securitize, 2 Nov 2026](https://investors.securitize.io/news/news-details/2026/Securitize-Expands-Onchain-U-S--Stock-Offering-to-25-Equities/default.aspx) |
+| [[issuers/bstocks\|bStocks]] (BTECH Holdings Ltd, ADGM) | Eligible non-US holders, with the offer made only in ADGM, who want a listed certificate that can be redeemed into the share | unknown | 1:1 certificate over a US share, admitted to the FSRA Official List; cash dividends reinvested through a Multiplier | No direct shareholder voting rights; offer made only in ADGM and not to US persons; redemption is through the Binance platform's Redemption Agent, not a direct channel to the issuer | [NVIDIA bStocks prospectus, 11 Jun 2026](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf); [ADGM admission notice, 11 Jun 2026](https://www.adgm.com/globalassets/market-disclosure/content/anouncement/admission-of-securities-to-the-official-list--btech-holdings-limited_06_12_2026_18-11-40.pdf) |
 
 "Best for" describes who each product is built and documented for. It is not a recommendation.
 
@@ -51,9 +55,9 @@ Then check four things. Who may buy, because offshore products exclude US person
 
 ## How did we compare them?
 
-Each row uses only the issuer's own documents, prospectus or official release, as already recorded on this wiki's issuer pages and their raw snapshots; "unknown" means no fee or figure was found in those documents. Facts were last checked between 10 and 17 Nov 2026, as dated on each linked issuer page.
+Each row uses only the issuer's own documents, prospectus or official release, as already recorded on this wiki's issuer pages and their raw snapshots; "unknown" means no fee or figure was found in those documents. Facts were last checked on the dates shown on each linked issuer page; this comparison was updated 26 Nov 2026.
 
-The five were chosen because they are the products readers most often ask about by name: whether a stock token is "a real share or an IOU", whether US residents can buy one, and why one stock has several tickers. Issuer-sponsored shares on a company's own register (for example [[issuers/superstate-opening-bell|Superstate Opening Bell]]) and venues such as [[platforms-venues/okxice-tsv|OKXICE TSV]] are covered in [[comparisons/implementations-by-model|Implementations compared by model]].
+The six were chosen because they are the products readers most often ask about by name: whether a stock token is "a real share or an IOU", whether US residents can buy one, why one stock has several tickers, and how bStocks differ from xStocks. Issuer-sponsored shares on a company's own register (for example [[issuers/superstate-opening-bell|Superstate Opening Bell]]) and venues such as [[platforms-venues/okxice-tsv|OKXICE TSV]] are covered in [[comparisons/implementations-by-model|Implementations compared by model]].
 
 ## What do you hold with xStocks?
 
@@ -75,7 +79,7 @@ US persons are excluded, and several markets, including the EEA, the UK and Sing
 
 You hold a debt security issued by Robinhood Assets (Jersey) Limited that gives no rights in the underlying shares ([base prospectus, 25 June 2026](https://cdn.robinhood.com/assets/robinhood/legal/rhj_base_prospectus.pdf)). The tokens are ERC-20s on Robinhood Chain, and Robinhood advertises 190+ names ([Robinhood docs](https://docs.robinhood.com/chain/stock-tokens/)).
 
-Redemption is cash only; the prospectus excludes physical delivery of the underlying. Ordinary holders generally sell on the secondary market, because direct issuer redemption applies only in limited cases, with KYC and AML checks. They are not offered in the US, Canada, the UK or Switzerland ([Robinhood docs](https://docs.robinhood.com/chain/stock-tokens/)).
+Ordinary holders receive cash and are not entitled to physical delivery of the underlying. On an Investor Redemption Option, the issuer may, in its discretion and with the custodian's agreement, deliver the underlying in kind to an Authorised Participant instead of cash, and may decline that request ([supplement, 9 Nov 2026](https://cdn.robinhood.com/assets/robinhood/legal/rhj_base_prospectus_supplement_09_november_2026.pdf)). Ordinary holders generally sell on the secondary market, because direct issuer redemption applies only in limited cases, with KYC and AML checks. They are not offered in the US, Canada, the UK or Switzerland ([Robinhood docs](https://docs.robinhood.com/chain/stock-tokens/)).
 
 Robinhood's separate EU Classic Stock Tokens are a different product, held inside the Robinhood app; see the [[issuers/robinhood-stock-tokens|Robinhood]] page.
 
@@ -95,11 +99,20 @@ Where available, holders can convert to direct registration on the company's boo
 
 Securitize also tokenizes issuer-sponsored shares for participating companies, which is a different model; see the [[issuers/securitize|Securitize]] page.
 
+
+## What do you hold with bStocks?
+
+You hold a certificate over shares issued by BTECH Holdings Ltd, admitted to the ADGM FSRA Official List, each representing a 1:1 beneficial interest in a US share held at a custodian. The NVIDIA prospectus, which is the FSRA-approved example used on the issuer page, also says a certificate "represents the right to redeem a corresponding number of the Shares" and "does not provide the holder with any of the same legal and beneficial ownership rights as the Shares" ([NVIDIA bStocks prospectus, 11 Jun 2026](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf); [ADGM admission notice, 11 Jun 2026](https://www.adgm.com/globalassets/market-disclosure/content/anouncement/admission-of-securities-to-the-official-list--btech-holdings-limited_06_12_2026_18-11-40.pdf)).
+
+"Holders of Certificates do not have shareholder voting rights or other direct rights against Underlying by virtue of holding Certificates." Cash dividends received on the underlying are reinvested into additional shares, net of a 30% US withholding tax applicable to non-US holders, and reflected through an adjustment to the Multiplier; holders do not receive cash dividends directly ([NVIDIA bStocks prospectus, 11 Jun 2026](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf)).
+
+The offer is made only in ADGM, and the certificates may not be offered, sold or transferred in the United States or to US persons ([NVIDIA bStocks prospectus, 11 Jun 2026](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf)). Eligible holders may submit a Redemption Order on the Binance platform to the Redemption Agent, Nest Trading Limited. The corresponding share is transferred to the redeeming holder's sub-account in Nest Trading Limited's omnibus account at Alpaca. There is no direct redemption channel with the issuer, other than market makers ([NVIDIA bStocks prospectus, 11 Jun 2026](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf)). See the [[issuers/bstocks|bStocks]] page.
+
 ## How should you choose?
 
-Match the product to the question you care about most, then read the issuer's own terms before buying. If shareholder rights matter, only Dinari dShares and Securitize Stocks in this table document votes or an entitlement to the share. If you are a US person, the offshore products (xStocks, Ondo Stocks, Robinhood Stock Tokens) are not offered to you, even when an app or exchange shows them.
+Match the product to the question you care about most, then read the issuer's own terms before buying. If shareholder voting rights matter, only Dinari dShares and Securitize Stocks in this table document votes or voting entitlements passed through under the product terms; bStocks can be redeemed into the underlying share but the prospectus says holders do not have shareholder voting rights. If you are a US person, the offshore products (xStocks, Ondo Stocks, Robinhood Stock Tokens and bStocks) are not offered to you, even when an app or exchange shows them.
 
-If you want a way out into real shares, xStocks (xPort, into an Alpaca account) and Securitize (direct registration, where available) document one for regular holders. If you want the widest catalog or the smallest ticket, Ondo lists the most names and starts at $1. A regular brokerage share remains the simplest way to hold a US stock.
+If you want a way out into real shares, xStocks (xPort, into an Alpaca account), Securitize (direct registration, where available) and bStocks (a Redemption Order into a sub-account in the redemption agent's Alpaca omnibus account) document one for eligible holders. If you want the widest catalog or the smallest ticket, Ondo lists the most names and starts at $1. A regular brokerage share remains the simplest way to hold a US stock.
 
 *Reference information only, not legal, tax or investment advice.*
 
@@ -107,19 +120,19 @@ If you want a way out into real shares, xStocks (xPort, into an Alpaca account) 
 
 ### Is a tokenized stock a real share?
 
-Usually not. Of the five here, xStocks, Ondo Stocks and Robinhood Stock Tokens are issuer instruments that track the price without shareholder rights, while Dinari dShares and Securitize Stocks give a claim on a share held in custody ([[concepts/legal-taxonomy|legal taxonomy]]).
+Usually not. Of the six here, xStocks, Ondo Stocks and Robinhood Stock Tokens are issuer instruments that track the price without shareholder rights; bStocks are ADGM certificates over shares that can be redeemed into the underlying but do not carry voting rights or the same ownership rights as the share; and Dinari dShares and Securitize Stocks give a claim on a share held in custody ([[concepts/legal-taxonomy|legal taxonomy]]).
 
 ### Can US residents buy tokenized stocks?
 
-Yes, but only through US-registered routes. Dinari has offered dShares to eligible US investors since 4 Aug 2026, and Securitize Stocks are available to eligible US investors; xStocks, Ondo Stocks and Robinhood Stock Tokens exclude US persons ([[topics/who-can-buy|who can buy]]).
+Yes, but only through US-registered routes. Dinari has offered dShares to eligible US investors since 4 Aug 2026, and Securitize Stocks are available to eligible US investors; xStocks, Ondo Stocks, Robinhood Stock Tokens and bStocks exclude US persons ([[topics/who-can-buy|who can buy]]).
 
 ### Can I redeem a stock token for the actual share?
 
-Sometimes. xStocks offers in-kind delivery into an Alpaca brokerage account through xPort, and Securitize offers conversion to direct registration where available; Ondo and Robinhood redeem for stablecoins or cash for ordinary holders, and Dinari exits by selling the share for stablecoin.
+Sometimes. xStocks offers in-kind delivery into an Alpaca brokerage account through xPort, Securitize offers conversion to direct registration where available, and bStocks lets eligible holders submit a Redemption Order, through the Binance platform's Redemption Agent, for delivery of the underlying into a sub-account in that agent's Alpaca omnibus account; Ondo redeems for stablecoins for ordinary holders, and Robinhood pays ordinary holders cash, though it may deliver the underlying in kind to an Authorised Participant on an Investor Redemption Option at the issuer's discretion; Dinari exits by selling the share for stablecoin.
 
 ### Do tokenized stocks pay dividends?
 
-Most reinvest them. xStocks and Robinhood raise a token multiplier, Ondo reinvests net of withholding tax, and Dinari pays cash dividends with USDC support ([[topics/corporate-actions-and-dividends|corporate actions and dividends]]).
+Most reinvest them. xStocks, Robinhood and bStocks raise a token multiplier, Ondo reinvests net of withholding tax, and Dinari pays cash dividends with USDC support ([[topics/corporate-actions-and-dividends|corporate actions and dividends]]).
 
 ### Why does the same stock have several token tickers?
 
@@ -143,6 +156,7 @@ Public originals for the facts on this page.
 - <https://docs.ondo.finance/partner-docs/tokens>
 - <https://ondo.finance/blog/ondo-stocks-as-collateral-on-spout>
 - <https://cdn.robinhood.com/assets/robinhood/legal/rhj_base_prospectus.pdf>
+- <https://cdn.robinhood.com/assets/robinhood/legal/rhj_base_prospectus_supplement_09_november_2026.pdf>
 - <https://docs.robinhood.com/chain/stock-tokens/>
 - <https://docs.robinhood.com/chain/stock-token-apis/>
 - <https://dinari.com/blog/dinari-launches-724-tokenized-stocks-available-to-u-s-investors-and-businesses>
@@ -152,3 +166,5 @@ Public originals for the facts on this page.
 - <https://www.prnewswire.com/news-releases/securitize-launches-global-onchain-trading-of-us-stocks-with-security-entitlements-302902107.html>
 - <https://investors.securitize.io/news/news-details/2026/Securitize-Expands-Onchain-U-S--Stock-Offering-to-25-Equities/default.aspx>
 - <https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities>
+- <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf>
+- <https://www.adgm.com/globalassets/market-disclosure/content/anouncement/admission-of-securities-to-the-official-list--btech-holdings-limited_06_12_2026_18-11-40.pdf>

@@ -8,14 +8,14 @@ who_can_buy: unknown
 num_assets: unknown
 structure_short: Tokenization engine (B2B)
 who_can_buy_short: B2B
-last_checked: '2026-10-27'
+last_checked: '2026-11-29'
 title: Zerohash
 tags:
 - infrastructure
 type: infrastructure
 chain: unknown
 status: unknown
-last_updated: '2026-10-27'
+last_updated: '2026-11-29'
 description: Zerohash sells brokerages the plumbing to offer tokenized assets to their customers.
 ---
 
@@ -24,7 +24,7 @@ description: Zerohash sells brokerages the plumbing to offer tokenized assets to
 > **Jurisdiction:** unknown  
 > **Chain:** unknown  
 > **Status:** unknown  
-> **Last updated:** 2026-10-27  
+> **Last updated:** 2026-11-29  
 
 | Field | Value |
 |---|---|
@@ -48,4 +48,4 @@ Public originals for the facts on this page.
 - <https://zerohash.com/industries/brokerages>
 - <https://www.bullish.com/us/news-insights/issuer-sponsored-token-coalition-gains-momentum-as-qrt-vertalo-and-zerohash-join>
 
-*Last checked 2026-10-27. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-11-29. Headline fields only; `unknown` means not yet verified from a source.*

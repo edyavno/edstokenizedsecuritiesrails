@@ -9,7 +9,7 @@ who_can_buy: Offer made only in ADGM; not to US persons (Reg S)
 num_assets: 104 on RWA.xyz (third-party tracker, Nov 2026)
 structure_short: Certificates over shares
 who_can_buy_short: ADGM only; not US
-last_checked: '2026-11-21'
+last_checked: '2026-11-26'
 title: bStocks
 tags:
 - issuers
@@ -17,7 +17,7 @@ type: issuer
 chain:
 - BNB Smart Chain
 status: live (admitted to FSRA Official List)
-last_updated: '2026-11-21'
+last_updated: '2026-11-26'
 description: bStocks are certificates backed one-for-one by real US shares held at a custodian.
 ---
 
@@ -26,7 +26,7 @@ description: bStocks are certificates backed one-for-one by real US shares held 
 > **Jurisdiction:** Abu Dhabi Global Market  
 > **Chain:** BNB Smart Chain  
 > **Status:** live (admitted to FSRA Official List)  
-> **Last updated:** 2026-11-21  
+> **Last updated:** 2026-11-26  
 
 | Field | Value |
 |---|---|
@@ -46,6 +46,7 @@ bStocks are certificates issued by BTECH Holdings Ltd, each backed 1:1 by a US s
 - bStocks are certificates from BTECH Holdings backed 1:1, admitted to the ADGM FSRA Official List ([ADGM prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf)).
 - The offer is made only in ADGM and not to US persons ([ADGM prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf)).
 - Cash dividends received on the underlying are reinvested into additional shares (net of a 30% US withholding tax applicable to non-US holders) and reflected through an adjustment to the Multiplier; holders do not receive cash dividends directly ([ADGM prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf)).
+- Holders do not have shareholder voting rights or other direct rights against the underlying by virtue of holding the certificates ([ADGM prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf)).
 
 
 ## Later Official List admissions
@@ -93,4 +94,4 @@ Public originals for the facts on this page.
 - <https://www.binance.com/en/support/announcement/detail/f37d1230c2e542fbb1872fcde3ebf140>
 - <https://www.adgm.com/financial-services-regulatory-authority/listing-authority/official-list-of-securities>
 
-*Last checked 2026-11-21. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-11-26. Headline fields only; `unknown` means not yet verified from a source.*
