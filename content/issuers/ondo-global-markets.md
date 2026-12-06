@@ -12,7 +12,7 @@ who_can_buy: Excludes US persons and other prohibited jurisdictions (including C
 num_assets: 452 tokenized stocks and ETFs (Ondo registry, 2026-11-10); 7 Intelligent Portfolios are a separate product
 structure_short: Structured notes
 who_can_buy_short: Non-US; some professional-only
-last_checked: '2026-11-19'
+last_checked: '2026-12-03'
 title: Ondo Stocks (Ondo Global Markets)
 tags:
 - issuers
@@ -23,7 +23,7 @@ chain:
 - Solana
 - (select tokens transferable to HyperEVM and Robinhood Chain via bridge)
 status: unknown
-last_updated: '2026-11-19'
+last_updated: '2026-12-03'
 description: 'Ondo Stocks are tokenized US stocks and ETFs: BVI structured notes for eligible non-US investors, not the shares themselves.'
 ---
 
@@ -32,7 +32,7 @@ description: 'Ondo Stocks are tokenized US stocks and ETFs: BVI structured notes
 > **Jurisdiction:** British Virgin Islands  
 > **Chain:** Ethereum, BNB Chain, Solana, (select tokens transferable to HyperEVM and Robinhood Chain via bridge)  
 > **Status:** unknown  
-> **Last updated:** 2026-11-19  
+> **Last updated:** 2026-12-03  
 
 | Field | Value |
 |---|---|
@@ -69,6 +69,15 @@ Separately, "ondo" is one of the issuer values in Alpaca's Instant Tokenization 
 On 12 Nov 2026 Ondo said it had already introduced in-kind conversion between tokenized stocks and underlying shares through Alpaca's ITN, adding a primary-market route alongside cash-funded minting. Approved institutions will be able to transfer existing shares from their Alpaca account and receive corresponding Ondo Stocks; redemptions on that route return shares rather than cash ([Ondo](https://ondo.finance/blog/ondo-stocks-as-collateral-on-spout)). That institutional path is distinct from direct mint and redeem on the Ondo platform, which still pay USDon or USDC.
 
 The same post says Spout Finance will accept Ondo Stocks on Solana as collateral when it launches on Solana, with planned terms of USDC loans up to 50% LTV and no interest charged by Spout, funded by premiums from weekly covered calls sold on the underlying shares after an in-kind redemption into Spout's Alpaca brokerage account. If those calls are exercised, borrowers can be left with fewer tokens while their loan balance stays the same. Brokerage holdings and onchain records are to be reconciled before each options cycle. Spout's launch and lending terms are planned, as described by Ondo, not live ([Ondo](https://ondo.finance/blog/ondo-stocks-as-collateral-on-spout)).
+
+
+## What is Ondo Prime, and can individuals mint directly? (2 Dec 2026)
+
+On 2 Dec 2026 Ondo announced Ondo Prime, which it describes as transforming "the existing mint/redeem experience into an institutional-grade platform." Eligible investors "can connect a wallet, complete onboarding, and mint or redeem tokens backed by real US stocks and ETFs." Ondo says "all eligible investors can now mint Ondo Stocks and Ondo Intelligent Portfolios directly through the primary market or access them permissionlessly on secondary markets as they see fit," and that the platform also supports Ondo Private Markets ([Ondo](https://ondo.finance/blog/introducing-ondo-prime)).
+
+Prime is that primary-market interface, not a change to who may subscribe. A confirmed mint, Ondo says, settles onchain in stablecoin with the token delivered to the investor's wallet, and "all tokens are backed by the underlying shares, which are held with one or more U.S.-registered custodial broker-dealers." A confirmed redemption returns the tokens to the issuer and settles proceeds to the connected wallet ([Ondo](https://ondo.finance/blog/introducing-ondo-prime)). Direct [[concepts/glossary#mint|mint]] and [[concepts/glossary#redeem|redemption]] on the existing platform already used signed quotes for USDon or USDC, with a \$1 minimum and [[concepts/glossary#kyc|KYC]], as described above.
+
+Ondo's line that Prime "opens onchain issuance to individuals" does not mean every individual can mint. The eligibility rules are unchanged on a 3 Dec 2026 recheck. Persons are prohibited from subscribing for, acquiring or redeeming Ondo Stocks if they are located or residing in, or (for entities) organized under the laws of or with a principal place of business in, a listed prohibited jurisdiction, including the United States — "or any of its states, possessions, territories or federal districts" — and Canada. "Persons who place buy orders from within the United States," and persons who are "U.S. persons" or acting for the account or benefit of any "U.S. persons" within the meaning of Rule 902 of Regulation S, "are also prohibited from subscribing for, acquiring or redeeming Ondo Stocks" ([eligibility](https://docs.ondo.finance/ondo-stocks/eligibility)). Brazil, EEA member states, Hong Kong, Malaysia, Singapore, Switzerland and the United Kingdom remain restricted jurisdictions whose residents (and, in certain cases, citizens) and entities must meet a professional, qualified, accredited or equivalent test; Switzerland is entities only, and Ondo says the tokens "are not available to Individuals in this jurisdiction" ([eligibility](https://docs.ondo.finance/ondo-stocks/eligibility)). Onboarding remains "open to institutional participants and retail users/individuals in supported jurisdictions," with KYC or KYB required ([onboarding](https://docs.ondo.finance/ondo-stocks/onboarding-and-kyc)). See also [[topics/who-can-buy|Who can buy]].
 
 ## Who can buy Ondo Stocks?
 
@@ -120,7 +129,7 @@ Legally ANTon is an Ondo Global Markets (BVI) Limited token, not an Anthropic sh
 ## What this means for holders
 - You hold a structured note from a BVI [[concepts/glossary#spv|SPV]], described as [[concepts/glossary#bankruptcy-remote|bankruptcy-remote]] and overcollateralized by assets held at US [[concepts/glossary#broker-dealer|broker-dealers]] ([Ondo docs](https://docs.ondo.finance/ondo-stocks/legal-and-regulatory)).
 - Redeeming with Ondo on the direct platform path pays USDon or USDC, not the underlying share; you do not get shareholder voting or information rights ([investing and redeeming](https://docs.ondo.finance/ondo-stocks/investing-and-redeeming); [legal](https://docs.ondo.finance/ondo-stocks/legal-and-regulatory)). Ondo also describes an institutional in-kind conversion through Alpaca's ITN that returns shares rather than cash ([Ondo](https://ondo.finance/blog/ondo-stocks-as-collateral-on-spout)).
-- Not offered to US persons; some other jurisdictions require professional or qualified status; buying from Ondo requires [[concepts/glossary#kyc|KYC]] ([eligibility](https://docs.ondo.finance/ondo-stocks/eligibility); [onboarding](https://docs.ondo.finance/ondo-stocks/onboarding-and-kyc)).
+- Not offered to US persons; some other jurisdictions require professional or qualified status; buying from Ondo requires [[concepts/glossary#kyc|KYC]] ([eligibility](https://docs.ondo.finance/ondo-stocks/eligibility); [onboarding](https://docs.ondo.finance/ondo-stocks/onboarding-and-kyc)). Ondo Prime, announced 2 Dec 2026, is the primary-market mint and redeem interface for eligible investors; it does not change those limits ([[#what-is-ondo-prime-and-can-individuals-mint-directly-2-dec-2026|What is Ondo Prime, and can individuals mint directly?]]).
 - Dividends are reinvested net of withholding tax, so one token may not equal one share ([fees and taxes](https://docs.ondo.finance/ondo-stocks/fees-and-taxes); [token and quote pricing](https://docs.ondo.finance/ondo-stocks/token-and-quote-pricing)).
 
 *Reference information only, not investment advice.*
@@ -159,8 +168,9 @@ Public originals for the facts on this page.
 - <https://defillama.com/protocol/ondo-global-markets>
 - <https://ondo.finance/blog/ondo-stocks-as-collateral-on-spout>
 - <https://docs.ondo.finance/ondo-stocks/off-hours-trading>
+- <https://ondo.finance/blog/introducing-ondo-prime>
 - <https://www.prnewswire.co.uk/news-releases/ondo-stocks-to-launch-anton-with-247-mint-and-redeem-live-on-ipo-day-302943767.html>
 - <https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm>
 - <https://support.claude.com/en/articles/13704655-unauthorized-anthropic-stock-sales-and-investment-scams>
 
-*Last checked 2026-11-19. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-03. Headline fields only; `unknown` means not yet verified from a source.*

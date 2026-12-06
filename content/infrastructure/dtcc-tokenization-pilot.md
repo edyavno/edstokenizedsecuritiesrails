@@ -8,14 +8,14 @@ who_can_buy: DTC participants (20 signed at launch, 28 Oct 2026); clients of Par
 num_assets: '34 securities at launch (~$30T eligible): select Russell 1000 equities, ETFs, Treasuries'
 structure_short: Depository pilot
 who_can_buy_short: DTC participants
-last_checked: '2026-11-18'
+last_checked: '2026-12-04'
 title: 'DTCC Tokenization Service (DTS): the DTC tokenization pilot'
 tags:
 - infrastructure
 type: infrastructure
 chain: 'At launch: Canton Network, Besu (DTCC private network); 2027: Stellar, Arc (Circle); Solana planned for the second half of 2027 (DTCC, 12 Nov 2026)'
 status: pilot (SEC no-action letter 2025-12-11)
-last_updated: '2026-11-18'
+last_updated: '2026-12-04'
 description: The DTCC Tokenization Service (DTS) went live on 28 Oct 2026. DTC turns eligible DTC-held securities into tokenized entitlements on Canton and DTCC's private Besu network, under an 11 Dec 2025 SEC no-action letter.
 ---
 
@@ -24,7 +24,7 @@ description: The DTCC Tokenization Service (DTS) went live on 28 Oct 2026. DTC t
 > **Jurisdiction:** United States  
 > **Chain:** At launch: Canton Network, Besu (DTCC private network); 2027: Stellar, Arc (Circle); Solana planned for the second half of 2027 (DTCC, 12 Nov 2026)  
 > **Status:** pilot (SEC no-action letter 2025-12-11)  
-> **Last updated:** 2026-11-18  
+> **Last updated:** 2026-12-04  
 
 | Field | Value |
 |---|---|
@@ -69,6 +69,10 @@ On 17 Nov 2026 Talos, Marex and [[infrastructure/broadridge|Broadridge]] announc
 
 Before launch, no go-live date was public; The Block (8 Oct 2026) reported launch was expected that month ([The Block](https://www.theblock.co/newsletters/tokenization-briefing/2026-10-08-dtcc-brings-tokenization-us-markets-417839), secondary).
 
+On 30 Nov 2026 DTCC's Thomas Sullivan wrote that the Tokenization Service is a live service for eligible DTC Participants and that the focus now shifts "from proving the technology to building market utility". He named collateral pledging, repo, securities lending and asset transfers as workflows to refine under real market conditions, and interoperability (common data formats, identity, governance, asset servicing, consistent roles and shared rules) as the next step. He restated the service's capabilities as authorized controls, visibility into token locations and movements, and applicable corporate-action support ([DTCC](https://www.dtcc.com/insights/2026/tokenization-is-here-now)); the article gives no new figures.
+
+**Interview, 1 Dec 2026.** In an interview with Traders Magazine, Sullivan said the service covered more than 30 assets at launch and "has already increased to over 50", and that about 20 clients signed up for the 28 Oct launch, naming Morgan Stanley, Barclays, Bank of America and State Street. He said DTCC is "considering adding more services, whether that be corporate actions", and that DTCC's Collateral AppChain is expected to launch early next year. The article describes the AppChain as an orchestration layer to automate collateral management and increase collateral mobility for assets DTCC tokenizes, and says it can also use assets already on other chains, such as tokenized money market funds or stablecoins ([Traders Magazine](https://www.tradersmagazine.com/featured_articles/dtcc-tokenization-service-considers-adding-functionality/)). These are Sullivan's statements in a trade-press interview, not a DTCC release or filing, and they are not independently confirmed here; this page's launch count of 34 securities comes from DTCC's own materials.
+
 ## Scope at launch (Oct 2026)
 DTCC's Day 1 tear sheet (23 Oct 2026) says **34** securities are available to tokenize at launch ([DTCC tear sheet](https://dtcclearning.com/documents/dtcc-digital-assets/digital-asset-solutions/tokenization-service/5699-dtcc-tokenization-service-product-tear-sheet-and-high-level-roadmap/file.html)); its earlier at-a-glance sheet said 25 ([DTCC](https://communications.dtcc.com/rs/669-QIL-921/images/DTCC%20Tokenization%20Service%20At-a-Glance.pdf)), and DTCC does not explain the change.
 
@@ -100,7 +104,7 @@ DTC filed on 29 Sep 2026 to modernize the [[concepts/glossary#direct-registratio
 Securitize's 25 Oct comment letter notes the filing does not mention DTC's tokenization service, and asks for a one-step burn-and-withdraw instruction, published processing times, [[concepts/glossary#dwac|DWAC]] modernization, a broker timing expectation, and a fast return to [[concepts/glossary#street-name|street name]] ([[issuers/securitize|Securitize]]; [Securitize letter](https://www.sec.gov/comments/SR-DTC-2026-012/srdtc2026012-1108719-3924407.pdf)).
 
 ## Watch
-- Go-live: done, 28 Oct 2026 ([DTCC](https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live)). Next: new participants, added securities beyond the launch 34, and 2027 networks (Stellar, Arc, and Solana in the second half of 2027).
+- Go-live: done, 28 Oct 2026 ([DTCC](https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live)). Next: new participants, added securities beyond the launch 34, and 2027 networks (Stellar, Arc, and Solana in the second half of 2027). In a 1 Dec 2026 interview Sullivan said the eligible set had passed 50 assets, that corporate actions are among features under consideration, and that the Collateral AppChain is due early next year (interview statements, not a DTCC release).
 - DRS modernization: the November 2026 implementation was postponed. Watch for the later Important Notice with the exact date (expected no later than 30 Jun 2027, subject to regulatory approval), whether the SEC approves SR-DTC-2026-012, and whether DTC responds to the Securitize letter ([DTC notice B#25240-26](https://files.dtcc.com/download/assets/25240-26/306b2894da2f11f192c2a2d2c72ada28)).
 - First named users: 20 participants named 28 Oct 2026 (see Live). After go-live, Morgan Stanley said it had tokenized US equities and Treasuries through DTS (company claim, [Morgan Stanley on X](https://x.com/MorganStanley/status/2117727271377125454)); Société Générale described a \$10 million tokenized-Treasury collateral use on Canton from the soft launch ([Société Générale](https://wholesale.banking.societegenerale.com/fileadmin/user_upload/groupe_AMER/pdf/Societe_Generale_Completes_Tokenized_US_Treasury_Collateral_Transaction_on_Canton.pdf)); Alpaca described July trial activity in SPY and CRCL (company claim, [Alpaca](https://alpaca.markets/blog/alpaca-joins-launch-of-dtcc-tokenization-service/)). Watch for which participants tokenize client positions on an ongoing basis.
 - Kimber Digital Securities LLC, a Plume affiliate, said on 10 Nov 2026 that it is now an SEC-registered broker-dealer and a FINRA member, that Plume has been a member of the DTCC Digital Assets Solutions Industry Working Group since August, and that it plans tokens which would record a customer's security entitlement against the firm, with a matching entitlement at DTC. The release states that access to DTC tokenized entitlements is under development and may not yet be available, and it does not give a launch date ([PR Newswire](https://www.prnewswire.com/news-releases/kimber-digital-securities-becomes-a-registered-broker-dealer-bringing-real-us-securities-onchain-302935166.html)).
@@ -128,10 +132,13 @@ Public originals for the facts on this page.
 - <https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-to-connect-with-solana>
 - <https://www.dtcc.com/products-and-services/digital-assets/tokenization/hub>
 - <https://files.dtcc.com/download/assets/25240-26/306b2894da2f11f192c2a2d2c72ada28>
+- <https://wholesale.banking.societegenerale.com/fileadmin/user_upload/groupe_AMER/pdf/Societe_Generale_Completes_Tokenized_US_Treasury_Collateral_Transaction_on_Canton.pdf>
 - <https://www.theblock.co/news/markets/2026-11-04-morgan-stanley-among-first-banks-to-tokenize-us-equities-treasurys-through-dtccs-service-432633>
 - <https://alpaca.markets/blog/alpaca-joins-launch-of-dtcc-tokenization-service/>
 - <https://files.dtcc.com/download/assets/evaluation-framework-l1-l2-blockchain-networks.pdf/8e9c53b2965e11f19a98ca3087bcb34c>
 - <https://www.broadridge.com/press-release/2026/broadridge-to-enable-institutional-trading-of-dtcc-tokenized-securities>
 - <https://www.theblock.co/news/business/2026-11-17-alpaca-says-tokenization-network-tops-10-billion-minting-redemption-volume-442667>
+- <https://www.dtcc.com/insights/2026/tokenization-is-here-now>
+- <https://www.tradersmagazine.com/featured_articles/dtcc-tokenization-service-considers-adding-functionality/>
 
-*Last checked 2026-11-18. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-04. Headline fields only; `unknown` means not yet verified from a source.*

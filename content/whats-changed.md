@@ -1,7 +1,7 @@
 ---
 title: What changed
 description: Weekly headlines on tokenized securities, with a note on what each change means for holders.
-last_checked: '2026-11-29'
+last_checked: '2026-12-06'
 ---
 
 Weekly changes in tokenized securities, newest first. Each headline links to its changelog entry and sources; where the sources support it, a line says what the change means for people who hold the tokens.
@@ -10,6 +10,17 @@ Grouped by week (weeks start Monday), newest first.
 
 ## Get it by email
 A free weekly email with these headlines. [[subscribe|Subscribe]].
+
+## Week of 30 Nov 2026
+- **[Atkins on the Innovation Exemption, Marshall Islands tokenized bonds, CFTC 24/7 advisory, BlackRock chain paper, DTCC interview, Securitize Tesla vote, Superstate APRIME, Titan and DFlow](/changelog/2026-12-04-iac-marshall-islands-cftc-blackrock-dtcc-securitize-superstate-titan-dflow)**
+- **[Ondo Prime FAQ, 23-hour exchange trading FAQ, NYSE vs Nasdaq tokenization models](/changelog/2026-12-03-ondo-prime-23hour-nyse-nasdaq-models)**
+  - *What this means for holders:* Ondo Prime is the primary-market mint and redeem interface for eligible investors; it does not change Regulation S or jurisdiction limits. Nasdaq and NYSE Arca 23-hour trading is scheduled to start Sunday, 6 Dec 2026, at 9:00 p.m. ET, and does not make token venues 24/7 or open weekends. See [[issuers/ondo-global-markets#what-is-ondo-prime-and-can-individuals-mint-directly-2-dec-2026|What is Ondo Prime, and can individuals mint directly?]] and [[topics/settlement-and-matching#what-does-23-hour-exchange-trading-change-for-tokenized-stocks|What does 23-hour exchange trading change for tokenized stocks?]].
+- **[Wintermute live as authorized participant on Alpaca's ITN](/changelog/2026-12-03-alpaca-wintermute-itn)**
+- **[Robinhood redeem-into cell, Coinbase Onchain SPV 1 Dec prospectuses, further BTech bStocks](/changelog/2026-12-02-robinhood-redeem-coinbase-spv-bstocks-followup)**
+- **[Robinhood in-kind via Alpaca, HK bStocks, NYSE overnight bands, AMC 4-927 letter, Bullish/Subvisual, DFlow Equities API](/changelog/2026-12-02-robinhood-in-kind-hk-bstocks-nyse-bands-aron-bullish-dflow)**
+- **[Alpaca FINRA approval to custody and clear digital asset securities](/changelog/2026-12-02-alpaca-finra-cma-digital-asset-securities)**
+- **[Nasdaq overnight LULD bands, BoJ DLT Sandbox, Brazil CVM DLT pilot, HK bStocks, Base 100k addresses](/changelog/2026-11-30-nasdaq-boj-cvm-hk-bstocks-base)**
+- Database: 19 headline field updates across issuer, venue and token records.
 
 ## Week of 23 Nov 2026
 - **[Source re-check of Figure OPEN, Coinbase B20, Crypto.com Tokenized Stocks and Zerohash](/changelog/2026-11-29-source-recheck-figure-b20)**

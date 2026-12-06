@@ -2,14 +2,14 @@
 name: bStocks
 jurisdiction: Abu Dhabi Global Market
 product_name: bStocks certificates
-structure: Certificates over Shares (FSMR Sch.1 para 92); beneficial interest, not direct share ownership
+structure: Certificates over Shares (FSMR Sch.1 para 92), or Certificates over Units for the iShares Bitcoin Trust and iShares Future AI & Tech ETF bStocks; beneficial interest, not direct ownership of the underlying
 chains:
 - BNB Smart Chain
 who_can_buy: Offer made only in ADGM; not to US persons (Reg S)
 num_assets: 104 on RWA.xyz (third-party tracker, Nov 2026)
 structure_short: Certificates over shares
 who_can_buy_short: ADGM only; not US
-last_checked: '2026-11-26'
+last_checked: '2026-12-02'
 title: bStocks
 tags:
 - issuers
@@ -17,7 +17,7 @@ type: issuer
 chain:
 - BNB Smart Chain
 status: live (admitted to FSRA Official List)
-last_updated: '2026-11-26'
+last_updated: '2026-12-02'
 description: bStocks are certificates backed one-for-one by real US shares held at a custodian.
 ---
 
@@ -26,14 +26,14 @@ description: bStocks are certificates backed one-for-one by real US shares held 
 > **Jurisdiction:** Abu Dhabi Global Market  
 > **Chain:** BNB Smart Chain  
 > **Status:** live (admitted to FSRA Official List)  
-> **Last updated:** 2026-11-26  
+> **Last updated:** 2026-12-02  
 
 | Field | Value |
 |---|---|
 | name | bStocks |
 | jurisdiction | Abu Dhabi Global Market |
 | product_name | bStocks certificates |
-| structure | Certificates over Shares (FSMR Sch.1 para 92); beneficial interest, not direct share ownership |
+| structure | Certificates over Shares (FSMR Sch.1 para 92), or Certificates over Units for the iShares Bitcoin Trust and iShares Future AI & Tech ETF bStocks; beneficial interest, not direct ownership of the underlying |
 | chains | BNB Smart Chain |
 | who_can_buy | Offer made only in ADGM; not to US persons (Reg S) |
 | num_assets | 104 on RWA.xyz (third-party tracker, Nov 2026) |
@@ -42,8 +42,30 @@ description: bStocks are certificates backed one-for-one by real US shares held 
 
 bStocks are certificates issued by BTECH Holdings Ltd, each backed 1:1 by a US share at a regulated [[concepts/glossary#custodian|custodian]], admitted to the FSRA Official List ([ADGM admission notice, 11 Jun 2026](https://www.adgm.com/globalassets/market-disclosure/content/anouncement/admission-of-securities-to-the-official-list--btech-holdings-limited_06_12_2026_18-11-40.pdf)). Each ticker has its own FSRA-approved prospectus, e.g. [NVIDIA bStocks, 11 Jun 2026](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf).
 
+On 29 Nov 2026 Binance said it is expanding stock trading to more than 1,000 Hong Kong-listed stocks and ETFs that users can buy directly with USDC, with trading for Hong Kong-listed equities planned to commence on 1 Dec 2026, and that selected Hong Kong stocks will also be available as bStocks: tokenized securities that trade 24/7 from as little as $5 and convert freely 1:1 with the underlying shares. Availability of stock trading and bStocks varies by jurisdiction, and trading of Hong Kong-listed stocks is not offered to the Hong Kong public. Binance also said it will enable bStocks for Earn and for Dual Investment; those are planned features, not a statement that they are live. This announcement does not include a Hong Kong bStocks prospectus or terms. The existing ADGM prospectuses for the US-share certificates list Hong Kong among the Restricted Jurisdictions in which those certificates may not be sold or transferred ([PR Newswire](https://www.prnewswire.com/news-releases/binance-sets-out-evolution-into-global-financial-platform-with-hong-kong-equities-expanded-ai-tools-wider-payment-reach-and-a-broader-creator-ecosystem-302952079.html); [NVIDIA bStocks prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf)). The FSRA approved the Hong Kong prospectuses the next day; see below.
+
+## Hong Kong bStocks: Tencent, MiniMax and Z.AI (admitted 1 Dec 2026)
+The FSRA approved prospectuses for Tencent bStocks, Minimax bStocks and Z.AI bStocks on 30 Nov 2026, and the ADGM Listing Authority admitted all three to the Official List on 1 Dec 2026 as Certificates over Shares of BTech Holdings Limited ([ADGM admission notice, 1 Dec 2026](https://www.adgm.com/globalassets/market-disclosure/content/anouncement/admission-of-securities-to-the-official-list--btech-holdings-limited_12_01_2026_10-10-36.pdf)). The ISINs are AE000A4AYGN6 for Tencent Holdings (0700.HK), AE000A4AYGX5 for MiniMax Group (0100.HK) and AE000A4AYG07 for Z.AI Co. (2513.HK), matched from each prospectus ([Tencent](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech_holdings_-_prospectus_-_30_november_-_tencent_bstocks.pdf); [MiniMax](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech_holdings_-_prospectus_-_30_november_-_minimax_bstocks.pdf); [Z.AI](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech_holdings_-_prospectus_-_30_november_-_z.ai_bstocks.pdf)). These are the Hong Kong bStocks Binance announced on 29 Nov. What the three prospectuses say, which are identical apart from the underlying company:
+- **Custodian and broker:** Tiger Brokers (HK) Global Limited, a corporation licensed by Hong Kong's Securities and Futures Commission, acts as custodian and broker to Nest Trading Limited and holds the shares in an omnibus account that includes the issuer's segregated sub-account. The US-share prospectuses name Alpaca instead; the Hong Kong ones do not mention Alpaca.
+- **Venues:** admission is sought to the Official List and to trading on Binance Exchange, on the Recognised Investment Exchange (RIE) during UAE trading hours (09:00 to 17:00, Monday to Friday excluding UAE public holidays) and on the Multilateral Trading Facility (MTF) outside those hours, on weekends and on UAE public holidays. Both are run by Nest Exchange Limited in ADGM. The prospectuses say admission to trading is being sought; Binance's own announcement page could not be loaded, so the start of trading is not confirmed here from a primary source.
+- **Restricted jurisdictions:** after issuance the certificates may not be sold or transferred in 55 listed jurisdictions, including Hong Kong, the United Arab Emirates outside ADGM, the United States, the United Kingdom, Japan, Australia, Thailand and all 27 EU member states. The offer is made only in ADGM, to KYC-screened subscribers located in ADGM who are not US persons.
+- **Rights and redemption:** the same as the US-share bStocks. Cash dividends are reinvested through the Multiplier, holders have no voting rights, and a Redemption Order moves the share to the holder's sub-account in the omnibus account at Tiger Brokers, without waiting for the usual T+2 Hong Kong settlement cycle. Settlement on the RIE is in USDT; issuance and redemption with the issuer are settled in USDC.
+
+
+## Further US-listed bStocks: Take-Two, Freedom Holding, IBIT and ARTY (prospectuses 24–27 Nov 2026)
+The FSRA approved prospectuses for Take-Two Interactive Software bStocks on 27 Nov 2026 and for Freedom Holding bStocks, iShares Bitcoin Trust bStocks and iShares Future AI & Tech ETF bStocks on 24 Nov 2026. Alpaca Securities LLC is custodian and broker in all four. The prospectuses seek admission to the Official List and to trading on the Nest Exchange RIE during UAE hours (09:00 to 17:00, Monday to Friday excluding UAE public holidays) and the Nest Exchange MTF outside those hours. This ingest did not collect Official List admission notices for these four, so admission and the start of trading are not stated as fact. After issuance the certificates may not be sold or transferred in the same 55 Restricted Jurisdictions as the Hong Kong bStocks, including Hong Kong, the UAE outside ADGM, the United States, the United Kingdom, Japan and all 27 EU member states. The offer is made only in ADGM, and the certificates may not be offered to US persons ([Take-Two prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings---prospectus---27-november---take-two-interactive-software-bstocks.pdf)).
+
+- Take-Two Interactive Software bStocks (list ticker TTWOB) — Certificates over Shares representing a beneficial interest in the common stock of Take-Two Interactive Software, Inc. (TTWO, Nasdaq), ISIN AE000A4AYCK1 ([prospectus, 27 Nov 2026](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings---prospectus---27-november---take-two-interactive-software-bstocks.pdf)).
+- Freedom Holding bStocks (list ticker FRHCB) — Certificates over Shares representing a beneficial interest in the common stock of Freedom Holding Corp. (FRHC, Nasdaq), ISIN AE000A4AWN83 ([prospectus, 24 Nov 2026](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings---prospectus---24-november---freedom_holding_bstocks.pdf)).
+- iShares Bitcoin Trust bStocks (list ticker IBITB) — Certificates over Units representing a beneficial interest in units of iShares Bitcoin Trust ETF (IBIT, Nasdaq), ISIN AE000A4AYP97. The prospectus names the issuer of the underlying as iShares Bitcoin Trust ETF, c/o iShares Delaware Trust Sponsor LLC ([prospectus, 24 Nov 2026](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings---prospectus---24-november---ishares_bitcoin_trust_bstocks.pdf)).
+- iShares Future AI & Tech ETF bStocks (list ticker ARTYB) — Certificates over Units representing a beneficial interest in units of iShares Future AI & Tech ETF (ARTY, NYSE Arca), ISIN AE000A4AYP89. The prospectus names the issuer of the underlying as iShares Future AI & Tech ETF, c/o BlackRock Fund Advisors. That is what ARTYB is, from the document ([prospectus, 24 Nov 2026](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings---prospectus---24-november---ishares_future_ai__tech_etf_bstocks.pdf)).
+
+The ADGM list labels all four "Certificates over Shares"; the IBIT and ARTY prospectuses themselves say "Certificates over Units," and the wording above follows those prospectuses. Rights, the Multiplier for cash distributions, the absence of voting rights, Nest Trading Limited as minting and redemption agent, USDT settlement on the RIE and USDC for issuance and redemption are the same as in the other US-listed bStocks prospectuses. The same 24 Nov date on the ADGM list also shows iShares Semiconductor ETF bStocks (SOXXB) and iShares Expanded Tech-Software Sector ETF bStocks (IGVB), which were not ingested here.
+
 ## What this means for holders
 - bStocks are certificates from BTECH Holdings backed 1:1, admitted to the ADGM FSRA Official List ([ADGM prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf)).
+- The three Hong Kong bStocks (Tencent, MiniMax, Z.AI) use Tiger Brokers (HK) as custodian, and Hong Kong is a Restricted Jurisdiction in their prospectuses, so the certificates may not be sold or transferred to people there ([Tencent prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech_holdings_-_prospectus_-_30_november_-_tencent_bstocks.pdf)).
+- Four further US-listed bStocks have FSRA-approved prospectuses dated 24 and 27 Nov 2026: Take-Two (TTWO) and Freedom Holding (FRHC) as certificates over shares, and iShares Bitcoin Trust (IBIT) and iShares Future AI & Tech ETF (ARTY) as certificates over units, all with Alpaca as custodian. Official List admission for these four has not been confirmed here ([Take-Two prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings---prospectus---27-november---take-two-interactive-software-bstocks.pdf)).
 - The offer is made only in ADGM and not to US persons ([ADGM prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf)).
 - Cash dividends received on the underlying are reinvested into additional shares (net of a 30% US withholding tax applicable to non-US holders) and reflected through an adjustment to the Multiplier; holders do not receive cash dividends directly ([ADGM prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf)).
 - Holders do not have shareholder voting rights or other direct rights against the underlying by virtue of holding the certificates ([ADGM prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf)).
@@ -93,5 +115,14 @@ Public originals for the facts on this page.
 - <https://www.binance.com/en/support/announcement/detail/c4a6afb79b32434a88e826b9632242c0>
 - <https://www.binance.com/en/support/announcement/detail/f37d1230c2e542fbb1872fcde3ebf140>
 - <https://www.adgm.com/financial-services-regulatory-authority/listing-authority/official-list-of-securities>
+- <https://www.prnewswire.com/news-releases/binance-sets-out-evolution-into-global-financial-platform-with-hong-kong-equities-expanded-ai-tools-wider-payment-reach-and-a-broader-creator-ecosystem-302952079.html>
+- <https://www.adgm.com/globalassets/market-disclosure/content/anouncement/admission-of-securities-to-the-official-list--btech-holdings-limited_12_01_2026_10-10-36.pdf>
+- <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech_holdings_-_prospectus_-_30_november_-_tencent_bstocks.pdf>
+- <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech_holdings_-_prospectus_-_30_november_-_minimax_bstocks.pdf>
+- <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech_holdings_-_prospectus_-_30_november_-_z.ai_bstocks.pdf>
+- <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings---prospectus---27-november---take-two-interactive-software-bstocks.pdf>
+- <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings---prospectus---24-november---freedom_holding_bstocks.pdf>
+- <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings---prospectus---24-november---ishares_bitcoin_trust_bstocks.pdf>
+- <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings---prospectus---24-november---ishares_future_ai__tech_etf_bstocks.pdf>
 
-*Last checked 2026-11-26. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-02. Headline fields only; `unknown` means not yet verified from a source.*

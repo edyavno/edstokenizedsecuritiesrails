@@ -13,7 +13,7 @@ who_can_buy: Eligible investors in the United States, the European Union and oth
 num_assets: More than 50 U.S. equities (Securitize, 19 Nov 2026); 25 on 2 Nov 2026
 structure_short: Security entitlements + issuer shares
 who_can_buy_short: Issuer-specific
-last_checked: '2026-11-25'
+last_checked: '2026-12-04'
 title: Securitize (issuer-sponsored shares)
 tags:
 - issuers
@@ -25,7 +25,7 @@ chain:
 - Avalanche (per Zerion, secondary)
 - XLayer (OKXICE TSV tokenizer role)
 status: live (Securitize Stocks launched 2026-10-08)
-last_updated: '2026-11-25'
+last_updated: '2026-12-04'
 description: Securitize acts as transfer agent and tokenization platform for funds and companies that issue tokens.
 ---
 
@@ -34,7 +34,7 @@ description: Securitize acts as transfer agent and tokenization platform for fun
 > **Jurisdiction:** unknown  
 > **Chain:** Algorand (Exodus), Ethereum (per Zerion, secondary), Solana (per Zerion, secondary), Avalanche (per Zerion, secondary), XLayer (OKXICE TSV tokenizer role)  
 > **Status:** live (Securitize Stocks launched 2026-10-08)  
-> **Last updated:** 2026-11-25  
+> **Last updated:** 2026-12-04  
 
 | Field | Value |
 |---|---|
@@ -65,6 +65,9 @@ On 23 Nov 2026 OKX said [[platforms-venues/okxice-tsv|OKXICE TSV]] opened at noo
 
 ## Anthropic (ANT) on Securitize Stocks (19 Nov 2026)
 On 19 Nov 2026, Anthropic's first day of trading, Securitize said Anthropic (Nasdaq: ANT) was available through Securitize Stocks on Solana, alongside new additions Amgen and Fox, bringing the offering to more than 50 U.S. equities. It describes the tokens as "security entitlements, not shares registered directly in the holder's name, backed 1:1 by corresponding underlying securities held through Securitize Markets' brokerage infrastructure", offered through Securitize Markets, LLC, a FINRA/SIPC member broker-dealer, to "eligible investors in the United States, European Union (EU) and other permitted jurisdictions". "Rights" means "applicable economic benefits and voting entitlements passed through under the product terms"; holders "are not registered shareholders of Anthropic, and Anthropic has not sponsored, authorized or endorsed Securitize Stocks". Jump Trading supports liquidity, transactions settle in USDC, and trading "is initially available beyond traditional market hours, with plans to move toward 24/7 availability" ([Securitize](https://investors.securitize.io/news/news-details/2026/Securitize-Tokenizes-Anthropic-Stock-Onchain-on-First-Day-of-Public-Trading/default.aspx)). See [[comparisons/implementations-by-model|Implementations by model]].
+
+## Tesla annual meeting vote (2 to 3 Dec 2026)
+On 2 Dec 2026 Securitize said that holders of Securitize Stocks were "casting their votes now" on Tesla's board and executive pay, ahead of Tesla's 2026 annual meeting on 3 Dec, adding that "holding tokenized Tesla stock doesn't mean giving up your voice in the company" ([Securitize on X](https://x.com/Securitize/status/2128211688222757138)). It is the first live pass-through vote on a security-entitlement token recorded on this wiki. The same day an independent commentator, @steinRWA, described the route: Tesla's shares sit at DTC (Cede & Co.), then at RQD Clearing, then with Securitize Markets as the holder's broker. Holders get an email, vote in Securitize's portal and can change the vote until the deadline. Securitize totals the instructions and passes them to RQD Clearing and then to VOTR, which tabulates them before the company announces the result. The commentator also said the shares behind Securitize Stocks are never lent out, so there are no duplicate ballots ([steinRWA on X](https://x.com/steinRWA/status/2128245744767246572)). That route is the commentator's description, not a Securitize document, and neither post gives how many holders or shares voted or the result. For how voting works across token types, see the [[topics/corporate-actions-and-dividends#do-stock-tokens-come-with-voting-rights|voting FAQ]].
 
 ## TSV APIs and CET infrastructure (13 Nov 2026)
 A 13 Nov 2026 article on Securitize's Medium publication describes infrastructure and APIs that TSV operators can integrate under the [[concepts/innovation-exemption|Innovation Exemption]] ([Securitize](https://medium.com/securitize/the-tsv-stack-you-bring-execution-and-liquidity-we-bring-the-stock-b2cb64c744ed)). Current developer documentation is at [developers.securitize.io](https://developers.securitize.io) (retrieved 13 Nov 2026).
@@ -130,4 +133,4 @@ Public originals for the facts on this page.
 - <https://governance.aave.com/t/al-development-update-october-2026/25979>
 - <https://governance.aave.com/t/arfc-onboard-hinc-neuberger-securitize-high-income-tokenized-fund-to-aave-horizon/25500>
 
-*Last checked 2026-11-25. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-04. Headline fields only; `unknown` means not yet verified from a source.*

@@ -8,14 +8,14 @@ who_can_buy: Eligible verified Backpack users in supported regions; not US, UK, 
 num_assets: unknown
 structure_short: Entitlements + 1:1 tokens
 who_can_buy_short: Non-US eligible users
-last_checked: '2026-11-25'
+last_checked: '2026-12-04'
 title: Backpack Securities
 tags:
 - issuers
 type: issuer
 chain: Solana
 status: Live; tokens accepted as Kamino collateral from 4 Nov 2026
-last_updated: '2026-11-25'
+last_updated: '2026-12-04'
 description: on Backpack you own a real share through a brokerage-style entitlement. You can also turn selected stocks into a separate 1:1 token on Solana and back again.
 ---
 
@@ -24,7 +24,7 @@ description: on Backpack you own a real share through a brokerage-style entitlem
 > **Jurisdiction:** unknown  
 > **Chain:** Solana  
 > **Status:** Live; tokens accepted as Kamino collateral from 4 Nov 2026  
-> **Last updated:** 2026-11-25  
+> **Last updated:** 2026-12-04  
 
 | Field | Value |
 |---|---|
@@ -48,7 +48,9 @@ Backpack Securities holds customers' US stocks and ETFs as [[concepts/glossary#s
 ## Where the tokens are used
 - **Collateral:** since 4 Nov 2026 the tokens (starting with MU, SKHY, SPCX and SNDK) can back USDC loans in an isolated Backpack Market on Kamino, with liquidation risk even when the underlying market is closed ([Business Wire](https://www.businesswire.com/news/home/20261104930970/en/Kamino-and-Backpack-Securities-Expand-Credit-for-Tokenized-U.S.-Equities)).
 - **RFQ quotes:** Backpack is named among the issuers quoting into JTX's request-for-quote swaps on Solana ([SolanaFloor](https://solanafloor.com/news/jtx-equities-discoverability-rfq-execution-1650-tokenized-stocks), Jito-affiliated outlet).
+- **DFlow Equities API (1 Dec 2026):** @solana and DFlow announced that every Backpack Securities stock is live on Solana through DFlow's new Equities API, which gives a Solana app one integration for stock trading with quotes from institutional market makers; the announced apps (fomo, Solflare, Kamino, Raydium, Meteora, Orca) are described as "coming" ([@solana on X](https://x.com/solana/status/2127794731602026565), promotional). DFlow's docs describe an RFQ service in which DFlow requests quotes from market makers and returns a transaction for the user to sign; access needs an API key enabled for equities, US users must be geofenced, and outside US market hours orders route to AMMs ([DFlow docs](https://pond.dflow.net/equities/introduction)). The docs page does not itself name Backpack; the Backpack link rests on the posts, and supported tickers, fees and volumes are not stated. The Block (1 Dec 2026) adds, from DFlow's CEO and the launch statement: DFlow is owned by MoonPay, which acquired it earlier in 2026; the API covers more than 100 stocks, including all those Backpack Securities offers through its brokerage; the six apps already offered Backpack's tokens through onchain pools, so the API adds institutional RFQ quotes; and it is available first to eligible users outside the US and other restricted jurisdictions, with DFlow saying it aims to offer it to US users "in the coming months" (an intention, not a commitment). DFlow's statement, as reported, describes each Backpack Securities token as a claim on a special purpose vehicle that holds the actual stock, not a share; the structure Backpack itself describes is above ([The Block](https://www.theblock.co/news/web3/2026-12-01-moonpays-dflow-api-tokenized-stock-trading-solana-448231), news; [DFlow on X](https://x.com/dflow/status/2127782293024424157)).
 - **Backpack RFQ for stocks (24 Nov 2026):** Backpack said traders can compete directly with its executing broker by providing two-sided quotes for all stock order flow, combining native liquidity with traditional-finance liquidity ([Backpack on X](https://x.com/Backpack/status/2125212578670637316)). Its docs say third-party makers can quote stock-market RFQs through the public API if they hold the inventory to deliver, and that those API quotes settle immediately on acceptance; deferred settlement quoting, where acceptance is binding and settlement follows, is used by the exchange broker and is not available over the public API ([Backpack docs](https://docs.backpack.exchange/#section/Stock-Trading/Deferred-settlement)).
+- **Titan Equities (3 Dec 2026):** Titan said Titan Equities is live on Titan Exchange and through the Titan Swap API, offering tokenized stocks issued by Backpack Securities with best execution from Titan routing and RFQ quotes from the Sunrise API ([Titan on X](https://x.com/Titan_Exchange/status/2128489442444800157); [Sunrise docs](https://docs.sunrise.xyz/equities/backpack-securities)). Titan's post does not state tickers, fees, volumes or who can use it.
 
 Separately from its stock tokens, Backpack said on 16 Nov 2026 that the CFTC approved its US derivatives exchange (DCM) and clearing house (DCO), for crypto perpetual futures, not tokenized stocks ([Backpack](https://learn.backpack.exchange/blog/backpack-receives-landmark-cftc-approval); [CFTC Chairman Selig's statement](https://www.cftc.gov/PressRoom/SpeechesTestimony/seligstatement111626), which does not name the firm).
 
@@ -75,5 +77,7 @@ Public originals for the facts on this page.
 - <https://support.backpack.exchange/backpack-securities/tokenized-securities/conversion-flow>
 - <https://crypto.news/tokenized-anthropic-stock-solana-backpack-securities/>
 - <https://docs.backpack.exchange/#section/Stock-Trading/Deferred-settlement>
+- <https://pond.dflow.net/equities/introduction>
+- <https://www.theblock.co/news/web3/2026-12-01-moonpays-dflow-api-tokenized-stock-trading-solana-448231>
 
-*Last checked 2026-11-25. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-04. Headline fields only; `unknown` means not yet verified from a source.*

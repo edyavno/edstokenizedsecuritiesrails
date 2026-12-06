@@ -1,11 +1,18 @@
 ---
 title: Changelog
-last_checked: '2026-11-29'
+last_checked: '2026-12-06'
 description: Public changes, every entry in the vault as of each publish. See What changed for the week-by-week view.
 ---
 
 Public changes, every entry in the vault as of each publish. See [[whats-changed|What changed]] for the week-by-week view.
 
+- [2026-12-04: Atkins on the Innovation Exemption, Marshall Islands tokenized bonds, CFTC 24/7 advisory, BlackRock chain paper, DTCC interview, Securitize Tesla vote, Superstate APRIME, Titan and DFlow](/changelog/2026-12-04-iac-marshall-islands-cftc-blackrock-dtcc-securitize-superstate-titan-dflow)
+- [2026-12-03: Ondo Prime FAQ, 23-hour exchange trading FAQ, NYSE vs Nasdaq tokenization models](/changelog/2026-12-03-ondo-prime-23hour-nyse-nasdaq-models)
+- [2026-12-03: Wintermute live as authorized participant on Alpaca's ITN](/changelog/2026-12-03-alpaca-wintermute-itn)
+- [2026-12-02: Robinhood redeem-into cell, Coinbase Onchain SPV 1 Dec prospectuses, further BTech bStocks](/changelog/2026-12-02-robinhood-redeem-coinbase-spv-bstocks-followup)
+- [2026-12-02: Robinhood in-kind via Alpaca, HK bStocks, NYSE overnight bands, AMC 4-927 letter, Bullish/Subvisual, DFlow Equities API](/changelog/2026-12-02-robinhood-in-kind-hk-bstocks-nyse-bands-aron-bullish-dflow)
+- [2026-12-02: Alpaca FINRA approval to custody and clear digital asset securities](/changelog/2026-12-02-alpaca-finra-cma-digital-asset-securities)
+- [2026-11-30: Nasdaq overnight LULD bands, BoJ DLT Sandbox, Brazil CVM DLT pilot, HK bStocks, Base 100k addresses](/changelog/2026-11-30-nasdaq-boj-cvm-hk-bstocks-base)
 - [2026-11-29: Source re-check of Figure OPEN, Coinbase B20, Crypto.com Tokenized Stocks and Zerohash](/changelog/2026-11-29-source-recheck-figure-b20)
 - [2026-11-27: Reg SHO off-hours locate relief, Injective TSV order-book comment, IAC 3 Dec panel, ECB Tokenisation Reference Model, CSA Project Tokenization, MAS tokenised-deposit guide, Twin Assets](/changelog/2026-11-27-regsho-injective-iac-ecb-trm-csa-mas-twin)
 - [2026-11-27: Fairmint TSV LLC is the fifth TSV notice](/changelog/2026-11-27-fairmint-fifth-tsv-notice)

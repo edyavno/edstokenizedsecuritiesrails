@@ -2,7 +2,7 @@
 title: Ed’s Tokenized Securities Rails
 description: A human-curated, LLM-maintained wiki on issuers, legal structures, custody, venues, settlement and regulation.
 type: home
-last_checked: '2026-11-29'
+last_checked: '2026-12-06'
 ---
 
 # Ed’s Tokenized Securities Rails
@@ -56,18 +56,18 @@ Read https://edstokenizedsecuritiesrails.com/llms-full.txt. Cite page URLs and s
 
 ## How to use this wiki
 - **New to this?** [[overview|Overview]] → [[concepts/glossary|Glossary]] → [[topics/who-can-buy|Who can buy]]
-- **Looking up a company?** [[database|Issuer & platform database]] (36 entities)
+- **Looking up a company?** [[database|Issuer & platform database]] (37 entities)
 - **Following the rules?** [[topics/rules-by-jurisdiction|Rules by jurisdiction]] · [[concepts/innovation-exemption|Innovation Exemption (TSVs)]] · [[whats-changed|What changed, week by week]]
 - **Building something?** [[build/index|Build with this wiki]] · [[build/trading-reference-architecture|Reference architecture for trading]]
 - **Using an AI agent?** [[starter-prompts|Starter prompts]] · [[starter-prompts#prompts-for-coding-agents|Prompts for coding agents]] · [[agents|Guide for AI agents]] · [llms.txt](/llms.txt) · [llms-full.txt](/llms-full.txt)
 - **Going deeper?** Concepts: [[concepts/legal-taxonomy|Legal taxonomy]] · [[concepts/token-primitives|Token primitives]] · [[concepts/post-trade-reg-nms-model|Post-trade (Reg NMS) model]] · [[concepts/international|International]]. Standards: [[comparisons/implementations-by-model|Implementations by model]] · [[standards/erc-3643|ERC-3643]] · [[standards/erc-1400|ERC-1400]] · [[standards/solana-token-2022|Token-2022]] · [[standards/b20|B20]]. Topics: [[topics/legal-structures|Legal structures]] · [[topics/custody|Custody]] · [[topics/settlement-and-matching|Settlement & matching]] · [[topics/regulation|Regulation]] · [[topics/corporate-actions-and-dividends|Corporate actions & dividends]]
 
 ## Latest changes
-- [2026-11-29: Source re-check of Figure OPEN, Coinbase B20, Crypto.com Tokenized Stocks and Zerohash](/changelog/2026-11-29-source-recheck-figure-b20)
-- [2026-11-27: Reg SHO off-hours locate relief, Injective TSV order-book comment, IAC 3 Dec panel, ECB Tokenisation Reference Model, CSA Project Tokenization, MAS tokenised-deposit guide, Twin Assets](/changelog/2026-11-27-regsho-injective-iac-ecb-trm-csa-mas-twin)
-- [2026-11-27: Fairmint TSV LLC is the fifth TSV notice](/changelog/2026-11-27-fairmint-fifth-tsv-notice)
-- [2026-11-26: Voting-rights FAQ, weekend stock-token loans, bStocks on the comparison page, tokenized vs CFD vs perp, weekend-collateral note](/changelog/2026-11-26-audience-faqs-voting-weekend-loans-bstocks-cfd)
-- [2026-11-25: RHJ prospectus supplement, ECB DLT Pilot collateral, CMU DAP, Backpack RFQ, SNB ledger, HINC live, CNBC objections](/changelog/2026-11-25-rhj-supplement-ecb-collateral-cmu-dap)
+- [2026-12-04: Atkins on the Innovation Exemption, Marshall Islands tokenized bonds, CFTC 24/7 advisory, BlackRock chain paper, DTCC interview, Securitize Tesla vote, Superstate APRIME, Titan and DFlow](/changelog/2026-12-04-iac-marshall-islands-cftc-blackrock-dtcc-securitize-superstate-titan-dflow)
+- [2026-12-03: Ondo Prime FAQ, 23-hour exchange trading FAQ, NYSE vs Nasdaq tokenization models](/changelog/2026-12-03-ondo-prime-23hour-nyse-nasdaq-models)
+- [2026-12-03: Wintermute live as authorized participant on Alpaca's ITN](/changelog/2026-12-03-alpaca-wintermute-itn)
+- [2026-12-02: Robinhood redeem-into cell, Coinbase Onchain SPV 1 Dec prospectuses, further BTech bStocks](/changelog/2026-12-02-robinhood-redeem-coinbase-spv-bstocks-followup)
+- [2026-12-02: Robinhood in-kind via Alpaca, HK bStocks, NYSE overnight bands, AMC 4-927 letter, Bullish/Subvisual, DFlow Equities API](/changelog/2026-12-02-robinhood-in-kind-hk-bstocks-nyse-bands-aron-bullish-dflow)
 
 See [[whats-changed|What changed]] by week, or the full [[changelog/index|changelog]].
 

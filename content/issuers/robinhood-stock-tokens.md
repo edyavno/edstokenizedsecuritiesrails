@@ -9,7 +9,7 @@ who_can_buy: Not US, Canada, UK, Switzerland; other restrictions apply
 num_assets: 190+ (Robinhood)
 structure_short: Tokenised debt securities
 who_can_buy_short: Non-US; excl. CA, UK, CH
-last_checked: '2026-11-25'
+last_checked: '2026-12-02'
 title: Robinhood Stock Tokens
 tags:
 - issuers
@@ -17,7 +17,7 @@ type: issuer
 chain:
 - Robinhood Chain
 status: live
-last_updated: '2026-11-25'
+last_updated: '2026-12-02'
 description: Robinhood's stock tokens are debt securities that track a stock's price. They give you no shareholder rights.
 ---
 
@@ -26,7 +26,7 @@ description: Robinhood's stock tokens are debt securities that track a stock's p
 > **Jurisdiction:** Jersey  
 > **Chain:** Robinhood Chain  
 > **Status:** live  
-> **Last updated:** 2026-11-25  
+> **Last updated:** 2026-12-02  
 
 | Field | Value |
 |---|---|
@@ -53,6 +53,11 @@ The 9 November supplement also lets actively managed exchange-traded products be
 
 Since 27 Oct 2026, 11 Robinhood Stock Tokens (e.g. NVDArh) have Uniswap v4 StablePair pools against the matching [[issuers/ondo-global-markets|Ondo]] token on Robinhood Chain. Ondo notes that when Robinhood's mint and redeem window is closed, Stock Tokens keep trading onchain but supply can't expand and holders can't redeem, which can cause price gaps; the pools give an exit through Ondo's 24/7 redemption ([Ondo](https://ondo.finance/blog/ondo-stocks-live-on-robinhood-chain-and-uniswap), issuer blog).
 
+## In-kind subscription and redemption for market makers via Alpaca (1 Dec 2026)
+On 1 Dec 2026 Robinhood Crypto announced in-kind subscription and redemption for certain Stock Tokens, "a new service offered by Alpaca." From that day eligible market makers can use shares they already hold to subscribe for supported Stock Tokens, or redeem supported Stock Tokens for underlying shares, through Alpaca. They move between shares and tokens directly instead of selling one for cash to buy the other, subject to corporate action pauses; Robinhood says this means faster movement between onchain and traditional markets and more control over the price at which a market maker acquires tokens. The service is offered by Alpaca and is available only to eligible market makers that onboard directly with Alpaca, with eligibility set by Alpaca under its terms; it is not available to retail investors. The tokens themselves are unchanged: tokenised debt securities issued by Robinhood Assets (Jersey) Limited that confer no ownership of or rights in the underlying shares ([Robinhood Crypto on X](https://x.com/RobinhoodCrypto/status/2127817905492443285)).
+
+This follows the 9 Nov 2026 supplement above, which lets the issuer deliver the underlying to an Authorised Participant on an Investor Redemption Option and accept it on issuance, and the CEO's 14 Sep 2026 statement that in-kind redemption was coming. The announcement itself does not name the supported tokens, fees, settlement timing or the market makers onboarded, and does not say how the Alpaca service relates to the Authorised Participant mechanics in the prospectus; those details are unknown. Ordinary holders are unaffected: they still redeem for cash. See also the [[build/trading-reference-architecture|reference architecture]] for how Alpaca's broker-side mint and redeem network works.
+
 ## Anthropic Stock Token (19 Nov 2026)
 Robinhood CEO Vlad Tenev posted on 19 Nov 2026 that Robinhood's Anthropic Stock Token was "already live on Robinhood Chain", adding that Stock Tokens "are tokenized debt securities" not available in the US or to US persons and restricted elsewhere, including Canada, the UK and Switzerland ([Vlad Tenev on X](https://x.com/vladtenev/status/2123560388318912562)). The Final Terms dated 19 Nov 2026 cover Series 218 (ISIN JE00C0C8R651), up to USD 5 billion of tokenised securities linked to Anthropic, PBC, issued by Robinhood Assets (Jersey) Limited, with the securities ledger at 0xbbB6c29bCc3a1028A2B54310DF73F4F7A3bcB373 on Robinhood Chain. They name Bitstamp Global Ltd. as the only Authorised Offeror and Alpaca Securities LLC as custodian and broker, set the investor fee at 0.00% with no management fee, and base the redemption amount on the Nasdaq price. Collateral "primarily comprises the Underlying", and the shares "may be lent out to the Prime Borrower" against collateral. Investors "do not have any shareholder rights" and "are not entitled to exercise voting rights" ([Final Terms](https://cdn.robinhood.com/assets/robinhood/legal/rhj_final_terms_for_tokenised_debt_securities_linked_to_anthropic_pbc.pdf)). The issuer site lists a 0.05% redemption fee from 90 days after the date of issuance ([RHJ](https://docs.robinhood.com/rhj/product)). See [[comparisons/implementations-by-model|Implementations by model]].
 
@@ -61,6 +66,7 @@ Final Terms dated 20 November 2026 cover Series 219 (ISIN JE00C0C8R768), up to U
 
 ## What this means for holders
 - Robinhood Stock Tokens are tokenised debt securities from Robinhood Assets Jersey: you get economic exposure to the stock, with no rights in the underlying share ([Robinhood](https://robinhood.com/rhj/stocktokens/); [docs](https://docs.robinhood.com/chain/stock-tokens/)). Ordinary holders redeem for cash and are not entitled to physical delivery of the underlying. On an Investor Redemption Option the issuer may, at its discretion and with the custodian's agreement, deliver the underlying in kind to an Authorised Participant instead of cash ([supplement, 9 Nov 2026](https://cdn.robinhood.com/assets/robinhood/legal/rhj_base_prospectus_supplement_09_november_2026.pdf)). Ordinary holders generally sell on the secondary market.
+- Since 1 Dec 2026, eligible market makers that onboard directly with Alpaca can swap shares for supported Stock Tokens, and tokens for shares, in kind through an Alpaca service; it is not available to retail investors, and the tokens remain debt securities with no rights in the underlying shares ([Robinhood Crypto on X](https://x.com/RobinhoodCrypto/status/2127817905492443285)).
 - In the EU, Classic Stock Tokens are a separate product: MiFID II derivative contracts with Robinhood Europe. They cannot be redeemed for shares; you sell them back to Robinhood Europe in the app for euros (0.10% FX fee, €1 minimum) ([KID, 1 July 2026](https://cdn.robinhood.com/assets/robinhood/legal/stock_tokens_kid_eu.pdf); [Robinhood EU FAQ](https://robinhood.com/eu/en/support/articles/stock-tokens-faq/)).
 - Not offered to US persons ([Robinhood](https://robinhood.com/rhj/stocktokens/)).
 
@@ -87,4 +93,4 @@ Public originals for the facts on this page.
 - <https://cdn.robinhood.com/assets/robinhood/legal/rhj_base_prospectus_supplement_09_november_2026.pdf>
 - <https://cdn.robinhood.com/assets/robinhood/legal/rhj_final_terms_for_tokenised_debt_securities_linked_to_t_rowe_price_technology_etf.pdf>
 
-*Last checked 2026-11-25. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-02. Headline fields only; `unknown` means not yet verified from a source.*

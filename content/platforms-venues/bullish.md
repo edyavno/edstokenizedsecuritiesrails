@@ -8,14 +8,14 @@ who_can_buy: unknown
 num_assets: 1 (BLSH) at launch
 structure_short: Venue (CEX), direct shares
 who_can_buy_short: unknown
-last_checked: '2026-11-09'
+last_checked: '2026-12-02'
 title: Bullish Exchange
 tags:
 - platforms-venues
 type: venue
 chain: unknown
 status: live (first trades 2026-08-12)
-last_updated: '2026-11-09'
+last_updated: '2026-12-02'
 description: Bullish runs a crypto exchange in Gibraltar where its own shares now trade as tokens that are real, registered shares.
 ---
 
@@ -24,7 +24,7 @@ description: Bullish runs a crypto exchange in Gibraltar where its own shares no
 > **Jurisdiction:** Gibraltar  
 > **Chain:** unknown  
 > **Status:** live (first trades 2026-08-12)  
-> **Last updated:** 2026-11-09  
+> **Last updated:** 2026-12-02  
 
 | Field | Value |
 |---|---|
@@ -41,6 +41,8 @@ description: Bullish runs a crypto exchange in Gibraltar where its own shares no
 On 12 Aug 2026 market participants traded Bullish's tokenized BLSH shares on Bullish Exchange, settled against a USD stablecoin; Bullish says this was the first tokenized equity traded on a Gibraltar Financial Services Commission (GFSC) regulated digital asset exchange ([Bullish](https://investors.bullish.com/news-releases/news-release-details/bullish-launches-tokenized-equity-trading)). Bullish says it received GFSC approval for tokenized securities trading in June 2026 (not confirmed on a GFSC page), and the registry side depends on its pending acquisition of Equiniti ([Bullish](https://investors.bullish.com/news-releases/news-release-details/bullish-launches-tokenized-equity-trading)).
 
 On 24 Sep 2026 Bullish and Equiniti formed the [[concepts/issuer-sponsored-token-coalition|Issuer Sponsored Token Coalition]] to set standards for [[concepts/glossary#issuer-sponsored-token|issuer-sponsored tokens]]. Bullish expects its \$4.2B Equiniti acquisition, agreed in May 2026, to close in January 2027 ([Bullish](https://www.bullish.com/us/news-insights/leading-market-infrastructure-firms-form-coalition-to-advance-issuer-sponsored-tokenized-securities)).
+
+On 2 Dec 2026 Bullish said it has entered a definitive agreement under which the team behind Subvisual, a blockchain engineering studio with smart-contract experience in real-world assets, is expected to join the company to accelerate transfer-agent and issuer-led tokenization of global equities. The team is expected to help build what Bullish calls the operating system for digital shares, around the pending Equiniti acquisition, covering issuance and registry through trading and post-trade. The Equiniti deal remains subject to customary closing conditions and remaining regulatory approvals, and after it closes the team is also expected to help modernize Equiniti's transfer agent and share plans business. The release gives no deal terms, headcount, completion date or launch date ([Bullish](https://www.bullish.com/news-insights/bullish-to-bring-subvisual-team-in-house-to-accelerate-the-digitization-of-the-global-equity-market)).
 
 On 9 Nov 2026 Bullish appointed Stacey Cunningham, former President of NYSE Group, as its President, as it "advances its strategy to connect traditional capital markets infrastructure with blockchain technology" ([Bullish](https://www.globenewswire.com/news-release/2026/11/09/3398203/0/en/bullish-appoints-former-nyse-president-stacey-cunningham-as-president.html)).
 
@@ -66,5 +68,6 @@ Public originals for the facts on this page.
 - <https://www.bullish.com/us/news-insights/leading-market-infrastructure-firms-form-coalition-to-advance-issuer-sponsored-tokenized-securities>
 - <https://www.bullish.com/us/news-insights/issuer-sponsored-token-coalition-gains-momentum-as-qrt-vertalo-and-zerohash-join>
 - <https://www.globenewswire.com/news-release/2026/11/09/3398203/0/en/bullish-appoints-former-nyse-president-stacey-cunningham-as-president.html>
+- <https://www.bullish.com/news-insights/bullish-to-bring-subvisual-team-in-house-to-accelerate-the-digitization-of-the-global-equity-market>
 
-*Last checked 2026-11-09. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-02. Headline fields only; `unknown` means not yet verified from a source.*
