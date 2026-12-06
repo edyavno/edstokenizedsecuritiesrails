@@ -2,7 +2,7 @@
 title: Who can buy
 tags:
 - topics
-last_checked: 2026-11-18
+last_checked: 2026-12-03
 sources:
 - https://zerion.io/blog/best-tokenized-stock-platforms/
 - https://fensory.com/best/tokenized-stocks-platforms
@@ -19,6 +19,9 @@ sources:
 - https://www.youtube.com/watch?v=mwAidpXpJJ4
 - https://www.alsobrooks.senate.gov/wp-content/uploads/2026/11/Alsobrooks_Warner_Cortez_Masto_Gallego_SEC_Innovation_Exemption_Tokenization_Letter_11-12-2026_@_02-10_PM.pdf
 - https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf
+- https://ondo.finance/blog/introducing-ondo-prime
+- https://docs.ondo.finance/ondo-stocks/eligibility
+- https://docs.ondo.finance/ondo-stocks/onboarding-and-kyc
 description: Whether you can buy a given stock token depends on where you live and how the token is structured.
 ---
 
@@ -43,7 +46,7 @@ Separately, in a 15 Oct 2026 interview on NYSE Live, Alpaca's co-founder and CEO
 No. Being able to reach a site, an app, or an onchain pool — including through a VPN — does not confer eligibility. Issuer terms still restrict who may buy or hold the token.
 
 - [[issuers/xstocks-backed|xStocks]] are "not marketed, offered, or solicited in the United States" ([xStocks FAQ](https://docs.xstocks.fi/docs/frequently-asked-questions)). Kraken's FAQ says they "are not accessible in the US (or to US persons), Canada, UK, or Australia" ([Kraken FAQ](https://support.kraken.com/articles/xstocks-faq), last updated 11 Nov 2026).
-- [[issuers/ondo-global-markets|Ondo Stocks]] are offered only under Regulation S to persons located outside the United States who are not "US persons" as defined in Rule 902, are not acting for the account or benefit of any US person, and are not originating a buy order in the United States. The tokens may not be resold to any US person or into the United States unless a registration or exemption applies and the Sales Terms are followed ([Ondo legal](https://docs.ondo.finance/ondo-stocks/legal-and-regulatory)).
+- [[issuers/ondo-global-markets|Ondo Stocks]] are offered only under Regulation S to persons located outside the United States who are not "US persons" as defined in Rule 902, are not acting for the account or benefit of any US person, and are not originating a buy order in the United States. The tokens may not be resold to any US person or into the United States unless a registration or exemption applies and the Sales Terms are followed ([Ondo legal](https://docs.ondo.finance/ondo-stocks/legal-and-regulatory)). Ondo Prime, announced 2 Dec 2026, is the primary-market mint and redeem interface for eligible investors, including individuals in supported jurisdictions who complete onboarding; it does not change those Regulation S or jurisdiction limits ([[issuers/ondo-global-markets#what-is-ondo-prime-and-can-individuals-mint-directly-2-dec-2026|What is Ondo Prime, and can individuals mint directly?]]; [Ondo](https://ondo.finance/blog/introducing-ondo-prime); [eligibility](https://docs.ondo.finance/ondo-stocks/eligibility)).
 - Coinbase tokenized stocks "are only available to persons in eligible jurisdictions outside of the U.S." ([Base docs](https://docs.base.org/build-on-base/integrate-defi/list-tokenized-stocks)).
 - [[issuers/robinhood-stock-tokens|Robinhood Stock Tokens]] are recorded on the issuer page as not offered to US persons, with further country exclusions listed there from the issuer's documents.
 
@@ -80,3 +83,6 @@ Public originals for the facts on this page.
 - <https://www.youtube.com/watch?v=mwAidpXpJJ4>
 - <https://www.alsobrooks.senate.gov/wp-content/uploads/2026/11/Alsobrooks_Warner_Cortez_Masto_Gallego_SEC_Innovation_Exemption_Tokenization_Letter_11-12-2026_@_02-10_PM.pdf>
 - <https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf>
+- <https://ondo.finance/blog/introducing-ondo-prime>
+- <https://docs.ondo.finance/ondo-stocks/eligibility>
+- <https://docs.ondo.finance/ondo-stocks/onboarding-and-kyc>

@@ -9,7 +9,7 @@ who_can_buy: Eligible jurisdictions outside the US; offered under Regulation S
 num_assets: 58 prospectuses listed on coinbase.com/tokenize (2026-10-17)
 structure_short: Beneficial claim, 1:1
 who_can_buy_short: Non-US (Reg S)
-last_checked: '2026-11-23'
+last_checked: '2026-12-02'
 title: Coinbase Tokenized Stocks
 tags:
 - issuers
@@ -17,7 +17,7 @@ type: issuer
 chain:
 - Base
 status: live
-last_updated: '2026-11-23'
+last_updated: '2026-12-02'
 description: Coinbase's stock tokens on Base are each backed by a real share held in custody.
 ---
 
@@ -26,7 +26,7 @@ description: Coinbase's stock tokens on Base are each backed by a real share hel
 > **Jurisdiction:** Abu Dhabi Global Market (FSRA-authorized, per Coinbase via Zerion)  
 > **Chain:** Base  
 > **Status:** live  
-> **Last updated:** 2026-11-23  
+> **Last updated:** 2026-12-02  
 
 | Field | Value |
 |---|---|
@@ -41,6 +41,8 @@ description: Coinbase's stock tokens on Base are each backed by a real share hel
 *In plain English: Coinbase's stock tokens on Base are each backed by a real share held in custody.*
 
 Each [[concepts/glossary#b20|B20]] token on Base is a beneficial claim on a real share in [[concepts/glossary#bankruptcy-remote|bankruptcy-remote]] custody ([Coinbase](https://www.coinbase.com/tokenize); [Base](https://www.base.org/stocks)). Coinbase holds an [[concepts/glossary#fsra-adgm|FSRA]] permission in ADGM ([ADGM](https://www.adgm.com/media/announcements/coinbase-establishes-its-tokenization-hub-in-abu-dhabi-with-financial-services-permission-from-the-financial-services-regulatory-authority)).
+
+On 27 Nov 2026 the official Base account stated that more than 100,000 addresses hold tokenized stocks on Base. That figure is Base's own self-reported claim and is not independently verified here ([Base on X](https://x.com/base/status/2126374204656472551)).
 
 A public read-only API publishes records, [[concepts/glossary#multiplier|multipliers]] and prospectuses ([Base docs](https://docs.base.org/sdks/tokenized-stocks/overview)).
 
@@ -83,10 +85,32 @@ The prospectus text does not name the blockchain network. Anthropic's 424B4 does
 
 On 23 Nov 2026, 3:26 AM ET, LlamaRisk posted an addendum to an 18 Nov Aave ARFC proposing to list ANTc as collateral-only on the Equities Hub, at a 45% collateral factor, a 6.5% maximum liquidation bonus, 10% collateral risk, and a $5.00 million add cap. LlamaRisk says ANT had one session of its own history when that factor was set, and it lists further early share releases starting 15 Dec 2026. A lender reply the same day, at 2:38 PM ET, asked to delay or stage the listing until after those releases and first earnings. The proposal is not stated as executed ([ARFC, expand Coinbase tokenized equities](https://governance.aave.com/t/arfc-expand-coinbase-tokenized-equities-on-base/26441)). See [[platforms-venues/aave|Aave]] and [[analyses/anthropic-ipo-tokenized-stock-use-case|the Anthropic use case]].
 
+
+## Further Coinbase Onchain SPV certificates (prospectuses dated 1 Dec 2026)
+The FSRA approved ten further prospectuses dated 1 Dec 2026 for Certificates over Shares issued by Coinbase Onchain SPV Ltd, the same ADGM company already named in the ANTc prospectus (company number 37941, LEI 9845007BEC1A2C555705, incorporated 17 June 2026). Each certificate represents a beneficial interest in a named US-listed share and "does not constitute a direct investment in the Underlying." Alpaca Securities LLC is custodian and broker. The issuer is a wholly owned subsidiary of Onchain Marketplace Holdings Limited; Onchain Marketplace Limited is the tokenisation entity and CSD. The issuer's website is [coinbase.com/tokenize](https://www.coinbase.com/tokenize). The ten texts are the same form except for the underlying company, share class, ticker, ISIN and listing venue, and each is valid until 30 Nov 2027 ([Arcutis prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-arqtc---1dec2026.pdf)).
+
+The ten, with ISINs taken from each prospectus. The ADGM approved-prospectuses list ticker is in parentheses; the prospectus texts use the underlying share's trading symbol.
+
+- Arcutis CB Certificates (ARQTc) — common stock of Arcutis Biotherapeutics, Inc. (ARQT, Nasdaq), ISIN AE000A4AY2W4 ([prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-arqtc---1dec2026.pdf))
+- Praxis CB Certificates (PRAXc) — common stock of Praxis Precision Medicines, Inc. (PRAX, Nasdaq), ISIN AE000A4AY2P8 ([prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-praxc---1dec2026.pdf))
+- Axsome CB Certificates (AXSMc) — common stock of Axsome Therapeutics, Inc. (AXSM, Nasdaq), ISIN AE000A4AY2R4 ([prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-axsmc---1dec2026.pdf))
+- Corcept CB Certificates (CORTc) — common stock of Corcept Therapeutics Incorporated (CORT, Nasdaq), ISIN AE000A4AY2Q6 ([prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-cortc---1dec2026.pdf))
+- Phathom Pharmaceuticals CB Certificates (PHATc) — common stock of Phathom Pharmaceuticals, Inc. (PHAT, Nasdaq), ISIN AE000A4AY2V6 ([prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-phatc---1dec2026.pdf))
+- Ardelyx CB Certificates (ARDXc) — common stock of Ardelyx, Inc. (ARDX, Nasdaq), ISIN AE000A4AY2U8 ([prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-ardxc---1dec2026.pdf))
+- Ironwood CB Certificates (IRWDc) — Class A common stock of Ironwood Pharmaceuticals, Inc. (IRWD, Nasdaq), ISIN AE000A4AY2T0 ([prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-irwdc---1dec2026.pdf))
+- Mirum CB Certificates (MIRMc) — common stock of Mirum Pharmaceuticals, Inc. (MIRM, Nasdaq), ISIN AE000A4AY2Y0 ([prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-mirmc---1dec2026.pdf))
+- Veradermics CB Certificates (MANEc) — common stock of Veradermics, Incorporated (MANE, NYSE), ISIN AE000A4AY2X2 ([prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-manec---1dec2026.pdf))
+- Collegium CB Certificates (COLLc) — common stock of Collegium Pharmaceutical, Inc. (COLL, Nasdaq), ISIN AE000A4AY2S2 ([prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-collc---1dec2026.pdf))
+
+The offer is made in the ADGM to Authorised Participants only; no offer is made outside the ADGM. The certificates are not admitted to trading on any stock exchange, multilateral trading facility, organised trading facility or other centralised venue. Persons other than Authorised Participants may only acquire them on blockchain networks or in DeFi markets and hold them as Unvested Holders until they meet the vesting conditions. Only Vested Holders may redeem for the underlying. The securities have not been registered under the US Securities Act and may not be offered to US Persons (Regulation S).
+
+These prospectuses do not name Base, B20 or any other specific blockchain. Like the ANTc prospectus, they refer only to a "Blockchain Network," and they do not say how these certificates relate to the B20 tokens already described on this page, beyond being issued by the same SPV and listed on the same issuer website. The ADGM list also shows other Coinbase Onchain SPV Ltd prospectuses dated 10–30 Nov 2026 that were not ingested here.
+
 ## What this means for holders
 - A B20 stock token is a beneficial claim on a share held in [[concepts/glossary#bankruptcy-remote|bankruptcy-remote]] custody, not a share on the company's register ([Coinbase](https://www.coinbase.com/tokenize); [Base](https://www.base.org/stocks)).
 - Offered outside the US only; dividends are reinvested through a [[concepts/glossary#multiplier|multiplier]] ([Base](https://www.base.org/stocks)).
 - [[concepts/glossary#redeem|Redemption]] terms are set in the issuer documents; check them before relying on redemption ([Base docs](https://docs.base.org/sdks/tokenized-stocks/overview)).
+- The ten 1 Dec 2026 Coinbase Onchain SPV Ltd certificates are offered only in the ADGM to Authorised Participants, are not admitted to a trading venue, and may be redeemed for the underlying only by Vested Holders; their prospectuses do not name Base or B20 ([Arcutis prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-arqtc---1dec2026.pdf)).
 - Some of these tokens can be posted as collateral to borrow USDC on [[platforms-venues/aave|Aave]]'s Equities Hub, for eligible non-U.S. users; a liquidator may hold seized tokens as an unvested holder ([Aave](https://www.aave.com/blog/coinbase-tokenized-stocks); [B20 assessments](https://governance.aave.com/t/coinbase-b20-equities-on-base-assessments/25690)).
 
 *Reference information only, not investment advice.*
@@ -109,6 +133,16 @@ Public originals for the facts on this page.
 - <https://www.onchainrights.org/>
 - <https://www.onchainrights.org/docs>
 - <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-antc---18nov2026.pdf>
+- <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-arqtc---1dec2026.pdf>
+- <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-praxc---1dec2026.pdf>
+- <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-axsmc---1dec2026.pdf>
+- <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-cortc---1dec2026.pdf>
+- <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-phatc---1dec2026.pdf>
+- <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-ardxc---1dec2026.pdf>
+- <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-irwdc---1dec2026.pdf>
+- <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-mirmc---1dec2026.pdf>
+- <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-manec---1dec2026.pdf>
+- <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-collc---1dec2026.pdf>
 - <https://governance.aave.com/t/arfc-deploy-aave-v4-on-base/25427>
 - <https://governance.aave.com/t/coinbase-b20-equities-on-base-assessments/25690>
 - <https://governance.aave.com/t/direct-to-aip-asset-listing-spcxc-to-the-aave-v4-equities-hub-on-base/25850>
@@ -118,4 +152,4 @@ Public originals for the facts on this page.
 - <https://governance.aave.com/t/aave-labs-180-day-report/26342>
 - <https://www.aave.com/blog/coinbase-tokenized-stocks>
 
-*Last checked 2026-11-23. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-02. Headline fields only; `unknown` means not yet verified from a source.*

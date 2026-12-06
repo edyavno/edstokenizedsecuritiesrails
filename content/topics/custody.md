@@ -2,7 +2,7 @@
 title: Custody
 tags:
 - topics
-last_checked: 2026-11-13
+last_checked: 2026-12-04
 sources:
 - https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live
 - https://zerion.io/blog/best-tokenized-stock-platforms/
@@ -19,6 +19,12 @@ sources:
 - https://www.payward.com/press-release/xstocks-uk-eu-equities
 - https://www.sec.gov/comments/S7-2026-30/s7202630-1119921-3984266.pdf
 - https://www.youtube.com/watch?v=c8VAgn88uqs
+- https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/
+- https://files.brokercheck.finra.org/firm/firm_288202.pdf
+- https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs
+- https://www.theblock.co/news/business/2026-11-17-alpaca-says-tokenization-network-tops-10-billion-minting-redemption-volume-442667
+- https://www.sec.gov/Archives/edgar/data/931488/000110465926130527/tm2611404d12_sb.htm
+- https://data.sec.gov/submissions/CIK0000931488.json
 description: Who holds the real share, and who controls the token, differs by model. This page shows who keeps what.
 ---
 
@@ -41,9 +47,11 @@ For tokens that are claims on real shares, those shares sit with a custodian or 
 | [[issuers/securitize\|Securitize]] Stocks | RQD Clearing has been described as having a role in clearing, custody and settlement | That wording is already on the issuer page, attributed to CoinDesk via an RQD repost, not to a Securitize prospectus retrieved here. |
 | [[issuers/superstate-opening-bell\|Superstate]] / issuer-sponsored shares | Not a third-party custodian of a wrapper | The token is the entry on the company's transfer-agent register. |
 
-Third-party market-share figures that attribute most backing shares to a single broker were not included: a RWA Foundation or Token Terminal percentage was not verified against a methodology write-up in this pass.
+Third-party market-share figures from data vendors were not included: a RWA Foundation or Token Terminal percentage was not verified against a methodology write-up here. Alpaca's own 2 Dec 2026 post claims it provides custody, clearing, settlement and movement of the underlying shares "backing more than 90% of tokenized stocks," and that as of November 2026 its assets under custody of those underlying shares "surpassed $4 billion." Those are Alpaca's figures, not independently verified ([Alpaca](https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/)). A 17 Nov 2026 interview reported by The Block used a narrower wording, "tokenized stocks offered outside the U.S." See [[infrastructure/alpaca|Alpaca]].
 
 In a 15 Oct 2026 interview on NYSE Live, Alpaca's co-founder and CEO, Yoshi Yokokawa — not NYSE staff — described the firm as providing traditional-finance clearing and custody of the underlying stocks that are minted into tokens, and cited a clearing-broker license and DTC membership as part of that role. That is Alpaca's own description, from auto-generated captions of the interview, not a substitute for the product documents in the table above ([NYSE Live](https://www.youtube.com/watch?v=c8VAgn88uqs)).
+
+On 2 Dec 2026 Alpaca said FINRA had approved Alpaca Clearing's continuing membership application, so Alpaca can custody, clear and trade digital asset securities, including tokenized stocks, and can hold both the tokenized stock and the underlying share in a single regulated brokerage framework at Alpaca Clearing ([Alpaca](https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/)). The BrokerCheck report for Alpaca Securities LLC (CRD 288202; other name Alpaca Clearing) states that "THE FIRM'S CLEARING AND CARRYING ACTIVITIES INCLUDE DIGITAL ASSET SECURITIES," and describes those activities as including self-clearing and correspondent clearing on a fully disclosed and omnibus basis ([BrokerCheck](https://files.brokercheck.finra.org/firm/firm_288202.pdf)). The retrieved PDF's document creation timestamp is 28 Nov 2026; the report does not itself give a CMA approval date. CoinDesk, citing an interview with Yokokawa, notes that the approval does not automatically put the tokens on the same custody and settlement systems used for traditional stocks ([CoinDesk](https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs)). Detail: [[infrastructure/alpaca|Alpaca]].
 
 ## Backed (third-party) models
 Backed models hold the underlying shares with a [[concepts/glossary#custodian|custodian]] or broker-dealer ([[issuers/ondo-global-markets|Ondo]]: US broker-dealers; Dinari: registered US broker-dealer; Coinbase: bankruptcy-remote structure) ([Zerion](https://zerion.io/blog/best-tokenized-stock-platforms/), secondary; [Fensory](https://fensory.com/best/tokenized-stocks-platforms), secondary). SEC staff note that holders of third-party tokens may face risks, such as the third party's bankruptcy, that holders of the underlying share would not ([SEC staff statement, 28 Jan 2026](https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities)).
@@ -53,6 +61,18 @@ These replace custody with a transfer-agent register: the token is the ownership
 
 Where that register, or a component of it, sits on a public chain the transfer agent does not control, recordkeeping controls become a custody issue as well as a regulatory one. Metrika's 3 Nov 2026 comment letter on the SEC transfer agent proposal (File S7-2026-30) is advocacy, not law; it asks the SEC to treat network risk as a material risk under Rule 17ad-12, to treat exclusive control as covering the token's privileged functions and the off-chain address-to-holder mapping, to treat an item as posted when it reaches the agent's documented finality standard, and to reconcile supply across networks against the control book ([Metrika letter](https://www.sec.gov/comments/S7-2026-30/s7202630-1119921-3984266.pdf)). The incident figures in that letter are Metrika's monitoring data.
 
+## Register follows the token: a registered sovereign bond (Marshall Islands, Nov 2026)
+*In plain English: in this design the tokens can sit in any wallet, but only the transfer agent's own register decides who is the bondholder, and a wallet that has not registered gets no rights.*
+
+The Republic of the Marshall Islands registered, under Schedule B of the Securities Act of 1933, up to US\$30,000,000 more of its "tokenized perpetual adjustable-rate secured bonds". The prospectus is dated 20 Nov 2026 and EDGAR lists the registration as effective on 30 Nov 2026 ([prospectus](https://www.sec.gov/Archives/edgar/data/931488/000110465926130527/tm2611404d12_sb.htm); [EDGAR submissions record](https://data.sec.gov/submissions/CIK0000931488.json)). The new bonds are a further issue of an existing series, and part of the offering is sold under Regulation S. Registration is not SEC approval of the securities; the prospectus says the SEC has not approved or disapproved them. This is a sovereign bond, not a stock token.
+
+- **The register is off-chain and decides.** The bonds are uncertificated and recorded in book-entry form by the transfer agent "based on the holdings of" the related token. The agent keeps that register "in its own systems and without relying on a blockchain network", and the bonds "may not be held or transferred independently from the Tokens" ([prospectus](https://www.sec.gov/Archives/edgar/data/931488/000110465926130527/tm2611404d12_sb.htm)).
+- **No allowlist at the token.** Tokens "are not subject to permission-list procedures" and can be held in any wallet on the chain, including wallets that have not completed the issuer's wallet registration. Until a holder completes registration, the prospectus says it will not be registered as a Holder and cannot exercise rights under the indenture, including payments on a redemption, requesting redemption, or voting. Bonds behind tokens in unregistered wallets are recorded as "unclaimed"; amounts due are held in trust only until two years from the due date, and claims are lost after four years (or sooner if the law says so). The Republic and the token agent can freeze or seize tokens in certain circumstances ([prospectus](https://www.sec.gov/Archives/edgar/data/931488/000110465926130527/tm2611404d12_sb.htm)). Compare the allowlist-at-the-token design of [[issuers/superstate-opening-bell|Superstate]] funds.
+- **Chains and token forms.** As of 19 Nov 2026 two token variations were outstanding, a variable-value "Reference" token and a fixed-value "Non-Automatic Increase" token, and both could be held on Ethereum, Solana, Stellar and Canton. The token agent moves a holder between variations or chains by cancelling one token and issuing another, so one bond interest is represented by only one token at a time.
+- **Who does what.** MI Financial Services DAO LLC is both transfer agent and token agent; Surus Trust Company, LLC is trustee, collateral agent and custodian of the collateral accounts. The bonds are secured by collateral of short-dated government securities and cash, and holders can require repurchase at 100% of principal plus accrued interest. The Republic can also redeem all bonds in an "Orderly Winddown Redemption" on at least 183 days' notice, after which holder redemption rights end. Interest is the one-month Treasury rate minus a spread, 2.0% at the prospectus date, paid by adding it to principal.
+
+No holder count, trading volume or outstanding amount beyond the US\$30,000,000 offering size is used here. For the US rules row, see [[topics/rules-by-jurisdiction|Rules by jurisdiction]].
+
 ## DTC tokenized entitlements
 Tokens are backed 1:1 by securities held at [[concepts/glossary#dtc|DTC]], and DTC keeps the official books and records ([[infrastructure/dtcc-tokenization-pilot|DTCC Tokenization Service]]; [DTCC tear sheet](https://dtcclearning.com/documents/dtcc-digital-assets/digital-asset-solutions/tokenization-service/5699-dtcc-tokenization-service-product-tear-sheet-and-high-level-roadmap/file.html)). The service went live on 28 Oct 2026, delivering tokens to participants' wallets of choice ([DTCC](https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live)).
 
@@ -60,7 +80,7 @@ Tokens are backed 1:1 by securities held at [[concepts/glossary#dtc|DTC]], and D
 SEC staff will not object to a broker-dealer treating itself as having "physical possession" of a crypto asset security under Rule 15c3-3(b)(1) if conditions are met, chiefly control of the private keys and safeguards against their theft or loss ([SEC staff statement, 17 Dec 2025](https://www.sec.gov/newsroom/speeches-statements/trading-markets-121725-statement-custody-crypto-asset-securities-broker-dealers)). This is a staff statement, not a rule.
 
 ## Vendors
-[[infrastructure/zerohash|Zerohash]] markets a tokenization engine to brokerages ([Zerohash](https://zerohash.com/industries/brokerages)).
+[[infrastructure/alpaca|Alpaca]] is a US broker-dealer whose 2 Dec 2026 post says FINRA approved its continuing membership application to custody, clear and trade digital asset securities, including tokenized stocks ([Alpaca](https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/)). [[infrastructure/zerohash|Zerohash]] markets a tokenization engine to brokerages ([Zerohash](https://zerohash.com/industries/brokerages)).
 
 ## What this means for holders
 - With a [[concepts/glossary#wrapper|wrapper]], your protection depends on the issuer's [[concepts/glossary#custodian|custodian]] and whether the structure is [[concepts/glossary#bankruptcy-remote|bankruptcy-remote]].
@@ -96,3 +116,9 @@ Public originals for the facts on this page.
 - <https://www.payward.com/press-release/xstocks-uk-eu-equities>
 - <https://www.sec.gov/comments/S7-2026-30/s7202630-1119921-3984266.pdf>
 - <https://www.youtube.com/watch?v=c8VAgn88uqs>
+- <https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/>
+- <https://files.brokercheck.finra.org/firm/firm_288202.pdf>
+- <https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs>
+- <https://www.theblock.co/news/business/2026-11-17-alpaca-says-tokenization-network-tops-10-billion-minting-redemption-volume-442667>
+- <https://www.sec.gov/Archives/edgar/data/931488/000110465926130527/tm2611404d12_sb.htm>
+- <https://data.sec.gov/submissions/CIK0000931488.json>

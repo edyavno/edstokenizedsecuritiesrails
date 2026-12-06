@@ -8,14 +8,14 @@ who_can_buy: unknown
 num_assets: unknown
 structure_short: Transfer agent (B2B)
 who_can_buy_short: B2B
-last_checked: '2026-11-02'
+last_checked: '2026-12-03'
 title: Vertalo
 tags:
 - infrastructure
 type: infrastructure
 chain: unknown
 status: operating (platform since 2019)
-last_updated: '2026-11-02'
+last_updated: '2026-12-03'
 description: Vertalo keeps companies' official shareholder records and links tokens to them, so token holders get dividends and votes.
 ---
 
@@ -24,7 +24,7 @@ description: Vertalo keeps companies' official shareholder records and links tok
 > **Jurisdiction:** United States  
 > **Chain:** unknown  
 > **Status:** operating (platform since 2019)  
-> **Last updated:** 2026-11-02  
+> **Last updated:** 2026-12-03  
 
 | Field | Value |
 |---|---|
@@ -52,4 +52,4 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/Archives/edgar/data/1793379/000173809119000002/0001738091-19-000002-index.htm>
 - <https://www.sec.gov/Archives/edgar/data/1793379/000179337926000001/0001793379-26-000001-index.htm>
 
-*Last checked 2026-11-02. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-03. Headline fields only; `unknown` means not yet verified from a source.*

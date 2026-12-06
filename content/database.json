@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29",
+ "generated": "2026-12-06",
  "source": "https://edstokenizedsecuritiesrails.com/database",
  "license": "CC BY 4.0",
  "records": [
@@ -11,17 +11,17 @@
    "structure": "NY UCC Article 8 security entitlements; selected names also tokenized 1:1 on Solana as separate instruments",
    "chains": "Solana",
    "who_can_buy": "Eligible verified Backpack users in supported regions; not US, UK, UAE, Japan or Backpack EU",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-04"
   },
   {
    "name": "bStocks",
    "type": "Issuer",
    "url": "https://edstokenizedsecuritiesrails.com/issuers/bstocks",
    "jurisdiction": "Abu Dhabi Global Market",
-   "structure": "Certificates over Shares (FSMR Sch.1 para 92); beneficial interest, not direct share ownership",
+   "structure": "Certificates over Shares (FSMR Sch.1 para 92), or Certificates over Units for the iShares Bitcoin Trust and iShares Future AI & Tech ETF bStocks; beneficial interest, not direct ownership of the underlying",
    "chains": "BNB Smart Chain",
    "who_can_buy": "Offer made only in ADGM; not to US persons (Reg S)",
-   "last_checked": "2026-11-26"
+   "last_checked": "2026-12-02"
   },
   {
    "name": "Coinbase Tokenized Stocks",
@@ -31,7 +31,7 @@
    "structure": "Beneficial claim on backing shares",
    "chains": "Base",
    "who_can_buy": "Eligible jurisdictions outside the US; offered under Regulation S",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-02"
   },
   {
    "name": "Crypto.com Tokenized Stocks",
@@ -71,7 +71,7 @@
    "structure": "Structured notes giving economic exposure; no shareholder voting/information rights",
    "chains": "Ethereum, BNB Chain, Solana, (select tokens transferable to HyperEVM and Robinhood Chain via bridge)",
    "who_can_buy": "Excludes US persons and other prohibited jurisdictions (including Canada and the sanctioned jurisdictions listed in Ondo docs); Brazil, the EEA, Hong Kong, Malaysia, Singapore, Switzerland (entities only) and the UK require professional or qualified status",
-   "last_checked": "2026-11-19"
+   "last_checked": "2026-12-03"
   },
   {
    "name": "Reality (rANT / rTokens)",
@@ -91,7 +91,7 @@
    "structure": "Debt securities",
    "chains": "Robinhood Chain",
    "who_can_buy": "Not US, Canada, UK, Switzerland; other restrictions apply",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-02"
   },
   {
    "name": "Securitize (issuer-sponsored shares)",
@@ -101,7 +101,7 @@
    "structure": "Securitize Stocks: UCC Article 8 security entitlements, 1:1 backed, via Securitize's broker-dealer; also issuer-sponsored shares",
    "chains": "Algorand (Exodus), Ethereum (per Zerion, secondary), Solana (per Zerion, secondary), Avalanche (per Zerion, secondary), XLayer (OKXICE TSV tokenizer role)",
    "who_can_buy": "Eligible investors in the United States, the European Union and other permitted jurisdictions (Securitize, 2 Nov 2026)",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-04"
   },
   {
    "name": "Superstate Opening Bell",
@@ -111,7 +111,7 @@
    "structure": "Actual company shares (e.g. Galaxy Class A common)",
    "chains": "Ethereum, Solana",
    "who_can_buy": "KYC-verified investors in self-custody wallets",
-   "last_checked": "2026-11-18"
+   "last_checked": "2026-12-04"
   },
   {
    "name": "Twin Assets",
@@ -181,7 +181,7 @@
    "structure": "Issuer-sponsored shares recorded at the registry level",
    "chains": "unknown",
    "who_can_buy": "unknown",
-   "last_checked": "2026-11-09"
+   "last_checked": "2026-12-02"
   },
   {
    "name": "Bybit",
@@ -284,6 +284,16 @@
    "last_checked": "2026-11-20"
   },
   {
+   "name": "Alpaca",
+   "type": "Infra",
+   "url": "https://edstokenizedsecuritiesrails.com/infrastructure/alpaca",
+   "jurisdiction": "United States",
+   "structure": "US broker-dealer providing custody, clearing, settlement and brokerage APIs, including for digital asset securities after the 2 Dec 2026 FINRA CMA approval (Alpaca)",
+   "chains": "unknown",
+   "who_can_buy": "Broker API described as available to a network of over 300 broker partners, subject to applicable regulatory requirements (Alpaca, 2 Dec 2026); Trading API users \"will be able to\" hold and trade tokenized stocks, also subject to those requirements (forward-looking)",
+   "last_checked": "2026-12-03"
+  },
+  {
    "name": "Broadridge",
    "type": "Infra",
    "url": "https://edstokenizedsecuritiesrails.com/infrastructure/broadridge",
@@ -311,7 +321,7 @@
    "structure": "Security entitlements recorded on DLT",
    "chains": "At launch: Canton Network, Besu (DTCC private network); 2027: Stellar, Arc (Circle); Solana planned for the second half of 2027 (DTCC, 12 Nov 2026)",
    "who_can_buy": "DTC participants (20 signed at launch, 28 Oct 2026); clients of Participants cannot submit conversion orders or independently register wallets (DTCC FAQs, retrieved 14 Nov 2026)",
-   "last_checked": "2026-11-18"
+   "last_checked": "2026-12-04"
   },
   {
    "name": "Fairmint",
@@ -351,7 +361,7 @@
    "structure": "SEC-registered transfer agent",
    "chains": "unknown",
    "who_can_buy": "unknown",
-   "last_checked": "2026-11-02"
+   "last_checked": "2026-12-03"
   },
   {
    "name": "Zerohash",

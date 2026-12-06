@@ -5,7 +5,7 @@ description: 'How tokenized-stock venues are built, side by side: legal form of 
 tags:
 - comparisons
 - build
-last_checked: '2026-11-27'
+last_checked: '2026-12-03'
 sources:
 - https://21x.eu/smart-contracts-and-the-role-of-regulated-market-infrastructures/
 - https://group.boerse-stuttgart.com/en/seturion/
@@ -32,6 +32,13 @@ sources:
 - https://x.com/Backpack/status/2125212578670637316
 - https://docs.backpack.exchange/#section/Stock-Trading/Deferred-settlement
 - https://www.fairmint.com/tokenized-securities-venue/notice/
+- https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf
+- https://www.nyse.com/publicdocs/nyse/markets/nyse/rule-filings/sec-approvals/2026/%28SR-NYSE-2026-17%29_34-105260.pdf
+- https://ir.theice.com/press/news-details/2026/The-New-York-Stock-Exchange-Develops-Tokenized-Securities-Platform/
+- https://www.nasdaq.com/press-release/nasdaq-deepens-relationship-payward-advance-tokenized-equities-and-always
+- https://x.com/NYSE/status/2119812983224213903
+- https://ir.theice.com/press/news-details/2026/New-York-Stock-Exchange-and-Securitize-Agree-to-Memorandum-of-Understanding-to-Support-Tokenized-Securities/default.aspx
+- https://www.broadridge-ir.com/news/news-details/2026/Broadridge-to-Bring-OnChain-Governance-and-Digital-Transfer-Agency-to-New-York-Stock-Exchange-Tokenized-Securities-Platform/default.aspx
 ---
 
 *In plain English: the same tokenized stock can trade in very different ways. This table shows, venue by venue, what you actually hold, who holds the share, how orders meet and what pays for them.*
@@ -75,6 +82,21 @@ Securitize's 12 Nov 2026 comment letter on the [[concepts/innovation-exemption|I
 | [[platforms-venues/formation-securities\|Formation Securities]] | Tokenized NMS Stock (issuer-sponsored or third-party tokenizer) | None at venue (non-custodial) | Permissioned concentrated-liquidity AMM (licensed Orca) plus offchain router ([Formation notice](https://www.formationsecurities.com/notice.pdf)) | Non-security crypto asset or tokenized MMF | Solana | 24/7, subject to required stoppages | KYC/KYB, sanctions and wallet screening, plus tokenizer approval; Token-2022 transfer hook | Tokenizer, reviewed by the TSV; not at the venue | None for pricing (pool formula); third-party market data for halts and volume caps |
 | [[infrastructure/fairmint\|Fairmint TSV]] (notice filed 23 Nov 2026, not live) | Issuer-sponsored shares recorded by Fairmint TA (planned) | Register kept by Fairmint TA (planned) | Permissioned AMM; Tradecraft named as first AMM (planned) | unknown | Canton first, Ethereum planned | unknown | Fairmint TA would verify holders (planned) | unknown | unknown |
 
+
+## NYSE vs Nasdaq: two tokenization models
+
+Both exchanges have a rule to trade a tokenized form of the same listed security on the existing order book, settled through the [[concepts/glossary#dtc|DTC]] tokenization pilot. The contrast that is usually meant by "two models" is Nasdaq's approved same-book rule versus NYSE/ICE's separate planned 24/7 tokenized platform, which would use approved digital transfer agents and an Avalanche-based settlement ledger. NYSE also filed a DTC-pilot rule along Nasdaq's lines, so the two houses are not a clean either/or.
+
+| | [[platforms-venues/nasdaq-tokenized-securities|Nasdaq]] (approved exchange rule) | [[platforms-venues/nyse-ice-tokenized-platform|NYSE / ICE]] |
+|---|---|---|
+| What is tokenized | The same listed security in tokenized form: same order book and priority, same [[concepts/glossary#cusip|CUSIP]], symbol and rights ([SEC Rel. 34-105047](https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf)). Scope in the rule: Russell 1000 constituents and certain ETPs. | (1) The same kind of DTC-pilot rule, SR-NYSE-2026-17 (Rel. 34-105260), immediately effective ([NYSE](https://www.nyse.com/publicdocs/nyse/markets/nyse/rule-filings/sec-approvals/2026/%28SR-NYSE-2026-17%29_34-105260.pdf)). (2) Separately, a planned 24/7 platform for [[concepts/glossary#issuer-sponsored-token|issuer-sponsored tokens]] minted by approved digital transfer agents, with trades recorded and settled on an Avalanche-based ledger for the clearing firm ([ICE](https://ir.theice.com/press/news-details/2026/The-New-York-Stock-Exchange-Develops-Tokenized-Securities-Platform/); [NYSE on X](https://x.com/NYSE/status/2119812983224213903)). |
+| Settlement | Through the DTC tokenization pilot ([SEC](https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf)). | The planned platform: onchain settlement on an Avalanche-based ledger; issuance described as multi-chain; funding in [[concepts/glossary#stablecoin|stablecoin]], subject to approval and DTC readiness ([ICE](https://ir.theice.com/press/news-details/2026/The-New-York-Stock-Exchange-Develops-Tokenized-Securities-Platform/); [NYSE on X](https://x.com/NYSE/status/2119812983224213903)). |
+| Hours | Tokenized-form trading would take place on Nasdaq's exchange order book, on the exchange's hours. The 23-hour session scheduled for 6 Dec 2026 is about NMS stock trading hours, not a tokenization rule; see [[topics/settlement-and-matching#what-does-23-hour-exchange-trading-change-for-tokenized-stocks|What does 23-hour exchange trading change for tokenized stocks?]]. | The planned platform is designed, subject to regulatory approvals, to support 24/7 trading, clearing and settlement ([NYSE on X](https://x.com/NYSE/status/2119812983224213903)). It is not live. |
+| Who may trade / who records the token | DTC Pilot eligible participants ([SEC](https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf)). | On the planned platform, the company's [[concepts/glossary#transfer-agent|transfer agent]] mints the token and keeps the official record. As of 2 Nov 2026 NYSE had named six digital transfer agents: Securitize, tZERO, Broadridge, Computershare, Equiniti and Superstate ([ICE](https://ir.theice.com/press/news-details/2026/New-York-Stock-Exchange-and-Securitize-Agree-to-Memorandum-of-Understanding-to-Support-Tokenized-Securities/default.aspx); see the [[platforms-venues/nyse-ice-tokenized-platform#transfer-agent-partners|NYSE page]]). Broadridge plans to run on-chain shareholder voting ([Broadridge](https://www.broadridge-ir.com/news/news-details/2026/Broadridge-to-Bring-OnChain-Governance-and-Digital-Transfer-Agency-to-New-York-Stock-Exchange-Tokenized-Securities-Platform/default.aspx)). |
+| Status | Rule approved 18 Mar 2026 (Rel. 34-105047). This wiki does not record that tokenized trading under the rule has started. Nasdaq later agreed to invest in Payward to build Nasdaq Equity Tokens linked to xStocks, expected in Q2 2027, which is a related but separate product track ([Nasdaq](https://www.nasdaq.com/press-release/nasdaq-deepens-relationship-payward-advance-tokenized-equities-and-always)). | SR-NYSE-2026-17 is on file. The 24/7 platform still needs regulatory approval, and NYSE and ICE have not given a launch date ([ICE](https://ir.theice.com/press/news-details/2026/The-New-York-Stock-Exchange-Develops-Tokenized-Securities-Platform/); [NYSE on X](https://x.com/NYSE/status/2119812983224213903)). |
+
+Details and sources are on the [[platforms-venues/nasdaq-tokenized-securities|Nasdaq]] and [[platforms-venues/nyse-ice-tokenized-platform|NYSE / ICE]] pages. Issuer objection rights under the [[concepts/innovation-exemption|Innovation Exemption]] apply to Tokenized Securities Venues offering third-party tokens, venue by venue, and are a different process from these exchange rules; see [[platforms-venues/okxice-tsv|OKXICE TSV]].
+
 ## Reading the table
 - The Fairmint TSV row is not a live venue. Fairmint TSV LLC published a notice on 23 Nov 2026, and the SEC lists it as the fifth written notice of intent to operate as a TSV, with a 23 Nov 2026 submission date ([SEC](https://www.sec.gov/about/divisions-offices/division-trading-markets/innovation-exemption); [Fairmint notice](https://www.fairmint.com/tokenized-securities-venue/notice/)). The notice says operations have not commenced and that trading will not begin until at least 30 calendar days after the notice is published.
 - Dated, attributed trading-volume figures — which are not like-for-like and are not a league table — are in [[comparisons/reported-trading-volume-by-venue|Reported trading volume by venue]].
@@ -105,3 +127,9 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/about/divisions-offices/division-trading-markets/innovation-exemption>
 - <https://docs.backpack.exchange/#section/Stock-Trading/Deferred-settlement>
 - <https://www.fairmint.com/tokenized-securities-venue/notice/>
+- <https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf>
+- <https://www.nyse.com/publicdocs/nyse/markets/nyse/rule-filings/sec-approvals/2026/%28SR-NYSE-2026-17%29_34-105260.pdf>
+- <https://ir.theice.com/press/news-details/2026/The-New-York-Stock-Exchange-Develops-Tokenized-Securities-Platform/>
+- <https://www.nasdaq.com/press-release/nasdaq-deepens-relationship-payward-advance-tokenized-equities-and-always>
+- <https://ir.theice.com/press/news-details/2026/New-York-Stock-Exchange-and-Securitize-Agree-to-Memorandum-of-Understanding-to-Support-Tokenized-Securities/default.aspx>
+- <https://www.broadridge-ir.com/news/news-details/2026/Broadridge-to-Bring-OnChain-Governance-and-Digital-Transfer-Agency-to-New-York-Stock-Exchange-Tokenized-Securities-Platform/default.aspx>
