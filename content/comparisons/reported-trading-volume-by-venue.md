@@ -4,7 +4,7 @@ type: comparison
 description: Published trading-volume figures for tokenized stocks, by venue and issuer, each dated and sourced. Not like-for-like and not a league table.
 tags:
 - comparisons
-last_checked: '2026-11-18'
+last_checked: '2026-12-07'
 sources:
 - https://s3.us-east-1.amazonaws.com/static.bitwiseinvestments.com/Research/Bitwise-Staking-Report-Q4-2026.pdf
 - https://bitwiseinvestments.com/crypto-market-insights/the-bitwise-staking-report-q4-2026
@@ -23,6 +23,7 @@ sources:
 - https://x.com/tomwanhh/status/2118301097131418094
 - https://www.okx.com/en-us/learn/okxice-tsv-launch
 - https://www.theblock.co/news/business/2026-11-17-alpaca-says-tokenization-network-tops-10-billion-minting-redemption-volume-442667
+- https://dune.com/blog/overnight-stock-trading-onchain
 ---
 
 *In plain English: some venues publish trading volume, but the numbers are not like-for-like and this is not a league table.*
@@ -67,6 +68,7 @@ These rows help interpret the table. They should not be added into a ranking.
 | IMF GFSR Oct 2026, ch. 3 | Market size, not volume; off-hours share | Tokenized stocks about \$2.3B in July 2026; more than 70% Ondo and xStocks; more than 50% of trading outside regular US hours; about 80% of trades smaller than one share | Size as of 31 Jul 2026; trading patterns from a sample of five names on 11 venues | [IMF GFSR Oct 2026, ch. 3](https://www.imf.org/-/media/files/publications/gfsr/2026/october/english/ch3.pdf) | Official | The \$2.3B is value outstanding, not volume. The IMF did not publish a venue volume table. The empirical sample had about \$345M of market value. |
 | Alpaca Instant Tokenization Network (mint/redeem layer, incl. xStocks) | Cumulative minting and redemption, not trading | More than \$10B | Cumulative, just over a year to 17 Nov 2026 | [The Block](https://www.theblock.co/news/business/2026-11-17-alpaca-says-tokenization-network-tops-10-billion-minting-redemption-volume-442667) | Company claim via news | Alpaca co-founder Hitoshi Harada's own figure. It excludes secondary-market trades, which he said were much larger. Not venue volume; do not add to the table. |
 | Ondo, election night | Relative volume | "About 10x its usual volume after the closing bell" | 4 Nov 2026 | [Ondo on X](https://x.com/Ondo/status/2118090005071396987), already noted on the [[issuers/ondo-global-markets|Ondo]] page | Company-reported | No absolute dollar figure. |
+| Dune (onchain US-stock volume while US exchanges were closed) | Off-hours share of onchain volume; total onchain US-stock volume | 38% of tokenized-spot volume and 24% of Hyperliquid HIP-3 perpetual volume traded while every US exchange was closed; total \$209B (\$37B spot, \$172B perps) | 24 Aug to 22 Nov 2026 | [Dune, 1 Dec 2026](https://dune.com/blog/overnight-stock-trading-onchain) | Third-party analysis (data vendor) | Dune's own figures; method and datasets not checked. The perp share is perpetual futures, not tokens, and the totals are not venue volumes: do not add them to the table above. Dune says the new 23/5 exchange session covers about half of the off-hours volume and weekends remain; it puts overnight onchain volume at 12% of perpetual and 16% of spot volume. Robinhood Stock Tokens (34%) and bStocks (29%) led overnight spot volume, by its count. |
 
 ## Synthetic equity perps (not spot tokens)
 
@@ -77,6 +79,7 @@ These are cash-settled perpetual futures on a stock or index price. No share is 
 | trade[XYZ] on Hyperliquid HIP-3 | HIP-3 deployer volume (all XYZ markets) | \$258.84B, 98.9% of HIP-3 | Q3 2026 | Bitwise report p. 42, Allium ([Bitwise Q4 2026 Staking Report](https://s3.us-east-1.amazonaws.com/static.bitwiseinvestments.com/Research/Bitwise-Staking-Report-Q4-2026.pdf)) | Third-party analysis | All XYZ markets (equities, indices, commodities, FX and others), not equity-only. |
 | Five largest equity-related HIP-3 markets | Combined Q3 volume | \$121.8B (46.6% of all HIP-3) | Q3 2026 | Bitwise report p. 42 ([Bitwise Q4 2026 Staking Report](https://s3.us-east-1.amazonaws.com/static.bitwiseinvestments.com/Research/Bitwise-Staking-Report-Q4-2026.pdf)) | Third-party analysis | Includes index perps (XYZ100 \$23.48B, SP500 \$19.95B) and single-name perps (SKHX \$38.78B, SNDK \$21.90B, MU \$17.72B). Crude oil is among the six largest HIP-3 markets by volume in the same table but is not equity. |
 | Hyperliquid (platform-wide) | Non-crypto share of perps volume | 36.5% | Q3 2026 | Bitwise summary page and full report ([Bitwise](https://bitwiseinvestments.com/crypto-market-insights/the-bitwise-staking-report-q4-2026), [Bitwise Q4 2026 Staking Report](https://s3.us-east-1.amazonaws.com/static.bitwiseinvestments.com/Research/Bitwise-Staking-Report-Q4-2026.pdf)) | Third-party analysis | Includes commodities, not only stocks. Do not treat as tokenized-stock volume. |
+| Hyperliquid HIP-3 US-stock perps (Dune) | Volume, and share traded while every US exchange was closed | \$172B; 24% off-hours (21% to 29% in each month of 2026) | 24 Aug to 22 Nov 2026 | [Dune, 1 Dec 2026](https://dune.com/blog/overnight-stock-trading-onchain) | Third-party analysis (data vendor) | Dune's own figures, not checked. Different period and method from the Bitwise rows above; not comparable. |
 | trade[XYZ] S&P 500 perp | Overnight session volume | \$458M, 5.7x a normal night | 4–5 Nov 2026 | [Tom Wan on X](https://x.com/tomwanhh/status/2118301097131418094), already noted on the [[platforms-venues/hyperliquid-equity-perps|Hyperliquid]] page | Third-party, unverified | Single session; remains unverified against a primary venue disclosure. |
 | [[platforms-venues/hyperliquid-equity-perps\|Ostium]] | Venue-published equity-perp volume | Not published | — | Live third-party dashboards exist; no dated, equity-only official Ostium total was used | — | — |
 
@@ -109,3 +112,4 @@ Public originals for the facts on this page.
 - <https://defillama.com/protocol/ondo-global-markets>
 - <https://www.imf.org/-/media/files/publications/gfsr/2026/october/english/ch3.pdf>
 - <https://www.theblock.co/news/business/2026-11-17-alpaca-says-tokenization-network-tops-10-billion-minting-redemption-volume-442667>
+- <https://dune.com/blog/overnight-stock-trading-onchain>

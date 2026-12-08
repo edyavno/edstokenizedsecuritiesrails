@@ -226,7 +226,6 @@ Public originals for the facts on this page.
 - <https://crypto.news/tokenized-anthropic-stock-solana-backpack-securities/>
 - <https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm>
 - <https://support.claude.com/en/articles/13704655-unauthorized-anthropic-stock-sales-and-investment-scams>
-- <https://support.claude.com/en/articles/17889756-anthropic-ipo-international-retail-brokers-and-selling-agents>
 - <https://docs.trade.xyz/perpetuals/markets/pre-ipo-perpetuals.md>
 - <https://support.kraken.com/articles/pre-ipo-perpetual-futures-faq>
 - <https://investors.securitize.io/news/news-details/2026/Securitize-Tokenizes-Anthropic-Stock-Onchain-on-First-Day-of-Public-Trading/default.aspx>

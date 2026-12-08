@@ -16,7 +16,7 @@ num_assets: 'Company counts differ by source and date: Kraken FAQ listed 131 as 
 structure_short: Backed tracker tokens
 who_can_buy_short: Non-US eligible
 last_checked: '2026-11-20'
-title: xStocks (Backed)
+title: 'xStocks (Backed): tokenized stocks and ETFs explained'
 tags:
 - issuers
 type: issuer
@@ -52,7 +52,11 @@ description: xStocks are tokens, issued by Backed, that are backed one-for-one b
 
 *In plain English: xStocks are tokens, issued by Backed, that are backed one-for-one by listed stocks and ETFs, now including a first batch of UK and EU names.*
 
+## What are xStocks?
+
 xStocks are stock and ETF tokens issued by Backed Assets (JE) Limited, backed 1:1 by the underlying asset. They launched on Bybit, Kraken and [[concepts/glossary#solana|Solana]] DeFi on 30 June 2025 ([PR Newswire](https://www.prnewswire.com/news-releases/backeds-xstocks-go-live-today-on-bybit-kraken-and-solana-defi-302494374.html)).
+
+## Acquisition, asset counts and recent developments
 
 On 2 December 2025 Kraken announced it **agreed to acquire** Backed Finance AG ([Kraken](https://blog.kraken.com/news/backed-acquisition); [Business Wire](https://www.businesswire.com/news/home/20251202666578/en/Kraken-to-Acquire-Backed-Accelerating-xStocks-Expansion-and-Unlocking-Global-Demand-for-Tokenized-Equities)); completion status not confirmed here.
 

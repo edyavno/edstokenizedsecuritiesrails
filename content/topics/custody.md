@@ -2,7 +2,7 @@
 title: Custody
 tags:
 - topics
-last_checked: 2026-12-04
+last_checked: 2026-12-07
 sources:
 - https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live
 - https://zerion.io/blog/best-tokenized-stock-platforms/
@@ -25,6 +25,7 @@ sources:
 - https://www.theblock.co/news/business/2026-11-17-alpaca-says-tokenization-network-tops-10-billion-minting-redemption-volume-442667
 - https://www.sec.gov/Archives/edgar/data/931488/000110465926130527/tm2611404d12_sb.htm
 - https://data.sec.gov/submissions/CIK0000931488.json
+- https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf
 description: Who holds the real share, and who controls the token, differs by model. This page shows who keeps what.
 ---
 
@@ -72,6 +73,11 @@ The Republic of the Marshall Islands registered, under Schedule B of the Securit
 - **Who does what.** MI Financial Services DAO LLC is both transfer agent and token agent; Surus Trust Company, LLC is trustee, collateral agent and custodian of the collateral accounts. The bonds are secured by collateral of short-dated government securities and cash, and holders can require repurchase at 100% of principal plus accrued interest. The Republic can also redeem all bonds in an "Orderly Winddown Redemption" on at least 183 days' notice, after which holder redemption rights end. Interest is the one-month Treasury rate minus a spread, 2.0% at the prospectus date, paid by adding it to principal.
 
 No holder count, trading volume or outstanding amount beyond the US\$30,000,000 offering size is used here. For the US rules row, see [[topics/rules-by-jurisdiction|Rules by jurisdiction]].
+
+## UK: planned safeguarding rules for tokenised securities (Dec 2026)
+*In plain English: UK regulators have dated their plan to write client-asset safeguarding rules for tokenised securities, but the rules do not exist yet.*
+
+The 7 Dec 2026 [Tokenisation Roadmap](https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf) from the FCA and Bank of England lists, in its timeline, "proposed CASS rules for tokenised securities" in H1 2027 and "clarity on CASS treatment for tokenised securities" in H2 2027; a second figure shows an "updated, permanent CASS regime for tokenised securities" in 2028 to 2029. CASS is the FCA's client assets sourcebook. The Roadmap says firms today "can custody assets under CASS 6". Separately, the FCA says it "will be consulting on a long-term client asset safeguarding regime" for relevant specified investment cryptoassets, meaning cryptoassets that represent rights in securities or contractually based investments. It names risks such as loss or compromise of private keys, unauthorised transfers, uncertainty over ownership or entitlement, and the treatment of client assets if a firm becomes insolvent. The text gives no consultation date for that regime. The Roadmap covers UK wholesale markets and does not name any stock-token product ([Tokenisation Roadmap](https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf)). See also [[concepts/international|International regimes]].
 
 ## DTC tokenized entitlements
 Tokens are backed 1:1 by securities held at [[concepts/glossary#dtc|DTC]], and DTC keeps the official books and records ([[infrastructure/dtcc-tokenization-pilot|DTCC Tokenization Service]]; [DTCC tear sheet](https://dtcclearning.com/documents/dtcc-digital-assets/digital-asset-solutions/tokenization-service/5699-dtcc-tokenization-service-product-tear-sheet-and-high-level-roadmap/file.html)). The service went live on 28 Oct 2026, delivering tokens to participants' wallets of choice ([DTCC](https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live)).
@@ -122,3 +128,4 @@ Public originals for the facts on this page.
 - <https://www.theblock.co/news/business/2026-11-17-alpaca-says-tokenization-network-tops-10-billion-minting-redemption-volume-442667>
 - <https://www.sec.gov/Archives/edgar/data/931488/000110465926130527/tm2611404d12_sb.htm>
 - <https://data.sec.gov/submissions/CIK0000931488.json>
+- <https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf>

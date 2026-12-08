@@ -4,7 +4,7 @@ type: topic
 tags:
 - regulation
 - international
-last_checked: '2026-12-04'
+last_checked: '2026-12-07'
 sources:
 - https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=23EC52
 - https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC22
@@ -57,6 +57,9 @@ sources:
 - https://www.sec.gov/newsroom/speeches-statements/atkins-opening-remarks-investor-advisory-committee-meeting-120326
 - https://www.sec.gov/Archives/edgar/data/931488/000110465926130527/tm2611404d12_sb.htm
 - https://www.cftc.gov/csl/26-16/download
+- https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf
+- https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime
+- https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke
 description: Where tokenized securities stand under the rules in each place this wiki tracks, in one table.
 ---
 
@@ -71,7 +74,7 @@ Each row gives the status and the main rule or regulator guidance, linked to the
 | Canada | Regulator guidance | [CSA Project Tokenization Phase 2 call for proposals (26 Nov 2026 to 26 Mar 2027)](https://www.securities-administrators.ca/news/csa-launches-phase-2-of-project-tokenization-invites-proposals-from-market-participants/); [Phase 1 Findings Report](https://www.securities-administrators.ca/reports/tokenization-project/) (10 Nov 2026; stakeholder feedback, not CSA policy) | 2026-11-27 |
 | Brazil | Pilot or sandbox | [CVM Resolution 249, Programa Piloto DLT CVM (13 Oct 2026)](https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol249.htm): experimental tests of issuance, offering, trading, bookkeeping, custody, central depository and settlement of securities on DLT; real investors, issued or circulating securities, and real funds are not allowed. [11 proposals received](https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/grupo-de-trabalho-de-tokenizacao-da-cvm-recebe-11-propostas-de-pilotos-para-testes) (6 Nov 2026) | 2026-11-30 |
 | European Union | Pilot or sandbox | [DLT Pilot Regime (ESMA recommends making it permanent and wider)](https://www.esma.europa.eu/sites/default/files/2025-06/ESMA75-117376770-460_Report_on_the_functioning_and_review_of_the_DLTR_-_Art.14.pdf) | 2026-11-02 |
-| United Kingdom | Pilot or sandbox | [Digital Securities Sandbox (Bank of England and FCA)](https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox); on 18 Nov 2026 the Wholesale Digital Markets Champion said the government had laid an enabling amendment to the Financial Services and Markets Bill, and that settlement finality and Companies Act register rules still need greater certainty ([letter](https://www.theglobalcity.uk/PositiveWebsite/media/research-downloads/20261118_CW-Letter.pdf)) | 2026-11-20 |
+| United Kingdom | Pilot or sandbox | [Digital Securities Sandbox (Bank of England and FCA)](https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox); on 7 Dec 2026 the FCA and Bank of England published a dated [Tokenisation Roadmap](https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf) (18 initiatives, wholesale markets), the Bank published a [pathway to a permanent settlement regime](https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime) (final legislative and rule approach aimed for mid-2028; implementation expected 2029, per the Roadmap) and HM Treasury said it will extend the sandbox to 2032, subject to legislation ([press release](https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke)); on 18 Nov 2026 the Wholesale Digital Markets Champion said the government had laid an enabling amendment to the Financial Services and Markets Bill, and that settlement finality and Companies Act register rules still need greater certainty ([letter](https://www.theglobalcity.uk/PositiveWebsite/media/research-downloads/20261118_CW-Letter.pdf)) | 2026-12-07 |
 | Switzerland | Rules in force | [DLT Act (FinMIA Chapter 4a, DLT trading facilities)](https://www.finma.ch/en/authorisation/fintech/dlt-handelssystem/) | 2026-11-02 |
 | Singapore | Regulator guidance | [MAS Guide on the Tokenisation of Capital Markets Products](https://www.mas.gov.sg/regulation/guidelines/guide-on-tokenisation-of-cmps); [MAS Guide on the Tokenisation of Bank Deposits](https://www.mas.gov.sg/regulation/guidelines/guide-on-the-tokenisation-of-bank-deposits) (18 Nov 2026) | 2026-11-27 |
 | South Korea | Proposed | [Revised Electronic Registration Act and FSCMA (tokenized securities), effective 4 Feb 2027](https://fsc.go.kr/eng/pr010101/87834) | 2026-11-02 |
@@ -146,3 +149,6 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/newsroom/speeches-statements/atkins-opening-remarks-investor-advisory-committee-meeting-120326>
 - <https://www.sec.gov/Archives/edgar/data/931488/000110465926130527/tm2611404d12_sb.htm>
 - <https://www.cftc.gov/csl/26-16/download>
+- <https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf>
+- <https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime>
+- <https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke>

@@ -132,7 +132,6 @@ Public originals for the facts on this page.
 - <https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-to-connect-with-solana>
 - <https://www.dtcc.com/products-and-services/digital-assets/tokenization/hub>
 - <https://files.dtcc.com/download/assets/25240-26/306b2894da2f11f192c2a2d2c72ada28>
-- <https://wholesale.banking.societegenerale.com/fileadmin/user_upload/groupe_AMER/pdf/Societe_Generale_Completes_Tokenized_US_Treasury_Collateral_Transaction_on_Canton.pdf>
 - <https://www.theblock.co/news/markets/2026-11-04-morgan-stanley-among-first-banks-to-tokenize-us-equities-treasurys-through-dtccs-service-432633>
 - <https://alpaca.markets/blog/alpaca-joins-launch-of-dtcc-tokenization-service/>
 - <https://files.dtcc.com/download/assets/evaluation-framework-l1-l2-blockchain-networks.pdf/8e9c53b2965e11f19a98ca3087bcb34c>
