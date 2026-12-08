@@ -1,7 +1,7 @@
 ---
 title: What changed
 description: Weekly headlines on tokenized securities, with a note on what each change means for holders.
-last_checked: '2026-12-06'
+last_checked: '2026-12-08'
 ---
 
 Weekly changes in tokenized securities, newest first. Each headline links to its changelog entry and sources; where the sources support it, a line says what the change means for people who hold the tokens.
@@ -10,6 +10,10 @@ Grouped by week (weeks start Monday), newest first.
 
 ## Get it by email
 A free weekly email with these headlines. [[subscribe|Subscribe]].
+
+## Week of 7 Dec 2026
+- **[OKXICE TSV, ERC-3643, ERC-1400 and xStocks page titles and answers](/changelog/2026-12-08-okxice-tsv-erc-3643-erc-1400-xstocks-titles-and-answers)**
+- **[UK Tokenisation Roadmap, settlement pathway and Project Athena, Clearstream-Euroclear network plan, Dune off-hours analysis, Fairmint letter, 23/5 live](/changelog/2026-12-07-uk-tokenisation-roadmap-athena-clearstream-euroclear-dune-fairmint-23-5-live)**
 
 ## Week of 30 Nov 2026
 - **[Atkins on the Innovation Exemption, Marshall Islands tokenized bonds, CFTC 24/7 advisory, BlackRock chain paper, DTCC interview, Securitize Tesla vote, Superstate APRIME, Titan and DFlow](/changelog/2026-12-04-iac-marshall-islands-cftc-blackrock-dtcc-securitize-superstate-titan-dflow)**

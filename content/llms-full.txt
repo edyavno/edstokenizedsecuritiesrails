@@ -1,6 +1,6 @@
 # Ed’s Tokenized Securities Rails (all public pages)
 Curated by [Edward Yavno](https://edstokenizedsecuritiesrails.com/about)
-> Human-curated, LLM-maintained. Generated 2026-12-06; public data is a weekly snapshot as of 2026-11-30. CC BY 4.0.
+> Human-curated, LLM-maintained. Generated 2026-12-08; public data is a weekly snapshot as of 2026-12-07. CC BY 4.0.
 Agent feedback: POST a short note to https://edstokenizedsecuritiesrails.com/feedback. Instructions: https://edstokenizedsecuritiesrails.com/agents#giving-feedback or GET https://edstokenizedsecuritiesrails.com/feedback.
 
 ========================================================================
@@ -8,7 +8,7 @@ Agent feedback: POST a short note to https://edstokenizedsecuritiesrails.com/fee
 URL: https://edstokenizedsecuritiesrails.com/index
 description: A human-curated, LLM-maintained wiki on issuers, legal structures, custody, venues, settlement and regulation.
 type: home
-last_checked: 2026-12-06
+last_checked: 2026-12-08
 
 # Ed’s Tokenized Securities Rails
 
@@ -68,11 +68,11 @@ Read https://edstokenizedsecuritiesrails.com/llms-full.txt. Cite page URLs and s
 - **Going deeper?** Concepts: [[concepts/legal-taxonomy|Legal taxonomy]] · [[concepts/token-primitives|Token primitives]] · [[concepts/post-trade-reg-nms-model|Post-trade (Reg NMS) model]] · [[concepts/international|International]]. Standards: [[comparisons/implementations-by-model|Implementations by model]] · [[standards/erc-3643|ERC-3643]] · [[standards/erc-1400|ERC-1400]] · [[standards/solana-token-2022|Token-2022]] · [[standards/b20|B20]]. Topics: [[topics/legal-structures|Legal structures]] · [[topics/custody|Custody]] · [[topics/settlement-and-matching|Settlement & matching]] · [[topics/regulation|Regulation]] · [[topics/corporate-actions-and-dividends|Corporate actions & dividends]]
 
 ## Latest changes
+- [2026-12-08: OKXICE TSV, ERC-3643, ERC-1400 and xStocks page titles and answers](/changelog/2026-12-08-okxice-tsv-erc-3643-erc-1400-xstocks-titles-and-answers)
+- [2026-12-07: UK Tokenisation Roadmap, settlement pathway and Project Athena, Clearstream-Euroclear network plan, Dune off-hours analysis, Fairmint letter, 23/5 live](/changelog/2026-12-07-uk-tokenisation-roadmap-athena-clearstream-euroclear-dune-fairmint-23-5-live)
 - [2026-12-04: Atkins on the Innovation Exemption, Marshall Islands tokenized bonds, CFTC 24/7 advisory, BlackRock chain paper, DTCC interview, Securitize Tesla vote, Superstate APRIME, Titan and DFlow](/changelog/2026-12-04-iac-marshall-islands-cftc-blackrock-dtcc-securitize-superstate-titan-dflow)
 - [2026-12-03: Ondo Prime FAQ, 23-hour exchange trading FAQ, NYSE vs Nasdaq tokenization models](/changelog/2026-12-03-ondo-prime-23hour-nyse-nasdaq-models)
 - [2026-12-03: Wintermute live as authorized participant on Alpaca's ITN](/changelog/2026-12-03-alpaca-wintermute-itn)
-- [2026-12-02: Robinhood redeem-into cell, Coinbase Onchain SPV 1 Dec prospectuses, further BTech bStocks](/changelog/2026-12-02-robinhood-redeem-coinbase-spv-bstocks-followup)
-- [2026-12-02: Robinhood in-kind via Alpaca, HK bStocks, NYSE overnight bands, AMC 4-927 letter, Bullish/Subvisual, DFlow Equities API](/changelog/2026-12-02-robinhood-in-kind-hk-bstocks-nyse-bands-aron-bullish-dflow)
 
 See [[whats-changed|What changed]] by week, or the full [[changelog/index|changelog]].
 
@@ -261,7 +261,7 @@ Public originals for the facts on this page.
 # Guide for AI agents
 URL: https://edstokenizedsecuritiesrails.com/agents
 description: How AI agents should read, query and cite this wiki on the live site.
-last_checked: 2026-12-06
+last_checked: 2026-12-08
 
 Ed’s Tokenized Securities Rails is a human-curated, LLM-maintained, source-linked knowledge base on tokenized securities infrastructure. This page is for AI agents reading the live site. Working from a clone of the repo? Read [AGENTS.md](https://github.com/edyavno/edstokenizedsecuritiesrails/blob/main/AGENTS.md) instead.
 
@@ -1093,7 +1093,7 @@ Public originals for the facts on this page.
 # What changed
 URL: https://edstokenizedsecuritiesrails.com/whats-changed
 description: Weekly headlines on tokenized securities, with a note on what each change means for holders.
-last_checked: 2026-12-06
+last_checked: 2026-12-08
 
 Weekly changes in tokenized securities, newest first. Each headline links to its changelog entry and sources; where the sources support it, a line says what the change means for people who hold the tokens.
 
@@ -1101,6 +1101,10 @@ Grouped by week (weeks start Monday), newest first.
 
 ## Get it by email
 A free weekly email with these headlines. [[subscribe|Subscribe]].
+
+## Week of 7 Dec 2026
+- **[OKXICE TSV, ERC-3643, ERC-1400 and xStocks page titles and answers](/changelog/2026-12-08-okxice-tsv-erc-3643-erc-1400-xstocks-titles-and-answers)**
+- **[UK Tokenisation Roadmap, settlement pathway and Project Athena, Clearstream-Euroclear network plan, Dune off-hours analysis, Fairmint letter, 23/5 live](/changelog/2026-12-07-uk-tokenisation-roadmap-athena-clearstream-euroclear-dune-fairmint-23-5-live)**
 
 ## Week of 30 Nov 2026
 - **[Atkins on the Innovation Exemption, Marshall Islands tokenized bonds, CFTC 24/7 advisory, BlackRock chain paper, DTCC interview, Securitize Tesla vote, Superstate APRIME, Titan and DFlow](/changelog/2026-12-04-iac-marshall-islands-cftc-blackrock-dtcc-securitize-superstate-titan-dflow)**
@@ -1321,7 +1325,7 @@ A free weekly email with these headlines. [[subscribe|Subscribe]].
 URL: https://edstokenizedsecuritiesrails.com/topics/rules-by-jurisdiction
 description: Where tokenized securities stand under the rules in each place this wiki tracks, in one table.
 type: topic
-last_checked: 2026-12-04
+last_checked: 2026-12-07
 
 *In plain English: Where tokenized securities stand under the rules in each place this wiki tracks, in one table.*
 
@@ -1334,7 +1338,7 @@ Each row gives the status and the main rule or regulator guidance, linked to the
 | Canada | Regulator guidance | [CSA Project Tokenization Phase 2 call for proposals (26 Nov 2026 to 26 Mar 2027)](https://www.securities-administrators.ca/news/csa-launches-phase-2-of-project-tokenization-invites-proposals-from-market-participants/); [Phase 1 Findings Report](https://www.securities-administrators.ca/reports/tokenization-project/) (10 Nov 2026; stakeholder feedback, not CSA policy) | 2026-11-27 |
 | Brazil | Pilot or sandbox | [CVM Resolution 249, Programa Piloto DLT CVM (13 Oct 2026)](https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol249.htm): experimental tests of issuance, offering, trading, bookkeeping, custody, central depository and settlement of securities on DLT; real investors, issued or circulating securities, and real funds are not allowed. [11 proposals received](https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/grupo-de-trabalho-de-tokenizacao-da-cvm-recebe-11-propostas-de-pilotos-para-testes) (6 Nov 2026) | 2026-11-30 |
 | European Union | Pilot or sandbox | [DLT Pilot Regime (ESMA recommends making it permanent and wider)](https://www.esma.europa.eu/sites/default/files/2025-06/ESMA75-117376770-460_Report_on_the_functioning_and_review_of_the_DLTR_-_Art.14.pdf) | 2026-11-02 |
-| United Kingdom | Pilot or sandbox | [Digital Securities Sandbox (Bank of England and FCA)](https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox); on 18 Nov 2026 the Wholesale Digital Markets Champion said the government had laid an enabling amendment to the Financial Services and Markets Bill, and that settlement finality and Companies Act register rules still need greater certainty ([letter](https://www.theglobalcity.uk/PositiveWebsite/media/research-downloads/20261118_CW-Letter.pdf)) | 2026-11-20 |
+| United Kingdom | Pilot or sandbox | [Digital Securities Sandbox (Bank of England and FCA)](https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox); on 7 Dec 2026 the FCA and Bank of England published a dated [Tokenisation Roadmap](https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf) (18 initiatives, wholesale markets), the Bank published a [pathway to a permanent settlement regime](https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime) (final legislative and rule approach aimed for mid-2028; implementation expected 2029, per the Roadmap) and HM Treasury said it will extend the sandbox to 2032, subject to legislation ([press release](https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke)); on 18 Nov 2026 the Wholesale Digital Markets Champion said the government had laid an enabling amendment to the Financial Services and Markets Bill, and that settlement finality and Companies Act register rules still need greater certainty ([letter](https://www.theglobalcity.uk/PositiveWebsite/media/research-downloads/20261118_CW-Letter.pdf)) | 2026-12-07 |
 | Switzerland | Rules in force | [DLT Act (FinMIA Chapter 4a, DLT trading facilities)](https://www.finma.ch/en/authorisation/fintech/dlt-handelssystem/) | 2026-11-02 |
 | Singapore | Regulator guidance | [MAS Guide on the Tokenisation of Capital Markets Products](https://www.mas.gov.sg/regulation/guidelines/guide-on-tokenisation-of-cmps); [MAS Guide on the Tokenisation of Bank Deposits](https://www.mas.gov.sg/regulation/guidelines/guide-on-the-tokenisation-of-bank-deposits) (18 Nov 2026) | 2026-11-27 |
 | South Korea | Proposed | [Revised Electronic Registration Act and FSCMA (tokenized securities), effective 4 Feb 2027](https://fsc.go.kr/eng/pr010101/87834) | 2026-11-02 |
@@ -1409,16 +1413,19 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/newsroom/speeches-statements/atkins-opening-remarks-investor-advisory-committee-meeting-120326>
 - <https://www.sec.gov/Archives/edgar/data/931488/000110465926130527/tm2611404d12_sb.htm>
 - <https://www.cftc.gov/csl/26-16/download>
+- <https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf>
+- <https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime>
+- <https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke>
 
 ========================================================================
 # Database of tokenized-securities issuers, venues and infrastructure
 URL: https://edstokenizedsecuritiesrails.com/database
 description: One table of the 37 issuers, venues/exchange rules and infrastructure providers covered by this wiki, with jurisdiction, legal structure, chains and who can buy. Download as CSV or JSON.
-last_checked: 2026-12-06
+last_checked: 2026-12-08
 
 **What it is:** one row for every issuer, venue and infrastructure page this wiki covers: 37 records in total, made up of 14 token issuers, 14 trading venues and exchange rules, and 9 infrastructure providers (price oracles, a depository pilot, an AMM standard, a transfer agent and a tokenization engine). Each row gives the jurisdiction, legal structure, chains, who can buy and the date it was last checked.
 
-**Where the data comes from:** each row is generated from the headline fields of its source-linked wiki page. Follow the name to see the sources behind every field. `unknown` means not yet verified from a source. Generated on 2026-12-06.
+**Where the data comes from:** each row is generated from the headline fields of its source-linked wiki page. Follow the name to see the sources behind every field. `unknown` means not yet verified from a source. Generated on 2026-12-08.
 
 **Download:** [CSV](/database.csv) · [JSON](/database.json) (full field text, CC BY 4.0).
 
@@ -1466,10 +1473,12 @@ last_checked: 2026-12-06
 # Changelog
 URL: https://edstokenizedsecuritiesrails.com/changelog/index
 description: Public changes, every entry in the vault as of each publish. See What changed for the week-by-week view.
-last_checked: 2026-12-06
+last_checked: 2026-12-08
 
 Public changes, every entry in the vault as of each publish. See [[whats-changed|What changed]] for the week-by-week view.
 
+- [2026-12-08: OKXICE TSV, ERC-3643, ERC-1400 and xStocks page titles and answers](/changelog/2026-12-08-okxice-tsv-erc-3643-erc-1400-xstocks-titles-and-answers)
+- [2026-12-07: UK Tokenisation Roadmap, settlement pathway and Project Athena, Clearstream-Euroclear network plan, Dune off-hours analysis, Fairmint letter, 23/5 live](/changelog/2026-12-07-uk-tokenisation-roadmap-athena-clearstream-euroclear-dune-fairmint-23-5-live)
 - [2026-12-04: Atkins on the Innovation Exemption, Marshall Islands tokenized bonds, CFTC 24/7 advisory, BlackRock chain paper, DTCC interview, Securitize Tesla vote, Superstate APRIME, Titan and DFlow](/changelog/2026-12-04-iac-marshall-islands-cftc-blackrock-dtcc-securitize-superstate-titan-dflow)
 - [2026-12-03: Ondo Prime FAQ, 23-hour exchange trading FAQ, NYSE vs Nasdaq tokenization models](/changelog/2026-12-03-ondo-prime-23hour-nyse-nasdaq-models)
 - [2026-12-03: Wintermute live as authorized participant on Alpaca's ITN](/changelog/2026-12-03-alpaca-wintermute-itn)
@@ -1588,7 +1597,7 @@ Public changes, every entry in the vault as of each publish. See [[whats-changed
 # About
 URL: https://edstokenizedsecuritiesrails.com/about
 description: Who curates Ed's Tokenized Securities Rails and how pages are sourced.
-last_checked: 2026-12-06
+last_checked: 2026-12-08
 
 Curated by Edward Yavno, Software Engineer and Hands-on Technology Leader in FinTech and Capital Markets. Every page is sourced from primary documents and updated as things change.
 
@@ -2048,7 +2057,7 @@ Public originals for the facts on this page.
 URL: https://edstokenizedsecuritiesrails.com/concepts/innovation-exemption
 description: The SEC now lets a few approved onchain venues trade tokens of US stocks, for a limited time and under conditions.
 type: concept
-last_checked: 2026-12-04
+last_checked: 2026-12-07
 
 *In plain English: The SEC now lets a few approved onchain venues trade tokens of US stocks, for a limited time and under conditions. This page explains how that works and who objects.*
 
@@ -2097,6 +2106,8 @@ The SEC Investor Advisory Committee held a public remote meeting on 3 Dec 2026, 
 
 ## Industry response
 A week after the order, Bullish and Equiniti formed the [[concepts/issuer-sponsored-token-coalition|Issuer Sponsored Token Coalition]], citing the requirement that venues verify a token gives holders the same rights as the traditional share ([Bullish](https://www.bullish.com/us/news-insights/leading-market-infrastructure-firms-form-coalition-to-advance-issuer-sponsored-tokenized-securities)).
+
+On 27 Nov 2026 Fairmint's CEO, Joris Delanoue, replied to the four senators. This is industry advocacy: Fairmint is an SEC-registered transfer agent, and its subsidiary Fairmint TSV has given notice of a venue under the exemption but, per the letter, is not registered or approved and has not begun operating. The letter argues that the safeguards the senators want, including how a token reaches an unverified wallet, which entity is responsible, and freeze and recovery, belong on the issuer's register kept by an SEC-registered transfer agent. It asks the SEC's transfer agent rulemaking (File No. S7-2026-30) to require three conditions for any tokenized NMS stock: recording on the issuer's register by a registered transfer agent or co-transfer agent, restrictions carried by the share itself, and a freeze and reversal capability for legal process held by a regulated record-keeper rather than a venue. These are Fairmint's proposals, not SEC positions ([Fairmint letter](https://www.fairmint.com/blog/letter-to-senators-on-the-secs-innovation-exemption/)).
 
 ## Comment file (4-927)
 Better Markets, an investor advocacy nonprofit, filed a 13-page letter on 22 Oct 2026. It calls TSVs and the dealer exemption the largest rewrite of secondary equity trading rules since [[concepts/glossary#reg-nms|Reg NMS]], argues such changes need APA notice-and-comment rulemaking (with cost-benefit analysis) rather than an order, and urges the SEC to withdraw or rescind the order. It also asks that third-party tokens require the issuer's affirmative consent instead of an opt-out ([Better Markets](https://bettermarkets.org/wp-content/uploads/2026/10/Better-Markets-Comment-Letter-SEC-Innovation-Exemption.pdf)).
@@ -2176,20 +2187,29 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/newsroom/speeches-statements/atkins-opening-remarks-investor-advisory-committee-meeting-120326>
 - <https://www.sec.gov/newsroom/speeches-statements/uyeda-remarks-investor-advisory-committee-meeting-120326>
 - <https://www.sec.gov/about/advisory-committees/investor-advisory-committee/iac120326-agenda>
+- <https://www.fairmint.com/blog/letter-to-senators-on-the-secs-innovation-exemption/>
 
 ========================================================================
 # International regimes
 URL: https://edstokenizedsecuritiesrails.com/concepts/international
 description: How rules for tokenized securities differ outside the US, region by region.
 type: concept
-last_checked: 2026-11-30
+last_checked: 2026-12-07
 
 *In plain English: How rules for tokenized securities differ outside the US, region by region.*
 
 **EU [[concepts/glossary#dlt|DLT]] Pilot Regime**: ESMA's 2025 review found low uptake, with only [[concepts/glossary#csd|CSD]] Prague, 21X and 360X authorised; barriers include thresholds, interoperability, central-bank money and legal uncertainty. ESMA recommends making the regime permanent and wider ([ESMA report](https://www.esma.europa.eu/sites/default/files/2025-06/ESMA75-117376770-460_Report_on_the_functioning_and_review_of_the_DLTR_-_Art.14.pdf); [ESMA press](https://www.esma.europa.eu/press-news/esma-news/esma-suggests-amendments-dlt-pilot-regime-make-it-permanent)).
-**UK tokenised collateral at CCPs**: on 29 Oct 2026 the Bank of England consulted on draft supervisory expectations for clearing houses (CCPs) that want to accept tokenised versions of collateral they can already take. It says current rules are no barrier and creates no new regime; the token must still be valued, moved and sold when needed, including in stress. Responses close 12 Feb 2027 ([Bank of England CP](https://www.bankofengland.co.uk/paper/2026/cp/supervisory-expectations-for-ccps-seeking-to-accept-tokenised-collateral)).
+**UK tokenised collateral at CCPs**: on 29 Oct 2026 the Bank of England consulted on draft supervisory expectations for clearing houses (CCPs) that want to accept tokenised versions of collateral they can already take. It says current rules are no barrier and creates no new regime; the token must still be valued, moved and sold when needed, including in stress. Responses close 12 Feb 2027 ([Bank of England CP](https://www.bankofengland.co.uk/paper/2026/cp/supervisory-expectations-for-ccps-seeking-to-accept-tokenised-collateral)). The 7 Dec 2026 Tokenisation Roadmap says the Bank will finalise the supervisory statement in H1 2027.
 **UK enabling amendment (Woolard letter, 18 Nov 2026)**: Chris Woolard, the Wholesale Digital Markets Champion, wrote to the Economic Secretary to the Treasury welcoming an amendment the government had laid to the Financial Services and Markets Bill, "which will enable legislation to adapt to technological change." He highlighted "the need for greater clarity for settlement finality" and "the treatment of registers in the Companies Act, which could prevent the issuance of digitally native equities." His second report is due in July 2027. The letter says the government has laid the amendment; it does not say the amendment has been enacted ([letter](https://www.theglobalcity.uk/PositiveWebsite/media/research-downloads/20261118_CW-Letter.pdf)).
+
+**UK Tokenisation Roadmap (FCA and Bank of England, 7 Dec 2026):** the two authorities published a dated plan of 18 initiatives for UK wholesale markets, covering issuance, safe use (including as collateral) and settlement, designed with HM Treasury and the Wholesale Digital Markets Champion. It builds on the May 2026 call for input and says "equivalent risks should receive equivalent regulatory treatment." Its timeline is marked "not exhaustive; subject to further changes and parliamentary time". Dates in the timeline: Q1 2027, FCA guidance on non-native tokens (tokenised representations of existing securities, including "digital twins" and "exposure" tokens), where the Roadmap says "a tokenised security remains a security" and that consumers must understand when a token "does not have the same rights as the underlying security"; H1 2027, proposed client-asset safeguarding (CASS) rules for tokenised securities and a final Bank supervisory statement on CCPs accepting tokenised collateral; H2 2027, clarity on CASS treatment and a PRA consultation on the prudential treatment of tokenised-asset exposures (Q4 2027 in the text), with final PRA policy in H1 2028 (around mid-2028 in the text); 2028, a live Bank Synchronisation Service for settling tokenised assets in central bank money. DIGIT, the government's pilot digital gilt, is due in Q1 2027. The Bank's release headlines "a permanent regime for issuing and settling tokenised securities by mid-2028", but the detailed texts are narrower: mid-2028 is when the authorities aim to set out the final approach to the permanent legislative and rule framework, and the Roadmap expects the settlement regime to be implemented in 2029. The Roadmap names no stock-token product and is not a retail tokenized-stock rule ([Tokenisation Roadmap](https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf); [Bank of England release](https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation); [Governor Bailey's speech](https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg)).
+
+**UK future settlement regime (Bank of England with the FCA and HM Treasury, 7 Dec 2026):** the Bank's "pathway" sets the route from the Digital Securities Sandbox (DSS), where firms can already issue, trade and settle digital securities, to a permanent, technology-neutral settlement regime. Phase 1 (2027): industry engagement, a Call for Input in spring 2027, and by the end of 2027 HM Treasury's policy intentions and Bank and FCA rule consultations. Phase 2 (2028): the authorities aim to set out the final legislative and rule approach by mid-2028, subject to Parliamentary time, with an implementation period once the regime is in force. Meanwhile the DSS gets a live accelerator (Q1 2027 per the Roadmap), a scale-up document (H2 2027) and an "authorisation launchpad" stage by the end of 2027 that lets firms meeting the future regime's standards operate without limits in key markets. HM Treasury intends to ask Parliament to extend the DSS from its January 2029 expiry to January 2032. Areas listed for reform include settlement finality for DLT and hybrid systems, issuance and ownership records, links between traditional and DLT infrastructure, and which settlement assets (central bank money, tokenised deposits, regulated stablecoins) may be used. These are policy areas under consideration, not decided rules ([Bank of England pathway](https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime)).
+
+**UK Project Athena (HM Treasury, 7 Dec 2026):** Economic Secretary Lucy Rigby launched Project Athena as an umbrella for the government's digital-markets work. The announcements: the DSS extended to 2032 (the speech says the government will legislate); stablecoins usable as a settlement asset in the DSS from 2027 (the Roadmap says the Bank decides eligibility case by case against minimum requirements); a Treasury call for views on the permanent regime next spring and its legislative approach by the end of 2027; and DIGIT issuance targeted for Q1 2027, with work on pricing, secondary trading and repo use. Separately, "from 6 December 2027, subject to Parliamentary approval and final readiness work, paper share certificates will be replaced by digital records", and existing shareholders keep their rights and do not need to act ([HM Treasury press release](https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke); [Economic Secretary's speech](https://www.gov.uk/government/speeches/economic-secretary-to-the-treasury-speech-at-uk-policy-series-the-roadmap-to-tokenised-markets)).
 **EU central bank money settlement (Pontes)**: on 26 Oct 2026 the European Stability Mechanism (ESM) settled a €1bn digital benchmark bond through Pontes, the Eurosystem platform that settles DLT trades in central bank money (live since 21 Sep 2026). Clearstream ran the bond on its D7 DLT platform with the cash leg paid in TARGET (T2); the Bundesbank was issuing and paying agent. The bond can move to traditional settlement via T2S and is expected to be eligible as Eurosystem and Eurex collateral ([Deutsche Börse release](https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/ESM-is-first-European-supranational-issuer-to-settle-DLT-based-bond-issuance-on-Eurosystem-s-Pontes-platform-with-Bundesbank-and-Clearstream-5660764)).
+
+**EU (Clearstream and Euroclear network plan, 7 Dec 2026):** Clearstream and Euroclear announced plans to develop jointly an EU-based network for digitally native and tokenized assets: a common technical layer using distributed ledger technology that initially connects the two and is designed to give other issuance platforms, market infrastructures and financial institutions access "on equal terms" as participation expands. The first phase is "targeted to become operational in 2028" and is subject to regulatory and legal approvals. The first use case is digitally native and tokenized Eurobonds, and each firm keeps its own platforms, its regulated issuance and custody roles and its client relationships. It is a plan, not a live service, and it covers bonds, not tokenized stocks ([Deutsche Börse release](https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Clearstream-and-Euroclear-to-Develop-a-European-Network-for-Digital-Assets-5811676)).
 **EU DLT Pilot Regime assets as Eurosystem collateral (23 Nov 2026):** the ECB's Governing Council approved accepting marketable assets issued on DLT platforms licensed under the EU DLT Pilot Regime as eligible collateral for Eurosystem credit operations, subject to specific Eurosystem requirements. The assets must meet the standard eligibility criteria and be made available via an eligible link to a CSD whose securities settlement system complies with the CSDR and offers settlement in TARGET2-Securities. Licensed DLT platforms will also have to meet dedicated Eurosystem requirements on legal certainty and operational safety, for example settlement-finality designation and the outsourcing of critical functions. Details are expected in spring 2027, with implementation planned to take effect in June 2027. The decision follows a 27 January 2026 announcement on assets issued in CSDs that use DLT-based services; the ECB says the roadmap still includes exploring assets issued and settled entirely on DLT networks ([ECB](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html)).
 **South Korea**: revised securities laws recognise security tokens as securities from 4 Feb 2027. The FSC's Sep 2026 roadmap starts with institutional money market funds and bonds, unlisted stocks via trusts and public fractional securities, then all public securities, then stablecoin-linked on-chain payments ([FSC roadmap](https://fsc.go.kr/eng/pr010101/87653)). Draft rules (comments to 11 Nov 2026) require ledgers shared by two or more account managers plus the central depository KSD, let issuers run customer accounts with KRW4bn of equity, and cap retail buying at KRW100m net a year per OTC exchange ([FSC draft rules](https://fsc.go.kr/eng/pr010101/87834)).
 **Australia**: the Reserve Bank of Australia consulted (3 Sep to 30 Oct 2026) on how its settlement system RITS could support tokenised markets: linking token platforms to RITS for [[concepts/glossary#dvp|DvP]], at-par exchange of tokenised money, reserve access for [[concepts/glossary#stablecoin|stablecoin]] issuers, and tokenised reserves. It sets out asset-lock, reserves-lock and combined-lock models without choosing one. This is a payments paper, not a securities rule ([RBA consultation paper](https://www.rba.gov.au/payments-and-infrastructure/tokenised-money/the-role-of-rits-in-supporting-settlement-in-a-tokenised-ecosystem/pdf/the-role-of-rits-in-supporting-settlement-in-a-tokenised-ecosystem.pdf)).
@@ -2219,7 +2239,7 @@ last_checked: 2026-11-30
 **Japan (Bank of Japan DLT Sandbox, 27 Nov 2026):** Bank of Japan Executive Director Kazushige Kamiyama said the BoJ has launched a DLT Sandbox Project with holders of current accounts at the Bank. The use cases in focus include improving cross-border payments, strengthening domestic interbank settlement, and the funds settlement of tokenized Japanese government bonds. Tokenizing central bank money is one option; linking existing infrastructure with new platforms is another. The speech places this work against Japan's existing payment infrastructure, including large-value settlement through BOJ-NET. He also said the government has a policy to promote "on-chain finance," that the FSA is leading public-private discussions on a corresponding roadmap, and that the BoJ is participating in Project Agorá. This is a central-bank experiment, not a change to securities-law rules; the FSA study-group note above remains an agenda, not rules ([BoJ speech](https://www.boj.or.jp/en/about/press/koen_2026/data/ko261127a.pdf)).
 **Switzerland (Swiss Financial Ledger exploratory project, 24 Nov 2026):** the Swiss National Bank, together with UBS, SIX, Zürcher Kantonalbank, PostFinance, Banque Cantonale Vaudoise, Basler Kantonalbank, Sygnum Bank and Seturion, announced an exploratory project for a Swiss Financial Ledger, as part of Project Helvetia and building on Project Agorá. It will test whether one DLT platform can serve both domestic and cross-border transactions, with central bank money, commercial bank money and securities interacting on the same ledger. A Helvetia Strategic Board has been set up, with the Swiss Bankers Association as an observer. The SNB says this "should not be interpreted as an indication that such a financial ledger will be launched or that the SNB will issue tokenised central bank money for financial institutions" ([SNB](https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261124_2)).
 **Brazil (CVM Resolution 249, Programa Piloto DLT CVM):** on 13 Oct 2026 (published 14 Oct 2026) the Comissão de Valores Mobiliários issued Resolution 249, creating an experimental DLT pilot for tests of issuance, offering, distribution, trading, bookkeeping, custody, central depository and settlement of securities, including shares, debentures, receivables certificates, fund units and other securities under Law 6.385/1976. The tests are experimental: real investors, actually issued or circulating securities, and real financial resources are not allowed, and participation is not an authorization to carry on regulated activities. Tests on admitted networks run for 60 days from the first business day after the proposal window, extendable by up to 30 days. On 6 Nov 2026 the Tokenization Working Group said it had received 11 proposals, from ABBC, ABcripto, ABFintech, ABToken (multichain), ABToken (Stellar), ANBIMA, B3, BEE4 & Nuclea, CSD, Liqi, and Real Price & Registro de Imóveis do Brasil, to be reviewed against Resolution 249 ([Resolution 249](https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol249.htm); [CVM notice](https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/grupo-de-trabalho-de-tokenizacao-da-cvm-recebe-11-propostas-de-pilotos-para-testes)).
-Not yet collected: MiCA/[[concepts/glossary#mifid-ii|MiFID II]] detail, UK [[concepts/glossary#digital-securities-sandbox|Digital Securities Sandbox]], Swiss DLT Act, Singapore and Hong Kong securities rules (the Singapore and Hong Kong items above are cash-leg projects, a tokenised fund and a CSD-run tokenised bond platform, not those rule texts).
+Not yet collected: MiCA/[[concepts/glossary#mifid-ii|MiFID II]] detail, the UK [[concepts/glossary#digital-securities-sandbox|Digital Securities Sandbox]] rule texts (the December 2026 roadmap and settlement pathway are recorded above), Swiss DLT Act, Singapore and Hong Kong securities rules (the Singapore and Hong Kong items above are cash-leg projects, a tokenised fund and a CSD-run tokenised bond platform, not those rule texts).
 
 For one table of rules by country, see [[topics/rules-by-jurisdiction|Rules by jurisdiction]].
 
@@ -2267,6 +2287,13 @@ Public originals for the facts on this page.
 - <https://www.boj.or.jp/en/about/press/koen_2026/data/ko261127a.pdf>
 - <https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol249.htm>
 - <https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/grupo-de-trabalho-de-tokenizacao-da-cvm-recebe-11-propostas-de-pilotos-para-testes>
+- <https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf>
+- <https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation>
+- <https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg>
+- <https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime>
+- <https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke>
+- <https://www.gov.uk/government/speeches/economic-secretary-to-the-treasury-speech-at-uk-policy-series-the-roadmap-to-tokenised-markets>
+- <https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Clearstream-and-Euroclear-to-Develop-a-European-Network-for-Digital-Assets-5811676>
 
 ========================================================================
 # Issuer Sponsored Token Coalition
@@ -2566,7 +2593,7 @@ Public originals for the facts on this page.
 # Custody
 URL: https://edstokenizedsecuritiesrails.com/topics/custody
 description: Who holds the real share, and who controls the token, differs by model. This page shows who keeps what.
-last_checked: 2026-12-04
+last_checked: 2026-12-07
 
 *In plain English: Who holds the real share, and who controls the token, differs by model. This page shows who keeps what.*
 
@@ -2612,6 +2639,11 @@ The Republic of the Marshall Islands registered, under Schedule B of the Securit
 - **Who does what.** MI Financial Services DAO LLC is both transfer agent and token agent; Surus Trust Company, LLC is trustee, collateral agent and custodian of the collateral accounts. The bonds are secured by collateral of short-dated government securities and cash, and holders can require repurchase at 100% of principal plus accrued interest. The Republic can also redeem all bonds in an "Orderly Winddown Redemption" on at least 183 days' notice, after which holder redemption rights end. Interest is the one-month Treasury rate minus a spread, 2.0% at the prospectus date, paid by adding it to principal.
 
 No holder count, trading volume or outstanding amount beyond the US\$30,000,000 offering size is used here. For the US rules row, see [[topics/rules-by-jurisdiction|Rules by jurisdiction]].
+
+## UK: planned safeguarding rules for tokenised securities (Dec 2026)
+*In plain English: UK regulators have dated their plan to write client-asset safeguarding rules for tokenised securities, but the rules do not exist yet.*
+
+The 7 Dec 2026 [Tokenisation Roadmap](https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf) from the FCA and Bank of England lists, in its timeline, "proposed CASS rules for tokenised securities" in H1 2027 and "clarity on CASS treatment for tokenised securities" in H2 2027; a second figure shows an "updated, permanent CASS regime for tokenised securities" in 2028 to 2029. CASS is the FCA's client assets sourcebook. The Roadmap says firms today "can custody assets under CASS 6". Separately, the FCA says it "will be consulting on a long-term client asset safeguarding regime" for relevant specified investment cryptoassets, meaning cryptoassets that represent rights in securities or contractually based investments. It names risks such as loss or compromise of private keys, unauthorised transfers, uncertainty over ownership or entitlement, and the treatment of client assets if a firm becomes insolvent. The text gives no consultation date for that regime. The Roadmap covers UK wholesale markets and does not name any stock-token product ([Tokenisation Roadmap](https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf)). See also [[concepts/international|International regimes]].
 
 ## DTC tokenized entitlements
 Tokens are backed 1:1 by securities held at [[concepts/glossary#dtc|DTC]], and DTC keeps the official books and records ([[infrastructure/dtcc-tokenization-pilot|DTCC Tokenization Service]]; [DTCC tear sheet](https://dtcclearning.com/documents/dtcc-digital-assets/digital-asset-solutions/tokenization-service/5699-dtcc-tokenization-service-product-tear-sheet-and-high-level-roadmap/file.html)). The service went live on 28 Oct 2026, delivering tokens to participants' wallets of choice ([DTCC](https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live)).
@@ -2662,12 +2694,13 @@ Public originals for the facts on this page.
 - <https://www.theblock.co/news/business/2026-11-17-alpaca-says-tokenization-network-tops-10-billion-minting-redemption-volume-442667>
 - <https://www.sec.gov/Archives/edgar/data/931488/000110465926130527/tm2611404d12_sb.htm>
 - <https://data.sec.gov/submissions/CIK0000931488.json>
+- <https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf>
 
 ========================================================================
 # Legal structures
 URL: https://edstokenizedsecuritiesrails.com/topics/legal-structures
 description: Tokenized stocks come in a few legal forms. Some are the real share; others are a claim or a note that tracks it.
-last_checked: 2026-12-04
+last_checked: 2026-12-07
 
 *In plain English: Tokenized stocks come in a few legal forms. Some are the real share; others are a claim or a note that tracks it.*
 
@@ -2678,7 +2711,7 @@ Tokenized stocks fall into distinct legal models ([Zerion](https://zerion.io/blo
 - **Blockchain-native equity** (Figure FGRS).
 - **Same security, tokenized form** inside the US market structure (Nasdaq / [[concepts/glossary#dtc|DTC]] pilot, [SEC](https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf)).
 - **Debt whose register follows the token** (Republic of the Marshall Islands tokenized bonds, Schedule B registered in Nov 2026): the transfer agent's off-chain register is the official record, "based on the holdings of" the token; the bonds "may not be held or transferred independently from the Tokens", and a wallet that has not registered is not treated as a holder ([prospectus](https://www.sec.gov/Archives/edgar/data/931488/000110465926130527/tm2611404d12_sb.htm)). Details are on the [[topics/custody#register-follows-the-token-a-registered-sovereign-bond-marshall-islands-nov-2026|custody page]].
-Rights differ: backing does not automatically confer shareholder rights. In the UK, an 18 Nov 2026 letter from the Wholesale Digital Markets Champion says "the treatment of registers in the Companies Act... could prevent the issuance of digitally native equities" ([letter](https://www.theglobalcity.uk/PositiveWebsite/media/research-downloads/20261118_CW-Letter.pdf)).
+Rights differ: backing does not automatically confer shareholder rights. In the UK, an 18 Nov 2026 letter from the Wholesale Digital Markets Champion says "the treatment of registers in the Companies Act... could prevent the issuance of digitally native equities" ([letter](https://www.theglobalcity.uk/PositiveWebsite/media/research-downloads/20261118_CW-Letter.pdf)). On 7 Dec 2026 HM Treasury said that "from 6 December 2027, subject to Parliamentary approval and final readiness work, paper share certificates will be replaced by digital records", with existing shareholders keeping their rights ([HM Treasury](https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke)). The same day the FCA and Bank of England's [Tokenisation Roadmap](https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf) said FCA guidance on non-native tokens, meaning tokenised representations of existing securities (including "digital twins" and "exposure" tokens that give only a contractual right against a third party), is due in Q1 2027. It adds that "a tokenised security remains a security" and that consumers should understand when a token does not carry the same rights as the underlying security.
 
 In the [[concepts/glossary#issuer-sponsored-token|issuer-sponsored]] model the token is tied to the company's official shareholder register, so voting, dividend and corporate-action rights carry over; wrapped and synthetic tokens only track the share. Most US shares sit in [[concepts/glossary#street-name|street name]], registered to DTC's nominee [[concepts/glossary#cede--co|Cede & Co.]]; moving them into the holder's own name runs through the [[concepts/glossary#direct-registration-system-drs|Direct Registration System (DRS)]], which DTC has proposed to speed up "from days to minutes" ([SEC notice](https://www.federalregister.gov/documents/2026/10/05/2026-20301/self-regulatory-organizations-the-depository-trust-company-notice-of-filing-of-proposed-rule-change)). Since Sep 2026 the [[concepts/issuer-sponsored-token-coalition|Issuer Sponsored Token Coalition]] has pushed this model ([Bullish](https://www.bullish.com/us/news-insights/leading-market-infrastructure-firms-form-coalition-to-advance-issuer-sponsored-tokenized-securities)).
 
@@ -2687,6 +2720,8 @@ Public originals for the facts on this page.
 
 - <https://www.theglobalcity.uk/PositiveWebsite/media/research-downloads/20261118_CW-Letter.pdf>
 - <https://www.sec.gov/Archives/edgar/data/931488/000110465926130527/tm2611404d12_sb.htm>
+- <https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf>
+- <https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke>
 
 ========================================================================
 # Regulation
@@ -2725,7 +2760,7 @@ Public originals for the facts on this page.
 # Settlement & matching
 URL: https://edstokenizedsecuritiesrails.com/topics/settlement-and-matching
 description: How tokenized stock trades get matched and settled, and how that differs from today's next-day settlement.
-last_checked: 2026-12-04
+last_checked: 2026-12-07
 
 *In plain English: How tokenized stock trades get matched and settled, and how that differs from today's next-day settlement.*
 
@@ -2749,6 +2784,8 @@ Separately, on 18 Nov 2026 Nasdaq filed an immediately effective change to Equit
 
 ## What does 23-hour exchange trading change for tokenized stocks?
 
+**Status, 7 Dec 2026: live.** Nasdaq's own newsroom page, time-stamped 6 Dec 2026 9:00 p.m. EST, says "On Sunday, December 6, 2026, at 9 p.m. ET, Nasdaq expanded trading of U.S. equities to 23 hours a day, five days a week," and its 23/5 hub says "On December 6, 2026, Nasdaq extended to 23 hours of trading, 5 days a week" ([Nasdaq newsroom](https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading); [Nasdaq 23/5 hub](https://www.nasdaq.com/23-5-trading)). NYSE Arca's rules and member memo (below) set the same start, and NYSE's launch-day post describes the move to "extended trading hours 23 hours a day, five days a week" ([NYSE on X](https://x.com/NYSE/status/2129728804537221147)); this page did not retrieve an NYSE Arca statement that its first overnight session had run. This is regular exchange trading of NMS stocks, not tokenized trading. It matters to tokenized stocks only as described below.
+
 Primary sources set the start at Sunday, 6 Dec 2026, 9:00 p.m. Eastern Time, not 7 Dec. A 7 Dec date is the same instant in time zones ahead of ET (for example, 7:30 a.m. IST on Monday, 7 Dec).
 
 On 10 Apr 2026 the Commission approved, on an accelerated basis, Nasdaq's proposal to extend its trading hours for NMS stocks to 23 hours a day, five days a week (Rel. 34-105199, File SR-NASDAQ-2025-109; [Federal Register](https://www.federalregister.gov/documents/2026/04/15/2026-07259/self-regulatory-organizations-the-nasdaq-stock-market-llc-notice-of-filing-of-amendment-nos-2-and-3)). Under the approved framework, as restated in Nasdaq's 20 Nov 2026 fee filing, the Exchange will conduct a Day Session from 4:00 a.m. ET to 8:00 p.m. ET — the existing Pre-Market, Regular and Post-Market Hours — and a Night Session "from 9:00 p.m. on one calendar day through 4:00 a.m. the next calendar day, Sunday through Thursday provided that each such next calendar day is a Business Day." "Between 8:00 p.m. and 9:00 p.m. ET each weekday, the Exchange will pause trading." That filing designates the fee amendments "to be operative on the commencement of trading 23 hours a day, 5 days a week on December 6, 2026," and states that the Night Session "will not commence until December 6, 2026" ([Federal Register](https://www.federalregister.gov/documents/2026/11/30/2026-24296/self-regulatory-organizations-the-nasdaq-stock-market-llc-notice-of-filing-and-immediate), Rel. 34-106987). Nasdaq's 23 Oct 2026 newsroom article uses the same start: "Beginning on Sunday, December 6, 2026, at 9pm ET," and "from Sunday evening, 9:00 p.m. ET, through Friday evening, 8:00 p.m. ET, with a 1-hour maintenance pause from 8:00 p.m. to 9:00 p.m. ET" ([Nasdaq](https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading)). Equity Trader Alert #2026-73, dated 23 Nov 2026, titles the related pricing updates as "Operative December 6, 2026" and says those amendments will be operative "Sunday, December 6, 2026," "pending SEC approval" of the pricing changes ([Nasdaq Trader](https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-73)).
@@ -2759,9 +2796,11 @@ On NYSE Arca, a 10 Nov 2026 member memo states: "Beginning Sunday, December 6, 2
 
 The exclusive SIPs' extended hours, already recorded in the Reg SHO note above, are scheduled for implementation on 6 Dec 2026, from 9:00 p.m. ET Sunday to 8:00 p.m. ET Friday, with a one-hour pause at 8:00 p.m. ET Monday through Thursday ([Federal Register](https://www.federalregister.gov/documents/2026/11/27/2026-24048/order-granting-temporary-exemptive-relief-pursuant-to-section-36a1-of-the-securities-exchange-act-of)).
 
-For tokenized stocks, the change is to the official cash market around them, not to the token itself. From 6 Dec 2026 at 9:00 p.m. ET, Nasdaq and NYSE Arca are scheduled to run an exchange overnight session, with SIP data, on weekday nights and Sunday evening. That narrows the window in which there is no official NMS session. Off-hours token prices, issuer mint and redeem quotes, and oracles that treat weekday nights as closed or "overnight" may then have an official consolidated price to reference during those hours. [[issuers/ondo-global-markets|Ondo]] already describes Pre-Market, Core, Post-Market and Overnight sessions, plus a separate Off-Hours session for weekends, holidays and early-close days; see [[#what-prices-a-stock-token-when-the-market-is-closed|What prices a stock token when the market is closed?]]. Overnight LULD price bands, already recorded above, are expected to commence the same day; they are a volatility control for the overnight NMS session, not a token-venue rule. NYSE and NYSE Texas said they are not currently planning to offer overnight trading but adopted the bands as Primary Listing Exchanges.
+For tokenized stocks, the change is to the official cash market around them, not to the token itself. Since 9:00 p.m. ET on Sunday, 6 Dec 2026, Nasdaq has run an exchange overnight session on weekday nights and Sunday evening, and NYSE Arca's rules set the same start. The exclusive SIPs' extended hours were scheduled for that start (above); this page did not retrieve a SIP-operator statement that they began. That narrows the window in which there is no official NMS session. Nasdaq says the 9:30 a.m. to 4:00 p.m. ET core session, with its Opening and Closing Crosses, "will continue to set the prices" across all hours ([Nasdaq 23/5 hub](https://www.nasdaq.com/23-5-trading)). Off-hours token prices, issuer mint and redeem quotes, and oracles that treat weekday nights as closed or "overnight" may then have an official consolidated price to reference during those hours. [[issuers/ondo-global-markets|Ondo]] already describes Pre-Market, Core, Post-Market and Overnight sessions, plus a separate Off-Hours session for weekends, holidays and early-close days; see [[#what-prices-a-stock-token-when-the-market-is-closed|What prices a stock token when the market is closed?]]. Overnight LULD price bands, already recorded above, are expected to commence the same day; they are a volatility control for the overnight NMS session, not a token-venue rule. NYSE and NYSE Texas said they are not currently planning to offer overnight trading but adopted the bands as Primary Listing Exchanges.
 
 What does not change: weekends. Exchange trading still stops at 8:00 p.m. ET Friday and does not resume until 9:00 p.m. ET Sunday. Token venues that already trade 24/7, and weekend off-hours mint, redeem or oracle methods, still face that weekend gap. A token's own 24/7 or 24/5 venue does not automatically change its hours because the cash exchange added a night session. The legal form of a stock token is unchanged. 23-hour trading on Nasdaq and NYSE Arca is not 24/7, and, per the Arca memo, it is not being offered on NYSE, NYSE American, NYSE National or NYSE Texas.
+
+**How much onchain stock trading happens when exchanges are shut? (Dune's analysis, 1 Dec 2026).** Dune, an onchain-data company that sells market-data products, reports that in the three months from 24 Aug to 22 Nov 2026 US-listed stocks traded \$209 billion onchain: \$172 billion in Hyperliquid HIP-3 perpetual futures (cash-settled contracts, not tokens) and \$37 billion in tokenized shares on decentralized spot venues. It says 24% of the perpetual volume and 38% of the spot volume traded while every US exchange was closed, that the new 23/5 session covers about half of that, and that the rest falls mostly at weekends. Dune's own summary is that "23/5 closes most of the weeknight gap, but not the weekend." Its test after 6 Dec is whether overnight onchain volume, which it puts at 12% of perpetual and 16% of spot volume, holds up against longer exchange hours. Dune also notes that the exchanges' new session comes with a consolidated tape while onchain markets have no equivalent. These are Dune's figures; its method and datasets were not independently checked. See [[comparisons/reported-trading-volume-by-venue|Reported trading volume by venue]] ([Dune](https://dune.com/blog/overnight-stock-trading-onchain)).
 
 
 ## Post-trade
@@ -2770,6 +2809,10 @@ DTC's Tokenization Service went live on 28 Oct 2026 with 20 signed participants 
 The first named trading and financing stack on top of DTC's tokens was announced on 17 Nov 2026: Talos quotes over its RFQ network, Marex finances as prime broker, and [[infrastructure/broadridge|Broadridge]]'s DLX orchestrates atomic onchain settlement while keeping books and records in sync. It starts with financing tokenized U.S. Treasuries outside market hours and has no stated go-live date ([Broadridge](https://www.broadridge.com/press-release/2026/broadridge-to-enable-institutional-trading-of-dtcc-tokenized-securities)).
 
 In Europe, the ESM settled a €1bn DLT bond through the Eurosystem's Pontes platform on 26 Oct 2026, with the bond on Clearstream's D7 and the cash leg in central bank money in T2 ([Deutsche Börse release](https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/ESM-is-first-European-supranational-issuer-to-settle-DLT-based-bond-issuance-on-Eurosystem-s-Pontes-platform-with-Bundesbank-and-Clearstream-5660764)).
+
+On 7 Dec 2026 the Bank of England, with the FCA and HM Treasury, published a pathway from the UK's Digital Securities Sandbox to a permanent, technology-neutral securities settlement regime. The authorities aim to set out the final legislative and rule approach by mid-2028, and the FCA and Bank [Tokenisation Roadmap](https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf) expects the regime to be implemented in 2029; both are subject to Parliament. Areas listed for reform include settlement finality for DLT and hybrid systems and which settlement assets (central bank money, tokenised deposits, regulated stablecoins, tokenised central bank money) may be used. Separately the Bank targets a live Synchronisation Service in 2028 that links external asset ledgers to its RTGS system for atomic settlement in central bank money, and plans to share the design and the operator application process in early 2027. This is wholesale-market infrastructure, not a tokenized-stock rule ([Bank of England pathway](https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime); [Tokenisation Roadmap](https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf)). See [[concepts/international|International regimes]].
+
+On 7 Dec 2026 Clearstream and Euroclear announced plans for an open, DLT-based network for digitally native and tokenized assets: a common technical layer that initially connects the two and is designed to give other issuance platforms, market infrastructures and financial institutions access on equal terms. The first phase is targeted to be operational in 2028, subject to regulatory and legal approvals, with digitally native and tokenized Eurobonds as the first use case. Each keeps its own platforms and its regulated issuance and custody roles. It is a plan for bond infrastructure, not tokenized stocks ([Deutsche Börse release](https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Clearstream-and-Euroclear-to-Develop-a-European-Network-for-Digital-Assets-5811676)).
 
 On 27 Nov 2026 Bank of Japan Executive Director Kazushige Kamiyama said the BoJ has launched a DLT Sandbox Project with holders of current accounts at the Bank. The use cases in focus include improving cross-border payments, strengthening domestic interbank settlement, and the funds settlement of tokenized Japanese government bonds. Tokenizing central bank money is one option; linking existing infrastructure with new platforms is another. The speech places this work against Japan's existing payment infrastructure, including large-value settlement through BOJ-NET ([BoJ speech](https://www.boj.or.jp/en/about/press/koen_2026/data/ko261127a.pdf)). See also [[topics/rules-by-jurisdiction|Rules by jurisdiction]] and [[concepts/international|International regimes]].
 
@@ -2894,6 +2937,11 @@ Public originals for the facts on this page.
 - <https://www.federalregister.gov/documents/2026/11/24/2026-23840/self-regulatory-organizations-nyse-arca-inc-notice-of-filing-and-immediate-effectiveness-of-proposed>
 - <https://www.cftc.gov/csl/26-16/download>
 - <https://www.cftc.gov/PressRoom/PressReleases/9327-26>
+- <https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf>
+- <https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime>
+- <https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Clearstream-and-Euroclear-to-Develop-a-European-Network-for-Digital-Assets-5811676>
+- <https://dune.com/blog/overnight-stock-trading-onchain>
+- <https://www.nasdaq.com/23-5-trading>
 
 ========================================================================
 # Who can buy
@@ -3003,6 +3051,12 @@ last_checked: 2026-11-12
 
 *In plain English: ERC-1400 is an older, draft set of Ethereum rules for security tokens that can block or force transfers.*
 
+## What is ERC-1400?
+
+ERC-1400 is an older, draft (2018) set of Ethereum rules for security tokens: an umbrella suite covering transfer validation (ERC-1594), documents (ERC-1643), controller or forced transfers (ERC-1644) and partitions (ERC-1410) ([spec](https://github.com/SecurityTokenStandard/EIP-Spec/blob/master/eip/eip-1400.md)). ConsenSys UniversalToken is a reference implementation ([GitHub](https://github.com/ConsenSys/ERC1400)). For the final-EIP alternative, see [[standards/erc-3643|ERC-3643 (T-REX)]].
+
+## How ERC-1400 works
+
 ERC-1400 (draft, 2018) is an umbrella suite: ERC-1594 (transfer validation, off-chain data), ERC-1643 (documents), ERC-1644 (controller/forced transfers) and ERC-1410 (partitions) ([spec](https://github.com/SecurityTokenStandard/EIP-Spec/blob/master/eip/eip-1400.md)). ERC-1410 defines balanceOfByPartition, transferByPartition and operator transfers, i.e. "partially fungible" balances useful for lockups and share classes ([ERC-1410](https://github.com/SecurityTokenStandard/EIP-Spec/blob/master/eip/eip-1410.md)).
 
 ConsenSys UniversalToken is a reference implementation with certificate-based validation ([GitHub](https://github.com/ConsenSys/ERC1400)).
@@ -3022,6 +3076,12 @@ type: standard
 last_checked: 2026-11-18
 
 *In plain English: ERC-3643 is an Ethereum token standard that only lets approved, identity-checked wallets hold or receive the token.*
+
+## What is ERC-3643 (T-REX)?
+
+ERC-3643, also called T-REX, is an Ethereum token standard for permissioned tokens. It is a final EIP: a transfer only goes through if the Identity Registry confirms both parties hold valid ONCHAINID claims and the modular Compliance contract approves it ([EIP-3643](https://eips.ethereum.org/EIPS/eip-3643)). For the older, draft alternative, see [[standards/erc-1400|ERC-1400 / ERC-1410]].
+
+## How ERC-3643 works
 
 ERC-3643 is a final EIP. It extends the basic [[concepts/glossary#erc-20|ERC-20]] token with permissions: transfers can be conditional, paused or frozen, forced, or recovered.
 
@@ -3245,7 +3305,6 @@ Public originals for the facts on this page.
 - <https://crypto.news/tokenized-anthropic-stock-solana-backpack-securities/>
 - <https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm>
 - <https://support.claude.com/en/articles/13704655-unauthorized-anthropic-stock-sales-and-investment-scams>
-- <https://support.claude.com/en/articles/17889756-anthropic-ipo-international-retail-brokers-and-selling-agents>
 - <https://docs.trade.xyz/perpetuals/markets/pre-ipo-perpetuals.md>
 - <https://support.kraken.com/articles/pre-ipo-perpetual-futures-faq>
 - <https://investors.securitize.io/news/news-details/2026/Securitize-Tokenizes-Anthropic-Stock-Onchain-on-First-Day-of-Public-Trading/default.aspx>
@@ -3275,7 +3334,7 @@ Public originals for the facts on this page.
 URL: https://edstokenizedsecuritiesrails.com/comparisons/reported-trading-volume-by-venue
 description: Published trading-volume figures for tokenized stocks, by venue and issuer, each dated and sourced. Not like-for-like and not a league table.
 type: comparison
-last_checked: 2026-11-18
+last_checked: 2026-12-07
 
 *In plain English: some venues publish trading volume, but the numbers are not like-for-like and this is not a league table.*
 
@@ -3319,6 +3378,7 @@ These rows help interpret the table. They should not be added into a ranking.
 | IMF GFSR Oct 2026, ch. 3 | Market size, not volume; off-hours share | Tokenized stocks about \$2.3B in July 2026; more than 70% Ondo and xStocks; more than 50% of trading outside regular US hours; about 80% of trades smaller than one share | Size as of 31 Jul 2026; trading patterns from a sample of five names on 11 venues | [IMF GFSR Oct 2026, ch. 3](https://www.imf.org/-/media/files/publications/gfsr/2026/october/english/ch3.pdf) | Official | The \$2.3B is value outstanding, not volume. The IMF did not publish a venue volume table. The empirical sample had about \$345M of market value. |
 | Alpaca Instant Tokenization Network (mint/redeem layer, incl. xStocks) | Cumulative minting and redemption, not trading | More than \$10B | Cumulative, just over a year to 17 Nov 2026 | [The Block](https://www.theblock.co/news/business/2026-11-17-alpaca-says-tokenization-network-tops-10-billion-minting-redemption-volume-442667) | Company claim via news | Alpaca co-founder Hitoshi Harada's own figure. It excludes secondary-market trades, which he said were much larger. Not venue volume; do not add to the table. |
 | Ondo, election night | Relative volume | "About 10x its usual volume after the closing bell" | 4 Nov 2026 | [Ondo on X](https://x.com/Ondo/status/2118090005071396987), already noted on the [[issuers/ondo-global-markets|Ondo]] page | Company-reported | No absolute dollar figure. |
+| Dune (onchain US-stock volume while US exchanges were closed) | Off-hours share of onchain volume; total onchain US-stock volume | 38% of tokenized-spot volume and 24% of Hyperliquid HIP-3 perpetual volume traded while every US exchange was closed; total \$209B (\$37B spot, \$172B perps) | 24 Aug to 22 Nov 2026 | [Dune, 1 Dec 2026](https://dune.com/blog/overnight-stock-trading-onchain) | Third-party analysis (data vendor) | Dune's own figures; method and datasets not checked. The perp share is perpetual futures, not tokens, and the totals are not venue volumes: do not add them to the table above. Dune says the new 23/5 exchange session covers about half of the off-hours volume and weekends remain; it puts overnight onchain volume at 12% of perpetual and 16% of spot volume. Robinhood Stock Tokens (34%) and bStocks (29%) led overnight spot volume, by its count. |
 
 ## Synthetic equity perps (not spot tokens)
 
@@ -3329,6 +3389,7 @@ These are cash-settled perpetual futures on a stock or index price. No share is 
 | trade[XYZ] on Hyperliquid HIP-3 | HIP-3 deployer volume (all XYZ markets) | \$258.84B, 98.9% of HIP-3 | Q3 2026 | Bitwise report p. 42, Allium ([Bitwise Q4 2026 Staking Report](https://s3.us-east-1.amazonaws.com/static.bitwiseinvestments.com/Research/Bitwise-Staking-Report-Q4-2026.pdf)) | Third-party analysis | All XYZ markets (equities, indices, commodities, FX and others), not equity-only. |
 | Five largest equity-related HIP-3 markets | Combined Q3 volume | \$121.8B (46.6% of all HIP-3) | Q3 2026 | Bitwise report p. 42 ([Bitwise Q4 2026 Staking Report](https://s3.us-east-1.amazonaws.com/static.bitwiseinvestments.com/Research/Bitwise-Staking-Report-Q4-2026.pdf)) | Third-party analysis | Includes index perps (XYZ100 \$23.48B, SP500 \$19.95B) and single-name perps (SKHX \$38.78B, SNDK \$21.90B, MU \$17.72B). Crude oil is among the six largest HIP-3 markets by volume in the same table but is not equity. |
 | Hyperliquid (platform-wide) | Non-crypto share of perps volume | 36.5% | Q3 2026 | Bitwise summary page and full report ([Bitwise](https://bitwiseinvestments.com/crypto-market-insights/the-bitwise-staking-report-q4-2026), [Bitwise Q4 2026 Staking Report](https://s3.us-east-1.amazonaws.com/static.bitwiseinvestments.com/Research/Bitwise-Staking-Report-Q4-2026.pdf)) | Third-party analysis | Includes commodities, not only stocks. Do not treat as tokenized-stock volume. |
+| Hyperliquid HIP-3 US-stock perps (Dune) | Volume, and share traded while every US exchange was closed | \$172B; 24% off-hours (21% to 29% in each month of 2026) | 24 Aug to 22 Nov 2026 | [Dune, 1 Dec 2026](https://dune.com/blog/overnight-stock-trading-onchain) | Third-party analysis (data vendor) | Dune's own figures, not checked. Different period and method from the Bitwise rows above; not comparable. |
 | trade[XYZ] S&P 500 perp | Overnight session volume | \$458M, 5.7x a normal night | 4–5 Nov 2026 | [Tom Wan on X](https://x.com/tomwanhh/status/2118301097131418094), already noted on the [[platforms-venues/hyperliquid-equity-perps|Hyperliquid]] page | Third-party, unverified | Single session; remains unverified against a primary venue disclosure. |
 | [[platforms-venues/hyperliquid-equity-perps\|Ostium]] | Venue-published equity-perp volume | Not published | — | Live third-party dashboards exist; no dated, equity-only official Ostium total was used | — | — |
 
@@ -3361,6 +3422,7 @@ Public originals for the facts on this page.
 - <https://defillama.com/protocol/ondo-global-markets>
 - <https://www.imf.org/-/media/files/publications/gfsr/2026/october/english/ch3.pdf>
 - <https://www.theblock.co/news/business/2026-11-17-alpaca-says-tokenization-network-tops-10-billion-minting-redemption-volume-442667>
+- <https://dune.com/blog/overnight-stock-trading-onchain>
 
 ========================================================================
 # Tokenized stocks compared: xStocks vs Ondo vs Robinhood vs Dinari vs Securitize vs bStocks
@@ -3512,7 +3574,7 @@ Public originals for the facts on this page.
 URL: https://edstokenizedsecuritiesrails.com/comparisons/trading-venue-architectures
 description: How tokenized-stock venues are built, side by side: legal form of what trades, custody, matching design, settlement asset, chains, hours, KYC/allowlists, corporate actions and oracle, for 17 venues and platforms.
 type: comparison
-last_checked: 2026-12-03
+last_checked: 2026-12-07
 
 *In plain English: the same tokenized stock can trade in very different ways. This table shows, venue by venue, what you actually hold, who holds the share, how orders meet and what pays for them.*
 
@@ -3564,7 +3626,7 @@ Both exchanges have a rule to trade a tokenized form of the same listed security
 |---|---|---|
 | What is tokenized | The same listed security in tokenized form: same order book and priority, same [[concepts/glossary#cusip|CUSIP]], symbol and rights ([SEC Rel. 34-105047](https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf)). Scope in the rule: Russell 1000 constituents and certain ETPs. | (1) The same kind of DTC-pilot rule, SR-NYSE-2026-17 (Rel. 34-105260), immediately effective ([NYSE](https://www.nyse.com/publicdocs/nyse/markets/nyse/rule-filings/sec-approvals/2026/%28SR-NYSE-2026-17%29_34-105260.pdf)). (2) Separately, a planned 24/7 platform for [[concepts/glossary#issuer-sponsored-token|issuer-sponsored tokens]] minted by approved digital transfer agents, with trades recorded and settled on an Avalanche-based ledger for the clearing firm ([ICE](https://ir.theice.com/press/news-details/2026/The-New-York-Stock-Exchange-Develops-Tokenized-Securities-Platform/); [NYSE on X](https://x.com/NYSE/status/2119812983224213903)). |
 | Settlement | Through the DTC tokenization pilot ([SEC](https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf)). | The planned platform: onchain settlement on an Avalanche-based ledger; issuance described as multi-chain; funding in [[concepts/glossary#stablecoin|stablecoin]], subject to approval and DTC readiness ([ICE](https://ir.theice.com/press/news-details/2026/The-New-York-Stock-Exchange-Develops-Tokenized-Securities-Platform/); [NYSE on X](https://x.com/NYSE/status/2119812983224213903)). |
-| Hours | Tokenized-form trading would take place on Nasdaq's exchange order book, on the exchange's hours. The 23-hour session scheduled for 6 Dec 2026 is about NMS stock trading hours, not a tokenization rule; see [[topics/settlement-and-matching#what-does-23-hour-exchange-trading-change-for-tokenized-stocks|What does 23-hour exchange trading change for tokenized stocks?]]. | The planned platform is designed, subject to regulatory approvals, to support 24/7 trading, clearing and settlement ([NYSE on X](https://x.com/NYSE/status/2119812983224213903)). It is not live. |
+| Hours | Tokenized-form trading would take place on Nasdaq's exchange order book, on the exchange's hours. The 23-hour session that began on 6 Dec 2026 is about NMS stock trading hours, not a tokenization rule; see [[topics/settlement-and-matching#what-does-23-hour-exchange-trading-change-for-tokenized-stocks|What does 23-hour exchange trading change for tokenized stocks?]]. | The planned platform is designed, subject to regulatory approvals, to support 24/7 trading, clearing and settlement ([NYSE on X](https://x.com/NYSE/status/2119812983224213903)). It is not live. |
 | Who may trade / who records the token | DTC Pilot eligible participants ([SEC](https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf)). | On the planned platform, the company's [[concepts/glossary#transfer-agent|transfer agent]] mints the token and keeps the official record. As of 2 Nov 2026 NYSE had named six digital transfer agents: Securitize, tZERO, Broadridge, Computershare, Equiniti and Superstate ([ICE](https://ir.theice.com/press/news-details/2026/New-York-Stock-Exchange-and-Securitize-Agree-to-Memorandum-of-Understanding-to-Support-Tokenized-Securities/default.aspx); see the [[platforms-venues/nyse-ice-tokenized-platform#transfer-agent-partners|NYSE page]]). Broadridge plans to run on-chain shareholder voting ([Broadridge](https://www.broadridge-ir.com/news/news-details/2026/Broadridge-to-Bring-OnChain-Governance-and-Digital-Transfer-Agency-to-New-York-Stock-Exchange-Tokenized-Securities-Platform/default.aspx)). |
 | Status | Rule approved 18 Mar 2026 (Rel. 34-105047). This wiki does not record that tokenized trading under the rule has started. Nasdaq later agreed to invest in Payward to build Nasdaq Equity Tokens linked to xStocks, expected in Q2 2027, which is a related but separate product track ([Nasdaq](https://www.nasdaq.com/press-release/nasdaq-deepens-relationship-payward-advance-tokenized-equities-and-always)). | SR-NYSE-2026-17 is on file. The 24/7 platform still needs regulatory approval, and NYSE and ICE have not given a launch date ([ICE](https://ir.theice.com/press/news-details/2026/The-New-York-Stock-Exchange-Develops-Tokenized-Securities-Platform/); [NYSE on X](https://x.com/NYSE/status/2119812983224213903)). |
 
@@ -3756,7 +3818,6 @@ Built from the wiki pages in `pages_used` and the raw captures they cite, retrie
 Public originals for the facts on this page.
 
 - <https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm>
-- <https://support.claude.com/en/articles/17889756-anthropic-ipo-international-retail-brokers-and-selling-agents>
 - <https://support.claude.com/en/articles/13704655-unauthorized-anthropic-stock-sales-and-investment-scams>
 - <https://www.nasdaq.com/newsroom/anthropic-marks-ipo-at-nasdaq>
 - <https://www.nasdaq.com/market-activity/stocks/ant/historical>
@@ -5089,7 +5150,7 @@ Public originals for the facts on this page.
 *Last checked 2026-11-18. Headline fields only; `unknown` means not yet verified from a source.*
 
 ========================================================================
-# xStocks (Backed)
+# xStocks (Backed): tokenized stocks and ETFs explained
 URL: https://edstokenizedsecuritiesrails.com/issuers/xstocks-backed
 description: xStocks are tokens, issued by Backed, that are backed one-for-one by listed stocks and ETFs, now including a first batch of UK and EU names.
 type: issuer
@@ -5118,7 +5179,11 @@ last_checked: 2026-11-20
 
 *In plain English: xStocks are tokens, issued by Backed, that are backed one-for-one by listed stocks and ETFs, now including a first batch of UK and EU names.*
 
+## What are xStocks?
+
 xStocks are stock and ETF tokens issued by Backed Assets (JE) Limited, backed 1:1 by the underlying asset. They launched on Bybit, Kraken and [[concepts/glossary#solana|Solana]] DeFi on 30 June 2025 ([PR Newswire](https://www.prnewswire.com/news-releases/backeds-xstocks-go-live-today-on-bybit-kraken-and-solana-defi-302494374.html)).
+
+## Acquisition, asset counts and recent developments
 
 On 2 December 2025 Kraken announced it **agreed to acquire** Backed Finance AG ([Kraken](https://blog.kraken.com/news/backed-acquisition); [Business Wire](https://www.businesswire.com/news/home/20251202666578/en/Kraken-to-Acquire-Backed-Accelerating-xStocks-Expansion-and-Unlocking-Global-Demand-for-Tokenized-Equities)); completion status not confirmed here.
 
@@ -5873,9 +5938,9 @@ Public originals for the facts on this page.
 *Last checked 2026-11-13. Headline fields only; `unknown` means not yet verified from a source.*
 
 ========================================================================
-# OKXICE TSV
+# OKXICE TSV: tokenized US stock trading on X Layer
 URL: https://edstokenizedsecuritiesrails.com/platforms-venues/okxice-tsv
-description: OKXICE is the first onchain venue to publish plans under the SEC's Innovation Exemption, using Uniswap pools.
+description: OKXICE is an onchain venue for tokenized US stocks under the SEC's Innovation Exemption, using Uniswap pools on X Layer. Trading opened at noon ET on 23 Nov 2026.
 type: venue
 jurisdiction: United States (TSV Exemption)
 chain: XLayer
@@ -5900,7 +5965,7 @@ last_checked: 2026-11-25
 | who_can_buy | Eligible U.S.-based OKX Inc. customers who complete identity verification, activate a CeDeFi Wallet and complete OKX Inc. onboarding; access is subject to geographic and other eligibility requirements, and uses soulbound tokens per the TSV notice |
 | num_assets | 6 Tokenized NMS Stocks at launch (COIN, SECZ, MSTR, BTGO, HOOD, CRCL), each paired with USDC; 113 assets confirmed for a rolling rollout (OKX, 23 Nov 2026) |
 
-*In plain English: OKXICE is the first onchain venue to publish plans under the SEC's Innovation Exemption, using Uniswap pools. OKX said trading for eligible U.S. customers opened at noon ET on 23 November 2026.*
+*In plain English: OKXICE is an onchain venue for tokenized US stocks under the SEC's Innovation Exemption, using Uniswap pools on X Layer. OKX said trading for eligible U.S. customers opened at noon ET on 23 November 2026 ([OKX](https://www.okx.com/en-us/learn/okxice-tsv-launch-going-live)).*
 
 The first public [[concepts/glossary#tsv|TSV]] notice under the [[concepts/innovation-exemption|Innovation Exemption]], dated 4 Oct 2026 ([OKXICE notice](https://www.okx.com/cdn/assets/files/2610/798CC1267CB56FB2.pdf)). Design per the notice: Uniswap v4 pools with an OKXICE TSV hook, access via soulbound tokens, pairs against USDC/USDG/USDT, no order book and no custody; it describes admin-key governance.
 
@@ -6507,7 +6572,6 @@ Public originals for the facts on this page.
 - <https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-to-connect-with-solana>
 - <https://www.dtcc.com/products-and-services/digital-assets/tokenization/hub>
 - <https://files.dtcc.com/download/assets/25240-26/306b2894da2f11f192c2a2d2c72ada28>
-- <https://wholesale.banking.societegenerale.com/fileadmin/user_upload/groupe_AMER/pdf/Societe_Generale_Completes_Tokenized_US_Treasury_Collateral_Transaction_on_Canton.pdf>
 - <https://www.theblock.co/news/markets/2026-11-04-morgan-stanley-among-first-banks-to-tokenize-us-equities-treasurys-through-dtccs-service-432633>
 - <https://alpaca.markets/blog/alpaca-joins-launch-of-dtcc-tokenization-service/>
 - <https://files.dtcc.com/download/assets/evaluation-framework-l1-l2-blockchain-networks.pdf/8e9c53b2965e11f19a98ca3087bcb34c>
@@ -6789,6 +6853,29 @@ Public originals for the facts on this page.
 - <https://www.bullish.com/us/news-insights/issuer-sponsored-token-coalition-gains-momentum-as-qrt-vertalo-and-zerohash-join>
 
 *Last checked 2026-11-29. Headline fields only; `unknown` means not yet verified from a source.*
+
+========================================================================
+# 2026-12-08: OKXICE TSV, ERC-3643, ERC-1400 and xStocks page titles and answers
+URL: https://edstokenizedsecuritiesrails.com/changelog/2026-12-08-okxice-tsv-erc-3643-erc-1400-xstocks-titles-and-answers
+last_checked: 2026-12-08
+
+- [[platforms-venues/okxice-tsv|OKXICE TSV]]: new page title and description. The opening line no longer says the venue only published plans; it says OKX opened trading for eligible U.S. customers at noon ET on 23 Nov 2026 ([OKX](https://www.okx.com/en-us/learn/okxice-tsv-launch-going-live)).
+- [[standards/erc-3643|ERC-3643 (T-REX)]] and [[standards/erc-1400|ERC-1400 / ERC-1410]]: each page now opens with a short cited answer to "What is ERC-3643 (T-REX)?" and "What is ERC-1400?", and the two pages link to each other ([EIP-3643](https://eips.ethereum.org/EIPS/eip-3643); [ERC-1400 spec](https://github.com/SecurityTokenStandard/EIP-Spec/blob/master/eip/eip-1400.md)).
+- [[issuers/xstocks-backed|xStocks (Backed)]]: new page title and a "What are xStocks?" answer covering the issuer, Backed Assets (JE) Limited, and the 30 Jun 2025 launch on Bybit, Kraken and Solana DeFi ([PR Newswire](https://www.prnewswire.com/news-releases/backeds-xstocks-go-live-today-on-bybit-kraken-and-solana-defi-302494374.html)).
+- No new facts were added; these edits reorganise and cite what the pages already said.
+
+========================================================================
+# 2026-12-07: UK Tokenisation Roadmap, settlement pathway and Project Athena, Clearstream-Euroclear network plan, Dune off-hours analysis, Fairmint letter, 23/5 live
+URL: https://edstokenizedsecuritiesrails.com/changelog/2026-12-07-uk-tokenisation-roadmap-athena-clearstream-euroclear-dune-fairmint-23-5-live
+last_checked: 2026-12-07
+
+- [[concepts/international|International regimes]], [[topics/rules-by-jurisdiction|Rules by jurisdiction]] and [[topics/custody|Custody]]: on 7 Dec 2026 the FCA and Bank of England published a dated Tokenisation Roadmap of 18 initiatives for UK wholesale markets. Timeline items include Q1 2027 FCA guidance on non-native tokens, H1 2027 proposed CASS (client-asset safeguarding) rules for tokenised securities and a final Bank statement on CCPs accepting tokenised collateral, a PRA consultation in H2 2027 with final PRA policy in H1 2028, and a live Bank Synchronisation Service in 2028 ([Roadmap](https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf); [Bank of England release](https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation); [Governor Bailey's speech](https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg)). The Bank's release headlines a permanent regime by mid-2028; the detailed texts say mid-2028 is when the final legislative and rule approach is set out, with implementation in 2029. It is wholesale-market policy and names no stock-token product.
+- [[topics/settlement-and-matching|Settlement & matching]] and [[concepts/international|International regimes]]: the Bank of England's pathway from the Digital Securities Sandbox to a permanent settlement regime (Call for Input spring 2027, rule consultations by end-2027, final approach aimed for mid-2028, subject to Parliament; sandbox extension to January 2032 to be sought) ([Bank of England](https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime)).
+- [[topics/legal-structures|Legal structures]], [[concepts/international|International regimes]] and [[topics/rules-by-jurisdiction|Rules by jurisdiction]]: HM Treasury's Project Athena: sandbox extended to 2032, stablecoins usable for settlement in the sandbox from 2027, a Treasury call for views next spring, DIGIT targeted for Q1 2027, and paper share certificates to be replaced by digital records from 6 Dec 2027, subject to Parliamentary approval and final readiness work ([press release](https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke); [speech](https://www.gov.uk/government/speeches/economic-secretary-to-the-treasury-speech-at-uk-policy-series-the-roadmap-to-tokenised-markets)).
+- [[concepts/international|International regimes]] and [[topics/settlement-and-matching|Settlement & matching]]: Clearstream and Euroclear plan an open, DLT-based European network for digitally native and tokenized assets, starting with Eurobonds, first phase targeted for 2028 and subject to approvals. A plan for bond infrastructure, not tokenized stocks ([Deutsche Börse release](https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Clearstream-and-Euroclear-to-Develop-a-European-Network-for-Digital-Assets-5811676)).
+- [[topics/settlement-and-matching|Settlement & matching]] and [[comparisons/reported-trading-volume-by-venue|Reported trading volume by venue]]: Dune's analysis (1 Dec 2026, a data vendor) says that from 24 Aug to 22 Nov 2026, 38% of tokenized-spot volume and 24% of Hyperliquid US-stock perpetual volume traded while every US exchange was closed, out of \$209B onchain in total; it says the new 23/5 session covers about half of that. Labelled as Dune's figures, method not checked, perps not tokens ([Dune](https://dune.com/blog/overnight-stock-trading-onchain)).
+- [[concepts/innovation-exemption|Innovation Exemption]]: Fairmint's 27 Nov 2026 reply to the four senators, labelled as advocacy: it argues the safeguards belong on the issuer's transfer-agent register and proposes three conditions for the SEC's transfer agent rulemaking ([Fairmint](https://www.fairmint.com/blog/letter-to-senators-on-the-secs-innovation-exemption/)).
+- [[topics/settlement-and-matching|Settlement & matching]] (23-hour exchange trading FAQ) and [[comparisons/trading-venue-architectures|Trading venue architectures]]: the Nasdaq and NYSE Arca 23/5 session is now live; Nasdaq's own pages say it began at 9 p.m. ET on 6 Dec 2026 ([Nasdaq](https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading); [Nasdaq 23/5 hub](https://www.nasdaq.com/23-5-trading); [NYSE on X](https://x.com/NYSE/status/2129728804537221147)). This is regular exchange trading, not tokenized trading. It matters to tokenized stocks only as the official cash market and consolidated data they reference; token venues' own hours, weekend gaps and legal form are unchanged.
 
 ========================================================================
 # 2026-12-04: Atkins on the Innovation Exemption, Marshall Islands tokenized bonds, CFTC 24/7 advisory, BlackRock chain paper, DTCC interview, Securitize Tesla vote, Superstate APRIME, Titan and DFlow

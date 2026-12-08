@@ -2,7 +2,7 @@
 title: Ed’s Tokenized Securities Rails
 description: A human-curated, LLM-maintained wiki on issuers, legal structures, custody, venues, settlement and regulation.
 type: home
-last_checked: '2026-12-06'
+last_checked: '2026-12-08'
 ---
 
 # Ed’s Tokenized Securities Rails
@@ -63,11 +63,11 @@ Read https://edstokenizedsecuritiesrails.com/llms-full.txt. Cite page URLs and s
 - **Going deeper?** Concepts: [[concepts/legal-taxonomy|Legal taxonomy]] · [[concepts/token-primitives|Token primitives]] · [[concepts/post-trade-reg-nms-model|Post-trade (Reg NMS) model]] · [[concepts/international|International]]. Standards: [[comparisons/implementations-by-model|Implementations by model]] · [[standards/erc-3643|ERC-3643]] · [[standards/erc-1400|ERC-1400]] · [[standards/solana-token-2022|Token-2022]] · [[standards/b20|B20]]. Topics: [[topics/legal-structures|Legal structures]] · [[topics/custody|Custody]] · [[topics/settlement-and-matching|Settlement & matching]] · [[topics/regulation|Regulation]] · [[topics/corporate-actions-and-dividends|Corporate actions & dividends]]
 
 ## Latest changes
+- [2026-12-08: OKXICE TSV, ERC-3643, ERC-1400 and xStocks page titles and answers](/changelog/2026-12-08-okxice-tsv-erc-3643-erc-1400-xstocks-titles-and-answers)
+- [2026-12-07: UK Tokenisation Roadmap, settlement pathway and Project Athena, Clearstream-Euroclear network plan, Dune off-hours analysis, Fairmint letter, 23/5 live](/changelog/2026-12-07-uk-tokenisation-roadmap-athena-clearstream-euroclear-dune-fairmint-23-5-live)
 - [2026-12-04: Atkins on the Innovation Exemption, Marshall Islands tokenized bonds, CFTC 24/7 advisory, BlackRock chain paper, DTCC interview, Securitize Tesla vote, Superstate APRIME, Titan and DFlow](/changelog/2026-12-04-iac-marshall-islands-cftc-blackrock-dtcc-securitize-superstate-titan-dflow)
 - [2026-12-03: Ondo Prime FAQ, 23-hour exchange trading FAQ, NYSE vs Nasdaq tokenization models](/changelog/2026-12-03-ondo-prime-23hour-nyse-nasdaq-models)
 - [2026-12-03: Wintermute live as authorized participant on Alpaca's ITN](/changelog/2026-12-03-alpaca-wintermute-itn)
-- [2026-12-02: Robinhood redeem-into cell, Coinbase Onchain SPV 1 Dec prospectuses, further BTech bStocks](/changelog/2026-12-02-robinhood-redeem-coinbase-spv-bstocks-followup)
-- [2026-12-02: Robinhood in-kind via Alpaca, HK bStocks, NYSE overnight bands, AMC 4-927 letter, Bullish/Subvisual, DFlow Equities API](/changelog/2026-12-02-robinhood-in-kind-hk-bstocks-nyse-bands-aron-bullish-dflow)
 
 See [[whats-changed|What changed]] by week, or the full [[changelog/index|changelog]].
 

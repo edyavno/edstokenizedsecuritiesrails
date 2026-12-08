@@ -3,7 +3,7 @@ title: Innovation Exemption and the onchain-venue (TSV) model
 type: concept
 tags:
 - concepts
-last_checked: '2026-12-04'
+last_checked: '2026-12-07'
 sources:
 - https://www.cnbc.com/2026/10/21/tokenized-stocks-us-companies-object.html
 - https://business.cch.com/srd/34-106402091726.pdf
@@ -47,6 +47,7 @@ sources:
 - https://www.sec.gov/newsroom/speeches-statements/atkins-opening-remarks-investor-advisory-committee-meeting-120326
 - https://www.sec.gov/newsroom/speeches-statements/uyeda-remarks-investor-advisory-committee-meeting-120326
 - https://www.sec.gov/about/advisory-committees/investor-advisory-committee/iac120326-agenda
+- https://www.fairmint.com/blog/letter-to-senators-on-the-secs-innovation-exemption/
 description: The SEC now lets a few approved onchain venues trade tokens of US stocks, for a limited time and under conditions.
 ---
 
@@ -97,6 +98,8 @@ The SEC Investor Advisory Committee held a public remote meeting on 3 Dec 2026, 
 
 ## Industry response
 A week after the order, Bullish and Equiniti formed the [[concepts/issuer-sponsored-token-coalition|Issuer Sponsored Token Coalition]], citing the requirement that venues verify a token gives holders the same rights as the traditional share ([Bullish](https://www.bullish.com/us/news-insights/leading-market-infrastructure-firms-form-coalition-to-advance-issuer-sponsored-tokenized-securities)).
+
+On 27 Nov 2026 Fairmint's CEO, Joris Delanoue, replied to the four senators. This is industry advocacy: Fairmint is an SEC-registered transfer agent, and its subsidiary Fairmint TSV has given notice of a venue under the exemption but, per the letter, is not registered or approved and has not begun operating. The letter argues that the safeguards the senators want, including how a token reaches an unverified wallet, which entity is responsible, and freeze and recovery, belong on the issuer's register kept by an SEC-registered transfer agent. It asks the SEC's transfer agent rulemaking (File No. S7-2026-30) to require three conditions for any tokenized NMS stock: recording on the issuer's register by a registered transfer agent or co-transfer agent, restrictions carried by the share itself, and a freeze and reversal capability for legal process held by a regulated record-keeper rather than a venue. These are Fairmint's proposals, not SEC positions ([Fairmint letter](https://www.fairmint.com/blog/letter-to-senators-on-the-secs-innovation-exemption/)).
 
 ## Comment file (4-927)
 Better Markets, an investor advocacy nonprofit, filed a 13-page letter on 22 Oct 2026. It calls TSVs and the dealer exemption the largest rewrite of secondary equity trading rules since [[concepts/glossary#reg-nms|Reg NMS]], argues such changes need APA notice-and-comment rulemaking (with cost-benefit analysis) rather than an order, and urges the SEC to withdraw or rescind the order. It also asks that third-party tokens require the issuer's affirmative consent instead of an opt-out ([Better Markets](https://bettermarkets.org/wp-content/uploads/2026/10/Better-Markets-Comment-Letter-SEC-Innovation-Exemption.pdf)).
@@ -176,3 +179,4 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/newsroom/speeches-statements/atkins-opening-remarks-investor-advisory-committee-meeting-120326>
 - <https://www.sec.gov/newsroom/speeches-statements/uyeda-remarks-investor-advisory-committee-meeting-120326>
 - <https://www.sec.gov/about/advisory-committees/investor-advisory-committee/iac120326-agenda>
+- <https://www.fairmint.com/blog/letter-to-senators-on-the-secs-innovation-exemption/>
