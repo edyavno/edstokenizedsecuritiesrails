@@ -69,10 +69,10 @@ Read https://edstokenizedsecuritiesrails.com/llms-full.txt. Cite page URLs and s
 
 ## Latest changes
 - [2026-12-08: OKXICE TSV, ERC-3643, ERC-1400 and xStocks page titles and answers](/changelog/2026-12-08-okxice-tsv-erc-3643-erc-1400-xstocks-titles-and-answers)
+- [2026-12-08: who uses ERC-3643, how ERC-1400 issuance works and its status, xStocks source link](/changelog/2026-12-08-erc-3643-users-erc-1400-issuance-status-xstocks-source)
 - [2026-12-07: UK Tokenisation Roadmap, settlement pathway and Project Athena, Clearstream-Euroclear network plan, Dune off-hours analysis, Fairmint letter, 23/5 live](/changelog/2026-12-07-uk-tokenisation-roadmap-athena-clearstream-euroclear-dune-fairmint-23-5-live)
 - [2026-12-04: Atkins on the Innovation Exemption, Marshall Islands tokenized bonds, CFTC 24/7 advisory, BlackRock chain paper, DTCC interview, Securitize Tesla vote, Superstate APRIME, Titan and DFlow](/changelog/2026-12-04-iac-marshall-islands-cftc-blackrock-dtcc-securitize-superstate-titan-dflow)
 - [2026-12-03: Ondo Prime FAQ, 23-hour exchange trading FAQ, NYSE vs Nasdaq tokenization models](/changelog/2026-12-03-ondo-prime-23hour-nyse-nasdaq-models)
-- [2026-12-03: Wintermute live as authorized participant on Alpaca's ITN](/changelog/2026-12-03-alpaca-wintermute-itn)
 
 See [[whats-changed|What changed]] by week, or the full [[changelog/index|changelog]].
 
@@ -1104,6 +1104,7 @@ A free weekly email with these headlines. [[subscribe|Subscribe]].
 
 ## Week of 7 Dec 2026
 - **[OKXICE TSV, ERC-3643, ERC-1400 and xStocks page titles and answers](/changelog/2026-12-08-okxice-tsv-erc-3643-erc-1400-xstocks-titles-and-answers)**
+- **[who uses ERC-3643, how ERC-1400 issuance works and its status, xStocks source link](/changelog/2026-12-08-erc-3643-users-erc-1400-issuance-status-xstocks-source)**
 - **[UK Tokenisation Roadmap, settlement pathway and Project Athena, Clearstream-Euroclear network plan, Dune off-hours analysis, Fairmint letter, 23/5 live](/changelog/2026-12-07-uk-tokenisation-roadmap-athena-clearstream-euroclear-dune-fairmint-23-5-live)**
 
 ## Week of 30 Nov 2026
@@ -1478,6 +1479,7 @@ last_checked: 2026-12-08
 Public changes, every entry in the vault as of each publish. See [[whats-changed|What changed]] for the week-by-week view.
 
 - [2026-12-08: OKXICE TSV, ERC-3643, ERC-1400 and xStocks page titles and answers](/changelog/2026-12-08-okxice-tsv-erc-3643-erc-1400-xstocks-titles-and-answers)
+- [2026-12-08: who uses ERC-3643, how ERC-1400 issuance works and its status, xStocks source link](/changelog/2026-12-08-erc-3643-users-erc-1400-issuance-status-xstocks-source)
 - [2026-12-07: UK Tokenisation Roadmap, settlement pathway and Project Athena, Clearstream-Euroclear network plan, Dune off-hours analysis, Fairmint letter, 23/5 live](/changelog/2026-12-07-uk-tokenisation-roadmap-athena-clearstream-euroclear-dune-fairmint-23-5-live)
 - [2026-12-04: Atkins on the Innovation Exemption, Marshall Islands tokenized bonds, CFTC 24/7 advisory, BlackRock chain paper, DTCC interview, Securitize Tesla vote, Superstate APRIME, Titan and DFlow](/changelog/2026-12-04-iac-marshall-islands-cftc-blackrock-dtcc-securitize-superstate-titan-dflow)
 - [2026-12-03: Ondo Prime FAQ, 23-hour exchange trading FAQ, NYSE vs Nasdaq tokenization models](/changelog/2026-12-03-ondo-prime-23hour-nyse-nasdaq-models)
@@ -3061,12 +3063,29 @@ ERC-1400 (draft, 2018) is an umbrella suite: ERC-1594 (transfer validation, off-
 
 ConsenSys UniversalToken is a reference implementation with certificate-based validation ([GitHub](https://github.com/ConsenSys/ERC1400)).
 
+## How does issuance work under ERC-1400?
+
+The spec splits a security token into four parts ([ERC-1400 spec](https://github.com/SecurityTokenStandard/EIP-Spec/blob/master/eip/eip-1400.md)):
+- **Issuance and redemption (ERC-1594):** `isIssuable()` says whether new tokens can still be issued. The issuer mints with `issue` or, into a named partition, `issueByPartition`, and tokens are retired with `redeem`, `redeemFrom` or `redeemByPartition`. Before a transfer, `canTransfer` (or `canTransferByPartition`) returns a reason code rather than just yes or no, and extra off-chain data can be attached to a transfer.
+- **Partitions (ERC-1410):** a holder's balance can be split into partitions, for example tokens from the primary issuance and tokens bought in secondary trading, with `balanceOfByPartition` and `transferByPartition`. The partitions always add up to the holder's total balance ([ERC-1410](https://github.com/SecurityTokenStandard/EIP-Spec/blob/master/eip/eip-1410.md)).
+- **Controllers (ERC-1644):** if `isControllable()` is true, a controller such as the issuer or a party it delegates to can force transfers (`controllerTransfer`) and redemptions (`controllerRedeem`). These must emit ControllerTransfer or ControllerRedemption events, so forced moves are visible onchain.
+- **Documents (ERC-1643):** `setDocument` and `getDocument` store a document's name, URI and hash, such as an offering document or legend, and emit an event when they change. There is no onchain way for an investor to confirm reading them.
+
+Holders can also authorize operators, for the whole balance or one partition. ConsenSys's implementation adds certificate checks (a signed hash of the transaction parameters, new for every transfer) and an allowlist module, and it says this is the ERC-1400 code used by its Codefi Assets platform ([GitHub](https://github.com/ConsenSys/ERC1400)).
+
+## What is the status of ERC-1400?
+
+ERC-1400 is still marked **Draft**. Its spec was created on 9 Sep 2018, and its discussion is [ethereum/EIPs issue #1411](https://github.com/ethereum/EIPs/issues/1411) ([ERC-1400 spec](https://github.com/SecurityTokenStandard/EIP-Spec/blob/master/eip/eip-1400.md)). The official EIP site has no ERC-1400 page (checked 8 Dec 2026). By contrast, [[standards/erc-3643|ERC-3643]] is a final EIP that ties every transfer to onchain identity checks and a compliance contract ([EIP-3643](https://eips.ethereum.org/EIPS/eip-3643)). ERC-1404, the "Simple Restricted Token Standard" (also a draft, from 27 Jul 2018), is much smaller. It adds only two functions to ERC-20, `detectTransferRestriction` and `messageForTransferRestriction`, and leaves the restriction rules to the issuer ([ERC-1404](https://github.com/ethereum/EIPs/issues/1404)).
+
 ## Sources
 Public originals for the facts on this page.
 
 - <https://github.com/SecurityTokenStandard/EIP-Spec/blob/master/eip/eip-1400.md>
 - <https://github.com/SecurityTokenStandard/EIP-Spec/blob/master/eip/eip-1410.md>
 - <https://github.com/ConsenSys/ERC1400>
+- <https://github.com/ethereum/EIPs/issues/1411>
+- <https://github.com/ethereum/EIPs/issues/1404>
+- <https://eips.ethereum.org/EIPS/eip-3643>
 
 ========================================================================
 # ERC-3643 (T-REX)
@@ -3093,6 +3112,12 @@ Compliance modules cover limits such as country, holder count and balances ([ERC
 
 Cross-chain compliance (4 Nov 2026): Apex Group, Chainlink, T-REX Network and the ERC-3643 Association demonstrated a compliance framework for an onchain bond aligned with Swift standards, in which identity, investor eligibility and transfer rules are set once at the asset level and reused across blockchains; Chainlink's CCIP carries ERC-3643 tokens between chains. Swift joined the ERC-3643 Association as part of the initiative. This was a bond demonstration, not a stock ([ERC-3643 Association](https://www.erc3643.org/news/interoperable-compliance-for-on-chain-capital-markets-aligned-with-swift-standards)).
 
+## Which platforms and issuers use ERC-3643 (T-REX)?
+
+- **Tokeny (reference implementation):** EIP-3643 points to Tokeny's T-REX repository for its reference implementation, and says the security audits focused on Tokeny's implementation ([EIP-3643](https://eips.ethereum.org/EIPS/eip-3643)). The open-source T-REX contracts are on [GitHub](https://github.com/ERC-3643/ERC-3643).
+- **Apex Group, Chainlink, T-REX Network and the ERC-3643 Association (4 Nov 2026):** a compliance framework for an onchain bond, aligned with Swift standards. Apex Group provided regulated asset servicing, Chainlink carried ERC-3643 tokens across chains with CCIP and enforced compliance with its Automated Compliance Engine, and T-REX Network handled deploying and distributing the asset across chains. Swift joined the ERC-3643 Association as part of the initiative. This was a bond demonstration, not a stock ([ERC-3643 Association](https://www.erc3643.org/news/interoperable-compliance-for-on-chain-capital-markets-aligned-with-swift-standards)).
+- **Tokenized stocks on this wiki:** none of the stock-token issuers or venues covered here says it uses ERC-3643. Where a standard is documented, it is something else: [[issuers/coinbase-tokenized-stocks|Coinbase tokenized stocks]] are B20 tokens on Base ([Coinbase](https://www.coinbase.com/tokenize)), and [[platforms-venues/formation-securities|Formation]] enforces its wallet allowlist with Solana Token-2022 transfer hooks ([Formation notice](https://www.formationsecurities.com/notice.pdf)). See [[standards/b20|B20]] and [[standards/solana-token-2022|Token-2022]].
+
 ## Sources
 Public originals for the facts on this page.
 
@@ -3100,6 +3125,8 @@ Public originals for the facts on this page.
 - <https://docs.erc3643.org/erc-3643/smart-contracts-library/permissioned-tokens>
 - <https://github.com/ERC-3643/ERC-3643>
 - <https://www.erc3643.org/news/interoperable-compliance-for-on-chain-capital-markets-aligned-with-swift-standards>
+- <https://www.coinbase.com/tokenize>
+- <https://www.formationsecurities.com/notice.pdf>
 
 ========================================================================
 # Solana Token-2022 extensions
@@ -5150,7 +5177,7 @@ Public originals for the facts on this page.
 *Last checked 2026-11-18. Headline fields only; `unknown` means not yet verified from a source.*
 
 ========================================================================
-# xStocks (Backed): tokenized stocks and ETFs explained
+# xStocks (Backed)
 URL: https://edstokenizedsecuritiesrails.com/issuers/xstocks-backed
 description: xStocks are tokens, issued by Backed, that are backed one-for-one by listed stocks and ETFs, now including a first batch of UK and EU names.
 type: issuer
@@ -5213,7 +5240,7 @@ Alpaca's co-founder Hitoshi Harada told The Block on 17 Nov 2026 that the networ
 - **OKX xANT:** OKX's "Unified Tokenized Stocks" asset, "powered by xStocks"; OKX says it "is not a token issued by OKX", does not confer ownership or voting, and includes a right to withdraw xStocks on Solana or X Layer ([OKX](https://www.okx.com/en-us/help/okx-to-list-xant-for-spot-trading-and-convert-ant-pre-ipo-futures)).
 - **Outcome (19 Nov 2026):** xStocks said it "received an allocation" but could "only partially fulfill xStocks IPO Access requests", with funds for unfilled requests "released in full" and no fees charged ([xStocks on X](https://x.com/xStocksFi/status/2123440937213059208)). Binance Wallet returned all USDC committed to its campaign and delivered about 2,957 tokens, which it labels ANTB (bStocks), plus a separate ANTB airdrop ([Binance](https://www.binance.com/en/support/announcement/detail/f37d1230c2e542fbb1872fcde3ebf140); [Binance Wallet](https://t.me/binance_wallet_announcements/1955)).
 
-Anthropic's 424B4 does not mention tokenized shares ([Anthropic 424B4](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)), and its list of authorized retail-offering brokers names no tokenizer or crypto platform ([Claude Help Center](https://support.claude.com/en/articles/17889756-anthropic-ipo-international-retail-brokers-and-selling-agents)). See [[comparisons/implementations-by-model|Implementations by model]].
+Anthropic's 424B4 does not mention tokenized shares ([Anthropic 424B4](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)), and its list of authorized retail-offering brokers names no tokenizer or crypto platform ([Claude Help Center, archived 23 Nov 2026](https://web.archive.org/web/20261123153547/https://support.claude.com/en/articles/17889756-anthropic-ipo-international-retail-brokers-and-selling-agents)). See [[comparisons/implementations-by-model|Implementations by model]].
 
 ## What this means for holders
 - You hold a 1:1-backed [[concepts/glossary#wrapper|wrapper]] certificate issued by Backed Assets (Jersey), not the share itself ([Kraken FAQ](https://support.kraken.com/articles/xstocks-faq); [xStocks FAQ](https://docs.xstocks.fi/docs/frequently-asked-questions)).
@@ -5252,6 +5279,7 @@ Public originals for the facts on this page.
 - <https://www.coindesk.com/markets/2026/11/19/cz-says-tokenized-anthropic-is-coming-to-bnb-chain-on-ipo-day>
 - <https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm>
 - <https://www.binance.com/en/support/announcement/detail/f37d1230c2e542fbb1872fcde3ebf140>
+- <https://web.archive.org/web/20261123153547/https://support.claude.com/en/articles/17889756-anthropic-ipo-international-retail-brokers-and-selling-agents>
 
 *Last checked 2026-11-20. Headline fields only; `unknown` means not yet verified from a source.*
 
@@ -5938,7 +5966,7 @@ Public originals for the facts on this page.
 *Last checked 2026-11-13. Headline fields only; `unknown` means not yet verified from a source.*
 
 ========================================================================
-# OKXICE TSV: tokenized US stock trading on X Layer
+# OKXICE TSV
 URL: https://edstokenizedsecuritiesrails.com/platforms-venues/okxice-tsv
 description: OKXICE is an onchain venue for tokenized US stocks under the SEC's Innovation Exemption, using Uniswap pools on X Layer. Trading opened at noon ET on 23 Nov 2026.
 type: venue
@@ -6863,6 +6891,15 @@ last_checked: 2026-12-08
 - [[standards/erc-3643|ERC-3643 (T-REX)]] and [[standards/erc-1400|ERC-1400 / ERC-1410]]: each page now opens with a short cited answer to "What is ERC-3643 (T-REX)?" and "What is ERC-1400?", and the two pages link to each other ([EIP-3643](https://eips.ethereum.org/EIPS/eip-3643); [ERC-1400 spec](https://github.com/SecurityTokenStandard/EIP-Spec/blob/master/eip/eip-1400.md)).
 - [[issuers/xstocks-backed|xStocks (Backed)]]: new page title and a "What are xStocks?" answer covering the issuer, Backed Assets (JE) Limited, and the 30 Jun 2025 launch on Bybit, Kraken and Solana DeFi ([PR Newswire](https://www.prnewswire.com/news-releases/backeds-xstocks-go-live-today-on-bybit-kraken-and-solana-defi-302494374.html)).
 - No new facts were added; these edits reorganise and cite what the pages already said.
+
+========================================================================
+# 2026-12-08: who uses ERC-3643, how ERC-1400 issuance works and its status, xStocks source link
+URL: https://edstokenizedsecuritiesrails.com/changelog/2026-12-08-erc-3643-users-erc-1400-issuance-status-xstocks-source
+last_checked: 2026-12-08
+
+- [[standards/erc-3643|ERC-3643 (T-REX)]]: new section on who uses it. Tokeny wrote the reference implementation, and Apex Group, Chainlink, T-REX Network and the ERC-3643 Association ran a cross-chain bond demonstration in Nov 2026, which Swift joined. None of the stock-token issuers covered here says it uses ERC-3643 ([EIP-3643](https://eips.ethereum.org/EIPS/eip-3643); [ERC-3643 Association](https://www.erc3643.org/news/interoperable-compliance-for-on-chain-capital-markets-aligned-with-swift-standards)).
+- [[standards/erc-1400|ERC-1400 / ERC-1410]]: new sections on how issuance works (issue and redeem, partitions, controllers, documents) and on its status. It is still a 2018 draft with no page on the official EIP site, set against the final ERC-3643 and the smaller ERC-1404 draft ([ERC-1400 spec](https://github.com/SecurityTokenStandard/EIP-Spec/blob/master/eip/eip-1400.md); [ERC-1404](https://github.com/ethereum/EIPs/issues/1404)).
+- [[issuers/xstocks-backed|xStocks (Backed)]]: the Claude Help Center page listing Anthropic's authorized IPO retail brokers now returns 404, so the page links an archived copy from 23 Nov 2026 instead.
 
 ========================================================================
 # 2026-12-07: UK Tokenisation Roadmap, settlement pathway and Project Athena, Clearstream-Euroclear network plan, Dune off-hours analysis, Fairmint letter, 23/5 live
