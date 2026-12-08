@@ -9,13 +9,14 @@ num_assets: 6 Tokenized NMS Stocks at launch (COIN, SECZ, MSTR, BTGO, HOOD, CRCL
 structure_short: TSV, permissioned AMM
 who_can_buy_short: Eligible US OKX customers
 last_checked: '2026-11-25'
-title: 'OKXICE TSV: tokenized US stock trading on X Layer'
+title: OKXICE TSV
 tags:
 - platforms-venues
 type: venue
 chain: XLayer
 status: Live; launched 2026-11-23 at noon ET, per OKX
 last_updated: '2026-11-25'
+seo_title: 'OKXICE TSV: tokenized US stock trading on X Layer'
 description: OKXICE is an onchain venue for tokenized US stocks under the SEC's Innovation Exemption, using Uniswap pools on X Layer. Trading opened at noon ET on 23 Nov 2026.
 ---
 

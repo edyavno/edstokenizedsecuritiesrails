@@ -16,7 +16,7 @@ num_assets: 'Company counts differ by source and date: Kraken FAQ listed 131 as 
 structure_short: Backed tracker tokens
 who_can_buy_short: Non-US eligible
 last_checked: '2026-11-20'
-title: 'xStocks (Backed): tokenized stocks and ETFs explained'
+title: xStocks (Backed)
 tags:
 - issuers
 type: issuer
@@ -30,6 +30,7 @@ chain:
 - (Tron, Mantle, BNB Chain announced as coming, Dec 2025)
 status: live (since 2025-06-30)
 last_updated: '2026-11-20'
+seo_title: 'xStocks (Backed): tokenized stocks and ETFs explained'
 description: xStocks are tokens, issued by Backed, that are backed one-for-one by listed stocks and ETFs, now including a first batch of UK and EU names.
 ---
 
@@ -86,7 +87,7 @@ Alpaca's co-founder Hitoshi Harada told The Block on 17 Nov 2026 that the networ
 - **OKX xANT:** OKX's "Unified Tokenized Stocks" asset, "powered by xStocks"; OKX says it "is not a token issued by OKX", does not confer ownership or voting, and includes a right to withdraw xStocks on Solana or X Layer ([OKX](https://www.okx.com/en-us/help/okx-to-list-xant-for-spot-trading-and-convert-ant-pre-ipo-futures)).
 - **Outcome (19 Nov 2026):** xStocks said it "received an allocation" but could "only partially fulfill xStocks IPO Access requests", with funds for unfilled requests "released in full" and no fees charged ([xStocks on X](https://x.com/xStocksFi/status/2123440937213059208)). Binance Wallet returned all USDC committed to its campaign and delivered about 2,957 tokens, which it labels ANTB (bStocks), plus a separate ANTB airdrop ([Binance](https://www.binance.com/en/support/announcement/detail/f37d1230c2e542fbb1872fcde3ebf140); [Binance Wallet](https://t.me/binance_wallet_announcements/1955)).
 
-Anthropic's 424B4 does not mention tokenized shares ([Anthropic 424B4](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)), and its list of authorized retail-offering brokers names no tokenizer or crypto platform ([Claude Help Center](https://support.claude.com/en/articles/17889756-anthropic-ipo-international-retail-brokers-and-selling-agents)). See [[comparisons/implementations-by-model|Implementations by model]].
+Anthropic's 424B4 does not mention tokenized shares ([Anthropic 424B4](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)), and its list of authorized retail-offering brokers names no tokenizer or crypto platform ([Claude Help Center, archived 23 Nov 2026](https://web.archive.org/web/20261123153547/https://support.claude.com/en/articles/17889756-anthropic-ipo-international-retail-brokers-and-selling-agents)). See [[comparisons/implementations-by-model|Implementations by model]].
 
 ## What this means for holders
 - You hold a 1:1-backed [[concepts/glossary#wrapper|wrapper]] certificate issued by Backed Assets (Jersey), not the share itself ([Kraken FAQ](https://support.kraken.com/articles/xstocks-faq); [xStocks FAQ](https://docs.xstocks.fi/docs/frequently-asked-questions)).
@@ -125,5 +126,6 @@ Public originals for the facts on this page.
 - <https://www.coindesk.com/markets/2026/11/19/cz-says-tokenized-anthropic-is-coming-to-bnb-chain-on-ipo-day>
 - <https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm>
 - <https://www.binance.com/en/support/announcement/detail/f37d1230c2e542fbb1872fcde3ebf140>
+- <https://web.archive.org/web/20261123153547/https://support.claude.com/en/articles/17889756-anthropic-ipo-international-retail-brokers-and-selling-agents>
 
 *Last checked 2026-11-20. Headline fields only; `unknown` means not yet verified from a source.*

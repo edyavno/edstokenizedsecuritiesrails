@@ -7,6 +7,7 @@ description: Public changes, every entry in the vault as of each publish. See Wh
 Public changes, every entry in the vault as of each publish. See [[whats-changed|What changed]] for the week-by-week view.
 
 - [2026-12-08: OKXICE TSV, ERC-3643, ERC-1400 and xStocks page titles and answers](/changelog/2026-12-08-okxice-tsv-erc-3643-erc-1400-xstocks-titles-and-answers)
+- [2026-12-08: who uses ERC-3643, how ERC-1400 issuance works and its status, xStocks source link](/changelog/2026-12-08-erc-3643-users-erc-1400-issuance-status-xstocks-source)
 - [2026-12-07: UK Tokenisation Roadmap, settlement pathway and Project Athena, Clearstream-Euroclear network plan, Dune off-hours analysis, Fairmint letter, 23/5 live](/changelog/2026-12-07-uk-tokenisation-roadmap-athena-clearstream-euroclear-dune-fairmint-23-5-live)
 - [2026-12-04: Atkins on the Innovation Exemption, Marshall Islands tokenized bonds, CFTC 24/7 advisory, BlackRock chain paper, DTCC interview, Securitize Tesla vote, Superstate APRIME, Titan and DFlow](/changelog/2026-12-04-iac-marshall-islands-cftc-blackrock-dtcc-securitize-superstate-titan-dflow)
 - [2026-12-03: Ondo Prime FAQ, 23-hour exchange trading FAQ, NYSE vs Nasdaq tokenization models](/changelog/2026-12-03-ondo-prime-23hour-nyse-nasdaq-models)
