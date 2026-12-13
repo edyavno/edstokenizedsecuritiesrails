@@ -35,7 +35,7 @@ Curated by [Edward Yavno](https://edstokenizedsecuritiesrails.com/about)
 - [Tokenized Securities Venues (TSVs)](https://edstokenizedsecuritiesrails.com/concepts/tsv): A Tokenized Securities Venue (TSV) trades tokenized stocks onchain and is exempt from the SEC definition of exchange, 17 Sep 2026 to 17 Sep 2031.
 
 ## Topics
-- [Corporate actions & dividends](https://edstokenizedsecuritiesrails.com/topics/corporate-actions-and-dividends): Dividends, stock splits and votes reach tokenized stock holders in different ways, depending on how the token is built.
+- [Corporate actions & dividends](https://edstokenizedsecuritiesrails.com/topics/corporate-actions-and-dividends): Dividends, stock splits and votes reach tokenized stock holders in different ways, depending on how the token is built (see the overview).
 - [Custody](https://edstokenizedsecuritiesrails.com/topics/custody): Custody of a tokenized stock covers two questions: who holds the real share behind the token, and who controls the token itself.
 - [Legal structures](https://edstokenizedsecuritiesrails.com/topics/legal-structures): Tokenized stocks come in a few legal forms: some are the real share, while others are a debt security, certificate or claim that tracks it.
 - [Regulation](https://edstokenizedsecuritiesrails.com/topics/regulation): Key US rules for tokenized securities include DTC's 11 Dec 2025 no-action letter, Nasdaq's 18 Mar 2026 rule approval and the 17 Sep 2026 Innovation Exemption.
