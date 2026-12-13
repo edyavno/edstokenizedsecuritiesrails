@@ -31,8 +31,10 @@ chain:
 status: live (since 2025-06-30)
 last_updated: '2026-12-09'
 seo_title: 'xStocks (Backed): tokenized stocks and ETFs explained'
-description: xStocks are tokens, issued by Backed, that are backed one-for-one by listed stocks and ETFs, now including a first batch of UK and EU names.
+description: xStocks are tokenized stocks and ETFs issued by Backed in Jersey, each backed 1:1 by the listed security.
 ---
+
+xStocks are tokenized stocks and ETFs issued by Backed in Jersey, each backed 1:1 by the listed security. They are for eligible non-US investors, not US persons, and now include a first batch of UK and EU names.
 
 > [!info] At a glance
 > **Type:** issuer  
@@ -50,8 +52,6 @@ description: xStocks are tokens, issued by Backed, that are backed one-for-one b
 | chains | Solana, Ethereum, TON, Ink, X Layer, OP Mainnet (native mint and redeem, Optimism Foundation blog, 12 Nov 2026), (Tron, Mantle, BNB Chain announced as coming, Dec 2025) |
 | who_can_buy | Eligible non-US persons; excluded in US, UK, Canada, Australia and sanctioned jurisdictions |
 | num_assets | Company counts differ by source and date: Kraken FAQ listed 131 as of 25 Oct 2026; Payward's 11 Nov 2026 UK/EU release claims more than 1,500 tokenized assets; Payward's 11 Nov 2026 DAX 40 release claims more than 1,300 xStocks; the 12 Nov 2026 Optimism blog claims 1,500+ (attributed there to Dune) |
-
-*In plain English: xStocks are tokens, issued by Backed, that are backed one-for-one by listed stocks and ETFs, now including a first batch of UK and EU names.*
 
 ## What are xStocks?
 

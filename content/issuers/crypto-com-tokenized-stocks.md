@@ -18,8 +18,10 @@ chain:
 - Cronos EVM
 status: live (launched 2026-08-12)
 last_updated: '2026-12-12'
-description: Crypto.com sells tokens that follow US stock prices, but they are contracts, not shares.
+description: Crypto.com Tokenized Stocks are contracts that track US stock and ETF prices, not shares, launched in the Crypto.com App on 12 Aug 2026.
 ---
+
+Crypto.com Tokenized Stocks are contracts that track US stock and ETF prices, not shares, launched in the Crypto.com App on 12 Aug 2026. They are offered in the EEA and other approved regions.
 
 > [!info] At a glance
 > **Type:** issuer  
@@ -37,8 +39,6 @@ description: Crypto.com sells tokens that follow US stock prices, but they are c
 | chains | Cronos EVM |
 | who_can_buy | Eligible users in the EEA and other approved jurisdictions |
 | num_assets | 1,500 stocks and ETFs at launch |
-
-*In plain English: Crypto.com sells tokens that follow US stock prices, but they are contracts, not shares.*
 
 Crypto.com launched Tokenized Stocks on 12 Aug 2026 with exposure to 1,500 US stocks and ETFs from US\$1, traded 24/7 in the Crypto.com App ([Crypto.com](https://crypto.com/us/company-news/tokenized-stocks-eea-launch)).
 

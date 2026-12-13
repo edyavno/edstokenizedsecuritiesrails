@@ -26,8 +26,10 @@ chain:
 - XLayer (OKXICE TSV tokenizer role)
 status: live (Securitize Stocks launched 2026-10-08)
 last_updated: '2026-12-12'
-description: Securitize acts as transfer agent and tokenization platform for funds and companies that issue tokens.
+description: Securitize is a tokenization company and transfer agent that puts company shares and funds onchain.
 ---
+
+Securitize is a tokenization company and transfer agent that puts company shares and funds onchain. Its Securitize Stocks, launched on 8 Oct 2026 on Solana, are 1:1-backed tokenized US stocks held as security entitlements through Securitize's broker-dealer, convertible to direct registration where available.
 
 > [!info] At a glance
 > **Type:** issuer  
@@ -45,8 +47,6 @@ description: Securitize acts as transfer agent and tokenization platform for fun
 | chains | Algorand (Exodus), Ethereum (per Zerion, secondary), Solana (per Zerion, secondary), Avalanche (per Zerion, secondary), XLayer (OKXICE TSV tokenizer role) |
 | who_can_buy | Eligible investors in the United States, the European Union and other permitted jurisdictions (Securitize, 2 Nov 2026) |
 | num_assets | More than 50 U.S. equities (Securitize, 19 Nov 2026); 25 on 2 Nov 2026 |
-
-*In plain English: Securitize acts as transfer agent and tokenization platform for funds and companies that issue tokens.*
 
 Example: Exodus Class A common stock tokens on Algorand, with Securitize as [[concepts/glossary#transfer-agent|transfer agent]] ([PR Newswire](https://www.prnewswire.com/news-releases/exodus-issues-security-token-on-algorand-expanding-access-to-the-growing-digital-security-ecosystem-301304582.html)); trading began on Securitize Markets in March 2022 ([Securitize](https://securitize.io/press-releases/exodus-begins-trading-on-securitize-markets)).
 

@@ -18,8 +18,10 @@ chain:
 - Robinhood Chain
 status: live
 last_updated: '2026-12-12'
-description: Robinhood's stock tokens are debt securities that track a stock's price. They give you no shareholder rights.
+description: Robinhood Stock Tokens are tokenised debt securities issued in Jersey that track a stock's price, with no shareholder rights.
 ---
+
+Robinhood Stock Tokens are tokenised debt securities issued in Jersey that track a stock's price, with no shareholder rights. They are not offered to US persons, the issuer's documents exclude further countries such as Canada, the UK and Switzerland, and EU Classic Stock Tokens are a separate product.
 
 > [!info] At a glance
 > **Type:** issuer  
@@ -37,8 +39,6 @@ description: Robinhood's stock tokens are debt securities that track a stock's p
 | chains | Robinhood Chain |
 | who_can_buy | Not US, Canada, UK, Switzerland; other restrictions apply |
 | num_assets | 190+ (Robinhood) |
-
-*In plain English: Robinhood's stock tokens are debt securities that track a stock's price. They give you no shareholder rights.*
 
 Stock Tokens are tokenised debt securities issued by Robinhood Assets (Jersey) Limited under a [base prospectus](https://cdn.robinhood.com/assets/robinhood/legal/rhj_base_prospectus.pdf); they give economic exposure without rights in the underlying ([docs](https://docs.robinhood.com/chain/stock-tokens/); [product page](https://robinhood.com/rhj/stocktokens/)). Separately, EU **Classic** Stock Tokens are MiFID II derivatives ([FAQ](https://robinhood.com/eu/en/support/articles/stock-tokens-faq/)).
 

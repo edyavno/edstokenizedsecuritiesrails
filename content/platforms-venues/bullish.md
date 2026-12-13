@@ -16,8 +16,10 @@ type: venue
 chain: unknown
 status: live (first trades 2026-08-12)
 last_updated: '2026-12-13'
-description: Bullish runs a crypto exchange in Gibraltar where its own shares now trade as tokens that are real, registered shares.
+description: Bullish Exchange is a crypto exchange in Gibraltar where Bullish's own BLSH shares have traded as tokens since 12 Aug 2026.
 ---
+
+Bullish Exchange is a crypto exchange in Gibraltar where Bullish's own BLSH shares have traded as tokens since 12 Aug 2026. The tokens are real, registered shares.
 
 > [!info] At a glance
 > **Type:** venue  
@@ -35,8 +37,6 @@ description: Bullish runs a crypto exchange in Gibraltar where its own shares no
 | chains | unknown |
 | who_can_buy | unknown |
 | num_assets | 1 (BLSH) at launch |
-
-*In plain English: Bullish runs a crypto exchange in Gibraltar where its own shares now trade as tokens that are real, registered shares.*
 
 On 12 Aug 2026 market participants traded Bullish's tokenized BLSH shares on Bullish Exchange, settled against a USD stablecoin; Bullish says this was the first tokenized equity traded on a Gibraltar Financial Services Commission (GFSC) regulated digital asset exchange ([Bullish](https://investors.bullish.com/news-releases/news-release-details/bullish-launches-tokenized-equity-trading)). Bullish says it received GFSC approval for tokenized securities trading in June 2026 (not confirmed on a GFSC page), and the registry side depends on its pending acquisition of Equiniti ([Bullish](https://investors.bullish.com/news-releases/news-release-details/bullish-launches-tokenized-equity-trading)).
 

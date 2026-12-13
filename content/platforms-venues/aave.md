@@ -20,8 +20,10 @@ chain:
 - Ethereum (Horizon)
 status: Equities Hub live on Base from 25 Sep 2026, per Aave Labs; Horizon live on Ethereum from 26 Aug 2025, per Aave Labs. Several 2026 listing and parameter items below are open proposals, not executed changes.
 last_updated: '2026-11-25'
-description: Aave runs a Base lending market where some Coinbase stock tokens can be posted as collateral to borrow USDC, and a separate Ethereum market, Horizon, where…
+description: Aave is a lending protocol whose Equities Hub on Base accepts some Coinbase tokenized stocks as collateral to borrow USDC.
 ---
+
+Aave is a lending protocol whose Equities Hub on Base accepts some Coinbase tokenized stocks as collateral to borrow USDC. Its separate Horizon market on Ethereum lets allowlisted holders of tokenized funds and other RWAs borrow stablecoins. Official Aave sources reviewed on 23 Nov 2026 do not list Securitize stock tokens, xStocks, Backpack or Ondo equities as Aave collateral.
 
 > [!info] At a glance
 > **Type:** venue  
@@ -39,8 +41,6 @@ description: Aave runs a Base lending market where some Coinbase stock tokens ca
 | chains | Base (Equities Hub), Ethereum (Horizon) |
 | who_can_buy | Equities Hub access is limited to users in eligible jurisdictions outside the U.S., per Aave Labs; Horizon RWA collateral is limited to issuer-allowlisted qualified users, while stablecoin supply is permissionless |
 | num_assets | Eight Coinbase B20 tokens treated as live Equities Hub reserves in LlamaRisk's 23 Nov 2026 collateral-factor ARFC (the original seven plus SPCXc); Horizon's live collateral set is not fully inventoried from the sources in this ingest |
-
-*In plain English: Aave runs a Base lending market where some Coinbase stock tokens can be posted as collateral to borrow USDC, and a separate Ethereum market, Horizon, where allowlisted holders of tokenized funds and other RWAs can borrow stablecoins. Official Aave sources reviewed on 23 Nov 2026 do not list Securitize stock tokens, xStocks, Backpack or Ondo equities as Aave collateral.*
 
 Aave is a non-custodial lending protocol. This page covers two Aave markets that touch tokenized securities: the V4 Equities Hub on Base, which lists [[issuers/coinbase-tokenized-stocks|Coinbase tokenized stocks]], and [[#aave-horizon|Aave Horizon]] on Ethereum, a permissioned RWA market. It is not a complete guide to Aave.
 

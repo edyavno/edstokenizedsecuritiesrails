@@ -16,8 +16,10 @@ type: infrastructure
 chain: 'At launch: Canton Network, Besu (DTCC private network); 2027: Stellar, Arc (Circle); Solana planned for the second half of 2027 (DTCC, 12 Nov 2026)'
 status: pilot (SEC no-action letter 2025-12-11)
 last_updated: '2026-12-09'
-description: The DTCC Tokenization Service (DTS) went live on 28 Oct 2026. DTC turns eligible DTC-held securities into tokenized entitlements on Canton and DTCC's private Besu network, under an 11 Dec 2025 SEC no-action letter.
+description: The DTCC Tokenization Service (DTS) is DTC's pilot, launched on 28 Oct 2026, that turns eligible DTC-held securities into tokenized entitlements.
 ---
+
+The DTCC Tokenization Service (DTS) is DTC's pilot, launched on 28 Oct 2026, that turns eligible DTC-held securities into tokenized entitlements. It runs on Canton and DTCC's private Besu network under an 11 Dec 2025 SEC no-action letter; DTC is the US central securities depository.
 
 > [!info] At a glance
 > **Type:** infrastructure  
@@ -35,8 +37,6 @@ description: The DTCC Tokenization Service (DTS) went live on 28 Oct 2026. DTC t
 | chains | At launch: Canton Network, Besu (DTCC private network); 2027: Stellar, Arc (Circle); Solana planned for the second half of 2027 (DTCC, 12 Nov 2026) |
 | who_can_buy | DTC participants (20 signed at launch, 28 Oct 2026); clients of Participants cannot submit conversion orders or independently register wallets (DTCC FAQs, retrieved 14 Nov 2026) |
 | num_assets | 34 securities at launch (~\$30T eligible): select Russell 1000 equities, ETFs, Treasuries |
-
-*In plain English: DTC, the US central securities depository, launched the DTCC Tokenization Service (DTS) on 28 Oct 2026 under an 11 Dec 2025 SEC no-action letter. It turns eligible DTC-held securities into tokenized entitlements on Canton and DTCC's private Besu network.*
 
 DTC operates a tokenization pilot under a 11 Dec 2025 SEC no-action letter ([SEC](https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf)); 24X Exchange filed rules referencing it ([SEC](https://www.sec.gov/rules-regulations/self-regulatory-organization-rulemaking/sr-24x-2026-20)).
 

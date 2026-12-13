@@ -16,8 +16,10 @@ type: venue
 chain: unknown
 status: Correspondent clearing offered (pages read 9 Nov 2026)
 last_updated: '2026-12-09'
-description: Prometheum lets ordinary US brokers offer tokenized securities by clearing and holding them for those brokers, under the same customer-protection rules as…
+description: Prometheum is a US broker-dealer that clears and holds tokenized securities for other brokers so they can offer them to customers.
 ---
+
+Prometheum is a US broker-dealer that clears and holds tokenized securities for other brokers so they can offer them to customers. It does this under the same customer-protection rules as stocks.
 
 > [!info] At a glance
 > **Type:** venue  
@@ -35,8 +37,6 @@ description: Prometheum lets ordinary US brokers offer tokenized securities by c
 | chains | unknown |
 | who_can_buy | Customers of broker-dealers that clear through Prometheum Capital; ATS subscribers |
 | num_assets | unknown |
-
-*In plain English: Prometheum lets ordinary US brokers offer tokenized securities by clearing and holding them for those brokers, under the same customer-protection rules as stocks.*
 
 Prometheum Capital, a FINRA member and SEC-registered [[concepts/glossary#broker-dealer|broker-dealer]], offers omnibus and fully disclosed correspondent clearing so other broker-dealers can offer crypto assets, including tokenized and digitally native securities, subject to Customer Protection [[concepts/glossary#rule-15c3-3|Rule 15c3-3]] ([Prometheum](https://www.prometheum.com/correspondent-clearing)).
 

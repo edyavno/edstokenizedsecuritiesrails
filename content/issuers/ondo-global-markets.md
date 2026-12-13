@@ -24,8 +24,10 @@ chain:
 - (select tokens transferable to HyperEVM and Robinhood Chain via bridge)
 status: unknown
 last_updated: '2026-12-09'
-description: 'Ondo Stocks are tokenized US stocks and ETFs: BVI structured notes for eligible non-US investors, not the shares themselves.'
+description: Ondo Stocks are tokenized US stocks and ETFs issued as BVI structured notes for eligible non-US investors.
 ---
+
+Ondo Stocks (formerly Ondo Global Markets) are tokenized US stocks and ETFs issued as BVI structured notes for eligible non-US investors. They are not offered to US persons; each token tracks a stock or ETF held through US custodial broker-dealers, and you hold a note, not the share.
 
 > [!info] At a glance
 > **Type:** issuer  
@@ -43,10 +45,6 @@ description: 'Ondo Stocks are tokenized US stocks and ETFs: BVI structured notes
 | chains | Ethereum, BNB Chain, Solana, (select tokens transferable to HyperEVM and Robinhood Chain via bridge) |
 | who_can_buy | Excludes US persons and other prohibited jurisdictions (including Canada and the sanctioned jurisdictions listed in Ondo docs); Brazil, the EEA, Hong Kong, Malaysia, Singapore, Switzerland (entities only) and the UK require professional or qualified status |
 | num_assets | 452 tokenized stocks and ETFs (Ondo registry, 2026-11-10); 7 Intelligent Portfolios are a separate product |
-
-Ondo Stocks (previously Ondo Global Markets) are tokenized US stocks and ETFs: BVI structured notes for eligible non-US investors, not the shares themselves.
-
-*In plain English: these tokens track US stocks and ETFs held at US brokers. You hold a note, not the share.*
 
 Ondo tokenized stocks are structured notes issued by Ondo Global Markets (BVI) Limited, a [[concepts/glossary#bankruptcy-remote|bankruptcy-remote]] BVI [[concepts/glossary#spv|SPV]]. They are backed 1:1 plus a buffer by the corresponding US stocks or ETFs (and cash in transit) held through US custodial [[concepts/glossary#broker-dealer|broker-dealers]], with Ankura Trust Company as security agent and daily verification agent ([legal](https://docs.ondo.finance/ondo-stocks/legal-and-regulatory); [trust and transparency](https://docs.ondo.finance/ondo-stocks/trust-and-transparency)). Tokenholder rights are governed by Swiss law under the issuer's Sales Terms. The tokens are offered under Regulation S and may not be sold to US persons or into the United States except under a registration or a valid exemption ([legal](https://docs.ondo.finance/ondo-stocks/legal-and-regulatory)). Ondo's legal notice also says the tokens are not themselves stocks, ETFs or ADRs and do not give holders a right to receive the underlying assets ([Ondo Stocks](https://ondo.finance/ondo-stocks)).
 

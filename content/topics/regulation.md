@@ -13,10 +13,10 @@ sources:
 - https://www.tresor.economie.gouv.fr/Articles/fd7b153f-b200-496d-aced-cdea7209feaa/files/e9bc58c0-7da7-4368-9443-c7ba8776ab7d
 - https://www.tresor.economie.gouv.fr/Articles/2026/12/07/publication-du-rapport-franco-allemand-sur-l-avenir-de-la-finance-numerique
 - https://www.sec.gov/newsroom/speeches-statements/selway-remarks-blockchain-association-120926
-description: The main US and international rule changes for tokenized securities, in date order.
+description: Key US rules for tokenized securities include DTC's 11 Dec 2025 no-action letter, Nasdaq's 18 Mar 2026 rule approval and the 17 Sep 2026 Innovation Exemption.
 ---
 
-*In plain English: The main US and international rule changes for tokenized securities, in date order.*
+Key US rules for tokenized securities include DTC's 11 Dec 2025 no-action letter, Nasdaq's 18 Mar 2026 rule approval and the 17 Sep 2026 Innovation Exemption. International rule changes follow, in date order.
 
 Key US milestones: [[concepts/glossary#dtc|DTC]] [[concepts/glossary#no-action-letter|no-action letter]] (11 Dec 2025) and SEC approval of Nasdaq's tokenized trading rule (18 Mar 2026) ([SEC](https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf)); WisdomTree's [[concepts/glossary#exemptive-relief|exemptive relief]] for 24/7 fund-share trading (Feb 2026, [WisdomTree](https://ir.wisdomtree.com/news-events/press-releases/detail/777/wisdomtree-to-launch-247-trading-and-instant-settlement)). Non-US issuers sit in Jersey, BVI and ADGM ([Zerion](https://zerion.io/blog/best-tokenized-stock-platforms/)).
 

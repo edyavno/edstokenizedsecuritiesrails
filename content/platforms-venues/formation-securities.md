@@ -16,8 +16,10 @@ type: venue
 chain: Solana
 status: TSV notice published 2026-11-09; trading not commenced as of that notice
 last_updated: '2026-11-13'
-description: Formation Securities has filed to run a US onchain stock venue on Solana under the SEC's Innovation Exemption.
+description: Formation Securities TSV is a planned Tokenized Securities Venue (TSV) on Solana whose notice under the SEC's Innovation Exemption is dated 9 Nov 2026.
 ---
+
+Formation Securities TSV is a planned Tokenized Securities Venue (TSV) on Solana whose notice under the SEC's Innovation Exemption is dated 9 Nov 2026. Trading had not started as of that notice, which describes permissioned Orca liquidity pools.
 
 > [!info] At a glance
 > **Type:** venue  
@@ -35,8 +37,6 @@ description: Formation Securities has filed to run a US onchain stock venue on S
 | chains | Solana |
 | who_can_buy | Permissioned retail and institutional participants after KYC/KYB, sanctions, AML/CFT and wallet screening; tokenizer approval also required to hold tokens |
 | num_assets | 3 named for launch (EXOD, FWDI, GLXY); not yet trading |
-
-*In plain English: Formation Securities has filed to run a US onchain stock venue on Solana under the SEC's Innovation Exemption. Trading had not started as of its 9 Nov 2026 notice, which describes permissioned Orca liquidity pools.*
 
 [[concepts/tsv|TSV]] notice by Formation Securities LLC, a Delaware limited liability company and wholly owned subsidiary of Valcrest, Inc., dated 9 Nov 2026, under the [[concepts/innovation-exemption|Innovation Exemption]] ([Formation notice](https://www.formationsecurities.com/notice.pdf)). The SEC lists it as the fourth written notice of intent to operate as a TSV, with a 9 Nov 2026 submission date ([SEC](https://www.sec.gov/about/divisions-offices/division-trading-markets/innovation-exemption)). Inclusion on that list does not mean the person meets the TSV definition or the exemption conditions ([SEC](https://www.sec.gov/about/divisions-offices/division-trading-markets/innovation-exemption)). Neither Formation nor the TSV is registered with the SEC in any capacity for the activities performed under the TSV Exemption, and the SEC has not passed upon the merits or accuracy of the notice ([Formation notice](https://www.formationsecurities.com/notice.pdf)).
 

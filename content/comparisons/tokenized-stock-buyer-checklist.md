@@ -1,7 +1,7 @@
 ---
 title: What to check before you buy a tokenized stock
 type: comparison
-description: 'Seven questions to ask about any tokenized stock before you buy: who issues it, what you actually own, custody proof, redemption, trading when markets are closed, dividends and votes, and who can buy. Fourteen issuers compared, with a source on every answer.'
+description: Seven questions to ask about any tokenized stock before you buy, from who issues it to who can buy, with fourteen issuers compared and sourced.
 tags:
 - comparisons
 last_checked: '2026-12-12'

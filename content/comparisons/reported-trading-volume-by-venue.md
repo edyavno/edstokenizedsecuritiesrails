@@ -30,7 +30,7 @@ sources:
 - https://dune.com/markets
 ---
 
-*In plain English: some venues publish trading volume, but the numbers are not like-for-like and this is not a league table.*
+Reported tokenized stock trading volume varies by venue, but the published figures are not like-for-like, so this is not a league table.
 
 The figures below come from different dates, different product types and different methods. A cumulative total since launch is not a monthly total. DEX-only onchain volume is not the same as a company total that also counts centralized-exchange trading and mint or redemption. Value held (AUM, TVL, or market size) is not volume: the same tokens can change hands many times. Company-reported totals are the issuer's or venue's own claims; third-party analysis (for example Bitwise citing Allium) is not a primary disclosure by the venue; the IMF chapter is an official report but gives market size and trading patterns, not a venue volume table. Synthetic equity perpetuals are listed in a separate section because they are cash-settled contracts, often leveraged, with no share behind the trade.
 

@@ -17,7 +17,7 @@ sources:
 - https://files.dtcc.com/download/assets/25240-26/306b2894da2f11f192c2a2d2c72ada28
 ---
 
-*In plain English: A group of exchanges, brokers and market firms working on rules and plumbing so companies can put their own shares onchain, with holders keeping the same rights as normal shareholders.*
+The Issuer Sponsored Token Coalition is a group of exchanges, brokers and market firms, formed on 24 Sep 2026, working on issuer-sponsored tokenized stocks. It works on rules and plumbing so companies can put their own shares onchain, with holders keeping the same rights as ordinary shareholders.
 
 Bullish and Equiniti formed the Issuer Sponsored Token Coalition on 24 Sep 2026, a week after the SEC's [[concepts/innovation-exemption|Innovation Exemption]] ([Bullish](https://www.bullish.com/us/news-insights/leading-market-infrastructure-firms-form-coalition-to-advance-issuer-sponsored-tokenized-securities)). It backs the [[concepts/glossary#issuer-sponsored-token|issuer-sponsored token]] model, where the token is tied to the company's official shareholder register kept by its [[concepts/glossary#transfer-agent|transfer agent]] ([Bullish](https://www.bullish.com/us/news-insights/leading-market-infrastructure-firms-form-coalition-to-advance-issuer-sponsored-tokenized-securities)).
 

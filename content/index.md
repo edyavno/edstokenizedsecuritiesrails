@@ -65,9 +65,9 @@ Read https://edstokenizedsecuritiesrails.com/llms-full.txt. Cite page URLs and s
 ## Latest changes
 - [2026-12-13: New page on Tokenized Securities Venues (TSVs), with a status table of all five filers](/changelog/2026-12-13-tsv-concept-page)
 - [2026-12-13: OKXICE objectors now 68, Innovation Exemption end date stated, TSV LLC commencement wording corrected](/changelog/2026-12-13-innovation-exemption-corrections)
+- [2026-12-13: Answer-first page openings, and a shorter Innovation Exemption page](/changelog/2026-12-13-answer-first-intros-and-innovation-exemption)
 - [2026-12-12: Buyer checklist gaps cut from 25 to 16 using SEC and FINRA filings, issuer terms and docs](/changelog/2026-12-12-checklist-gap-pass)
 - [2026-12-12: bStocks collateral update frequency added to the buyer checklist (Binance FAQ)](/changelog/2026-12-12-bstocks-faq-collateral-frequency)
-- [2026-12-11: BlackRock dealer-trading application (filed), SEC staff agenda, Alpaca Short to Mint, Figure DTC-or-onchain AAA notes, out-of-hours collateral and more](/changelog/2026-12-11-blackrock-dealer-application-selway-agenda-short-to-mint-figure-onchain-notes)
 
 See [[whats-changed|What changed]] by week, or the full [[changelog/index|changelog]].
 

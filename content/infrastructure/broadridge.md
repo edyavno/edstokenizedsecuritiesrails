@@ -16,8 +16,10 @@ type: infrastructure
 chain: unknown
 status: NYSE partner announced 2 Nov 2026; platform awaiting approval
 last_updated: '2026-12-09'
-description: Broadridge runs most shareholder voting in the US, and plans to let holders of tokenized NYSE shares vote from their wallets.
+description: Broadridge runs most US shareholder voting and plans to let holders of tokenized NYSE shares vote from their wallets once NYSE's platform launches.
 ---
+
+Broadridge runs most US shareholder voting and plans to let holders of tokenized NYSE shares vote from their wallets once NYSE's platform launches. It announced the NYSE partnership on 2 Nov 2026; the platform awaits regulatory approval.
 
 > [!info] At a glance
 > **Type:** infrastructure  
@@ -35,8 +37,6 @@ description: Broadridge runs most shareholder voting in the US, and plans to let
 | chains | unknown |
 | who_can_buy | unknown |
 | num_assets | unknown |
-
-*In plain English: Broadridge runs most shareholder voting in the US, and plans to let holders of tokenized NYSE shares vote from their wallets.*
 
 On 2 Nov 2026 Broadridge said it will bring on-chain shareholder governance and digital [[concepts/glossary#transfer-agent|transfer agency]] to NYSE's tokenized securities platform once it launches after regulatory approval ([Broadridge](https://www.broadridge-ir.com/news/news-details/2026/Broadridge-to-Bring-OnChain-Governance-and-Digital-Transfer-Agency-to-New-York-Stock-Exchange-Tokenized-Securities-Platform/default.aspx)).
 

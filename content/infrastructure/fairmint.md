@@ -16,8 +16,10 @@ type: infrastructure
 chain: Canton
 status: Transfer agent for tokenized CNTN; first trades 4 Nov 2026. Fairmint TSV LLC notice filed 23 Nov 2026; not yet operating
 last_updated: '2026-11-27'
-description: 'Fairmint is a transfer agent: the firm that keeps a company''s official list of shareholders.'
+description: Fairmint is an SEC-registered transfer agent that keeps the official shareholder list for Canton Strategic Holdings (CNTN) onchain.
 ---
+
+Fairmint is an SEC-registered transfer agent that keeps the official shareholder list for Canton Strategic Holdings (CNTN) onchain. A transfer agent keeps a company's official list of shareholders; here the token is recorded on the company's own register.
 
 > [!info] At a glance
 > **Type:** infrastructure  
@@ -35,8 +37,6 @@ description: 'Fairmint is a transfer agent: the firm that keeps a company''s off
 | chains | Canton |
 | who_can_buy | unknown |
 | num_assets | unknown |
-
-*In plain English: Fairmint is a transfer agent: the firm that keeps a company's official list of shareholders. For Canton Strategic Holdings (CNTN), it keeps that list onchain, so the token is recorded on the company's own register.*
 
 Fairmint TA LLC (formerly Fair FP LLC) is an SEC-registered [[concepts/glossary#transfer-agent|transfer agent]], file no. 084-06901, and a subsidiary of Fairmint, Inc. ([CNTN release](https://www.prnewswire.com/news-releases/first-trades-of-tokenized-us-equity-under-sec-innovation-exemption-executed-on-the-canton-network-302929795.html)). Its own letter says it has been registered since 15 Dec 2023 ([Fairmint letter](https://www.sec.gov/comments/S7-2026-30/s7202630-1120639-3987647.pdf)); this wiki has not checked the SEC's register independently.
 

@@ -19,6 +19,8 @@ last_updated: '2026-12-11'
 description: Alpaca is a US broker-dealer that, on its own account, custodies the shares behind many tokenized stocks.
 ---
 
+Alpaca is a US broker-dealer that, on its own account, custodies the shares behind many tokenized stocks. On 2 Dec 2026 it said FINRA had approved it to custody and clear the tokens themselves, so the token and the share can sit in one firm.
+
 > [!info] At a glance
 > **Type:** infrastructure  
 > **Jurisdiction:** United States  
@@ -35,8 +37,6 @@ description: Alpaca is a US broker-dealer that, on its own account, custodies th
 | chains | unknown |
 | who_can_buy | Broker API described as available to a network of over 300 broker partners, subject to applicable regulatory requirements (Alpaca, 2 Dec 2026); Trading API users "will be able to" hold and trade tokenized stocks, also subject to those requirements (forward-looking) |
 | num_assets | unknown |
-
-*In plain English: Alpaca is a US broker-dealer that, on its own account, custodies the shares behind many tokenized stocks. On 2 Dec 2026 it said FINRA had approved it to custody and clear the tokens themselves, so the token and the share can sit in one firm.*
 
 Alpaca Securities LLC, which does business as Alpaca Clearing, is a wholly owned subsidiary of AlpacaDB, Inc. ([Alpaca](https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/)). The FINRA BrokerCheck report for the firm lists CRD 288202 and SEC 8-69928, a Delaware formation date of 15 Mar 2017, AlpacaDB, Inc. as sole member, and "Alpaca Clearing" as another name of the firm ([BrokerCheck](https://files.brokercheck.finra.org/firm/firm_288202.pdf)).
 

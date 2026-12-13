@@ -16,8 +16,10 @@ type: issuer
 chain: Twin's token terms say Twin Token operates on blockchains Twin designates on its website from time to time (unnamed in the terms)
 status: Live for eligible institutional partners, per Alpaca's 26 Nov 2026 blog and Twin's public pages
 last_updated: '2026-12-09'
-description: Twin Assets are Bermuda-issued tokens that track a US stock or ETF. You do not own the share.
+description: Twin Assets are Bermuda-issued tokens that track a US stock or ETF, backed by a 1:1 reserve, without giving you the share.
 ---
+
+Twin Assets are Bermuda-issued tokens that track a US stock or ETF, backed by a 1:1 reserve, without giving you the share. Twin sells them to institutional partners, such as Latin American wallets and fintechs, not to retail customers or to US persons.
 
 > [!info] At a glance
 > **Type:** issuer  
@@ -35,8 +37,6 @@ description: Twin Assets are Bermuda-issued tokens that track a US stock or ETF.
 | chains | Twin's token terms say Twin Token operates on blockchains Twin designates on its website from time to time (unnamed in the terms) |
 | who_can_buy | Eligible institutional or corporate partners only; not offered directly to retail customers; not offered or sold in the United States or to US persons |
 | num_assets | unknown |
-
-*In plain English: Twin Assets are Bermuda-issued tokens that track a US stock or ETF. You do not own the share. Twin sells them to institutional partners, such as Latin American wallets and fintechs, not to retail customers or to US persons.*
 
 [[issuers/twin-assets|Twin Assets]] is Twin's tokenized-assets product, operated by Twin Finance Bermuda Ltd., a Bermuda segregated accounts company (registration number 202403211) licensed by the Bermuda Monetary Authority as a Class M digital asset business under the Digital Asset Business Act 2018 ([Twin Tokens Terms](https://cdn.twin.finance/docs/Twin_Tokens_Terms_September_2026.pdf); [Alpaca blog, 26 Nov 2026](https://alpaca.markets/blog/twin-finance-launches-twin-assets-bringing-tokenized-exposure-to-us-stocks-and-etfs-to-latin-america-powered-by-alpaca/)).
 

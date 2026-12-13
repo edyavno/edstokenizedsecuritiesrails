@@ -33,10 +33,10 @@ sources:
 - https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities
 - https://x.com/Securitize/status/2128211688222757138
 - https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance
-description: How dividends, stock splits and votes reach you depends on how the token is built. This page compares the approaches.
+description: Dividends, stock splits and votes reach tokenized stock holders in different ways, depending on how the token is built.
 ---
 
-*In plain English: How dividends, stock splits and votes reach you depends on how the token is built. This page compares the approaches.*
+Dividends, stock splits and votes reach tokenized stock holders in different ways, depending on how the token is built. The sections below compare the approaches, including the multiplier (rebasing) model and whether stock tokens come with voting rights.
 
 How a dividend or split reaches a token holder depends on the model (see [[overview|the overview]]).
 

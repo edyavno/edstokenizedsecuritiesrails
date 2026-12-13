@@ -16,8 +16,10 @@ type: venue
 chain: Solana and Mantle (xStock deposits and withdrawals)
 status: live (xStocks listed 2025-06-30)
 last_updated: '2026-12-09'
-description: Bybit is a crypto exchange that lists xStocks for trading.
+description: Bybit is a crypto exchange that has listed xStocks, Backed's tokenized stocks, on its spot platform since 30 Jun 2025.
 ---
+
+Bybit is a crypto exchange that has listed xStocks, Backed's tokenized stocks, on its spot platform since 30 Jun 2025.
 
 > [!info] At a glance
 > **Type:** venue  
@@ -35,8 +37,6 @@ description: Bybit is a crypto exchange that lists xStocks for trading.
 | chains | Solana and Mantle (xStock deposits and withdrawals) |
 | who_can_buy | Bybit users outside the regions its xStocks FAQ excludes (including the UK, the EEA, Japan and Australia) |
 | num_assets | unknown |
-
-*In plain English: Bybit is a crypto exchange that lists xStocks for trading.*
 
 Bybit listed xStocks on its spot platform on 30 June 2025 ([PR Newswire](https://www.prnewswire.com/news-releases/backeds-xstocks-go-live-today-on-bybit-kraken-and-solana-defi-302494374.html)).
 

@@ -64,10 +64,10 @@ sources:
 - https://www.tresor.economie.gouv.fr/Articles/fd7b153f-b200-496d-aced-cdea7209feaa/files/e9bc58c0-7da7-4368-9443-c7ba8776ab7d
 - https://www.circle.com/blog/uk-regulators-allow-usdc-eurc-for-sandbox-settlement
 - https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox/digital-securities-sandbox-dashboard
-description: Where tokenized securities stand under the rules in each place this wiki tracks, in one table.
+description: This table shows where tokenized securities stand under the rules in each jurisdiction this wiki tracks, with the main rule or regulator guidance.
 ---
 
-*In plain English: Where tokenized securities stand under the rules in each place this wiki tracks, in one table.*
+This table shows where tokenized securities stand under the rules in each jurisdiction this wiki tracks, with the main rule or regulator guidance.
 
 Each row gives the status and the main rule or regulator guidance, linked to the regulator's own document. **Not yet collected** means this wiki has no source for that place yet; it does not mean there are no rules. 1 of 19 jurisdictions are not yet collected.
 

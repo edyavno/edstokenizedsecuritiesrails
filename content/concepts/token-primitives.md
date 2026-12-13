@@ -15,10 +15,10 @@ sources:
 - https://www.onchainrights.org/docs
 - https://www.prnewswire.com/news-releases/coinbase-and-broadridge-publish-proposed-standard-for-onchain-shareholder-communications-broadridge-launches-data-oracle-302939893.html
 - https://www.sec.gov/Archives/edgar/data/205007/000110465926117813/tm2627770d1_485bpos.htm
-description: The basic technical building blocks that tokenized stocks are made of, and which projects use which.
+description: Token primitives are the technical building blocks tokenized stocks are made of, such as identity-gated transfers and transfer hooks.
 ---
 
-*In plain English: The basic technical building blocks that tokenized stocks are made of, and which projects use which.*
+Token primitives are the technical building blocks tokenized stocks are made of, such as identity-gated transfers and transfer hooks. The list below shows which projects use which.
 
 The building blocks used by tokenized-stock implementations:
 - **Identity-gated transfers**: [[standards/erc-3643|ERC-3643]] (identity registry + compliance), [[standards/erc-1400|ERC-1400]] (transfer validation, partitions), [[standards/solana-token-2022|Token-2022 transfer hooks]].

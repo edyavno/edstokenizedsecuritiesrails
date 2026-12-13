@@ -16,8 +16,10 @@ type: venue
 chain: unknown
 status: live (xStocks listed 2025-06-30)
 last_updated: '2026-11-20'
-description: Kraken is a crypto exchange that lists xStocks for trading.
+description: Kraken is a crypto exchange that has listed xStocks, Backed's tokenized stocks, since 30 Jun 2025, for eligible non-US customers.
 ---
+
+Kraken is a crypto exchange that has listed xStocks, Backed's tokenized stocks, since 30 Jun 2025, for eligible non-US customers.
 
 > [!info] At a glance
 > **Type:** venue  
@@ -35,8 +37,6 @@ description: Kraken is a crypto exchange that lists xStocks for trading.
 | chains | unknown |
 | who_can_buy | Eligible non-US clients; EEA clients after a questionnaire, fiat-only via Convert |
 | num_assets | unknown |
-
-*In plain English: Kraken is a crypto exchange that lists xStocks for trading.*
 
 Kraken listed xStocks on 30 June 2025 with 24/5 trading and withdrawals ([PR Newswire](https://www.prnewswire.com/news-releases/backeds-xstocks-go-live-today-on-bybit-kraken-and-solana-defi-302494374.html)).
 

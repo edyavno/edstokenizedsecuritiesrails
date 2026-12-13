@@ -22,10 +22,10 @@ sources:
 - https://ondo.finance/blog/introducing-ondo-prime
 - https://docs.ondo.finance/ondo-stocks/eligibility
 - https://docs.ondo.finance/ondo-stocks/onboarding-and-kyc
-description: Whether you can buy a given stock token depends on where you live and how the token is structured.
+description: Who can buy a tokenized stock depends on where you live and how the token is built, and most offshore tokens exclude US persons.
 ---
 
-*In plain English: Whether you can buy a given stock token depends on where you live and how the token is structured.*
+Who can buy a tokenized stock depends on where you live and how the token is built, and most offshore tokens exclude US persons. In the US, issuer-sponsored shares can admit eligible US investors, usually behind KYC and a transfer-agent whitelist.
 
 Who can hold a tokenized stock depends on the structure (see [[overview|the overview]] and [[topics/legal-structures|legal structures]]).
 

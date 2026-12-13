@@ -16,8 +16,10 @@ type: venue
 chain: Public and selected private chains (unnamed)
 status: DLT TSS licence obtained 20 Oct 2026
 last_updated: '2026-12-09'
-description: Seturion lets existing European trading venues keep matching orders as they do today and settle tokenized trades on a blockchain, without each venue needing…
+description: Seturion, started by Boerse Stuttgart Group, is a blockchain settlement layer for tokenized trades on existing European trading venues.
 ---
+
+Seturion, started by Boerse Stuttgart Group, is a blockchain settlement layer for tokenized trades on existing European trading venues. Venues keep matching orders as they do today, without each needing its own DLT licence; Boerse Stuttgart Group obtained a DLT Trading and Settlement System licence on 20 Oct 2026.
 
 > [!info] At a glance
 > **Type:** venue  
@@ -35,8 +37,6 @@ description: Seturion lets existing European trading venues keep matching orders
 | chains | Public and selected private chains (unnamed) |
 | who_can_buy | unknown |
 | num_assets | unknown |
-
-*In plain English: Seturion lets existing European trading venues keep matching orders as they do today and settle tokenized trades on a blockchain, without each venue needing its own DLT licence.*
 
 On 20 Oct 2026 Boerse Stuttgart Group, which started Seturion, obtained a DLT Trading and Settlement System licence under the EU [[concepts/glossary#dlt-pilot-regime|DLT Pilot Regime]], granted by BaFin after a process with ESMA and the ECB ([Boerse Stuttgart](https://group.boerse-stuttgart.com/en/seturion-blog/boerse-stuttgart-group-obtains-dlt-tss-license-and-lays-regulatory-basis-for-seturion/)). Venues that connect can offer tokenized assets "without requiring their own DLT license" ([Boerse Stuttgart](https://group.boerse-stuttgart.com/en/seturion-blog/boerse-stuttgart-group-obtains-dlt-tss-license-and-lays-regulatory-basis-for-seturion/)).
 
