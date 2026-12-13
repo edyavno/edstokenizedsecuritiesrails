@@ -2,7 +2,7 @@
 title: Corporate actions & dividends
 tags:
 - topics
-last_checked: '2026-12-04'
+last_checked: '2026-12-09'
 sources:
 - https://zerion.io/blog/best-tokenized-stock-platforms/
 - https://docs.base.org/build-on-base/integrate-defi/list-tokenized-stocks
@@ -32,6 +32,7 @@ sources:
 - https://www.broadridge.com/press-release/2026/broadridge-brings-proxy-voting-to-dinaris-dshares-tokenized-us-equities
 - https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities
 - https://x.com/Securitize/status/2128211688222757138
+- https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance
 description: How dividends, stock splits and votes reach you depends on how the token is built. This page compares the approaches.
 ---
 
@@ -63,6 +64,8 @@ The token is the share, so corporate actions follow the register (Superstate). E
 At launch, [[concepts/glossary#dtc|DTC]] pays Treasury distributions in fiat to participants' traditional accounts. Equity and [[concepts/glossary#etf|ETF]] corporate actions on tokens are on the 2027+ roadmap ([DTCC tear sheet](https://dtcclearning.com/documents/dtcc-digital-assets/digital-asset-solutions/tokenization-service/5699-dtcc-tokenization-service-product-tear-sheet-and-high-level-roadmap/file.html)).
 
 IOSCO's 2026 monitoring report finds that corporate actions on tokenized shares still "rely on traditional operational processes," with plans to add smart-contract features such as converting cash dividends into stablecoins or tokenized deposits; it quotes DTC's no-action materials describing that option for later versions of the service ([IOSCO 2026](https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf), p. 44).
+
+On 7 Dec 2026 DTCC and [[infrastructure/broadridge|Broadridge]] announced that proxy voting for equities tokenized through the DTCC Tokenization Service is planned for the first half of 2027, pending any necessary regulatory review and approval. Broadridge's proxy standard and smart contracts would link the tokens to meeting agendas, voting rules and verifiable results, through ProxyVote and ProxyEdge, and the release says shareholders would have the same rights and voting experience as with traditional securities. It covers voting only, and is a plan, not a live service ([DTCC](https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance)).
 
 Chainlink Labs' 11 Nov 2026 comment letter on the [[concepts/innovation-exemption|Innovation Exemption]] proposes principles for how a TSV should give equivalent rights effect across systems: retain verifiable evidence of issuer-notice receipt; reconcile event data across systems, including record dates, differences in finality, and transfers in progress at a cutoff, under rules approved by the party responsible for the authoritative entitlement record; and name in the Notice who maintains that record and who makes issuer communications available. Chainlink is a vendor of corporate-action infrastructure of the kind the letter discusses, and the letter is advocacy, not a Commission requirement ([Chainlink Labs](https://www.sec.gov/comments/4-927/4927-1133160-4036827.pdf)).
 On 19 Nov 2026 Chainlink said UBS used the Chainlink Runtime Environment (CRE) in a production pilot to run lifecycle servicing for a tokenized structured note on Ethereum, including real-time visibility of coupon entitlements, barrier proximity and product status. This is a structured note, not a stock. Settlement using UBS digital money is described as future automation, not a live feature ([Chainlink / PR Newswire](https://www.prnewswire.com/news-releases/chainlink-develops-blockchain-solution-with-ubs-for-the-2-trillion-global-structured-products-market-302944470.html)).
@@ -124,3 +127,4 @@ Public originals for the facts on this page.
 - <https://investors.securitize.io/news/news-details/2026/Securitize-Tokenizes-Anthropic-Stock-Onchain-on-First-Day-of-Public-Trading/default.aspx>
 - <https://www.broadridge.com/press-release/2026/broadridge-brings-proxy-voting-to-dinaris-dshares-tokenized-us-equities>
 - <https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities>
+- <https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance>

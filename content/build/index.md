@@ -4,7 +4,7 @@ type: build
 description: How engineers and their AI coding agents can use this wiki as a design reference for tokenized-stock trading systems, starting with the trading reference architecture.
 tags:
 - build
-last_checked: '2026-11-09'
+last_checked: '2026-12-09'
 sources:
 - https://www.sec.gov/files/rules/exorders/2026/34-106402.pdf
 - https://eips.ethereum.org/EIPS/eip-3643

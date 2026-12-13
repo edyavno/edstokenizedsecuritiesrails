@@ -1,11 +1,21 @@
 ---
 title: Changelog
-last_checked: '2026-12-08'
+last_checked: '2026-12-13'
 description: Public changes, every entry in the vault as of each publish. See What changed for the week-by-week view.
 ---
 
 Public changes, every entry in the vault as of each publish. See [[whats-changed|What changed]] for the week-by-week view.
 
+- [2026-12-12: Buyer checklist gaps cut from 25 to 16 using SEC and FINRA filings, issuer terms and docs](/changelog/2026-12-12-checklist-gap-pass)
+- [2026-12-12: bStocks collateral update frequency added to the buyer checklist (Binance FAQ)](/changelog/2026-12-12-bstocks-faq-collateral-frequency)
+- [2026-12-11: BlackRock dealer-trading application (filed), SEC staff agenda, Alpaca Short to Mint, Figure DTC-or-onchain AAA notes, out-of-hours collateral and more](/changelog/2026-12-11-blackrock-dealer-application-selway-agenda-short-to-mint-figure-onchain-notes)
+- [2026-12-10: Nasdaq announces Latitude ATS, a planned venue for issuer-sponsored tokenized stocks](/changelog/2026-12-10-nasdaq-latitude-ats)
+- [2026-12-10: Clear Street named clearing broker for NYSE's planned tokenized-equity ATS](/changelog/2026-12-10-clear-street-nyse-digital-ats-clearing-broker)
+- [2026-12-09: New buyer checklist for tokenized stocks, 14 issuers compared](/changelog/2026-12-09-tokenized-stock-buyer-checklist)
+- [2026-12-09: Ten pages re-checked; Bybit access and redemption, Seturion funding, 21X and Prometheum news, Nasdaq start condition](/changelog/2026-12-09-stale-page-recheck)
+- [2026-12-09: SEC proposal on broker-dealer custody of tokenized securities, Franco-German taskforce report, DTCC and Broadridge proxy voting, Cboe and Ondo MOU, Circle on UK sandbox stablecoin settlement](/changelog/2026-12-09-sec-bd-custody-proposal-franco-german-report-dtcc-broadridge-proxy-cboe-ondo-mou-circle-uk-dss)
+- [2026-12-09: Buyer checklist gaps filled from issuer documents; proof-of-reserves findings for 14 issuers](/changelog/2026-12-09-checklist-gap-research)
+- [2026-12-09: bStocks collateral dashboard added to the buyer checklist](/changelog/2026-12-09-bstocks-proof-of-collateral)
 - [2026-12-08: OKXICE TSV, ERC-3643, ERC-1400 and xStocks page titles and answers](/changelog/2026-12-08-okxice-tsv-erc-3643-erc-1400-xstocks-titles-and-answers)
 - [2026-12-08: who uses ERC-3643, how ERC-1400 issuance works and its status, xStocks source link](/changelog/2026-12-08-erc-3643-users-erc-1400-issuance-status-xstocks-source)
 - [2026-12-07: UK Tokenisation Roadmap, settlement pathway and Project Athena, Clearstream-Euroclear network plan, Dune off-hours analysis, Fairmint letter, 23/5 live](/changelog/2026-12-07-uk-tokenisation-roadmap-athena-clearstream-euroclear-dune-fairmint-23-5-live)

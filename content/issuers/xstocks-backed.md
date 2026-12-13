@@ -15,7 +15,7 @@ who_can_buy: Eligible non-US persons; excluded in US, UK, Canada, Australia and 
 num_assets: 'Company counts differ by source and date: Kraken FAQ listed 131 as of 25 Oct 2026; Payward''s 11 Nov 2026 UK/EU release claims more than 1,500 tokenized assets; Payward''s 11 Nov 2026 DAX 40 release claims more than 1,300 xStocks; the 12 Nov 2026 Optimism blog claims 1,500+ (attributed there to Dune)'
 structure_short: Backed tracker tokens
 who_can_buy_short: Non-US eligible
-last_checked: '2026-11-20'
+last_checked: '2026-12-09'
 title: xStocks (Backed)
 tags:
 - issuers
@@ -29,7 +29,7 @@ chain:
 - OP Mainnet (native mint and redeem, Optimism Foundation blog, 12 Nov 2026)
 - (Tron, Mantle, BNB Chain announced as coming, Dec 2025)
 status: live (since 2025-06-30)
-last_updated: '2026-11-20'
+last_updated: '2026-12-09'
 seo_title: 'xStocks (Backed): tokenized stocks and ETFs explained'
 description: xStocks are tokens, issued by Backed, that are backed one-for-one by listed stocks and ETFs, now including a first batch of UK and EU names.
 ---
@@ -39,7 +39,7 @@ description: xStocks are tokens, issued by Backed, that are backed one-for-one b
 > **Jurisdiction:** Jersey  
 > **Chain:** Solana, Ethereum, TON, Ink, X Layer, OP Mainnet (native mint and redeem, Optimism Foundation blog, 12 Nov 2026), (Tron, Mantle, BNB Chain announced as coming, Dec 2025)  
 > **Status:** live (since 2025-06-30)  
-> **Last updated:** 2026-11-20  
+> **Last updated:** 2026-12-09  
 
 | Field | Value |
 |---|---|
@@ -89,6 +89,12 @@ Alpaca's co-founder Hitoshi Harada told The Block on 17 Nov 2026 that the networ
 
 Anthropic's 424B4 does not mention tokenized shares ([Anthropic 424B4](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)), and its list of authorized retail-offering brokers names no tokenizer or crypto platform ([Claude Help Center, archived 23 Nov 2026](https://web.archive.org/web/20261123153547/https://support.claude.com/en/articles/17889756-anthropic-ipo-international-retail-brokers-and-selling-agents)). See [[comparisons/implementations-by-model|Implementations by model]].
 
+## Buyer checklist facts (checked 9 Dec 2026)
+
+- **Regulator.** xStocks are "issued by Backed Assets (JE) Limited, a Jersey company registered with the Jersey Financial Services Commission (JFSC)," and "A base prospectus approved by the Liechtenstein FMA is passportable across the EEA" ([xStocks legal overview](https://docs.xstocks.fi/docs/product-legal-overview)).
+- **Proof of reserves.** Backed says "The Network Firm operates our attestation API," with read-only access to its custody accounts and data updated every 10 minutes, and that Chainlink Proof of Reserve figures update daily or when reserves change by more than 10% ([Backed](https://backed.fi/news-updates/chainlink-proof-of-reserve-is-now-active)). The post is undated and was written for Backed's earlier bTokens. A public xStocks API reports shares held against token supply for each symbol ([xStocks API](https://docs.xstocks.fi/apis/openapi/proof-of-reserves)). On 9 Dec 2026 at 7:26 PM ET it showed 36,352 AAPL shares held at Alpaca against about 36,307.66 AAPLx in circulation; these are the issuer's own figures.
+- **Off-hours prices.** "In the secondary market, pricing is determined by supply and demand on each platform," and "The issuer does not control pricing on secondary markets" ([xStocks FAQ](https://docs.xstocks.fi/docs/frequently-asked-questions)).
+
 ## What this means for holders
 - You hold a 1:1-backed [[concepts/glossary#wrapper|wrapper]] certificate issued by Backed Assets (Jersey), not the share itself ([Kraken FAQ](https://support.kraken.com/articles/xstocks-faq); [xStocks FAQ](https://docs.xstocks.fi/docs/frequently-asked-questions)).
 - After KYC, you can redeem with the issuer for USDC, USDG or USDT ($5,000 minimum stated for direct issuer flow; fees currently 0) or, via xPort after Alpaca onboarding, for the underlying shares in an Alpaca brokerage account ([FAQ](https://docs.xstocks.fi/docs/frequently-asked-questions); [Market Flow](https://docs.xstocks.fi/docs/issuance-and-redemption/market-flow); [xPort](https://docs.xstocks.fi/docs/issuance-and-redemption/in-kind-flow-xport)). Most users exit on secondary markets.
@@ -127,5 +133,8 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm>
 - <https://www.binance.com/en/support/announcement/detail/f37d1230c2e542fbb1872fcde3ebf140>
 - <https://web.archive.org/web/20261123153547/https://support.claude.com/en/articles/17889756-anthropic-ipo-international-retail-brokers-and-selling-agents>
+- <https://docs.xstocks.fi/docs/product-legal-overview>
+- <https://backed.fi/news-updates/chainlink-proof-of-reserve-is-now-active>
+- <https://docs.xstocks.fi/apis/openapi/proof-of-reserves>
 
-*Last checked 2026-11-20. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-09. Headline fields only; `unknown` means not yet verified from a source.*

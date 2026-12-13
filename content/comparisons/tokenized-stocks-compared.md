@@ -116,6 +116,8 @@ Match the product to the question you care about most, then read the issuer's ow
 
 If you want a way out into real shares, xStocks (xPort, into an Alpaca account), Securitize (direct registration, where available) and bStocks (a Redemption Order into a sub-account in the redemption agent's omnibus account at its broker, Alpaca for US shares and Tiger Brokers (HK) for the Hong Kong bStocks) document one for eligible holders. If you want the widest catalog or the smallest ticket, Ondo lists the most names and starts at $1. A regular brokerage share remains the simplest way to hold a US stock.
 
+For a seven-question checklist across 14 issuers, including custody proof and redemption, see [[comparisons/tokenized-stock-buyer-checklist|What to check before you buy a tokenized stock]].
+
 *Reference information only, not legal, tax or investment advice.*
 
 ## Frequently asked questions

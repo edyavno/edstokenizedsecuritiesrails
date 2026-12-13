@@ -15,7 +15,7 @@ who_can_buy: Eligible US investors (since 2026-08-04); international per Fensory
 num_assets: 724 at US launch
 structure_short: Custodial tokenized shares
 who_can_buy_short: US eligible + intl
-last_checked: '2026-11-19'
+last_checked: '2026-12-12'
 title: Dinari dShares
 tags:
 - issuers
@@ -29,7 +29,7 @@ chain:
 - HyperCore
 - Plume
 status: live (US launch 2026-08-04)
-last_updated: '2026-11-19'
+last_updated: '2026-12-12'
 description: Dinari issues tokens backed by US stocks and offers them to eligible US investors.
 ---
 
@@ -38,7 +38,7 @@ description: Dinari issues tokens backed by US stocks and offers them to eligibl
 > **Jurisdiction:** United States (+85 jurisdictions per Fensory)  
 > **Chain:** Ethereum, Arbitrum One, Avalanche C-Chain, Base, HyperEVM, HyperCore, Plume  
 > **Status:** live (US launch 2026-08-04)  
-> **Last updated:** 2026-11-19  
+> **Last updated:** 2026-12-12  
 
 | Field | Value |
 |---|---|
@@ -67,6 +67,16 @@ Dinari said on 6 Nov 2026 that ANT will go live as a dShare the day it starts tr
 
 In the US a dShare is "a secondary ledger for real ownership in the underlying securities" held through Dinari Securities, and issued tokens are currently non-transferable (docs last updated 22 Jun 2026; [Dinari docs](https://docs.dinari.com/docs/us)); it is not an issuer-sponsored Anthropic share. Dinari's 17 Nov 2026 blog says its model preserves dividends, corporate actions and "voting rights" ([Dinari blog](https://dinari.com/blog/anthropic-is-coming-to-dshares)); that is Dinari's own claim, and no ANT-specific legal document was found to confirm it.
 
+The SEC's 8 Dec 2026 proposal (Release 34-107081) would state in rule text how a broker-dealer holds a customer's tokenized securities (possession by controlling the keys, or control at a listed location). It is a proposal, not in force, and the proposing release does not name Dinari or Dinari Securities ([SEC](https://www.sec.gov/rules-regulations/2026/12/s7-2026-41); [[topics/custody#broker-dealer-custody-of-tokens|Custody]]).
+
+## Buyer checklist facts (checked 9 Dec 2026, updated 12 Dec 2026)
+
+- **Broker-dealer.** Dinari Securities, LLC is registered with the SEC as a broker-dealer and is a member of FINRA and SIPC, per its Form CRS ([Dinari Securities Form CRS](https://files.brokercheck.finra.org/crs_329672.pdf)); BrokerCheck lists CRD 329672 and SEC 8-71215 ([BrokerCheck](https://files.brokercheck.finra.org/firm/firm_329672.pdf)).
+- **Custody.** "Custody lives at Alpaca Securities LLC, a FINRA-member broker-dealer (CRD# 288202 / SEC# 8-69928)" ([Dinari dShares](https://dinari.com/dshares)).
+- **Proof of reserves.** Dinari says "Reserve audits are performed by an independent Big 4 accounting firm to confirm 1:1 backing" ([Dinari dShares](https://dinari.com/dshares)). The firm is not named and the frequency is not stated; this is Dinari's own claim. Its reserve breakdown sits inside the Dinari app and was not read. The developer FAQ repeats that an independent Big Four firm audits the reserves, again without a frequency ([Dinari FAQs](https://docs.dinari.com/docs/faqs)).
+- **Fees.** Dinari Securities "charges a commission on each transaction that varies based on the notional value of the transaction" ([Dinari disclosures](https://dinari.com/us/disclosures)). Minimums for ordinary orders are not stated; Dinari's partner fee page lists a \$25,000 minimum only for partner OTC orders ([Dinari partner fees](https://docs.dinari.com/docs/fees)).
+- **Hours.** Dinari runs four sessions: regular, extended (pre-market 4:00 to 9:30 am ET and after-hours 4:00 to 8:00 pm ET), overnight (8:00 pm to 4:00 am ET) and an open weekend session from Friday 8:00 pm to Sunday 8:00 pm ET. Outside regular hours only limit orders are accepted, and the weekend session covers a subset of dShares ([Dinari trading hours](https://docs.dinari.com/docs/trading-hours); [Dinari 24/7](https://docs.dinari.com/docs/24-7-trading)). Dinari says it "operates entirely on regulated US exchanges and ATS's" in the regular, pre-market, post-market and overnight sessions, and that it "only draws and distributes official US exchange data and does not collect or use data from any purely on-chain trading of dShares" ([Dinari pricing and quotes](https://docs.dinari.com/docs/pricing-quotes)). A weekend order may be "resting on the Dinari order book or waiting to re-route to the broker when the weekend session ends" ([Dinari order types](https://docs.dinari.com/docs/order-type)).
+
 ## What this means for holders
 - You can sell or burn dShares for payment tokens (stablecoin proceeds); the custodian sells the share. No in-kind delivery of the share was found in issuer docs ([placing orders](https://docs.dinari.com/docs/placing-orders); [dShares](https://dinari.com/dshares)).
 - Eligible holders can vote the underlying shares through Broadridge's proxy process ([Broadridge](https://www.broadridge.com/press-release/2026/broadridge-brings-proxy-voting-to-dinaris-dshares-tokenized-us-equities)).
@@ -94,5 +104,14 @@ Public originals for the facts on this page.
 - <https://www.broadridge.com/press-release/2026/broadridge-brings-proxy-voting-to-dinaris-dshares-tokenized-us-equities>
 - <https://docs.dinari.com/docs/anthropic-ipo-faqs>
 - <https://dinari.com/blog/anthropic-is-coming-to-dshares>
+- <https://www.sec.gov/rules-regulations/2026/12/s7-2026-41>
+- <https://docs.dinari.com/docs/trading-hours>
+- <https://docs.dinari.com/docs/24-7-trading>
+- <https://dinari.com/us/disclosures>
+- <https://files.brokercheck.finra.org/crs_329672.pdf>
+- <https://files.brokercheck.finra.org/firm/firm_329672.pdf>
+- <https://docs.dinari.com/docs/pricing-quotes>
+- <https://docs.dinari.com/docs/order-type>
+- <https://docs.dinari.com/docs/fees>
 
-*Last checked 2026-11-19. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-12. Headline fields only; `unknown` means not yet verified from a source.*

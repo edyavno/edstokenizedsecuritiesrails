@@ -10,7 +10,7 @@ who_can_buy: KYC-verified investors in self-custody wallets
 num_assets: 3 on RWA.xyz
 structure_short: Issuer shares, TA record
 who_can_buy_short: KYC'd investors
-last_checked: '2026-12-04'
+last_checked: '2026-12-12'
 title: Superstate Opening Bell
 tags:
 - issuers
@@ -19,7 +19,7 @@ chain:
 - Ethereum
 - Solana
 status: live
-last_updated: '2026-12-04'
+last_updated: '2026-12-12'
 description: Superstate's Opening Bell puts real company shares on a blockchain, with Superstate keeping the official shareholder register.
 ---
 
@@ -28,7 +28,7 @@ description: Superstate's Opening Bell puts real company shares on a blockchain,
 > **Jurisdiction:** unknown  
 > **Chain:** Ethereum, Solana  
 > **Status:** live  
-> **Last updated:** 2026-12-04  
+> **Last updated:** 2026-12-12  
 
 | Field | Value |
 |---|---|
@@ -61,6 +61,13 @@ Superstate, Formation (described in the release as "Formation by Orca") and Cord
 ## APRIME: an Apollo-linked credit fund (3 Dec 2026)
 On 3 Dec 2026 Superstate announced APRIME, an open-ended fund managed by Superstate Advisers LLC that gives qualified purchasers access to Apollo's rated, multi-asset structured-credit program, Apollo Multi-Asset Prime Securities (AMAPS), with daily subscriptions and redemptions. Shares come in traditional book-entry form or as tokens on Tempo, Solana and Ethereum, built on Superstate's FundOS platform. Superstate Services LLC is the transfer agent; for tokenized shares it records ownership onchain in its own recordkeeping system, and the release says holders can transfer them among allowlisted wallets and, "as integrations go live," use them as collateral in approved DeFi venues. Apollo gives limited, non-discretionary sub-advisory services and says it does not market or endorse the fund ([Superstate](https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities)). This is a private fund for qualified purchasers, not a stock token.
 
+## Buyer checklist facts (checked 9 Dec 2026, updated 12 Dec 2026)
+
+- **Exit.** "Unlike funds, burning equity tokens does not trigger a payout. To sell your tokens you must use a supported DEX (if available)." Tokens can be converted back into book-entry shares ([Superstate docs](https://docs.superstate.com/investors/tokenized-equities)).
+- **Trading.** "Investors cannot trade directly on Superstate"; the investor portal links to supported decentralized exchanges ([Superstate docs](https://docs.superstate.com/issuers/opening-bell)). Trading hours and the off-hours price source are not stated.
+- **Register.** Superstate says it "maintains an SEC-compliant shareholder registry across book-entry holdings, tokenized holdings, and integrated DeFi protocols" ([Superstate docs](https://docs.superstate.com/issuers/opening-bell)). No independent audit or attestation of the register was found.
+- **Rights.** Superstate says shares issued directly to investors are recorded in the investor's name and "carry the same economic and governance rights as traditional shares" ([Superstate docs](https://docs.superstate.com/issuers/opening-bell)). Superstate's docs do not describe how dividends and votes reach token holders, but Exodus filed its Digital Transfer Agency Agreement with Superstate (dated 8 Aug 2025) as a 10-K exhibit. It says dividends are paid "in cash or additional Shares (or other agreed to form, such as stablecoins, in the future), at the election of each shareholder, as determined by the Issuer's Board of Directors", that "Superstate will coordinate with the RTA to process dividends, payments, and tax forms", and that Superstate "will coordinate with the RTA to enable shareholder communication and proxy material distribution" ([Exodus–Superstate agreement](https://www.sec.gov/Archives/edgar/data/1821534/000182153426000009/digitaltransferagencyagree.htm)). That is one issuer's agreement; others may differ. Broadridge said on 6 Apr 2026 that Galaxy would use its on-chain proxy voting, recorded on Broadridge's Avalanche-based chain, for its May annual meeting ([Broadridge](https://www.broadridge.com/press-release/2026/broadridge-live-with-on-chain-governance)).
+
 ## What this means for holders
 - Tokenized GLXY is the actual Class A share recorded by Superstate as SEC-registered [[concepts/glossary#transfer-agent|transfer agent]]: a [[concepts/glossary#native-token|native token]], not a [[concepts/glossary#wrapper|wrapper]] ([Galaxy](https://www.galaxy.com/newsroom/galaxy-superstate-launch-glxy-tokenized-public-shares)).
 - You need [[concepts/glossary#kyc|KYC]] and a self-custody [[concepts/glossary#wallet|wallet]] ([Superstate docs](https://docs.superstate.com/investors/tokenized-equities)).
@@ -83,5 +90,8 @@ Public originals for the facts on this page.
 - <https://superstate.com/newsroom/superstate-formation-and-corda-join-forces-to-launch-exposure-the-official-solana-rwa-launchpad>
 - <https://exposuretokens.com/>
 - <https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities>
+- <https://docs.superstate.com/issuers/opening-bell>
+- <https://www.sec.gov/Archives/edgar/data/1821534/000182153426000009/digitaltransferagencyagree.htm>
+- <https://www.broadridge.com/press-release/2026/broadridge-live-with-on-chain-governance>
 
-*Last checked 2026-12-04. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-12. Headline fields only; `unknown` means not yet verified from a source.*

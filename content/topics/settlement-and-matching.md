@@ -2,7 +2,7 @@
 title: Settlement & matching
 tags:
 - topics
-last_checked: '2026-12-07'
+last_checked: '2026-12-11'
 sources:
 - https://www.bankofengland.co.uk/paper/2026/cp/supervisory-expectations-for-ccps-seeking-to-accept-tokenised-collateral
 - https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live
@@ -69,6 +69,14 @@ sources:
 - https://dune.com/blog/overnight-stock-trading-onchain
 - https://www.nasdaq.com/23-5-trading
 - https://x.com/NYSE/status/2129728804537221147
+- https://www.tresor.economie.gouv.fr/Articles/fd7b153f-b200-496d-aced-cdea7209feaa/files/e9bc58c0-7da7-4368-9443-c7ba8776ab7d
+- https://www.tresor.economie.gouv.fr/Articles/2026/12/07/publication-du-rapport-franco-allemand-sur-l-avenir-de-la-finance-numerique
+- https://www.circle.com/blog/uk-regulators-allow-usdc-eurc-for-sandbox-settlement
+- https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox/digital-securities-sandbox-dashboard
+- https://www.nasdaq.com/press-release/nasdaq-launch-issuer-centric-venue-tokenized-equities-2026-12-10
+- https://www.nasdaq.com/products/digital-liquidity-networks/latitude-ats
+- https://www.euroclear.com/newsandinsights/en/press/2026/mr-35-euroclear-and-lch-pilot-out-of-hours-collateral-mobility-through-tokenisation.html
+- https://www.hqla-x.com/post/hqla-settles-its-first-securities-lending-transaction-on-the-canton-network
 description: How tokenized stock trades get matched and settled, and how that differs from today's next-day settlement.
 ---
 
@@ -83,6 +91,7 @@ On centralized exchanges, onchain DEXs, permissioned Tokenized Securities Venues
 - **Tokenized Securities Venues** run permissioned [[concepts/glossary#amm-automated-market-maker|AMM]] pools under the [[concepts/innovation-exemption|Innovation Exemption]]. Conditions include symbol and volume caps, a 30-day issuer objection window, and trading halts in step with the primary market ([SEC order 34-106402](https://www.sec.gov/files/rules/exorders/2026/34-106402.pdf)). See [[platforms-venues/okxice-tsv|OKXICE TSV]] and [[infrastructure/uniswap-permissioned-pools|Uniswap permissioned pools]].
 - **[[concepts/glossary#ats|ATS]]**: Figure's blockchain stock settles on Provenance in YLDS ([Figure 424(b)(4)](https://www.sec.gov/Archives/edgar/data/2064124/000162828026008786/figure-blockchain424b4.htm)); see [[issuers/figure-open|Figure OPEN]].
 - **National exchanges** trade tokenized and traditional shares on one order book with equal priority, settled through [[concepts/glossary#dtc|DTC]] ([[platforms-venues/nasdaq-tokenized-securities|Nasdaq]]; [SEC](https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf)).
+- **Planned: Nasdaq's Latitude ATS** (announced 10 Dec 2026; subject to regulatory approval): a separate [[concepts/glossary#ats|ATS]] for issuer-sponsored tokenized stocks (Nasdaq Equity Tokens), with "T+0 with intraday net settlement cycles through BNY and Payward" and "Initially the Canton network", where the issuer or its transfer agent keeps the official record. That is a different route from the DTC-pilot route above; it is not live, and Nasdaq expects a Q2 2027 launch ([Nasdaq release](https://www.nasdaq.com/press-release/nasdaq-launch-issuer-centric-venue-tokenized-equities-2026-12-10); [Nasdaq Latitude page](https://www.nasdaq.com/products/digital-liquidity-networks/latitude-ats); [[platforms-venues/nasdaq-tokenized-securities#latitude-ats-planned|Nasdaq]]).
 
 
 ## Do short sales of US equities still need a Reg SHO locate outside regular hours?
@@ -124,6 +133,10 @@ On 7 Dec 2026 the Bank of England, with the FCA and HM Treasury, published a pat
 
 On 7 Dec 2026 Clearstream and Euroclear announced plans for an open, DLT-based network for digitally native and tokenized assets: a common technical layer that initially connects the two and is designed to give other issuance platforms, market infrastructures and financial institutions access on equal terms. The first phase is targeted to be operational in 2028, subject to regulatory and legal approvals, with digitally native and tokenized Eurobonds as the first use case. Each keeps its own platforms and its regulated issuance and custody roles. It is a plan for bond infrastructure, not tokenized stocks ([Deutsche Börse release](https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Clearstream-and-Euroclear-to-Develop-a-European-Network-for-Digital-Assets-5811676)).
 
+The Franco-German Taskforce's 7 Dec 2026 report (recommendations, not law) ties settlement to central bank money: the Eurosystem should build on Pontes and progressively extend TARGET Services and collateral facilities towards continuous operation, since the report says central bank money on DLT platforms today is available only within T2 business hours. It also asks for common gateways between DLT platforms and existing infrastructure (CSDs, T2S) from early 2028 and for euro-denominated settlement tokens, noting that liquidity on DLT is "almost entirely denominated in US dollars" ([report](https://www.tresor.economie.gouv.fr/Articles/fd7b153f-b200-496d-aced-cdea7209feaa/files/e9bc58c0-7da7-4368-9443-c7ba8776ab7d); [French Treasury](https://www.tresor.economie.gouv.fr/Articles/2026/12/07/publication-du-rapport-franco-allemand-sur-l-avenir-de-la-finance-numerique)).
+
+Circle said on 8 Dec 2026 that the Bank of England and the FCA approved USDC and EURC as settlement assets for UK Digital Securities Sandbox participants, case by case. That is Circle's claim: the Bank's sandbox dashboard (last updated 7 Dec 2026) describes how firms can apply to use a named stablecoin but its page text names no stablecoin approval, and HM Treasury says stablecoins will be usable for sandbox settlement "from 2027" ([Circle](https://www.circle.com/blog/uk-regulators-allow-usdc-eurc-for-sandbox-settlement); [Bank of England dashboard](https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox/digital-securities-sandbox-dashboard); [HM Treasury](https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke)). See [[concepts/international|International regimes]].
+
 On 27 Nov 2026 Bank of Japan Executive Director Kazushige Kamiyama said the BoJ has launched a DLT Sandbox Project with holders of current accounts at the Bank. The use cases in focus include improving cross-border payments, strengthening domestic interbank settlement, and the funds settlement of tokenized Japanese government bonds. Tokenizing central bank money is one option; linking existing infrastructure with new platforms is another. The speech places this work against Japan's existing payment infrastructure, including large-value settlement through BOJ-NET ([BoJ speech](https://www.boj.or.jp/en/about/press/koen_2026/data/ko261127a.pdf)). See also [[topics/rules-by-jurisdiction|Rules by jurisdiction]] and [[concepts/international|International regimes]].
 
 On 25 Nov 2026 Hong Kong's CMU, the central securities depository, launched the CMU Digital Asset Platform, a DLT venue for debt-security issuance, secondary settlement, coupons and redemption, including tokenisation of existing bonds. Settlement is atomic on-chain delivery-versus-payment, with direct RTGS and CBDC interfaces and 24-hour multi-currency settlement using cash tokens. Ten named banks are the first direct participants. This is bond infrastructure, not tokenized stocks ([HKMA](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/); [CMU OmniClear](https://www.cmuomniclear.com/en/news-and-events/id/3941)).
@@ -157,6 +170,10 @@ The CFTC has scheduled an industry roundtable on derivatives markets moving to 2
 The Bank of England's 29 Oct 2026 consultation says UK [[concepts/glossary#ccp|CCPs]] can already accept tokenised forms of eligible collateral (cash, bonds and other instruments, gold) under existing rules. Its draft expectations cover liquidity, valuation and interoperability, settlement finality, credit and concentration risk, operational resilience, and custody. Liquidity must be judged separately from the underlying asset, since trading hours and conversion can affect a forced sale. It also asks about wider collateral such as stablecoins and tokenised money market funds. Closes 12 Feb 2027 ([Bank of England CP](https://www.bankofengland.co.uk/paper/2026/cp/supervisory-expectations-for-ccps-seeking-to-accept-tokenised-collateral)).
 
 On 23 Nov 2026 the ECB's Governing Council approved accepting marketable assets issued on DLT platforms licensed under the EU DLT Pilot Regime as eligible collateral for Eurosystem credit operations, if they meet the standard eligibility criteria and are made available via an eligible CSD link to a securities settlement system that complies with the CSDR and offers settlement in TARGET2-Securities. Licensed platforms will also have to meet dedicated Eurosystem requirements, for example on settlement-finality designation and outsourcing of critical functions. Details are expected in spring 2027, with implementation planned for June 2027 ([ECB](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html)). See [[concepts/international|International regimes]].
+
+**Out-of-hours collateral pilot (Euroclear and LCH, 8 Dec 2026).** Euroclear, LCH Ltd and LCH SA completed an "out-of-hours production pilot using tokenised non-cash collateral": clearing members J.P. Morgan, NatWest and Standard Chartered moved eligible government bonds from their Euroclear accounts onto Euroclear's Digital Financial Market Infrastructure platform and posted them as collateral to LCH wallets, outside traditional settlement windows. It was a pilot, not a live service ([Euroclear](https://www.euroclear.com/newsandinsights/en/press/2026/mr-35-euroclear-and-lch-pilot-out-of-hours-collateral-mobility-through-tokenisation.html)).
+
+**Securities lending with both legs settled together (HQLAx on Canton, 10 Dec 2026).** HQLAx said it settled its first securities lending transaction on the Canton Network, involving HSBC: a US Treasury loan leg and a triparty basket of equities were tokenized on its platform and exchanged onchain delivery-versus-delivery (securities against securities, at the same moment). The size and HSBC's exact role are not stated ([HQLAx](https://www.hqla-x.com/post/hqla-settles-its-first-securities-lending-transaction-on-the-canton-network)).
 
 ## How liquid are tokenized stocks?
 Coinbase Institutional's research team noted that tokenized-stock order books remain thin, with [[concepts/glossary#slippage|slippage]] and volatility significantly higher than in the underlying equity, especially post-market or under stress. It also flagged [[concepts/glossary#oracle|oracle]] errors or lags as a risk to token/collateral equivalence ([Coinbase Institutional](https://www.coinbase.com/institutional/research-insights/research/market-intelligence/major-trends-in-tokenization), 10 Jan 2026).
@@ -252,3 +269,10 @@ Public originals for the facts on this page.
 - <https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Clearstream-and-Euroclear-to-Develop-a-European-Network-for-Digital-Assets-5811676>
 - <https://dune.com/blog/overnight-stock-trading-onchain>
 - <https://www.nasdaq.com/23-5-trading>
+- <https://www.tresor.economie.gouv.fr/Articles/fd7b153f-b200-496d-aced-cdea7209feaa/files/e9bc58c0-7da7-4368-9443-c7ba8776ab7d>
+- <https://www.tresor.economie.gouv.fr/Articles/2026/12/07/publication-du-rapport-franco-allemand-sur-l-avenir-de-la-finance-numerique>
+- <https://www.circle.com/blog/uk-regulators-allow-usdc-eurc-for-sandbox-settlement>
+- <https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox/digital-securities-sandbox-dashboard>
+- <https://www.nasdaq.com/press-release/nasdaq-launch-issuer-centric-venue-tokenized-equities-2026-12-10>
+- <https://www.nasdaq.com/products/digital-liquidity-networks/latitude-ats>
+- <https://www.euroclear.com/newsandinsights/en/press/2026/mr-35-euroclear-and-lch-pilot-out-of-hours-collateral-mobility-through-tokenisation.html>

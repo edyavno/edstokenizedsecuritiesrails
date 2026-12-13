@@ -8,14 +8,14 @@ who_can_buy: Broker API described as available to a network of over 300 broker p
 num_assets: unknown
 structure_short: US BD custody and clearing, including digital asset securities
 who_can_buy_short: B2B (broker partners and API users), subject to regulatory requirements
-last_checked: '2026-12-03'
+last_checked: '2026-12-11'
 title: Alpaca
 tags:
 - infrastructure
 type: infrastructure
 chain: unknown
 status: FINRA CMA approved to custody, clear and trade digital asset securities, per Alpaca 2 Dec 2026; Broker API and Trading API tokenized-stock offers remain subject to applicable regulatory requirements
-last_updated: '2026-12-03'
+last_updated: '2026-12-11'
 description: Alpaca is a US broker-dealer that, on its own account, custodies the shares behind many tokenized stocks.
 ---
 
@@ -24,7 +24,7 @@ description: Alpaca is a US broker-dealer that, on its own account, custodies th
 > **Jurisdiction:** United States  
 > **Chain:** unknown  
 > **Status:** FINRA CMA approved to custody, clear and trade digital asset securities, per Alpaca 2 Dec 2026; Broker API and Trading API tokenized-stock offers remain subject to applicable regulatory requirements  
-> **Last updated:** 2026-12-03  
+> **Last updated:** 2026-12-11  
 
 | Field | Value |
 |---|---|
@@ -40,6 +40,9 @@ description: Alpaca is a US broker-dealer that, on its own account, custodies th
 
 Alpaca Securities LLC, which does business as Alpaca Clearing, is a wholly owned subsidiary of AlpacaDB, Inc. ([Alpaca](https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/)). The FINRA BrokerCheck report for the firm lists CRD 288202 and SEC 8-69928, a Delaware formation date of 15 Mar 2017, AlpacaDB, Inc. as sole member, and "Alpaca Clearing" as another name of the firm ([BrokerCheck](https://files.brokercheck.finra.org/firm/firm_288202.pdf)).
 
+## Short to Mint on ITN (10 Dec 2026)
+Alpaca said eligible market makers can now mint tokens through ITN "even beyond owned long stock". The request is the normal ITN mint request: within the long position, longs are used and no short opens; above it, with Short to Mint enabled, "the excess becomes a negative position on the market maker account", the shares are journaled to the issuer's Alpaca account as an internal transfer, and the issuer mints tokens to the market maker's wallet. "No sell-short order hits the public market, and there is no market print through the order API." Alpaca checks that the account may short, that the stock is Easy-To-Borrow (ETB) at the time of the mint, and that equity stays above the greater of initial and maintenance margin; it is also subject to issuer authorization. The market maker later closes the short by buying to cover, delivering shares, redeeming tokens or borrowing. Alpaca's stated aim is weekend liquidity, when token markets are open and US exchanges are not ([Alpaca](https://alpaca.markets/blog/short-to-mint-itn-weekend-liquidity/)). Alpaca's authorized-participant guide, as retrieved on 11 Dec 2026, still describes only the standard flow, in which the AP must "have enough underlying position to mint" ([AP guide](https://docs.alpaca.markets/us/docs/tokenization-guide-for-authorized-participant)).
+
 ## FINRA approval to custody and clear digital asset securities (2 Dec 2026)
 
 On 2 Dec 2026 Alpaca said FINRA had approved Alpaca Clearing's continuing membership application (CMA), "enabling Alpaca to custody, clear, and trade digital asset securities, including tokenized stocks, directly inside a regulated US brokerage framework." Until then, "Alpaca's partners could clear and custody the underlying shares through Alpaca while the tokenized stocks sat elsewhere." With the approval, "Alpaca can hold both the tokenized stock and the underlying share within a single regulated brokerage framework at Alpaca Clearing" ([Alpaca](https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/)).
@@ -51,6 +54,8 @@ What Alpaca says that unlocks, with its own qualifications:
 - The same post says investors "will soon be able to" trade tokenized stocks through partner platforms or the Trading API, with the full stack cleared and custodied in a FINRA-member framework ([Alpaca](https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/)).
 
 CoinDesk, in an interview with Alpaca's co-founder and CEO, Yoshi Yokokawa, reports that Alpaca said FINRA approved it to handle digital securities through three clearing models, "covering its own customers, other brokers and platforms that pool customer holdings in shared accounts." Yokokawa is quoted: "This means that tokenized equities and their underlying shares can now sit inside a single regulated brokerage framework," and "The key distinction is that this approval addresses how we can handle these digital asset securities, rather than how they are tokenized or what rights they confer." CoinDesk also writes that the approval "doesn't automatically put them on the same custody and settlement systems used for traditional stocks" ([CoinDesk](https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs)).
+
+The SEC's 8 Dec 2026 proposal (Release 34-107081) would state in rule text how a broker-dealer holds a customer's tokenized securities (possession by controlling the keys, or control at a listed location). It is a proposal, not in force, and the proposing release does not name Alpaca ([SEC](https://www.sec.gov/rules-regulations/2026/12/s7-2026-41); [[topics/custody#broker-dealer-custody-of-tokens|Custody]]).
 
 ## What BrokerCheck shows
 
@@ -86,5 +91,7 @@ Public originals for the facts on this page.
 - <https://docs.alpaca.markets/us/docs/tokenization-guide-for-authorized-participant>
 - <https://www.theblock.co/news/business/2026-11-17-alpaca-says-tokenization-network-tops-10-billion-minting-redemption-volume-442667>
 - <https://www.youtube.com/watch?v=c8VAgn88uqs>
+- <https://www.sec.gov/rules-regulations/2026/12/s7-2026-41>
+- <https://alpaca.markets/blog/short-to-mint-itn-weekend-liquidity/>
 
-*Last checked 2026-12-03. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-11. Headline fields only; `unknown` means not yet verified from a source.*

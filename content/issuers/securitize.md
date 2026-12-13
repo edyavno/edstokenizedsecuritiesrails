@@ -13,7 +13,7 @@ who_can_buy: Eligible investors in the United States, the European Union and oth
 num_assets: More than 50 U.S. equities (Securitize, 19 Nov 2026); 25 on 2 Nov 2026
 structure_short: Security entitlements + issuer shares
 who_can_buy_short: Issuer-specific
-last_checked: '2026-12-04'
+last_checked: '2026-12-12'
 title: Securitize (issuer-sponsored shares)
 tags:
 - issuers
@@ -25,7 +25,7 @@ chain:
 - Avalanche (per Zerion, secondary)
 - XLayer (OKXICE TSV tokenizer role)
 status: live (Securitize Stocks launched 2026-10-08)
-last_updated: '2026-12-04'
+last_updated: '2026-12-12'
 description: Securitize acts as transfer agent and tokenization platform for funds and companies that issue tokens.
 ---
 
@@ -34,7 +34,7 @@ description: Securitize acts as transfer agent and tokenization platform for fun
 > **Jurisdiction:** unknown  
 > **Chain:** Algorand (Exodus), Ethereum (per Zerion, secondary), Solana (per Zerion, secondary), Avalanche (per Zerion, secondary), XLayer (OKXICE TSV tokenizer role)  
 > **Status:** live (Securitize Stocks launched 2026-10-08)  
-> **Last updated:** 2026-12-04  
+> **Last updated:** 2026-12-12  
 
 | Field | Value |
 |---|---|
@@ -58,6 +58,8 @@ Securitize Stocks, launched on 8 Oct 2026, are UCC Article 8 security entitlemen
 They launched on [[concepts/glossary#solana|Solana]], settled in USDC, through Securitize's [[concepts/glossary#broker-dealer|broker-dealer]]; Jump makes markets on the PropAMM; conversion to direct registration where available; an NYSE venue was planned in that launch release ([PR Newswire](https://www.prnewswire.com/news-releases/securitize-launches-global-onchain-trading-of-us-stocks-with-security-entitlements-302902107.html); [RQD](https://rqdclearing.com/securitize-launches-global-onchain-trading-of-u-s-stocks-with-security-entitlements/)). The structure is called a convertible [[concepts/glossary#entitlement-token|entitlement token]] (CET). Securitize says it is open to eligible investors in the US, EU and other permitted jurisdictions, the backing shares will not be lent out, and lending and collateral use on markets like Aave is planned ([PR Newswire](https://www.prnewswire.com/news-releases/securitize-launches-global-onchain-trading-of-us-stocks-with-security-entitlements-302902107.html)). Official Aave sources reviewed on 23 Nov 2026 still do not list Securitize stock entitlement tokens as Aave collateral. Separately, on 24 Nov 2026 Securitize said HINC, a Neuberger Berman high-yield fund token it administers, "is live on @aave Horizon" and that eligible investors can use it as collateral to borrow USDC, GHO and RLUSD; HINC is not a Securitize Stocks entitlement token ([Securitize on X](https://x.com/Securitize/status/2125228557848723756); [HINC ARFC](https://governance.aave.com/t/arfc-onboard-hinc-neuberger-securitize-high-income-tokenized-fund-to-aave-horizon/25500)). CoinDesk reported 12 companies at launch ([CoinDesk](https://www.coindesk.com/business/2026/10/08/securitize-brings-apple-nvidia-and-tesla-to-solana-with-nyse-trading-in-the-works), news). A 2 Nov 2026 Securitize release says a second wave adds 13 security-entitlement tokens on Solana, bringing the total offering to 25 stocks for eligible investors in the United States, the European Union and other permitted jurisdictions. The 13 names added are Arista Networks (ANET), Flex Ltd. (FLEX), Exxon Mobil (XOM), GameStop (GME), Johnson & Johnson (JNJ), Lockheed Martin (LMT), Lumentum (LITE), Merck & Co. (MRK), Salesforce (CRM), Seagate Technology (STX), Texas Instruments (TXN), The Walt Disney Company (DIS) and Uber Technologies (UBER). The release says those join the original 12 launched in October: AAPL, MSFT, NVDA, GOOG, TSLA, META, AMZN, NFLX, CRCL, SPCX, MSTR and PLTR ([Securitize](https://investors.securitize.io/news/news-details/2026/Securitize-Expands-Onchain-U-S--Stock-Offering-to-25-Equities/default.aspx)).
 
 Securitize's Q3 2026 10-Q says its broker-dealer, Securitize Markets, received FINRA approval to custody tokenized securities after SEC staff's December 2025 custody statement ([10-Q](https://www.sec.gov/Archives/edgar/data/2094496/000162828026073910/secz-20260930.htm)).
+
+The SEC's 8 Dec 2026 proposal (Release 34-107081) would state in rule text how a broker-dealer holds a customer's tokenized securities (possession by controlling the keys, or control at a listed location). It is a proposal, not in force, and the proposing release does not name Securitize or Securitize Markets ([SEC](https://www.sec.gov/rules-regulations/2026/12/s7-2026-41); [[topics/custody#broker-dealer-custody-of-tokens|Custody]]).
 
 On 16 Nov 2026, Apple's dividend pay date, Securitize paid that dividend in USDC on Solana to holders of its Apple token; see [[topics/corporate-actions-and-dividends#securitize-apple-dividend-16-nov-2026|Corporate actions]] for the reported figures ([Bitquery](https://bitquery.io/investigations/securitize-apple-dividend-onchain); [Carlos Domingo on X](https://x.com/carlosdomingo/status/2123822462194643349)).
 
@@ -89,11 +91,23 @@ The article also says the exemption requires a public notice at least 30 calenda
 
 On 12 Nov 2026 Securitize filed a comment letter on the Innovation Exemption (File 4-927). It supports testing AMM-based TSVs and says it does not itself need the relief, because it already trades tokenized securities onchain under existing rules. The letter asks the SEC to require permissioning in the token itself rather than only in a pool allowlist, with freeze, burn and reissue as the fallback; to explicitly permit PropAMMs; to define "permissionless" with objective criteria; and to let issuers waive the 30-day wait by affirmative consent ([Securitize letter](https://www.sec.gov/comments/S7-2026-32/4927-1134705-4042498.pdf)). That is advocacy, not a change to the order; see [[concepts/innovation-exemption|Innovation Exemption]].
 
+## Buyer checklist facts (checked 9 Dec 2026, updated 12 Dec 2026)
+
+- **Pricing and eligibility.** Securitize's Stocks API docs (beta) say Securitize Markets, the broker-dealer of record, "decides who may trade, prices each order, executes it and reports it," screens every investor against sanctions and PEP lists, and that a signed price lasts about 20 seconds ([Securitize Stocks API](https://developers.securitize.io/stocks-api/overview)).
+- **Proof of reserves.** No attestation or proof-of-reserves report was found in the press releases, the 10-Q or the Stocks API docs checked on 9 Dec 2026. Securitize Markets' Form CRS (updated 20 Oct 2026) says the shares behind its Convertible Entitlement Tokens "are held in an omnibus account at BNY Mellon in the name of Securitize Markets, LLC for the benefit of its customers and are reconciled one-for-one against outstanding tokens"; that is the firm's own reconciliation, not a third-party attestation ([Securitize Markets Form CRS](https://files.brokercheck.finra.org/crs_283256.pdf)).
+- **Conversion terms.** The Form CRS says Securitize Stocks are Convertible Entitlement Tokens, and that one "may be converted into direct registration of the Reference Security in your name if, and only if, the issuer of the Reference Security elects to permit conversion. You have no right to require conversion, the issuer may never make that election, and the timing and terms of any conversion will be determined by the issuer." The firm requires no minimum account size, but "certain products or transactions may have minimum quantity or dollar value requirements or incur minimum fees" ([Securitize Markets Form CRS](https://files.brokercheck.finra.org/crs_283256.pdf)).
+
 ## What this means for holders
 - Securitize Stocks are UCC Article 8 security entitlements backed 1:1, held through Securitize's broker-dealer, on Solana and settled in USDC ([PR Newswire](https://www.prnewswire.com/news-releases/securitize-launches-global-onchain-trading-of-us-stocks-with-security-entitlements-302902107.html)).
 - Where available, holders can convert to direct registration, i.e. hold the share on the company's register ([PR Newswire](https://www.prnewswire.com/news-releases/securitize-launches-global-onchain-trading-of-us-stocks-with-security-entitlements-302902107.html)).
 - Eligible investors in the US, EU and other permitted jurisdictions, subject to local rules ([PR Newswire](https://www.prnewswire.com/news-releases/securitize-launches-global-onchain-trading-of-us-stocks-with-security-entitlements-302902107.html)).
 - The shares backing the tokens are not lent out ([PR Newswire](https://www.prnewswire.com/news-releases/securitize-launches-global-onchain-trading-of-us-stocks-with-security-entitlements-302902107.html)).
+
+## Abu Dhabi: Finstreet stake and Hanwha MoU (Dec 2026)
+On 10 Dec 2026 Securitize said it had made a minority equity investment in Finstreet Limited, an Abu Dhabi group whose subsidiaries, regulated by the FSRA in ADGM, operate a multilateral trading facility, a central securities depository and a digital settlement facility. Securitize is to be Finstreet's preferred tokenization partner, and Finstreet Securitize's preferred partner for trading venue, custody, settlement and distribution in the territories covered; each product needs separate commercial arrangements and regulatory approvals ([Securitize](https://investors.securitize.io/news/news-details/2026/Securitize-and-Finstreet-Announce-Strategic-Partnership-to-Expand-Access-to-Tokenized-Capital-Markets/default.aspx)). Separately, at Abu Dhabi Finance Week Securitize signed a three-way memorandum of understanding with Finstreet and Hanwha Investment & Securities to explore distributing tokenized investment products across the Middle East and Asia, with Hanwha selecting products and Finstreet's regulated subsidiaries handling primary distribution, trading and custody ([Securitize on X](https://x.com/Securitize/status/2130824930174636263)). Both are plans: no product, chain, date or value has been announced.
+
+## BlackRock OnChain Shares dealer application (filed 10 Dec 2026)
+Securitize Markets is a co-applicant in BlackRock's 10 Dec 2026 application for SEC relief that would let a dealer trade OnChain Shares of BlackRock government money market funds from its own inventory at \$1.00 per share, continuously, instead of at the next NAV; Securitize Transfer Agent is the transfer agent for one of the two funds (BRSRV). It is filed, not granted. Details are on [[comparisons/buidl-precedent|BUIDL (adjacent fund precedent)]] ([SEC filing](https://www.sec.gov/Archives/edgar/data/97098/000119312526493369/d143094d40app.htm)). Separately, Securitize said BUIDL went live on ADI Chain on 10 Dec 2026, its 10th network ([Securitize on X](https://x.com/Securitize/status/2131063412528415147)).
 
 ## NYSE digital transfer agent
 On 24 Mar 2026 NYSE named Securitize the first digital transfer agent eligible to mint blockchain-native securities for corporate or ETF issuers on its planned tokenized securities platform, with Securitize Markets expected to join as a broker-dealer ([ICE](https://ir.theice.com/press/news-details/2026/New-York-Stock-Exchange-and-Securitize-Agree-to-Memorandum-of-Understanding-to-Support-Tokenized-Securities/default.aspx)). By 2 Nov 2026 NYSE had five more transfer agent partners ([[platforms-venues/nyse-ice-tokenized-platform#transfer-agent-partners|NYSE / ICE]]).
@@ -132,5 +146,10 @@ Public originals for the facts on this page.
 - <https://bitquery.io/investigations/securitize-apple-dividend-onchain>
 - <https://governance.aave.com/t/al-development-update-october-2026/25979>
 - <https://governance.aave.com/t/arfc-onboard-hinc-neuberger-securitize-high-income-tokenized-fund-to-aave-horizon/25500>
+- <https://www.sec.gov/rules-regulations/2026/12/s7-2026-41>
+- <https://developers.securitize.io/stocks-api/overview>
+- <https://investors.securitize.io/news/news-details/2026/Securitize-and-Finstreet-Announce-Strategic-Partnership-to-Expand-Access-to-Tokenized-Capital-Markets/default.aspx>
+- <https://www.sec.gov/Archives/edgar/data/97098/000119312526493369/d143094d40app.htm>
+- <https://files.brokercheck.finra.org/crs_283256.pdf>
 
-*Last checked 2026-12-04. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-12. Headline fields only; `unknown` means not yet verified from a source.*

@@ -4,7 +4,7 @@ type: comparison
 description: Published trading-volume figures for tokenized stocks, by venue and issuer, each dated and sourced. Not like-for-like and not a league table.
 tags:
 - comparisons
-last_checked: '2026-12-07'
+last_checked: '2026-12-11'
 sources:
 - https://s3.us-east-1.amazonaws.com/static.bitwiseinvestments.com/Research/Bitwise-Staking-Report-Q4-2026.pdf
 - https://bitwiseinvestments.com/crypto-market-insights/the-bitwise-staking-report-q4-2026
@@ -24,6 +24,10 @@ sources:
 - https://www.okx.com/en-us/learn/okxice-tsv-launch
 - https://www.theblock.co/news/business/2026-11-17-alpaca-says-tokenization-network-tops-10-billion-minting-redemption-volume-442667
 - https://dune.com/blog/overnight-stock-trading-onchain
+- https://www.nasdaq.com/press-release/nasdaq-launch-issuer-centric-venue-tokenized-equities-2026-12-10
+- https://x.com/RobinhoodCrypto/status/2130744726248935849
+- https://www.globenewswire.com/news-release/2026/12/10/3419048/0/en/dune-launches-dune-markets-a-consolidated-view-of-the-onchain-financial-markets.html
+- https://dune.com/markets
 ---
 
 *In plain English: some venues publish trading volume, but the numbers are not like-for-like and this is not a league table.*
@@ -52,7 +56,7 @@ Published figures are not like-for-like and are not a league table. The largest 
 | [[platforms-venues/okxice-tsv\|OKXICE TSV]] | — | Not published | Announced launch beginning 23 Nov 2026; not yet trading as of the 11 Nov announcement | [OKX, 11 Nov 2026](https://www.okx.com/en-us/learn/okxice-tsv-launch); public notices; no volume series found | — | — |
 | [[platforms-venues/tsv-llc\|TSV LLC / Tradecraft]] | — | Not published | First CNTN trades announced | Official notices and the CNTN release; no ongoing volume series found | — | — |
 | [[platforms-venues/formation-securities\|Formation Securities]] | — | Not published | Not yet a live volume series | Notice only | — | — |
-| [[platforms-venues/nasdaq-tokenized-securities\|Nasdaq]] (NETs) | — | Not published | Expected Q2 2027 | — | — | Not live. |
+| [[platforms-venues/nasdaq-tokenized-securities#latitude-ats-planned\|Nasdaq Latitude ATS]] (NETs) | — | Not published | Launch expected Q2 2027, subject to regulatory approval | [Nasdaq release, 10 Dec 2026](https://www.nasdaq.com/press-release/nasdaq-launch-issuer-centric-venue-tokenized-equities-2026-12-10) | — | Planned, not live. |
 | [[platforms-venues/nyse-ice-tokenized-platform\|NYSE-affiliated platform]] | — | Not published | Subject to approvals | — | — | Not live. |
 | [[platforms-venues/bullish\|Bullish Exchange]] | Tokenized BLSH | Not published | First trades 12 Aug 2026 | Company launch materials confirm trades, not a total | — | — |
 
@@ -69,6 +73,9 @@ These rows help interpret the table. They should not be added into a ranking.
 | Alpaca Instant Tokenization Network (mint/redeem layer, incl. xStocks) | Cumulative minting and redemption, not trading | More than \$10B | Cumulative, just over a year to 17 Nov 2026 | [The Block](https://www.theblock.co/news/business/2026-11-17-alpaca-says-tokenization-network-tops-10-billion-minting-redemption-volume-442667) | Company claim via news | Alpaca co-founder Hitoshi Harada's own figure. It excludes secondary-market trades, which he said were much larger. Not venue volume; do not add to the table. |
 | Ondo, election night | Relative volume | "About 10x its usual volume after the closing bell" | 4 Nov 2026 | [Ondo on X](https://x.com/Ondo/status/2118090005071396987), already noted on the [[issuers/ondo-global-markets|Ondo]] page | Company-reported | No absolute dollar figure. |
 | Dune (onchain US-stock volume while US exchanges were closed) | Off-hours share of onchain volume; total onchain US-stock volume | 38% of tokenized-spot volume and 24% of Hyperliquid HIP-3 perpetual volume traded while every US exchange was closed; total \$209B (\$37B spot, \$172B perps) | 24 Aug to 22 Nov 2026 | [Dune, 1 Dec 2026](https://dune.com/blog/overnight-stock-trading-onchain) | Third-party analysis (data vendor) | Dune's own figures; method and datasets not checked. The perp share is perpetual futures, not tokens, and the totals are not venue volumes: do not add them to the table above. Dune says the new 23/5 exchange session covers about half of the off-hours volume and weekends remain; it puts overnight onchain volume at 12% of perpetual and 16% of spot volume. Robinhood Stock Tokens (34%) and bStocks (29%) led overnight spot volume, by its count. |
+| [[issuers/robinhood-stock-tokens\|Robinhood Stock Tokens]], by session | Share of Stock Token trading by session | 63% outside normal market hours: pre-market 18.38%, overnight 17.71%, weekends and holidays 15.63%, after hours 12.20%; regular session 36.07% | Nov 2026 | [Robinhood Crypto on X, 9 Dec 2026](https://x.com/RobinhoodCrypto/status/2130744726248935849) | Company-published (chart credited to Entropy Advisors) | Shares only, no dollar total; the post does not say whether they are of dollar volume or trade count. |
+
+**Tracker (link only).** On 10 Dec 2026 Dune launched [Dune Markets](https://dune.com/markets), public pages that map tokenized stocks, tokenized funds and onchain derivatives to their underlying assets across venues and chains ([Dune](https://www.globenewswire.com/news-release/2026/12/10/3419048/0/en/dune-launches-dune-markets-a-consolidated-view-of-the-onchain-financial-markets.html)). It is listed here as a place to look; this page does not cite its figures yet.
 
 ## Synthetic equity perps (not spot tokens)
 
@@ -113,3 +120,6 @@ Public originals for the facts on this page.
 - <https://www.imf.org/-/media/files/publications/gfsr/2026/october/english/ch3.pdf>
 - <https://www.theblock.co/news/business/2026-11-17-alpaca-says-tokenization-network-tops-10-billion-minting-redemption-volume-442667>
 - <https://dune.com/blog/overnight-stock-trading-onchain>
+- <https://www.nasdaq.com/press-release/nasdaq-launch-issuer-centric-venue-tokenized-equities-2026-12-10>
+- <https://www.globenewswire.com/news-release/2026/12/10/3419048/0/en/dune-launches-dune-markets-a-consolidated-view-of-the-onchain-financial-markets.html>
+- <https://dune.com/markets>

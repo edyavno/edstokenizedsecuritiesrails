@@ -8,14 +8,14 @@ who_can_buy: Customers of broker-dealers that clear through Prometheum Capital; 
 num_assets: unknown
 structure_short: Broker-dealer clearing + ATS
 who_can_buy_short: Via broker-dealers
-last_checked: '2026-11-09'
+last_checked: '2026-12-09'
 title: Prometheum
 tags:
 - platforms-venues
 type: venue
 chain: unknown
 status: Correspondent clearing offered (pages read 9 Nov 2026)
-last_updated: '2026-11-09'
+last_updated: '2026-12-09'
 description: Prometheum lets ordinary US brokers offer tokenized securities by clearing and holding them for those brokers, under the same customer-protection rules as…
 ---
 
@@ -24,7 +24,7 @@ description: Prometheum lets ordinary US brokers offer tokenized securities by c
 > **Jurisdiction:** United States  
 > **Chain:** unknown  
 > **Status:** Correspondent clearing offered (pages read 9 Nov 2026)  
-> **Last updated:** 2026-11-09  
+> **Last updated:** 2026-12-09  
 
 | Field | Value |
 |---|---|
@@ -45,6 +45,9 @@ Prometheum Capital, a FINRA member and SEC-registered [[concepts/glossary#broker
 - The Prometheum [[concepts/glossary#ats|ATS]] "does not trade against its customers or make markets"; customer funds and blockchain securities are kept separate under 15c3-3 ([Prometheum ATS](https://www.prometheum.com/trading)).
 - Prometheum describes ATS settlement as instant (T+0) and offers a WebSocket trade API ([Prometheum ATS](https://www.prometheum.com/trading)).
 
+## Federated Hermes partnership (13 Oct 2026)
+Prometheum and Federated Hermes announced a planned partnership to issue tokenized securities funds through Prometheum's SEC-registered, FINRA-member broker-dealer subsidiaries. ProFinancial, Inc. will support distribution, and Prometheum Capital LLC will custody, clear and settle the products and make them available to introducing broker-dealers through its correspondent clearing platform. The firms expect the first tokenized fund product in Q1 2027 ([Prometheum](https://www.prometheum.com/press-releases/prometheum-and-federated-hermes-announce-strategic-partnership-to-issue-tokenized-securities-funds)).
+
 This is the US broker-dealer-native model: eligibility, custody and books sit with a regulated broker rather than in the token. See [[concepts/legal-taxonomy|Legal taxonomy]] and [[comparisons/trading-venue-architectures|Trading venue architectures]].
 
 ## What this means for holders
@@ -56,5 +59,6 @@ Public originals for the facts on this page.
 
 - <https://www.prometheum.com/correspondent-clearing>
 - <https://www.prometheum.com/trading>
+- <https://www.prometheum.com/press-releases/prometheum-and-federated-hermes-announce-strategic-partnership-to-issue-tokenized-securities-funds>
 
-*Last checked 2026-11-09. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-09. Headline fields only; `unknown` means not yet verified from a source.*

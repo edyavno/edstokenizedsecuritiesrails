@@ -8,14 +8,14 @@ who_can_buy: DTC participants (20 signed at launch, 28 Oct 2026); clients of Par
 num_assets: '34 securities at launch (~$30T eligible): select Russell 1000 equities, ETFs, Treasuries'
 structure_short: Depository pilot
 who_can_buy_short: DTC participants
-last_checked: '2026-12-04'
+last_checked: '2026-12-09'
 title: 'DTCC Tokenization Service (DTS): the DTC tokenization pilot'
 tags:
 - infrastructure
 type: infrastructure
 chain: 'At launch: Canton Network, Besu (DTCC private network); 2027: Stellar, Arc (Circle); Solana planned for the second half of 2027 (DTCC, 12 Nov 2026)'
 status: pilot (SEC no-action letter 2025-12-11)
-last_updated: '2026-12-04'
+last_updated: '2026-12-09'
 description: The DTCC Tokenization Service (DTS) went live on 28 Oct 2026. DTC turns eligible DTC-held securities into tokenized entitlements on Canton and DTCC's private Besu network, under an 11 Dec 2025 SEC no-action letter.
 ---
 
@@ -24,7 +24,7 @@ description: The DTCC Tokenization Service (DTS) went live on 28 Oct 2026. DTC t
 > **Jurisdiction:** United States  
 > **Chain:** At launch: Canton Network, Besu (DTCC private network); 2027: Stellar, Arc (Circle); Solana planned for the second half of 2027 (DTCC, 12 Nov 2026)  
 > **Status:** pilot (SEC no-action letter 2025-12-11)  
-> **Last updated:** 2026-12-04  
+> **Last updated:** 2026-12-09  
 
 | Field | Value |
 |---|---|
@@ -103,8 +103,12 @@ DTC filed on 29 Sep 2026 to modernize the [[concepts/glossary#direct-registratio
 
 Securitize's 25 Oct comment letter notes the filing does not mention DTC's tokenization service, and asks for a one-step burn-and-withdraw instruction, published processing times, [[concepts/glossary#dwac|DWAC]] modernization, a broker timing expectation, and a fast return to [[concepts/glossary#street-name|street name]] ([[issuers/securitize|Securitize]]; [Securitize letter](https://www.sec.gov/comments/SR-DTC-2026-012/srdtc2026012-1108719-3924407.pdf)).
 
+## Proxy voting and asset servicing (announced 7 Dec 2026)
+On 7 Dec 2026 DTCC and [[infrastructure/broadridge|Broadridge]] announced a collaboration to bring on-chain asset servicing and governance to tokenized securities, starting with proxy voting for assets tokenized through DTS. They plan to launch proxy voting in the first half of 2027, "pending any necessary regulatory review and approval". It would use Broadridge's proxy servicing standard and smart contracts to connect DTC-tokenized equities with meeting agendas, voting rules and verifiable results, through the ProxyVote and ProxyEdge platforms shareholders already use, and is described as chain-agnostic. The release says shareholders would have "the same rights and voting experience across traditional and DTC-tokenized securities", that Broadridge has integrated and tested its proxy-voting smart contracts in the DTCC Launchpad environment, and that it is the first service provider to collaborate with DTCC on this. It is an announced plan, not a live service ([DTCC](https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance)).
+
 ## Watch
 - Go-live: done, 28 Oct 2026 ([DTCC](https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live)). Next: new participants, added securities beyond the launch 34, and 2027 networks (Stellar, Arc, and Solana in the second half of 2027). In a 1 Dec 2026 interview Sullivan said the eligible set had passed 50 assets, that corporate actions are among features under consideration, and that the Collateral AppChain is due early next year (interview statements, not a DTCC release).
+- Proxy voting: planned for the first half of 2027 with Broadridge, pending regulatory review; announced 7 Dec 2026 ([DTCC](https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance)).
 - DRS modernization: the November 2026 implementation was postponed. Watch for the later Important Notice with the exact date (expected no later than 30 Jun 2027, subject to regulatory approval), whether the SEC approves SR-DTC-2026-012, and whether DTC responds to the Securitize letter ([DTC notice B#25240-26](https://files.dtcc.com/download/assets/25240-26/306b2894da2f11f192c2a2d2c72ada28)).
 - First named users: 20 participants named 28 Oct 2026 (see Live). After go-live, Morgan Stanley said it had tokenized US equities and Treasuries through DTS (company claim, [Morgan Stanley on X](https://x.com/MorganStanley/status/2117727271377125454)); Société Générale described a \$10 million tokenized-Treasury collateral use on Canton from the soft launch ([Société Générale](https://wholesale.banking.societegenerale.com/fileadmin/user_upload/groupe_AMER/pdf/Societe_Generale_Completes_Tokenized_US_Treasury_Collateral_Transaction_on_Canton.pdf)); Alpaca described July trial activity in SPY and CRCL (company claim, [Alpaca](https://alpaca.markets/blog/alpaca-joins-launch-of-dtcc-tokenization-service/)). Watch for which participants tokenize client positions on an ongoing basis.
 - Kimber Digital Securities LLC, a Plume affiliate, said on 10 Nov 2026 that it is now an SEC-registered broker-dealer and a FINRA member, that Plume has been a member of the DTCC Digital Assets Solutions Industry Working Group since August, and that it plans tokens which would record a customer's security entitlement against the firm, with a matching entitlement at DTC. The release states that access to DTC tokenized entitlements is under development and may not yet be available, and it does not give a launch date ([PR Newswire](https://www.prnewswire.com/news-releases/kimber-digital-securities-becomes-a-registered-broker-dealer-bringing-real-us-securities-onchain-302935166.html)).
@@ -139,5 +143,6 @@ Public originals for the facts on this page.
 - <https://www.theblock.co/news/business/2026-11-17-alpaca-says-tokenization-network-tops-10-billion-minting-redemption-volume-442667>
 - <https://www.dtcc.com/insights/2026/tokenization-is-here-now>
 - <https://www.tradersmagazine.com/featured_articles/dtcc-tokenization-service-considers-adding-functionality/>
+- <https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance>
 
-*Last checked 2026-12-04. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-09. Headline fields only; `unknown` means not yet verified from a source.*

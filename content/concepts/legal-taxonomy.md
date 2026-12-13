@@ -3,7 +3,7 @@ title: Legal taxonomy of tokenized securities
 type: concept
 tags:
 - concepts
-last_checked: '2026-11-26'
+last_checked: '2026-12-09'
 sources:
 - https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities
 - https://www.sidley.com/en/insights/newsupdates/2026/01/sec-staff-unveils-a-playbook-for-tokenized-securities
@@ -28,6 +28,7 @@ sources:
 - https://hyperliquid.gitbook.io/hyperliquid-docs/hyperliquid-improvement-proposals-hips/hip-3-builder-deployed-perpetuals
 - https://docs.trade.xyz/architecture
 - https://docs.ostium.com/protocol/how-ostium-works
+- https://www.sec.gov/rules-regulations/2026/12/s7-2026-41
 description: The SEC sorts tokenized stocks into a few legal types. This page explains each one, because the type decides what you actually own.
 ---
 
@@ -46,6 +47,8 @@ The SEC staff statement of 28 Jan 2026 ([SEC](https://www.sec.gov/newsroom/speec
 - private-key protections
 - network risk assessment
 - contingency plans
+
+On 8 Dec 2026 the SEC proposed Rule 15c3-3 amendments that would define "tokenized security" and state in rule text when a broker-dealer has possession (it controls the key) or control (a listed control location) of a customer's tokenized security. It is a proposal, not in force; comments are due 60 days after Federal Register publication, which has not been dated in the documents retrieved ([SEC](https://www.sec.gov/rules-regulations/2026/12/s7-2026-41)). Detail: [[topics/custody#broker-dealer-custody-of-tokens|Custody]].
 
 Sources: [SEC](https://www.sec.gov/newsroom/speeches-statements/trading-markets-121725-statement-custody-crypto-asset-securities-broker-dealers); [Sidley](https://www.sidley.com/en/insights/newsupdates/2025/12/sec-issues-further-crypto-asset-security-guidance-addresses-broker-dealer-physical-possession).
 
@@ -68,7 +71,7 @@ Issuer-sponsored tokens, where the token *is* the registered share, are listed o
 
 For the related question of whether a holder can vote, see [[topics/corporate-actions-and-dividends#do-stock-tokens-come-with-voting-rights|Do stock tokens come with voting rights?]].
 
-See also [[comparisons/implementations-by-model|implementations compared by model]].
+See also [[comparisons/implementations-by-model|implementations compared by model]], and [[comparisons/tokenized-stock-buyer-checklist|What to check before you buy a tokenized stock]] for what you own, custody proof and redemption across 14 issuers.
 
 ## How is a tokenized stock different from a CFD or a perp?
 
@@ -107,3 +110,4 @@ Public originals for the facts on this page.
 - <https://hyperliquid.gitbook.io/hyperliquid-docs/hyperliquid-improvement-proposals-hips/hip-3-builder-deployed-perpetuals>
 - <https://docs.trade.xyz/architecture>
 - <https://docs.ostium.com/protocol/how-ostium-works>
+- <https://www.sec.gov/rules-regulations/2026/12/s7-2026-41>

@@ -12,7 +12,7 @@ who_can_buy: Excludes US persons and other prohibited jurisdictions (including C
 num_assets: 452 tokenized stocks and ETFs (Ondo registry, 2026-11-10); 7 Intelligent Portfolios are a separate product
 structure_short: Structured notes
 who_can_buy_short: Non-US; some professional-only
-last_checked: '2026-12-03'
+last_checked: '2026-12-09'
 title: Ondo Stocks (Ondo Global Markets)
 tags:
 - issuers
@@ -23,7 +23,7 @@ chain:
 - Solana
 - (select tokens transferable to HyperEVM and Robinhood Chain via bridge)
 status: unknown
-last_updated: '2026-12-03'
+last_updated: '2026-12-09'
 description: 'Ondo Stocks are tokenized US stocks and ETFs: BVI structured notes for eligible non-US investors, not the shares themselves.'
 ---
 
@@ -32,7 +32,7 @@ description: 'Ondo Stocks are tokenized US stocks and ETFs: BVI structured notes
 > **Jurisdiction:** British Virgin Islands  
 > **Chain:** Ethereum, BNB Chain, Solana, (select tokens transferable to HyperEVM and Robinhood Chain via bridge)  
 > **Status:** unknown  
-> **Last updated:** 2026-12-03  
+> **Last updated:** 2026-12-09  
 
 | Field | Value |
 |---|---|
@@ -134,6 +134,10 @@ Legally ANTon is an Ondo Global Markets (BVI) Limited token, not an Anthropic sh
 
 *Reference information only, not investment advice.*
 
+## Cboe memorandum of understanding (9 Dec 2026)
+On 9 Dec 2026 Cboe Global Markets and Ondo Finance announced a memorandum of understanding to explore joint initiatives in tokenized markets. It is exploratory, not a launch: the release names no products, securities, chains, fees or dates, and says any resulting products or services would be subject to definitive agreements, regulatory approvals and Cboe's admission standards. The four areas it lists: tokenized Cboe-listed and traded ETFs and equities issued on the Ondo platform for eligible investors outside the US, in collaboration with ETF issuers; an onshore US venue for tokenized equities "within the current U.S. regulatory framework"; use of Cboe market data and indices in tokenized and index-linked products, subject to separate licensing; and how Cboe's derivatives could support risk management in tokenized markets. The release does not say any such token has been issued ([Cboe](https://ir.cboe.com/news/news-details/2026/Cboe-and-Ondo-Finance-to-Explore-Expanding-Global-Access-to-Tokenized-Securities/default.aspx)).
+
+
 ## DTCC ecosystem
 Ondo is named among the collaborators and partners in DTCC's Tokenization Service ecosystem at its 28 Oct 2026 launch ([[infrastructure/dtcc-tokenization-pilot|DTCC]]; [DTCC](https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live)).
 
@@ -172,5 +176,6 @@ Public originals for the facts on this page.
 - <https://www.prnewswire.co.uk/news-releases/ondo-stocks-to-launch-anton-with-247-mint-and-redeem-live-on-ipo-day-302943767.html>
 - <https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm>
 - <https://support.claude.com/en/articles/13704655-unauthorized-anthropic-stock-sales-and-investment-scams>
+- <https://ir.cboe.com/news/news-details/2026/Cboe-and-Ondo-Finance-to-Explore-Expanding-Global-Access-to-Tokenized-Securities/default.aspx>
 
-*Last checked 2026-12-03. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-09. Headline fields only; `unknown` means not yet verified from a source.*
