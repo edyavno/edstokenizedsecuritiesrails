@@ -6,12 +6,10 @@ tags:
 last_checked: '2026-12-02'
 sources:
 - https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities
-- https://www.kraken.com/ipo/anthropic
 - https://docs.dinari.com/docs/us
 - https://docs.xstocks.fi/docs/frequently-asked-questions
 - https://docs.xstocks.fi/docs/issuance-and-redemption/market-flow
 - https://docs.xstocks.fi/docs/issuance-and-redemption/in-kind-flow-xport
-- https://cdn.robinhood.com/assets/robinhood/legal/rhj_base_prospectus.pdf
 - https://cdn.robinhood.com/assets/robinhood/legal/stock_tokens_kid_eu.pdf
 - https://robinhood.com/eu/en/support/articles/stock-tokens-faq/
 - https://docs.dinari.com/docs/placing-orders
@@ -55,18 +53,7 @@ sources:
 - https://www.binance.com/en/support/announcement/detail/f37d1230c2e542fbb1872fcde3ebf140
 - https://cdn.robinhood.com/assets/robinhood/legal/rhj_final_terms_for_tokenised_debt_securities_linked_to_anthropic_pbc.pdf
 - https://docs.robinhood.com/rhj/product
-- https://www.nasdaq.com/newsroom/anthropic-marks-ipo-at-nasdaq
-- https://www.nasdaq.com/market-activity/stocks/ant/historical
-- https://finance.yahoo.com/markets/article/anthropic-stocks-first-trade-was-worth-12-billion--34-above-its-ipo-price-171721561.html
-- https://solanafloor.com/news/anthropics-81-3-b-ipo-breaks-space-x-s-record-as-early-ant-trading-volume-on-solana-tops-29-m
-- https://solanacompass.com/news/tokenized-anthropic-ant-goes-live-on-solana-on-ipo-day-from-backpack-ondo-xstocks-and-securitize
-- https://blockmetric.io/coins/xyz%3AANT/historical-data
-- https://www.techflowpost.com/en-US/newsletter/145938
-- https://prestocks.com/anthropic
-- https://www.geckoterminal.com/solana/pools/4v6geaGFiFfQP9HbrxSLdwFKsda8V7jr99ADYq9NtJV1
 - https://www.bitget.com/support/articles/12560603899381
-- https://www.bitget.com/support/articles/12560603901016
-- https://www.bitget.com/support/articles/12560603901105
 - https://www.bitget.com/spotlight/ipo-prime
 - https://www.bitget.com/price/anthropic-tokenized-stock-reality
 - https://cdn.robinhood.com/assets/robinhood/legal/rhj_base_prospectus_supplement_09_november_2026.pdf
@@ -105,7 +92,7 @@ The same listed stock can have more than one token, issued by different firms, w
 |---|---|---|---|---|
 | Suffix `x` | NVDAx, TSLAx | [[issuers/xstocks-backed\|xStocks]] (Backed) | Solana, Ethereum, TON, Ink | A tracker certificate: economic exposure, not shareholder rights ([Kraken FAQ](https://support.kraken.com/articles/xstocks-faq); [xStocks FAQ](https://docs.xstocks.fi/docs/frequently-asked-questions)). The `x` ending is used throughout Kraken's FAQ; the official issuer FAQ does not itself define a suffix rule. |
 | Suffix `on` | TSLAon | [[issuers/ondo-global-markets\|Ondo Stocks]] | Ethereum, BNB Chain, Solana | A structured note, designed for economic exposure, "not direct title" to the underlying assets ([Ondo overview](https://docs.ondo.finance/ondo-stocks/overview)). Ondo documents the `on` suffix as official ("onchain or Ondo"). |
-| Suffix `c` | TSLAc, NVDAc | [[issuers/coinbase-tokenized-stocks\|Coinbase]] | Base | A beneficial claim on a share held in bankruptcy-remote custody, not a share on the company's register ([Base docs](https://docs.base.org/build-on-base/integrate-defi/list-tokenized-stocks)). Every symbol in Coinbase's public tokenized-stocks API list retrieved on 12 Nov 2026 ended in `c` (338 tokens; [Base docs](https://docs.base.org/build-on-base/integrate-defi/list-tokenized-stocks)). |
+| Suffix `c` | TSLAc, NVDAc | [[issuers/coinbase-tokenized-stocks\|Coinbase]] | Base | A beneficial claim on a share held in bankruptcy-remote custody, not a share on the company's register ([Base docs](https://docs.base.org/build-on-base/integrate-defi/list-tokenized-stocks)). Every symbol in Coinbase's public tokenized-stocks API list retrieved on 12 Nov 2026 ended in `c` (338 tokens; [Coinbase tokenized-stocks API](https://api.coinbase.com/v1/tokenized-stocks)). |
 | Often `rh` onchain; official API uses the bare ticker | NVDArh (onchain display); API example AAPL | [[issuers/robinhood-stock-tokens\|Robinhood]] Stock Tokens | Robinhood Chain | Jersey Stock Tokens are debt securities and give no rights in the underlying shares, as already recorded on the issuer page. The official Stock Token API uses the underlying ticker with no suffix ([Stock Token APIs](https://docs.robinhood.com/chain/stock-token-apis/)). Onchain display symbols such as NVDArh are attributed to Ondo's 27 Oct 2026 blog ([Ondo](https://ondo.finance/blog/ondo-stocks-live-on-robinhood-chain-and-uniswap)), not to that API page. |
 | No suffix | $NVDA (token name "Nvidia - Backpack Securities") | [[issuers/backpack\|Backpack Securities]] | Solana | An Article 8 entitlement plus a 1:1 token, as already recorded on the issuer page. Listings use the cash-equity ticker and tell readers to check the token name and address ([Backpack](https://learn.backpack.exchange/blog/tokenized-nvidia-nvda)). |
 
@@ -129,12 +116,13 @@ The table above is grouped by the [[concepts/legal-taxonomy|SEC staff taxonomy]]
 
 **Natively issued.** His examples include [[issuers/superstate-opening-bell|Superstate]] (and Figure). On this table, [[infrastructure/fairmint|CNTN via Fairmint]] and [[issuers/securitize|Securitize issuer-sponsored shares]] are the other issuer-sponsored rows, where the token is the share on the company's own register. Trade-off, in his words: this maximizes innovation and rights, and gives up backward compatibility.
 
-The wrapped and mirrored rows also differ in the claim a holder has. In a wrapped token such as [[issuers/xstocks-backed|xStocks]], a third-party issuer, Backed Assets (JE) Limited, issues a tracker certificate: the holder has that certificate, not the share itself, and it does not convey shareholder rights; the official issuer FAQ says the underlying stock is held by regulated custodians, without naming the firm ([xStocks FAQ](https://docs.xstocks.fi/docs/frequently-asked-questions); [xStocks multiplier docs](https://docs.xstocks.fi/developers/multipliers)). Kraken's FAQ, last updated 11 Nov 2026, names Alpaca Securities LLC as the custodian of the underlying shares and InCore Bank as a secondary custodian; Payward's 11 Nov 2026 release says GTN handles global execution and custody of the traditional assets that underpin each token. Those are separate company statements, recorded side by side on the [[issuers/xstocks-backed|xStocks]] page ([Kraken FAQ](https://support.kraken.com/articles/xstocks-faq); [Payward](https://www.payward.com/press-release/xstocks-uk-eu-equities)). In [[infrastructure/dtcc-tokenization-pilot|DTC Tokenized Entitlements]], securities are held at DTC and official books and records remain with DTC; on a participant's instruction, DTC mints and delivers a token representing that participant's security entitlement to the held position ([DTCC At-a-Glance](https://communications.dtcc.com/rs/669-QIL-921/images/DTCC%20Tokenization%20Service%20At-a-Glance.pdf); [SEC no-action letter](https://www.sec.gov/files/tm/no-action/dtc-nal-121125.pdf)). Under the [[concepts/legal-taxonomy|SEC staff taxonomy]], that is a custodial security entitlement (for example, under UCC Article 8), so the token evidences an interest in the position at DTC rather than a separate instrument of a third-party issuer; the staff has also noted that holders of third-party-sponsored tokens may be exposed to risks with respect to that third party, such as bankruptcy, that a holder of the underlying security would not necessarily face ([SEC staff statement, 28 Jan 2026](https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities)).
+The wrapped and mirrored rows also differ in the claim a holder has. In a wrapped token such as [[issuers/xstocks-backed|xStocks]], a third-party issuer, Backed Assets (JE) Limited, issues a tracker certificate: the holder has that certificate, not the share itself, and it does not convey shareholder rights; the official issuer FAQ says the underlying stock is held by regulated custodians, without naming the firm ([xStocks FAQ](https://docs.xstocks.fi/docs/frequently-asked-questions); [xStocks multiplier docs](https://docs.xstocks.fi/developers/multipliers)). Kraken's FAQ, last updated 11 Nov 2026, names Alpaca Securities LLC as the custodian of the underlying shares and InCore Bank as a secondary custodian; Payward's 11 Nov 2026 release says GTN handles global execution and custody of the traditional assets that underpin each token. Those are separate company statements, recorded side by side on the [[issuers/xstocks-backed|xStocks]] page ([Kraken FAQ](https://support.kraken.com/articles/xstocks-faq); [Payward](https://www.payward.com/press-release/xstocks-uk-eu-equities)). In [[infrastructure/dtcc-tokenization-pilot|DTC Tokenized Entitlements]], securities are held at DTC and official books and records remain with DTC; on a participant's instruction, DTC mints and delivers a token representing that participant's security entitlement to the held position ([DTCC At-a-Glance](https://communications.dtcc.com/rs/669-QIL-921/images/DTCC%20Tokenization%20Service%20At-a-Glance.pdf); [SEC no-action letter](https://www.sec.gov/files/tm/no-action/dtc-nal-121125.pdf)).
+
+Under the [[concepts/legal-taxonomy|SEC staff taxonomy]], that is a custodial security entitlement (for example, under UCC Article 8), so the token evidences an interest in the position at DTC rather than a separate instrument of a third-party issuer; the staff has also noted that holders of third-party-sponsored tokens may be exposed to risks with respect to that third party, such as bankruptcy, that a holder of the underlying security would not necessarily face ([SEC staff statement, 28 Jan 2026](https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities)).
 
 **Permissioned at the edges, open in the middle (announced design).** Exposure on Solana, announced 16 Nov 2026 by [[issuers/superstate-opening-bell|Superstate]], Formation and Corda, gates only minting and burning to authorized non-US persons; once minted, the tokens move permissionlessly in Solana DeFi. That differs from the issuer-sponsored rows above, where holders themselves must be approved. Its disclaimer says holders have no claim on the backing asset, the issuer or Superstate. No Exposure Token was live as of the announcement ([Superstate](https://superstate.com/newsroom/superstate-formation-and-corda-join-forces-to-launch-exposure-the-official-solana-rwa-launchpad); [Exposure](https://exposuretokens.com/)).
 
 For a five-product view by legal claim, eligibility and redemption, see [[comparisons/tokenized-stocks-compared|Tokenized stocks compared]].
-
 
 ## How were Anthropic's tokenized products built? (IPO day, 19 Nov 2026)
 
@@ -161,27 +149,14 @@ Anthropic, PBC priced its IPO at \$83.00 per Class A share on 18 Nov 2026 (980,0
 
 ## What happened on Anthropic's first trading day? (19 Nov 2026)
 
-**On Nasdaq.** ANT opened at \$111.50 ([Nasdaq](https://www.nasdaq.com/newsroom/anthropic-marks-ipo-at-nasdaq)). Nasdaq's data shows a high of \$115.10, a low of \$92.72, a close of \$97.17 (17.07% above the \$83.00 IPO price) and volume of 857,312,300 shares ([Nasdaq](https://www.nasdaq.com/market-activity/stocks/ant/historical)); other outlets printed slightly different volume totals. Nasdaq does not give the time of the first trade. Yahoo Finance reported that it came "nearly noon", with 108 million shares in the opening print ([Yahoo Finance](https://finance.yahoo.com/markets/article/anthropic-stocks-first-trade-was-worth-12-billion--34-above-its-ipo-price-171721561.html)), and SolanaFloor put it at 11:48 AM ET ([SolanaFloor](https://solanafloor.com/news/anthropics-81-3-b-ipo-breaks-space-x-s-record-as-early-ant-trading-volume-on-solana-tops-29-m)). Both timings are reported.
+| Day 1 measure (19 Nov 2026) | Value |
+|---|---|
+| Nasdaq open | \$111.50 |
+| Nasdaq close | \$97.17, 17.07% above the \$83.00 IPO price |
+| Tokenized ANT volume on Solana, first ~90 minutes (SolanaFloor, reported) | more than \$29M |
+| Largest token pools in the last minute before the close (GeckoTerminal) | \$96.53 to \$96.67 |
 
-**IPO allocations through crypto venues.** Bitget said it received a final allocation of 153,774 Anthropic shares (VIP 137,494 at 11.26%; public 16,280 at 1.36%), per Bitget, with unallocated funds to be refunded by the stated UTC deadlines ([Bitget](https://www.bitget.com/support/articles/12560603901105)). xStocks said it "received an allocation" but could "only partially fulfill xStocks IPO Access requests", that funds reserved for unfilled requests would be "released in full" and that no fees were charged ([xStocks on X](https://x.com/xStocksFi/status/2123440937213059208)). Kraken's support article, updated 19 Nov, tells participants to check their email for allocation information and gives no fill rate ([Kraken](https://support.kraken.com/articles/anthropic-ipo-access)). Binance Wallet said the allocation for its campaign was "not ideal relative to total user commitments". It returned all 500,002,764 USDC committed, in two batches, and distributed "roughly 2,957 Anthropic tokenized stocks (ANTB)" pro rata at no cost, plus a \$1,000,000 ANTB airdrop ([Binance](https://www.binance.com/en/support/announcement/detail/f37d1230c2e542fbb1872fcde3ebf140); [Binance Wallet](https://t.me/binance_wallet_announcements/1955)). The campaign was marketed as xStocks ANTx; the posts do not explain how the delivered tokens became ANTB.
-
-**Token launches and prices.** Backpack's ANT went live on Solana through Sunrise at 11:55 AM ET, according to SolanaFloor (reported, [SolanaFloor](https://solanafloor.com/news/anthropics-81-3-b-ipo-breaks-space-x-s-record-as-early-ant-trading-volume-on-solana-tops-29-m)). Securitize announced ANT on Securitize Stocks the same day ([Securitize](https://investors.securitize.io/news/news-details/2026/Securitize-Tokenizes-Anthropic-Stock-Onchain-on-First-Day-of-Public-Trading/default.aspx)), and Robinhood's CEO said its Stock Token was live on Robinhood Chain ([Vlad Tenev on X](https://x.com/vladtenev/status/2123560388318912562)). Solana Compass reported Backpack's ANT at about \$95.50 at 2:22 PM ET against \$95.79 on Nasdaq at 2:00 PM ET ([Solana Compass](https://solanacompass.com/news/tokenized-anthropic-ant-goes-live-on-solana-on-ipo-day-from-backpack-ondo-xstocks-and-securitize)). The two prices are from different times, so they do not measure a premium or discount. No source retrieved gives token prices at the Nasdaq close, so this page states no premium or discount for any token.
-
-**Supply on day 2, before the open (20 Nov, 9:05 AM ET).** Onchain reads show 74,945.7 Backpack ANT on Solana; 540.8 ANTon on Solana and 7,321.9 on Ethereum (229 Ethereum holders, per the Blockscout explorer); 78,355.5 ANTB on BNB Smart Chain; and 15,000,100 ANTx on Solana, the same as before the open on 19 Nov. Supply counts every token in existence, including any an issuer holds, so it is not a measure of investor holdings. Robinhood Chain and the other chains were not read.
-
-**Volume and holders (reported).** SolanaFloor counted more than \$29M of tokenized ANT volume on Solana in about the first 90 minutes: Backpack's ANT \$26.8M, ANTx \$2.22M and ANTon \$39.1K ([SolanaFloor](https://solanafloor.com/news/anthropics-81-3-b-ipo-breaks-space-x-s-record-as-early-ant-trading-volume-on-solana-tops-29-m)). Solana Compass counted more than 8,000 holder accounts for Backpack's ANT and more than 350 for ANTx at 2:22 PM ET ([Solana Compass](https://solanacompass.com/news/tokenized-anthropic-ant-goes-live-on-solana-on-ipo-day-from-backpack-ondo-xstocks-and-securitize)). Uniswap's founder said Uniswap had traded "~83% of all tokenized ANT onchain", after more than \$10M in its first hours ([Hayden Adams on X](https://x.com/haydenzadams/status/2123533850366091566)). Solana's account posted "\$80M+" of ANT volume on Solana by 10:21 PM ET ([Solana on X](https://x.com/solana/status/2123617606754336987)), and Sunrise said ANT passed \$100M on Solana in under 24 hours ([Sunrise on X](https://x.com/sunrise/status/2123769864250695898)). Analyst Tom Wan counted about \$29M of tokenized ANT held onchain on day 2: xStocks \$9.2M, Backpack \$6.0M, bStocks \$5.7M, PreStocks \$5.0M, Robinhood \$2.7M, Ondo \$0.7M ([Tom Wan on X](https://x.com/tomwanhh/status/2123722051823563073)). These figures come from the parties themselves or third parties, use different scopes and cut-off times, and do not reconcile with each other.
-
-**Volume and holdings by issuer (reported, added 21 Nov).** TechFlow, compiling GeckoTerminal, CoinGecko and exchange data for the 24 hours to 12:40 AM ET on 20 Nov, counted about \$106M of onchain DEX spot volume: Solana \$57.4M, Robinhood Chain \$36.3M, Base \$6.12M, BNB Chain \$5.9M and Ethereum \$0.45M. Including exchange spot, it ranked issuers Backpack ANT \$56.2M, Robinhood ANT \$36.3M, xStocks ANTx \$17M (Kraken about \$13.13M), bStocks ANTB \$15.6M (Binance spot about \$9.97M), Coinbase ANTc \$6.12M and Ondo ANTon \$0.92M, against about \$1.75B of ANT perpetual volume on Hyperliquid ([TechFlow](https://www.techflowpost.com/en-US/newsletter/145938)). The Entropy Advisors chart behind Tom Wan's holdings count lists token numbers per issuer and notes that the xStocks figure excludes \$39.1M held in Kraken's hot wallet ([Tom Wan on X](https://x.com/tomwanhh/status/2123722051823563073)). Its PreStocks figure (76,797 tokens, \$5.0M) implies about \$65 a token rather than \$97.17; PreStocks' pre-IPO token gives economic exposure only and, per its issuer, "trades at a discount to the public stock price" while the underlying shares are locked up ([PreStocks](https://prestocks.com/anthropic)).
-
-**Days 1-2 by chain and by venue (reported, added 21 Nov evening).** Sunrise, which distributes Backpack's ANT, put two-day onchain spot DEX volume (19-20 Nov) at \$140M+ on Solana, \$64M on Robinhood Chain, \$27M on BNB Chain, \$17M on Base and about \$1M on Ethereum, citing Blockworks and GeckoTerminal ([Sunrise on X](https://x.com/sunrise/status/2124251486506885378)). It also said 36% of the \$170M+ of pool volume in Backpack's ANT through Sunrise, from the debut to 9 AM ET on 21 Nov, traded outside Nasdaq hours ([Sunrise on X](https://x.com/sunrise/status/2124302840164180038)). Raydium, citing Dune, counted 20.5K unique wallets trading tokenized Anthropic through its pools in the first 24 hours, ahead of Meteora (15.8K) and PumpSwap (11.6K); the counts overlap across AMMs ([Raydium on X](https://x.com/Raydium/status/2124161764132900988)). An Entropy Advisors chart posted by Tom Wan shows ANT at \$35.46M of Robinhood Chain DEX volume on 20 Nov, second to NVDA at \$37.71M ([Tom Wan on X](https://x.com/tomwanhh/status/2124105083101311239)). These are the parties' own or third-party figures with no published method; their windows differ from TechFlow's and they do not reconcile.
-
-**Token prices at the close.** In the last minute before the 4:00 PM ET close, the largest pools on GeckoTerminal traded at \$96.53 (Backpack ANT), \$96.55 (ANTB) and \$96.67 (ANTc) against Nasdaq's \$97.17 on 19 Nov, and at \$88.03, \$88.14 and \$88.56 against \$88.91 on 20 Nov: 0.4% to 1.0% below the stock in each case ([GeckoTerminal](https://www.geckoterminal.com/solana/pools/4v6geaGFiFfQP9HbrxSLdwFKsda8V7jr99ADYq9NtJV1)). These are single-pool trade prices, not prices for size. Day 2 on Nasdaq: open \$89.86, high \$92.56, low \$83.05, close \$88.91, volume 400,460,300 shares ([Nasdaq](https://www.nasdaq.com/market-activity/stocks/ant/historical)).
-
-**Supply after day 2 (21 Nov, 1:06 AM ET).** Onchain reads show 67,364.95 Backpack ANT on Solana (down from 74,945.7 on 20 Nov), 84,024.3 ANTB on BNB Smart Chain (up from 78,355.5), 32,294.7 Robinhood Anthropic Stock Tokens on Robinhood Chain (first read; Securities Ledger contract from the Final Terms), 14,935.96 ANTc on Base (address from block explorers, not from Coinbase's prospectus), 7,571.1 ANTon on Ethereum (270 holders, per Blockscout) and 525.5 on Solana, and ANTx on Solana unchanged at 15,000,100. Supply includes any tokens an issuer holds and is not a measure of investor holdings.
-
-**Supply over the weekend (21 Nov, 11:14 PM ET).** With Nasdaq closed since Friday's close, onchain reads show 67,479.4 Backpack ANT on Solana (up from 67,364.95), 84,225.0 ANTB on BNB Smart Chain (up from 84,024.3) and 7,587.1 ANTon on Ethereum (300 holders, per Blockscout) and 540.6 on Solana. Robinhood's token (32,294.7), ANTc (14,935.96) and ANTx on Solana (15,000,100) were unchanged. Supply is not a measure of investor holdings.
-
-**Perpetuals.** trade.xyz posted at 11:54 AM ET that its ANT market "has transitioned from an IPOP market and is now live with external pricing" ([trade.xyz on X](https://x.com/tradexyz/status/2123459924374024590)). Blockmetric, a data site, recorded \$6.3M of long and \$2M of short liquidations on that contract for the 19 Nov UTC day (reported; [Blockmetric](https://blockmetric.io/coins/xyz%3AANT/historical-data)). The sources retrieved do not confirm when OKX's or Kraken's contracts converted. OKX's own weekly recap on 21 Nov (1:30 AM ET) lists "Anthropic Tokenized stocks, global perps & X-Perps" as listed, without a date or region list ([OKX on X](https://x.com/okx/status/2124027544991080853)).
+The full day-by-day story (allocations, launches, supply reads, volume by chain and venue, perpetuals) is on the analysis page [[analyses/anthropic-ipo-tokenized-stock-use-case#what-happened-on-the-first-day-of-trading|Anthropic's IPO as a tokenized-stock use case]].
 
 *Reference information only, not legal or investment advice.*
 
@@ -189,12 +164,10 @@ Anthropic, PBC priced its IPO at \$83.00 per Class A share on 18 Nov 2026 (980,0
 Public originals for the facts on this page.
 
 - <https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities>
-- <https://www.kraken.com/ipo/anthropic>
 - <https://docs.dinari.com/docs/us>
 - <https://docs.xstocks.fi/docs/frequently-asked-questions>
 - <https://docs.xstocks.fi/docs/issuance-and-redemption/market-flow>
 - <https://docs.xstocks.fi/docs/issuance-and-redemption/in-kind-flow-xport>
-- <https://cdn.robinhood.com/assets/robinhood/legal/rhj_base_prospectus.pdf>
 - <https://cdn.robinhood.com/assets/robinhood/legal/stock_tokens_kid_eu.pdf>
 - <https://robinhood.com/eu/en/support/articles/stock-tokens-faq/>
 - <https://docs.dinari.com/docs/placing-orders>
@@ -234,18 +207,7 @@ Public originals for the facts on this page.
 - <https://www.binance.com/en/support/announcement/detail/f37d1230c2e542fbb1872fcde3ebf140>
 - <https://cdn.robinhood.com/assets/robinhood/legal/rhj_final_terms_for_tokenised_debt_securities_linked_to_anthropic_pbc.pdf>
 - <https://docs.robinhood.com/rhj/product>
-- <https://www.nasdaq.com/newsroom/anthropic-marks-ipo-at-nasdaq>
-- <https://www.nasdaq.com/market-activity/stocks/ant/historical>
-- <https://finance.yahoo.com/markets/article/anthropic-stocks-first-trade-was-worth-12-billion--34-above-its-ipo-price-171721561.html>
-- <https://solanafloor.com/news/anthropics-81-3-b-ipo-breaks-space-x-s-record-as-early-ant-trading-volume-on-solana-tops-29-m>
-- <https://solanacompass.com/news/tokenized-anthropic-ant-goes-live-on-solana-on-ipo-day-from-backpack-ondo-xstocks-and-securitize>
-- <https://blockmetric.io/coins/xyz%3AANT/historical-data>
-- <https://www.techflowpost.com/en-US/newsletter/145938>
-- <https://prestocks.com/anthropic>
-- <https://www.geckoterminal.com/solana/pools/4v6geaGFiFfQP9HbrxSLdwFKsda8V7jr99ADYq9NtJV1>
 - <https://www.bitget.com/support/articles/12560603899381>
-- <https://www.bitget.com/support/articles/12560603901016>
-- <https://www.bitget.com/support/articles/12560603901105>
 - <https://www.bitget.com/spotlight/ipo-prime>
 - <https://www.bitget.com/price/anthropic-tokenized-stock-reality>
 - <https://cdn.robinhood.com/assets/robinhood/legal/rhj_base_prospectus_supplement_09_november_2026.pdf>
