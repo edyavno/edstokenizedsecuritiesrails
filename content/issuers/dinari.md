@@ -30,8 +30,10 @@ chain:
 - Plume
 status: live (US launch 2026-08-04)
 last_updated: '2026-12-12'
-description: Dinari issues tokens backed by US stocks and offers them to eligible US investors.
+description: Dinari dShares are custodial tokenized US stocks offered to eligible US investors since 4 Aug 2026.
 ---
+
+Dinari dShares are custodial tokenized US stocks offered to eligible US investors since 4 Aug 2026. Dinari launched 724 dShares, including the full S&P 500, and Dinari Inc. is the transfer agent.
 
 > [!info] At a glance
 > **Type:** issuer  
@@ -49,8 +51,6 @@ description: Dinari issues tokens backed by US stocks and offers them to eligibl
 | chains | Ethereum, Arbitrum One, Avalanche C-Chain, Base, HyperEVM, HyperCore, Plume |
 | who_can_buy | Eligible US investors (since 2026-08-04); international per Fensory (secondary) |
 | num_assets | 724 at US launch |
-
-*In plain English: Dinari issues tokens backed by US stocks and offers them to eligible US investors.*
 
 On 4 Aug 2026 Dinari launched 724 dShares, including the full S&P 500, to eligible US investors ([Dinari](https://dinari.com/blog/dinari-launches-724-tokenized-stocks-available-to-u-s-investors-and-businesses)). Dinari Inc. is the [[concepts/glossary#transfer-agent|transfer agent]]; Dinari Securities LLC is the [[concepts/glossary#broker-dealer|broker-dealer]] ([GlobeNewswire](https://www.globenewswire.com/news-release/2026/08/04/3338495/0/en/dinari-inc-opens-platform-licenses-to-u-s-financial-institutions.html)).
 

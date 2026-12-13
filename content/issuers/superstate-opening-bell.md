@@ -20,8 +20,10 @@ chain:
 - Solana
 status: live
 last_updated: '2026-12-12'
-description: Superstate's Opening Bell puts real company shares on a blockchain, with Superstate keeping the official shareholder register.
+description: Superstate Opening Bell puts real company shares on a blockchain, with Superstate, an SEC-registered transfer agent, keeping the official register.
 ---
+
+Superstate Opening Bell puts real company shares on a blockchain, with Superstate, an SEC-registered transfer agent, keeping the official register. Galaxy (GLXY) Class A stock is tokenized on Solana this way, for KYC-checked investors.
 
 > [!info] At a glance
 > **Type:** issuer  
@@ -39,8 +41,6 @@ description: Superstate's Opening Bell puts real company shares on a blockchain,
 | chains | Ethereum, Solana |
 | who_can_buy | KYC-verified investors in self-custody wallets |
 | num_assets | 3 on RWA.xyz |
-
-*In plain English: Superstate's Opening Bell puts real company shares on a blockchain, with Superstate keeping the official shareholder register.*
 
 Galaxy (GLXY) Class A common stock is tokenized on [[concepts/glossary#solana|Solana]] via Opening Bell; Superstate, an SEC-registered [[concepts/glossary#transfer-agent|transfer agent]], updates ownership records ([Galaxy](https://www.galaxy.com/newsroom/galaxy-superstate-launch-glxy-tokenized-public-shares); [Superstate docs](https://docs.superstate.com/investors/tokenized-equities)).
 

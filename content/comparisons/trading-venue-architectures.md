@@ -1,7 +1,7 @@
 ---
 title: Trading venue architectures compared
 type: comparison
-description: 'How tokenized-stock venues are built, side by side: legal form of what trades, custody, matching design, settlement asset, chains, hours, KYC/allowlists, corporate actions and oracle, for 18 venues and platforms.'
+description: Tokenized stock venues work in very different ways, and this table compares what you hold, who holds the share and how orders meet.
 tags:
 - comparisons
 - build
@@ -47,7 +47,7 @@ sources:
 - https://www.sec.gov/newsroom/speeches-statements/selway-remarks-blockchain-association-120926
 ---
 
-*In plain English: the same tokenized stock can trade in very different ways. This table shows, venue by venue, what you actually hold, who holds the share, how orders meet and what pays for them.*
+Tokenized stock venues work in very different ways, and this table compares what you hold, who holds the share and how orders meet. It also shows, venue by venue, what pays for each trade.
 
 Details and sources are on each linked page; the design patterns are explained with diagrams in [[build/trading-reference-architecture#how-venues-match-and-settle|How venues match and settle]]. `unknown` means no source checked yet. For the legal models behind each row, see [[comparisons/implementations-by-model|Implementations by model]].
 

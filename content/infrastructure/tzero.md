@@ -16,8 +16,10 @@ type: infrastructure
 chain: unknown
 status: NYSE design partner (MOU, Aug 2026); approval pending
 last_updated: '2026-12-11'
-description: tZERO builds the record-keeping and trading plumbing for tokenized shares, and is lined up to be one of NYSE's approved token record-keepers.
+description: tZERO builds transfer-agent and broker-dealer plumbing for tokenized shares and is a design partner for NYSE's planned tokenized platform.
 ---
+
+tZERO builds transfer-agent and broker-dealer plumbing for tokenized shares and is a design partner for NYSE's planned tokenized platform. It is lined up to be one of NYSE's approved token record-keepers.
 
 > [!info] At a glance
 > **Type:** infrastructure  
@@ -35,8 +37,6 @@ description: tZERO builds the record-keeping and trading plumbing for tokenized 
 | chains | unknown |
 | who_can_buy | unknown |
 | num_assets | unknown |
-
-*In plain English: tZERO builds the record-keeping and trading plumbing for tokenized shares, and is lined up to be one of NYSE's approved token record-keepers.*
 
 On 31 Aug 2026 tZERO and ICE signed an MOU making tZERO a design partner for the [[concepts/glossary#transfer-agent|transfer agent]] and broker-dealer infrastructure of NYSE's planned tokenized securities platform. Once regulatory, technology and operational requirements are met, tZERO is expected to be designated an approved digital transfer agent and subscriber ([tZERO](https://www.tzero.com/news/tzero-and-ice-agree-to-collaborate-on-infrastructure-for-public-tokenized-securities-markets)).
 

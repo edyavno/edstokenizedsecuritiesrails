@@ -16,8 +16,10 @@ type: infrastructure
 chain: unknown
 status: unknown
 last_updated: '2026-11-29'
-description: Zerohash sells brokerages the plumbing to offer tokenized assets to their customers.
+description: Zerohash sells brokerages a Tokenization Engine, the plumbing to offer tokenized assets to their customers.
 ---
+
+Zerohash sells brokerages a Tokenization Engine, the plumbing to offer tokenized assets to their customers.
 
 > [!info] At a glance
 > **Type:** infrastructure  
@@ -35,8 +37,6 @@ description: Zerohash sells brokerages the plumbing to offer tokenized assets to
 | chains | unknown |
 | who_can_buy | unknown |
 | num_assets | unknown |
-
-*In plain English: Zerohash sells brokerages the plumbing to offer tokenized assets to their customers.*
 
 Zerohash markets a Tokenization Engine to brokerages ([Zerohash](https://zerohash.com/industries/brokerages)).
 

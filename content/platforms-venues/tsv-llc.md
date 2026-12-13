@@ -16,8 +16,10 @@ type: venue
 chain: Canton
 status: Operating; first trades (CNTN) executed 2026-11-04
 last_updated: '2026-12-13'
-description: TSV LLC is an onchain venue on Canton under the SEC's Innovation Exemption.
+description: TSV LLC is a Tokenized Securities Venue (TSV) on Canton where Canton Strategic Holdings (CNTN) stock first traded on 4 Nov 2026.
 ---
+
+TSV LLC is a Tokenized Securities Venue (TSV) on Canton where Canton Strategic Holdings (CNTN) stock first traded on 4 Nov 2026. CNTN's release calls these the first trades of a tokenized US stock under the SEC's Innovation Exemption; the token is recorded by the company's own transfer agent.
 
 > [!info] At a glance
 > **Type:** venue  
@@ -35,8 +37,6 @@ description: TSV LLC is an onchain venue on Canton under the SEC's Innovation Ex
 | chains | Canton |
 | who_can_buy | Approved Canton parties verified by the issuer's transfer agent plus TSV LLC screening |
 | num_assets | 1 named (CNTN) in notice v1.3 |
-
-*In plain English: TSV LLC is an onchain venue on Canton under the SEC's Innovation Exemption. Its first stock is Canton Strategic Holdings, tokenized by the company's own transfer agent; the first trades happened on 4 Nov 2026.*
 
 TSV LLC (organized in Puerto Rico) filed the first [[concepts/tsv|TSV]] notice under the [[concepts/innovation-exemption|Innovation Exemption]] on 23 Sep 2026 ([SEC](https://www.sec.gov/about/divisions-offices/division-trading-markets/innovation-exemption)). "TSV" is the SEC's name for the whole category of venues, and TSV LLC is one company's venue; see [[concepts/tsv|Tokenized Securities Venues (TSVs)]]. Founders: Ali Abrar (CEO) and Ryan Trinkle ([CNTN 8-K](https://www.sec.gov/Archives/edgar/data/1861657/000149315226049196/ex99-1.htm)).
 

@@ -16,8 +16,10 @@ type: infrastructure
 chain: unknown
 status: unknown
 last_updated: '2026-12-09'
-description: Uniswap's permissioned pools let only approved wallets trade a token, so regulated assets can use onchain pools.
+description: Uniswap v4 permissioned pools are an open-source hook standard that lets only approved wallets trade a token, so regulated assets can use onchain pools.
 ---
+
+Uniswap v4 permissioned pools are an open-source hook standard that lets only approved wallets trade a token, so regulated assets can use onchain pools.
 
 > [!info] At a glance
 > **Type:** infrastructure  
@@ -35,8 +37,6 @@ description: Uniswap's permissioned pools let only approved wallets trade a toke
 | chains | unknown |
 | who_can_buy | Allowlisted addresses (issuer-defined) |
 | num_assets | unknown |
-
-*In plain English: Uniswap's permissioned pools let only approved wallets trade a token, so regulated assets can use onchain pools.*
 
 An open-source Uniswap v4 hook standard for compliant trading of tokenized [[concepts/glossary#rwa|RWAs]] and equities; issuer [[concepts/glossary#allowlist|allowlists]] are enforced on every swap and liquidity [[concepts/glossary#mint|mint]] ([Uniswap](https://blog.uniswap.org/introducing-permissioned-pools-on-uniswap-v4)).
 

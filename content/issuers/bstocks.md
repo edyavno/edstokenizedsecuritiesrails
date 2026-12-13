@@ -18,8 +18,10 @@ chain:
 - BNB Smart Chain
 status: live (admitted to FSRA Official List)
 last_updated: '2026-12-12'
-description: bStocks are certificates backed one-for-one by real US shares held at a custodian.
+description: bStocks are certificates issued by BTECH Holdings, each backed 1:1 by a real US share at a custodian and admitted to the ADGM FSRA Official List.
 ---
+
+bStocks are certificates issued by BTECH Holdings, each backed 1:1 by a real US share at a custodian and admitted to the ADGM FSRA Official List. You hold a certificate, not the share itself, and bStocks are not offered in the US.
 
 > [!info] At a glance
 > **Type:** issuer  
@@ -37,8 +39,6 @@ description: bStocks are certificates backed one-for-one by real US shares held 
 | chains | BNB Smart Chain |
 | who_can_buy | Offer made only in ADGM; not to US persons (Reg S) |
 | num_assets | 104 on RWA.xyz (third-party tracker, Nov 2026) |
-
-*In plain English: bStocks are certificates backed one-for-one by real US shares held at a custodian.*
 
 bStocks are certificates issued by BTECH Holdings Ltd, each backed 1:1 by a US share at a regulated [[concepts/glossary#custodian|custodian]], admitted to the FSRA Official List ([ADGM admission notice, 11 Jun 2026](https://www.adgm.com/globalassets/market-disclosure/content/anouncement/admission-of-securities-to-the-official-list--btech-holdings-limited_06_12_2026_18-11-40.pdf)). Each ticker has its own FSRA-approved prospectus, e.g. [NVIDIA bStocks, 11 Jun 2026](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf).
 

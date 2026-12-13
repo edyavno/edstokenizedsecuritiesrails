@@ -16,8 +16,10 @@ type: venue
 chain: 'Settlement ledger: Avalanche-based, run by clearing broker Clear Street (planned); issuance: multiple chains (unnamed)'
 status: rule filed; platform in development
 last_updated: '2026-12-10'
-description: NYSE has a rule, like Nasdaq's, to trade tokenized versions of listed stocks through DTC's pilot.
+description: NYSE has a rule, like Nasdaq's, to trade tokenized forms of its listed stocks through DTC's pilot.
 ---
+
+NYSE has a rule, like Nasdaq's, to trade tokenized forms of its listed stocks through DTC's pilot. Separately, it is building a 24/7 tokenized platform whose trades are to be recorded and settled on an Avalanche-based ledger.
 
 > [!info] At a glance
 > **Type:** venue  
@@ -35,8 +37,6 @@ description: NYSE has a rule, like Nasdaq's, to trade tokenized versions of list
 | chains | Settlement ledger: Avalanche-based, run by clearing broker Clear Street (planned); issuance: multiple chains (unnamed) |
 | who_can_buy | unknown |
 | num_assets | unknown |
-
-*In plain English: NYSE has a rule, like Nasdaq's, to trade tokenized versions of listed stocks through DTC's pilot. Separately it is building a 24/7 tokenized platform whose trades are to be recorded and settled on an Avalanche-based ledger.*
 
 NYSE filed SR-NYSE-2026-17 (Rel. 34-105260), an immediately effective rule along the lines of Nasdaq's and tied to the [[concepts/glossary#dtc|DTC]] pilot ([NYSE](https://www.nyse.com/publicdocs/nyse/markets/nyse/rule-filings/sec-approvals/2026/%28SR-NYSE-2026-17%29_34-105260.pdf)).
 

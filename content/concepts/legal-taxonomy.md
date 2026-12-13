@@ -29,10 +29,10 @@ sources:
 - https://docs.trade.xyz/architecture
 - https://docs.ostium.com/protocol/how-ostium-works
 - https://www.sec.gov/rules-regulations/2026/12/s7-2026-41
-description: The SEC sorts tokenized stocks into a few legal types. This page explains each one, because the type decides what you actually own.
+description: The SEC staff statement of 28 Jan 2026 sorts tokenized stocks into issuer-sponsored and third-party types, and the type decides what you actually own.
 ---
 
-*In plain English: The SEC sorts tokenized stocks into a few legal types. This page explains each one, because the type decides what you actually own.*
+The SEC staff statement of 28 Jan 2026 sorts tokenized stocks into issuer-sponsored and third-party types, and the type decides what you actually own. Each type is explained below.
 
 The SEC staff statement of 28 Jan 2026 ([SEC](https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities)) is the vocabulary used throughout this wiki:
 - **Issuer-sponsored tokenization**: the issuer (or its agent) integrates [[concepts/glossary#dlt|DLT]] into its securityholder records; the onchain record is, or feeds, the master securityholder file. Examples: [[issuers/superstate-opening-bell|Superstate Opening Bell]], [[issuers/securitize|Securitize]] transfer-agent issuances.

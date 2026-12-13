@@ -16,8 +16,10 @@ type: issuer
 chain: Solana
 status: Live; tokens accepted as Kamino collateral from 4 Nov 2026
 last_updated: '2026-12-12'
-description: on Backpack you own a real share through a brokerage-style entitlement. You can also turn selected stocks into a separate 1:1 token on Solana and back again.
+description: Backpack Securities holds US stocks and ETFs for eligible non-US users as security entitlements, a brokerage-style claim on a real share.
 ---
+
+Backpack Securities holds US stocks and ETFs for eligible non-US users as security entitlements, a brokerage-style claim on a real share. You can also turn selected stocks into a separate 1:1 token on Solana and back again.
 
 > [!info] At a glance
 > **Type:** issuer  
@@ -35,8 +37,6 @@ description: on Backpack you own a real share through a brokerage-style entitlem
 | chains | Solana |
 | who_can_buy | Eligible verified Backpack users in supported regions; not US, UK, UAE, Japan or Backpack EU |
 | num_assets | unknown |
-
-*In plain English: on Backpack you own a real share through a brokerage-style entitlement. You can also turn selected stocks into a separate 1:1 token on Solana and back again.*
 
 Backpack Securities holds customers' US stocks and ETFs as [[concepts/glossary#security-entitlement|security entitlements]] under New York UCC Article 8, with cash dividends, corporate actions and ACATS/DTCC transfers ([Backpack](https://learn.backpack.exchange/articles/what-is-backpack-securities)). The underlying holdings are cleared and custodied by RQD Clearing, LLC and Atomic Vault Securities, LLC, per Backpack Securities ([Business Wire](https://www.businesswire.com/news/home/20261104930970/en/Kamino-and-Backpack-Securities-Expand-Credit-for-Tokenized-U.S.-Equities)).
 

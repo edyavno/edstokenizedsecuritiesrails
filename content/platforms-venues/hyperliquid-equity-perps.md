@@ -20,8 +20,10 @@ chain:
 - Arbitrum (Ostium)
 status: Live (docs read 9 Nov 2026)
 last_updated: '2026-11-19'
-description: these are bets on a stock or index price, settled in stablecoins. You never own the share, and no one holds a share for you.
+description: Equity perps on Hyperliquid (HIP-3) and Ostium are perpetual futures on a stock or index price, settled in stablecoins, with no share behind them.
 ---
+
+Equity perps on Hyperliquid (HIP-3) and Ostium are perpetual futures on a stock or index price, settled in stablecoins, with no share behind them. You never own the share, and no one holds a share for you.
 
 > [!info] At a glance
 > **Type:** venue  
@@ -39,8 +41,6 @@ description: these are bets on a stock or index price, settled in stablecoins. Y
 | chains | Hyperliquid (HyperCore), Arbitrum (Ostium) |
 | who_can_buy | unknown |
 | num_assets | unknown |
-
-*In plain English: these are bets on a stock or index price, settled in stablecoins. You never own the share, and no one holds a share for you.*
 
 Perpetual futures ("perps") give price exposure without any share behind them: a [[concepts/glossary#synthetic-wrapper|synthetic]] model in the [[concepts/legal-taxonomy|legal taxonomy]]. Two onchain designs:
 

@@ -1,7 +1,7 @@
 ---
 title: Build with this wiki
 type: build
-description: How engineers and their AI coding agents can use this wiki as a design reference for tokenized-stock trading systems, starting with the trading reference architecture.
+description: Build with this wiki is a section for software engineers, architects and their AI coding agents working on tokenized securities systems.
 tags:
 - build
 last_checked: '2026-12-09'
@@ -12,7 +12,7 @@ sources:
 - https://docs.alpaca.markets/us/docs/tokenization-guide-for-issuer
 ---
 
-*In plain English: for software engineers, architects and their AI coding agents. An overview for now; pages will be added as the roadmap ships.*
+Build with this wiki is a section for software engineers, architects and their AI coding agents working on tokenized securities systems. It is an overview for now; pages will be added as the roadmap ships.
 
 ## Start here
 [[build/trading-reference-architecture|Reference architecture for trading tokenized securities]]: how one trade flows on tokenized rails, from [[concepts/glossary#allowlist|allowlisting]] through [[concepts/glossary#atomic-settlement|atomic settlement]] to the register. Built from public documents; a design reference, not legal advice.

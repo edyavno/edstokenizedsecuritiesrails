@@ -16,8 +16,10 @@ type: infrastructure
 chain: unknown
 status: live
 last_updated: '2026-11-23'
-description: Chainlink supplies stock prices to blockchains so apps can value stock tokens, including outside market hours.
+description: Chainlink tokenized equity feeds supply stock prices to blockchains so apps can value tokenized stocks, including outside market hours.
 ---
+
+Chainlink tokenized equity feeds supply stock prices to blockchains so apps can value tokenized stocks, including outside market hours.
 
 > [!info] At a glance
 > **Type:** infrastructure  
@@ -35,8 +37,6 @@ description: Chainlink supplies stock prices to blockchains so apps can value st
 | chains | unknown |
 | who_can_buy | n/a |
 | num_assets | unknown |
-
-*In plain English: Chainlink supplies stock prices to blockchains so apps can value stock tokens, including outside market hours.*
 
 Feeds combine the underlying 24/5 equity price with the issuer's [[concepts/glossary#multiplier|multiplier]] and respect issuer-controlled oracle pauses; issuer-specific pages exist for Coinbase [[concepts/glossary#b20|B20]] and Robinhood ([Chainlink](https://docs.chain.link/data-feeds/tokenized-equity-feeds)).
 

@@ -17,8 +17,10 @@ chain: XLayer
 status: Live; launched 2026-11-23 at noon ET, per OKX
 last_updated: '2026-12-13'
 seo_title: 'OKXICE TSV: tokenized US stock trading on X Layer'
-description: OKXICE is an onchain venue for tokenized US stocks under the SEC's Innovation Exemption, using Uniswap pools on X Layer. Trading opened at noon ET on 23 Nov 2026.
+description: OKXICE TSV is a Tokenized Securities Venue (TSV) for tokenized US stocks, built on Uniswap pools on X Layer and live since 23 Nov 2026.
 ---
+
+OKXICE TSV is a Tokenized Securities Venue (TSV) for tokenized US stocks, built on Uniswap pools on X Layer and live since 23 Nov 2026. OKX said trading for eligible US customers opened at noon ET that day ([OKX](https://www.okx.com/en-us/learn/okxice-tsv-launch-going-live)); as of its 10 Dec 2026 notice, 68 issuers had objected to their stock trading there.
 
 > [!info] At a glance
 > **Type:** venue  
@@ -36,8 +38,6 @@ description: OKXICE is an onchain venue for tokenized US stocks under the SEC's 
 | chains | XLayer |
 | who_can_buy | Eligible U.S.-based OKX Inc. customers who complete identity verification, activate a CeDeFi Wallet and complete OKX Inc. onboarding; access is subject to geographic and other eligibility requirements, and uses soulbound tokens per the TSV notice |
 | num_assets | 6 Tokenized NMS Stocks at launch (COIN, SECZ, MSTR, BTGO, HOOD, CRCL), each paired with USDC; 113 assets confirmed for a rolling rollout (OKX, 23 Nov 2026) |
-
-*In plain English: OKXICE is an onchain venue for tokenized US stocks under the SEC's Innovation Exemption, using Uniswap pools on X Layer. OKX said trading for eligible U.S. customers opened at noon ET on 23 November 2026 ([OKX](https://www.okx.com/en-us/learn/okxice-tsv-launch-going-live)).*
 
 The first public [[concepts/tsv|TSV]] notice under the [[concepts/innovation-exemption|Innovation Exemption]], dated 4 Oct 2026 ([OKXICE notice](https://www.okx.com/cdn/assets/files/2610/798CC1267CB56FB2.pdf)). Design per the notice: Uniswap v4 pools with an OKXICE TSV hook, access via soulbound tokens, pairs against USDC/USDG/USDT, no order book and no custody; it describes admin-key governance.
 

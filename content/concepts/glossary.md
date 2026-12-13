@@ -59,7 +59,7 @@ sources:
 - https://medium.com/securitize/the-tsv-stack-you-bring-execution-and-liquidity-we-bring-the-stock-b2cb64c744ed
 ---
 
-*In plain English: short definitions of the terms this wiki uses, A to Z. Each one links to a source and to the pages that go deeper.*
+This glossary gives short definitions of the tokenized securities terms this wiki uses, A to Z, each linked to a source and to the pages that go deeper.
 
 New to all of this? Start with the [[overview|overview]], then come back here when a word trips you up. Reference information only, not investment advice.
 

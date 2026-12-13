@@ -31,10 +31,10 @@ sources:
 - https://www.sec.gov/files/34-107081-fact-sheet.pdf
 - https://www.sec.gov/files/rules/proposed/2026/34-107081.pdf
 - https://www.sec.gov/newsroom/speeches-statements/selway-remarks-blockchain-association-120926
-description: Who holds the real share, and who controls the token, differs by model. This page shows who keeps what.
+description: 'Custody of a tokenized stock covers two questions: who holds the real share behind the token, and who controls the token itself.'
 ---
 
-*In plain English: Who holds the real share, and who controls the token, differs by model. This page shows who keeps what.*
+Custody of a tokenized stock covers two questions: who holds the real share behind the token, and who controls the token itself. For most backed tokens a custodian or broker-dealer named in the product's documents (such as Alpaca) holds the shares; for issuer-sponsored tokens the company's transfer agent keeps the official register instead.
 
 Who holds the real share, and who holds the keys, differs by model (see [[overview|the overview]]).
 
@@ -68,8 +68,7 @@ These replace custody with a transfer-agent register: the token is the ownership
 Where that register, or a component of it, sits on a public chain the transfer agent does not control, recordkeeping controls become a custody issue as well as a regulatory one. Metrika's 3 Nov 2026 comment letter on the SEC transfer agent proposal (File S7-2026-30) is advocacy, not law; it asks the SEC to treat network risk as a material risk under Rule 17ad-12, to treat exclusive control as covering the token's privileged functions and the off-chain address-to-holder mapping, to treat an item as posted when it reaches the agent's documented finality standard, and to reconcile supply across networks against the control book ([Metrika letter](https://www.sec.gov/comments/S7-2026-30/s7202630-1119921-3984266.pdf)). The incident figures in that letter are Metrika's monitoring data.
 
 ## Register follows the token: a registered sovereign bond (Marshall Islands, Nov 2026)
-*In plain English: in this design the tokens can sit in any wallet, but only the transfer agent's own register decides who is the bondholder, and a wallet that has not registered gets no rights.*
-
+In this design the tokens can sit in any wallet, but only the transfer agent's own register decides who is the bondholder, and a wallet that has not registered gets no rights.
 The Republic of the Marshall Islands registered, under Schedule B of the Securities Act of 1933, up to US\$30,000,000 more of its "tokenized perpetual adjustable-rate secured bonds". The prospectus is dated 20 Nov 2026 and EDGAR lists the registration as effective on 30 Nov 2026 ([prospectus](https://www.sec.gov/Archives/edgar/data/931488/000110465926130527/tm2611404d12_sb.htm); [EDGAR submissions record](https://data.sec.gov/submissions/CIK0000931488.json)). The new bonds are a further issue of an existing series, and part of the offering is sold under Regulation S. Registration is not SEC approval of the securities; the prospectus says the SEC has not approved or disapproved them. This is a sovereign bond, not a stock token.
 
 - **The register is off-chain and decides.** The bonds are uncertificated and recorded in book-entry form by the transfer agent "based on the holdings of" the related token. The agent keeps that register "in its own systems and without relying on a blockchain network", and the bonds "may not be held or transferred independently from the Tokens" ([prospectus](https://www.sec.gov/Archives/edgar/data/931488/000110465926130527/tm2611404d12_sb.htm)).
@@ -80,8 +79,7 @@ The Republic of the Marshall Islands registered, under Schedule B of the Securit
 No holder count, trading volume or outstanding amount beyond the US\$30,000,000 offering size is used here. For the US rules row, see [[topics/rules-by-jurisdiction|Rules by jurisdiction]].
 
 ## UK: planned safeguarding rules for tokenised securities (Dec 2026)
-*In plain English: UK regulators have dated their plan to write client-asset safeguarding rules for tokenised securities, but the rules do not exist yet.*
-
+UK regulators have dated their plan to write client-asset safeguarding rules for tokenised securities, but the rules do not exist yet.
 The 7 Dec 2026 [Tokenisation Roadmap](https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf) from the FCA and Bank of England lists, in its timeline, "proposed CASS rules for tokenised securities" in H1 2027 and "clarity on CASS treatment for tokenised securities" in H2 2027; a second figure shows an "updated, permanent CASS regime for tokenised securities" in 2028 to 2029. CASS is the FCA's client assets sourcebook. The Roadmap says firms today "can custody assets under CASS 6". Separately, the FCA says it "will be consulting on a long-term client asset safeguarding regime" for relevant specified investment cryptoassets, meaning cryptoassets that represent rights in securities or contractually based investments. It names risks such as loss or compromise of private keys, unauthorised transfers, uncertainty over ownership or entitlement, and the treatment of client assets if a firm becomes insolvent. The text gives no consultation date for that regime. The Roadmap covers UK wholesale markets and does not name any stock-token product ([Tokenisation Roadmap](https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf)). See also [[concepts/international|International regimes]].
 
 ## DTC tokenized entitlements

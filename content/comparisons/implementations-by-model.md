@@ -71,10 +71,10 @@ sources:
 - https://www.bitget.com/price/anthropic-tokenized-stock-reality
 - https://cdn.robinhood.com/assets/robinhood/legal/rhj_base_prospectus_supplement_09_november_2026.pdf
 - https://x.com/RobinhoodCrypto/status/2127817905492443285
-description: A side-by-side table of tokenized stock projects, grouped by legal model, including what a holder can redeem the token into.
+description: This comparison groups tokenized stock projects by legal model in one table, including what a holder can redeem each token into.
 ---
 
-*In plain English: A side-by-side table of tokenized stock projects, grouped by legal model, including what a holder can redeem the token into.*
+This comparison groups tokenized stock projects by legal model in one table, including what a holder can redeem each token into.
 
 Classification follows the [[concepts/legal-taxonomy|SEC staff taxonomy]]. Details and sources are on each linked page. Jersey Stock Tokens and EU Classic Stock Tokens are different products (both are on the Robinhood page). Cells for Coinbase, Backpack, bStocks, DTC and the venues use existing vault sources; this pass did not re-open those issuer redemption docs.
 

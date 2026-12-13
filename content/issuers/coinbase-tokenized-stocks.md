@@ -18,8 +18,10 @@ chain:
 - Base
 status: live
 last_updated: '2026-12-09'
-description: Coinbase's stock tokens on Base are each backed by a real share held in custody.
+description: Coinbase Tokenized Stocks are B20 tokens on Base, each a beneficial claim on a real US share held in bankruptcy-remote custody.
 ---
+
+Coinbase Tokenized Stocks are B20 tokens on Base, each a beneficial claim on a real US share held in bankruptcy-remote custody. They are offered outside the US under Regulation S, not to US persons.
 
 > [!info] At a glance
 > **Type:** issuer  
@@ -37,8 +39,6 @@ description: Coinbase's stock tokens on Base are each backed by a real share hel
 | chains | Base |
 | who_can_buy | Eligible jurisdictions outside the US; offered under Regulation S |
 | num_assets | 58 prospectuses listed on coinbase.com/tokenize (2026-10-17) |
-
-*In plain English: Coinbase's stock tokens on Base are each backed by a real share held in custody.*
 
 Each [[concepts/glossary#b20|B20]] token on Base is a beneficial claim on a real share in [[concepts/glossary#bankruptcy-remote|bankruptcy-remote]] custody ([Coinbase](https://www.coinbase.com/tokenize); [Base](https://www.base.org/stocks)). Coinbase holds an [[concepts/glossary#fsra-adgm|FSRA]] permission in ADGM ([ADGM](https://www.adgm.com/media/announcements/coinbase-establishes-its-tokenization-hub-in-abu-dhabi-with-financial-services-permission-from-the-financial-services-regulatory-authority)).
 

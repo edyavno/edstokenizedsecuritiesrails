@@ -8,10 +8,10 @@ sources:
 - https://www.sec.gov/Archives/edgar/data/931488/000110465926130527/tm2611404d12_sb.htm
 - https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf
 - https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke
-description: Tokenized stocks come in a few legal forms. Some are the real share; others are a claim or a note that tracks it.
+description: 'Tokenized stocks come in a few legal forms: some are the real share, while others are a debt security, certificate or claim that tracks it.'
 ---
 
-*In plain English: Tokenized stocks come in a few legal forms. Some are the real share; others are a claim or a note that tracks it.*
+Tokenized stocks come in a few legal forms: some are the real share, while others are a debt security, certificate or claim that tracks it. The list below gives examples of each.
 
 Tokenized stocks fall into distinct legal models ([Zerion](https://zerion.io/blog/best-tokenized-stock-platforms/)):
 - **Debt security / certificate** backed by shares (Robinhood, bStocks, xStocks).

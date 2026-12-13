@@ -16,8 +16,10 @@ type: venue
 chain: unknown
 status: rANT listing announced for 19 Nov 2026 during US regular market hours, per Bitget
 last_updated: '2026-11-21'
-description: Bitget ran an Anthropic IPO subscription through IPO Prime and said it would list rANT, a Reality token, for spot trading on 19 Nov 2026 during US market…
+description: Bitget is a crypto exchange that ran an Anthropic IPO subscription through IPO Prime and said it would list rANT, a Reality token, on 19 Nov 2026.
 ---
+
+Bitget is a crypto exchange that ran an Anthropic IPO subscription through IPO Prime and said it would list rANT, a Reality token, on 19 Nov 2026. Bitget said spot trading would start during US market hours.
 
 > [!info] At a glance
 > **Type:** venue  
@@ -35,8 +37,6 @@ description: Bitget ran an Anthropic IPO subscription through IPO Prime and said
 | chains | unknown |
 | who_can_buy | Eligible users in permitted regions; not residents of restricted jurisdictions, per Bitget; US eligibility is not stated in the retrieved articles |
 | num_assets | unknown |
-
-*In plain English: Bitget ran an Anthropic IPO subscription through IPO Prime and said it would list rANT, a Reality token, for spot trading on 19 Nov 2026 during US market hours.*
 
 Bitget is a crypto exchange. The retrieved sources cover only its Anthropic IPO Prime offering and the rANT spot listing, not Bitget's wider business.
 

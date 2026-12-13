@@ -18,8 +18,10 @@ chain:
 - Provenance
 status: live
 last_updated: '2026-12-12'
-description: Figure lets companies issue their shares directly on a blockchain, so the token is the real share.
+description: Figure OPEN lets companies issue their shares natively on the Provenance blockchain, so the token is the real share, traded through Figure's ATS.
 ---
+
+Figure OPEN lets companies issue their shares natively on the Provenance blockchain, so the token is the real share, traded through Figure's ATS.
 
 > [!info] At a glance
 > **Type:** issuer  
@@ -37,8 +39,6 @@ description: Figure lets companies issue their shares directly on a blockchain, 
 | chains | Provenance |
 | who_can_buy | Investors with a Figure Markets account who buy with YLDS (424(b)(4)) |
 | num_assets | 1 tracked |
-
-*In plain English: Figure lets companies issue their shares directly on a blockchain, so the token is the real share.*
 
 Figure's OPEN lets companies issue equity [[concepts/glossary#native-token|natively]] on Provenance, trading via Figure's ATS ([Figure](https://investors.figure.com/news-releases/news-release-details/figure-announces-chain-public-equity-network-open-running)); registration filing announced Nov 2025 ([Figure](https://investors.figure.com/news-releases/news-release-details/figure-announces-public-filing-registration-statement-proposed)).
 

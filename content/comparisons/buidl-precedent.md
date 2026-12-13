@@ -10,10 +10,10 @@ sources:
 - https://www.about.hsbc.com.hk/news-and-media/hsbc-redcoin-expands-into-wealth-with-tokenised-fund-access
 - https://www.sec.gov/Archives/edgar/data/97098/000119312526493369/d143094d40app.htm
 - https://x.com/Securitize/status/2131063412528415147
-description: BlackRock's tokenized money market fund, BUIDL, is an early example that later stock-token projects copied.
+description: BUIDL, BlackRock's tokenized money market fund launched on 20 Mar 2024, is an early precedent that later tokenized stock projects copied.
 ---
 
-*In plain English: BlackRock's tokenized money market fund, BUIDL, is an early example that later stock-token projects copied.*
+BUIDL, BlackRock's tokenized money market fund launched on 20 Mar 2024, is an early precedent that later tokenized stock projects copied.
 
 BlackRock's BUIDL fund (launched 20 Mar 2024) used Securitize as [[concepts/glossary#transfer-agent|transfer agent]], tokenization platform and placement agent ([Nasdaq PR](https://www.nasdaq.com/press-release/blackrock-launches-its-first-tokenized-fund-buidl-on-the-ethereum-network-2024-03-20)). Adjacent to equities: a fund, not a stock. See also [[issuers/wisdomtree|WisdomTree]] (funds).
 

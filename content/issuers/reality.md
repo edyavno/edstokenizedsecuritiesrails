@@ -24,8 +24,10 @@ chain:
 - Solana
 status: rANT listed on Bitget 19 Nov 2026, per Bitget; first trade time not confirmed in the retrieved articles
 last_updated: '2026-12-12'
-description: rANT and other rTokens are debt tokens issued by a Salvadoran company under common control with Bitget.
+description: Reality's rANT and other rTokens are debt tokens that track a US stock 1:1, issued by a Salvadoran company under common control with Bitget.
 ---
+
+Reality's rANT and other rTokens are debt tokens that track a US stock 1:1, issued by a Salvadoran company under common control with Bitget. They are not the share, Reality's terms say they give no vote, and they are for non-US persons.
 
 > [!info] At a glance
 > **Type:** issuer  
@@ -43,8 +45,6 @@ description: rANT and other rTokens are debt tokens issued by a Salvadoran compa
 | chains | Ethereum, Arbitrum One, Morph, Solana |
 | who_can_buy | Non-US persons only (Regulation S); not offered in Brazil (Reality terms); Bitget limits rANT to eligible users in permitted regions |
 | num_assets | unknown |
-
-*In plain English: rANT and other rTokens are debt tokens issued by a Salvadoran company under common control with Bitget. They track a stock 1:1 but are not the share, and Reality's terms say they give no vote.*
 
 Reality is the issuer Bitget names for rANT, the Anthropic tokenized stock offered through Bitget's IPO Prime and listed on Bitget's spot market ([Bitget IPO Prime](https://www.bitget.com/spotlight/ipo-prime); [Bitget](https://www.bitget.com/support/articles/12560603901016); [Bitget rANT page](https://www.bitget.com/price/anthropic-tokenized-stock-reality)). Bitget describes Reality as "a licensed RWA protocol." Reality's own terms, dated 25 Nov 2026, define "Reality" as BG El Salvador, S.A. de C.V. ([Reality terms](https://realityfinance.xyz/info/Terms_of_Service.pdf)), and its legal page lists that company as the issuer, registered in El Salvador as a Digital Asset Service Provider under register number PSAD-0047 and under common control with BTG Technology Holdings Limited, which trades as Bitget ([Reality legal](https://realityfinance.xyz/info/docs/legal)).
 

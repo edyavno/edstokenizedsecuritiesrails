@@ -77,10 +77,10 @@ sources:
 - https://www.nasdaq.com/products/digital-liquidity-networks/latitude-ats
 - https://www.euroclear.com/newsandinsights/en/press/2026/mr-35-euroclear-and-lch-pilot-out-of-hours-collateral-mobility-through-tokenisation.html
 - https://www.hqla-x.com/post/hqla-settles-its-first-securities-lending-transaction-on-the-canton-network
-description: How tokenized stock trades get matched and settled, and how that differs from today's next-day settlement.
+description: Tokenized stock trades are matched on order books or AMM pools and can settle onchain at the time of the trade, unlike today's next-day settlement.
 ---
 
-*In plain English: How tokenized stock trades get matched and settled, and how that differs from today's next-day settlement.*
+Tokenized stock trades are matched on order books or AMM pools and can settle onchain at the time of the trade, unlike today's next-day settlement. The sections below cover where tokenized stocks trade, post-trade settlement, 23-hour exchange trading and off-hours pricing.
 
 Tokenized stocks trade and settle in several ways (see [[overview|the overview]]).
 

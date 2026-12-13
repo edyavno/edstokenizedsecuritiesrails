@@ -20,8 +20,10 @@ chain:
 - others (multi-chain)
 status: live (tokenized registered funds)
 last_updated: '2026-12-09'
-description: WisdomTree tokenizes its registered funds rather than single stocks.
+description: WisdomTree tokenizes its own registered funds, not single stocks, and sells the fund tokens to retail and institutional investors through apps.
 ---
+
+WisdomTree tokenizes its own registered funds, not single stocks, and sells the fund tokens to retail and institutional investors through apps.
 
 > [!info] At a glance
 > **Type:** issuer  
@@ -39,8 +41,6 @@ description: WisdomTree tokenizes its registered funds rather than single stocks
 | chains | Solana, others (multi-chain) |
 | who_can_buy | Individuals through the WisdomTree Prime app and institutions through WisdomTree Connect (US prospectus); three funds registered in Singapore for eligible institutional clients |
 | num_assets | 6 on RWA.xyz stocks view |
-
-*In plain English: WisdomTree tokenizes its registered funds rather than single stocks.*
 
 WisdomTree tokenizes registered funds, not single stocks; in Feb 2026 it obtained SEC exemptive relief for 24/7 trading of WTGXX ([WisdomTree](https://ir.wisdomtree.com/news-events/press-releases/detail/777/wisdomtree-to-launch-247-trading-and-instant-settlement)).
 

@@ -16,8 +16,10 @@ type: venue
 chain: 'Latitude ATS (planned, pending regulatory approval): Canton initially (Nasdaq); rule-based tokenized trading: unknown'
 status: rule approved by SEC 2026-03-18
 last_updated: '2026-12-10'
-description: Nasdaq has SEC approval to trade tokenized versions of the same stocks it already lists, settled through DTC's pilot, once DTC's service is ready and Nasdaq…
+description: Nasdaq's tokenized securities rule, approved by the SEC on 18 Mar 2026, lets Nasdaq trade tokenized forms of the stocks it lists through DTC's pilot.
 ---
+
+Nasdaq's tokenized securities rule, approved by the SEC on 18 Mar 2026, lets Nasdaq trade tokenized forms of the stocks it lists through DTC's pilot. It takes effect once DTC's service is ready and Nasdaq has given its members notice. Separately, Nasdaq has announced Latitude ATS, a venue for company-sponsored tokenized stocks that is planned and subject to regulatory approval.
 
 > [!info] At a glance
 > **Type:** venue  
@@ -36,8 +38,6 @@ description: Nasdaq has SEC approval to trade tokenized versions of the same sto
 | who_can_buy | DTC Pilot eligible participants |
 | num_assets | Russell 1000 constituents + certain ETPs |
 
-*In plain English: Nasdaq has SEC approval to trade tokenized versions of the same stocks it already lists, settled through DTC's pilot, once DTC's service is ready and Nasdaq has given its members notice. Separately, Nasdaq has announced plans for a new venue, Latitude ATS, for company-sponsored tokenized stocks; it is planned and subject to regulatory approval.*
-
 The SEC approved Nasdaq's rule on 18 March 2026, enabling tokenized trading during [[concepts/glossary#dtc|DTC]]'s tokenization pilot ([SEC](https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf)). Per the order, the rule takes effect once DTC has the required infrastructure and post-trade settlement services in place, and Nasdaq will alert its members in an Equity Trader Alert at least 30 calendar days before tokenized trading begins ([SEC](https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf)). DTC's Tokenization Service went live on 28 Oct 2026 ([DTCC](https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live)).
 
 Original notice: [SEC Rel. 34-103989](https://www.sec.gov/files/rules/sro/nasdaq/2025/34-103989.pdf). The approval keeps tokenized shares on the same book with the same priority, [[concepts/glossary#cusip|CUSIP]], symbol and rights, settling through the DTC pilot; see [[concepts/post-trade-reg-nms-model|post-trade / Reg NMS model]].
@@ -45,8 +45,7 @@ Original notice: [SEC Rel. 34-103989](https://www.sec.gov/files/rules/sro/nasdaq
 On 10 Sep 2026 Nasdaq agreed to invest \$100M in Payward, Kraken's parent, to build Nasdaq Equity Tokens (NETs) linked to xStocks; NETs are expected in Q2 2027 ([Nasdaq](https://www.nasdaq.com/press-release/nasdaq-deepens-relationship-payward-advance-tokenized-equities-and-always)).
 
 ## Latitude ATS (planned)
-*In plain English: on 10 Dec 2026 Nasdaq announced a separate trading venue for company-sponsored tokenized stocks. It is not live, and everything below is planned and subject to regulatory approval.*
-
+On 10 Dec 2026 Nasdaq announced a separate trading venue for company-sponsored tokenized stocks. It is not live, and everything below is planned and subject to regulatory approval.
 On 10 Dec 2026 Nasdaq, Inc. "announced plans to launch a new trading venue for issuer-sponsored tokenized equities", called Latitude ATS: "Latitude will be operated by LeveL Markets, LLC, a subsidiary of Nasdaq, Inc. and part of Nasdaq's Digital Liquidity Networks" ([Nasdaq release](https://www.nasdaq.com/press-release/nasdaq-launch-issuer-centric-venue-tokenized-equities-2026-12-10)). "Nasdaq expects the venue to launch in Q2 2027, subject to regulatory approval" ([Nasdaq release](https://www.nasdaq.com/press-release/nasdaq-launch-issuer-centric-venue-tokenized-equities-2026-12-10)); Nasdaq's Latitude page says "Available starting Q2 2027, pending regulatory approval" ([Nasdaq Latitude page](https://www.nasdaq.com/products/digital-liquidity-networks/latitude-ats)). Latitude is described as an alternative trading system, so it is a different venue from the Nasdaq Stock Market order book that the rule above covers. Roland Chai, Head of Digital Liquidity Networks at Nasdaq, said it "is designed to give issuers greater control over how their shares are represented in a tokenized environment" ([Nasdaq release](https://www.nasdaq.com/press-release/nasdaq-launch-issuer-centric-venue-tokenized-equities-2026-12-10)).
 
 What Nasdaq says it plans (all planned, subject to regulatory approval):
