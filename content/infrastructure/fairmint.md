@@ -46,6 +46,8 @@ Fairmint TA LLC (formerly Fair FP LLC) is an SEC-registered [[concepts/glossary#
 - Fairmint describes its model as different from a wrapper: "the onchain record is the official ownership record. It is not a mirror of a separate offchain database" ([Fairmint](https://www.fairmint.com/blog/what-issuer-sponsored-tokenized-stock-looks-like-cntn-selects-fairmint/), Fairmint's description).
 
 ## Fairmint TSV (notice filed 23 Nov 2026)
+Fairmint TSV is one venue in the [[concepts/tsv|TSV category]], separate from [[platforms-venues/tsv-llc|TSV LLC]].
+
 On 20 Nov 2026 Fairmint announced plans for Fairmint TSV LLC, a wholly owned subsidiary, to operate a tokenized securities venue for automated market makers trading issuer-sponsored shares recorded by Fairmint TA LLC ([GlobeNewswire](https://www.globenewswire.com/news-release/2026/11/20/3407521/0/en/fairmint-announces-plans-for-fairmint-tsv-a-venue-connecting-amms-to-issuer-sponsored-tokenized-shares-with-tradecraft-as-first-amm.html)).
 
 - The shares would be authorized by the issuer and recorded by Fairmint TA, an SEC-registered transfer agent (file no. 084-06901), so each holder appears on the issuer's register. Venue activities would be separate from Fairmint TA's transfer-agent services ([GlobeNewswire](https://www.globenewswire.com/news-release/2026/11/20/3407521/0/en/fairmint-announces-plans-for-fairmint-tsv-a-venue-connecting-amms-to-issuer-sponsored-tokenized-shares-with-tradecraft-as-first-amm.html)).

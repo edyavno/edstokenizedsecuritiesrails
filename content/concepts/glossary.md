@@ -557,7 +557,7 @@ Code that runs automatically on every token transfer, for example to check the r
 ### TSV
 Tokenized Securities Venue: an onchain venue approved under the SEC's Innovation Exemption to trade tokenized US stocks. ([SEC order](https://business.cch.com/srd/34-106402091726.pdf))
 
-*Related:* [[concepts/innovation-exemption|Innovation Exemption and the onchain-venue (TSV) model]] · [[platforms-venues/okxice-tsv|OKXICE TSV]]
+*Related:* [[concepts/tsv|Tokenized Securities Venues (TSVs)]] · [[concepts/innovation-exemption|Innovation Exemption and the onchain-venue (TSV) model]] · [[platforms-venues/okxice-tsv|OKXICE TSV]]
 
 ## U
 
