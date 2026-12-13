@@ -4,7 +4,7 @@ type: overview
 description: How tokenized securities fit together (issuance, trading, settlement, custody, regulation), why tokenize, and what is new compared with traditional rails.
 tags:
 - overview
-last_checked: '2026-11-18'
+last_checked: '2026-12-13'
 sources:
 - https://www.iosco.org/library/pubdocs/pdf/IOSCOPD809.pdf
 - https://www.fsb.org/uploads/P221024-2.pdf
@@ -81,7 +81,7 @@ There are two ways to put a share on a ledger, and which one you hold decides wh
 > - Usually no voting rights ([SEC staff](https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities)).
 > - You rely on that firm to keep the share safe and to [[concepts/glossary#redeem|redeem]] it ([WEF](https://www.weforum.org/publications/asset-tokenization-in-financial-markets-the-next-generation-of-value-exchange/)). If it fails, you can lose money even if the company behind the share is fine: Robinhood warns its EU stock-token buyers they could lose up to their full investment if Robinhood becomes insolvent ([Robinhood EU](https://robinhood.com/eu/en/support/articles/stock-tokens-faq/)).
 > - The token can trade at a different price from the share.
-> - The company behind the share may not have agreed: 67 companies had objected to tokens of their shares on OKXICE by 5 Nov 2026 ([[platforms-venues/okxice-tsv#which-issuers-have-objected-to-okxice-trading-their-stock|OKXICE objections]]).
+> - The company behind the share may not have agreed: 68 companies had objected to tokens of their shares on OKXICE by 10 Dec 2026 ([[platforms-venues/okxice-tsv#which-issuers-have-objected-to-okxice-trading-their-stock|OKXICE objections]]).
 
 The legal wrapper decides what the holder actually owns. More: [[concepts/legal-taxonomy|Legal taxonomy]], [[topics/legal-structures|Legal structures]] and [[comparisons/implementations-by-model|implementations by model]].
 

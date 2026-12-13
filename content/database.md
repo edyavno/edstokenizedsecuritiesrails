@@ -29,17 +29,17 @@ last_checked: '2026-12-13'
 | [21X](/platforms-venues/21x) | Venue/rule | EU | DLT TSS, onchain order book | unknown (multi-chain; p… | Whitelisted participants | 2026-12-09 |
 | [Aave](/platforms-venues/aave) | Venue/rule | unknown | Lending protocol (Equities Hu… | Base, Ethereum | Equities Hub, eligible no… | 2026-11-25 |
 | [Bitget](/platforms-venues/bitget) | Venue/rule | unknown | Venue (CEX) | unknown | Bitget eligible users | 2026-11-21 |
-| [Bullish Exchange](/platforms-venues/bullish) | Venue/rule | Gibraltar | Venue (CEX), direct shares | unknown | unknown | 2026-12-02 |
+| [Bullish Exchange](/platforms-venues/bullish) | Venue/rule | Gibraltar | Venue (CEX), direct shares | unknown | unknown | 2026-12-13 |
 | [Bybit](/platforms-venues/bybit) | Venue/rule | unknown | Venue (CEX) | Solana and Mantle (xSto… | Non-restricted regions | 2026-12-09 |
 | [Formation Securities TSV](/platforms-venues/formation-securities) | Venue/rule | United States | TSV, permissioned AMM | Solana | Permissioned participants | 2026-11-13 |
 | [Equity perps (Hyperliquid HIP-3, Ostium)](/platforms-venues/hyperliquid-equity-perps) | Venue/rule | unknown | Synthetic perps | Hyperliquid, Arbitrum | unknown | 2026-11-19 |
 | [Kraken](/platforms-venues/kraken) | Venue/rule | unknown | Venue (CEX) | unknown | Non-US eligible | 2026-11-20 |
 | [Nasdaq tokenized securities rule](/platforms-venues/nasdaq-tokenized-securities) | Venue/rule | United States | Same security, tokenized form | Latitude ATS (planned… | DTC pilot participants | 2026-12-10 |
 | [NYSE / ICE tokenized securities](/platforms-venues/nyse-ice-tokenized-platform) | Venue/rule | United States | Exchange rule + planned venue | Settlement ledger: Aval… | unknown | 2026-12-10 |
-| [OKXICE TSV](/platforms-venues/okxice-tsv) | Venue/rule | United States | TSV, permissioned AMM | XLayer | Eligible US OKX customers | 2026-11-25 |
+| [OKXICE TSV](/platforms-venues/okxice-tsv) | Venue/rule | United States | TSV, permissioned AMM | XLayer | Eligible US OKX customers | 2026-12-13 |
 | [Prometheum](/platforms-venues/prometheum) | Venue/rule | United States | Broker-dealer clearing + ATS | unknown | Via broker-dealers | 2026-12-09 |
 | [Seturion](/platforms-venues/seturion) | Venue/rule | EU | Settlement layer (EU) | Public and selected pri… | Venues, banks, brokers | 2026-12-09 |
-| [TSV LLC](/platforms-venues/tsv-llc) | Venue/rule | United States | TSV, permissioned AMM | Canton | Approved participants | 2026-11-20 |
+| [TSV LLC](/platforms-venues/tsv-llc) | Venue/rule | United States | TSV, permissioned AMM | Canton | Approved participants | 2026-12-13 |
 | [Alpaca](/infrastructure/alpaca) | Infra | United States | US BD custody and clearing, i… | unknown | B2B (broker partners and… | 2026-12-11 |
 | [Broadridge](/infrastructure/broadridge) | Infra | United States | Governance + transfer agent… | unknown | B2B | 2026-12-09 |
 | [Chainlink tokenized equity feeds](/infrastructure/chainlink-equity-feeds) | Infra | unknown | Oracle / price feeds | unknown | n/a | 2026-11-23 |

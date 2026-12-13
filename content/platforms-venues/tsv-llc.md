@@ -8,14 +8,14 @@ who_can_buy: Approved Canton parties verified by the issuer's transfer agent plu
 num_assets: 1 named (CNTN) in notice v1.3
 structure_short: TSV, permissioned AMM
 who_can_buy_short: Approved participants
-last_checked: '2026-11-20'
+last_checked: '2026-12-13'
 title: TSV LLC
 tags:
 - platforms-venues
 type: venue
 chain: Canton
 status: Operating; first trades (CNTN) executed 2026-11-04
-last_updated: '2026-11-20'
+last_updated: '2026-12-13'
 description: TSV LLC is an onchain venue on Canton under the SEC's Innovation Exemption.
 ---
 
@@ -24,7 +24,7 @@ description: TSV LLC is an onchain venue on Canton under the SEC's Innovation Ex
 > **Jurisdiction:** United States (TSV Exemption)  
 > **Chain:** Canton  
 > **Status:** Operating; first trades (CNTN) executed 2026-11-04  
-> **Last updated:** 2026-11-20  
+> **Last updated:** 2026-12-13  
 
 | Field | Value |
 |---|---|
@@ -53,7 +53,7 @@ Version 1.3 of the notice (29 Oct 2026) names tokenized Canton Strategic Holding
 CNTN's press release (filed with its 8-K, 29 Oct 2026) says Fairmint will issue the tokenized shares, keep the official onchain ownership record and run compliance on every transfer; holders would get the same rights as holders of CNTN on Nasdaq; trading is expected "as early as Monday, November 2" ([CNTN 8-K](https://www.sec.gov/Archives/edgar/data/1861657/000149315226049196/ex99-1.htm)). Fairmint TA LLC's SEC transfer-agent file number is 084-06901 ([CNTN 8-K](https://www.sec.gov/Archives/edgar/data/1861657/000149315226049196/ex99-1.htm)). The notice itself still said on 29 Oct that operations had not commenced and no assets were available for trading ([TSV LLC notice v1.3](https://www.tokenizedstockvenue.com/notice.html)).
 
 ## First trades (4 Nov 2026)
-CNTN announced the first trades of its issuer-sponsored tokenized common stock on TSV LLC on 4 Nov 2026, through a permissioned pool on the Tradecraft AMM, settled atomically on Canton ([CNTN release](https://www.prnewswire.com/news-releases/first-trades-of-tokenized-us-equity-under-sec-innovation-exemption-executed-on-the-canton-network-302929795.html)):
+TSV LLC's own notice, version 1.4 dated 4 Nov 2026, was "Published under Section II.C(1) of the TSV Exemption to disclose that TSV LLC has commenced making tokenized NMS stock of Canton Strategic Holdings, Inc. (Nasdaq: CNTN) available for trading" ([TSV LLC notice, revision history](https://www.tokenizedstockvenue.com/notice.html)). CNTN also announced the first trades of its issuer-sponsored tokenized common stock on TSV LLC on 4 Nov 2026, through a permissioned pool on the Tradecraft AMM, settled atomically on Canton ([CNTN release](https://www.prnewswire.com/news-releases/first-trades-of-tokenized-us-equity-under-sec-innovation-exemption-executed-on-the-canton-network-302929795.html)):
 - **Seller:** Five North, an existing shareholder, which asked for its shares to be registered in tokenized form. [[infrastructure/fairmint|Fairmint]], for the company, recorded them with Five North's verified Loop Wallet, "moving its position from a broker-dealer account onto the Company's onchain shareholder register" ([CNTN release](https://www.prnewswire.com/news-releases/first-trades-of-tokenized-us-equity-under-sec-innovation-exemption-executed-on-the-canton-network-302929795.html)).
 - **Buyer:** DRW Cumberland. **Liquidity provider:** Flowdesk Liquidity Solutions LLC, in the pool ([CNTN release](https://www.prnewswire.com/news-releases/first-trades-of-tokenized-us-equity-under-sec-innovation-exemption-executed-on-the-canton-network-302929795.html)).
 - **Size and price:** not disclosed ([CNTN release](https://www.prnewswire.com/news-releases/first-trades-of-tokenized-us-equity-under-sec-innovation-exemption-executed-on-the-canton-network-302929795.html)).
@@ -65,12 +65,12 @@ CNTN announced the first trades of its issuer-sponsored tokenized common stock o
 How the register side works, step by step: [[build/trading-reference-architecture#issuer-sponsored-register-permissions-and-recovery|Issuer-sponsored register]].
 
 ## Notice versions
-- v1.0, 23 Sep 2026: initial notice. v1.1, 19 Oct: affiliate, liquidity, verification, paired assets and other changes. v1.2, 23 Oct: ledger disclosures. v1.3, 29 Oct: names CNTN and Fairmint TA LLC ([TSV LLC notice v1.3](https://www.tokenizedstockvenue.com/notice.html)).
+- v1.0, 23 Sep 2026: initial notice. v1.1, 19 Oct: affiliate, liquidity, verification, paired assets and other changes. v1.2, 23 Oct: ledger disclosures. v1.3, 29 Oct: names CNTN and Fairmint TA LLC ([TSV LLC notice v1.3](https://www.tokenizedstockvenue.com/notice.html)). v1.4, 4 Nov: TSV LLC discloses that it has commenced making CNTN available for trading. v1.5, 4 Nov: adds a pool identifiers link. v1.6, 2 Dec: register treatment of pooled shares, including for tokenized CNTN ([TSV LLC notice, revision history](https://www.tokenizedstockvenue.com/notice.html)).
 
 ## What this means for holders
 - Tokenized CNTN would be issued by the company's own transfer agent, and the press release says it carries the same rights as Nasdaq-held shares ([CNTN 8-K](https://www.sec.gov/Archives/edgar/data/1861657/000149315226049196/ex99-1.htm)).
 - Only approved, verified participants can trade, against USDC or SBC stablecoins ([TSV LLC notice v1.3](https://www.tokenizedstockvenue.com/notice.html)).
-- Trading started on 4 Nov 2026 with CNTN; only transfer-agent-verified, allowlisted holders can trade, and trades settle atomically ([CNTN release](https://www.prnewswire.com/news-releases/first-trades-of-tokenized-us-equity-under-sec-innovation-exemption-executed-on-the-canton-network-302929795.html)).
+- Trading started on 4 Nov 2026 with CNTN ([TSV LLC notice v1.4](https://www.tokenizedstockvenue.com/notice.html)); only transfer-agent-verified, allowlisted holders can trade, and trades settle atomically ([CNTN release](https://www.prnewswire.com/news-releases/first-trades-of-tokenized-us-equity-under-sec-innovation-exemption-executed-on-the-canton-network-302929795.html)).
 - Reference information only, not investment advice.
 
 ## Sources
@@ -82,4 +82,4 @@ Public originals for the facts on this page.
 - <https://www.prnewswire.com/news-releases/first-trades-of-tokenized-us-equity-under-sec-innovation-exemption-executed-on-the-canton-network-302929795.html>
 - <https://www.globenewswire.com/news-release/2026/11/20/3407521/0/en/fairmint-announces-plans-for-fairmint-tsv-a-venue-connecting-amms-to-issuer-sponsored-tokenized-shares-with-tradecraft-as-first-amm.html>
 
-*Last checked 2026-11-20. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-13. Headline fields only; `unknown` means not yet verified from a source.*
