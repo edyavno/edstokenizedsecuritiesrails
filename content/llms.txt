@@ -32,6 +32,7 @@ Curated by [Edward Yavno](https://edstokenizedsecuritiesrails.com/about)
 - [Legal taxonomy of tokenized securities](https://edstokenizedsecuritiesrails.com/concepts/legal-taxonomy): The SEC sorts tokenized stocks into a few legal types. This page explains each one, because the type decides what you actually own.
 - [Post-trade / Reg NMS-inside model](https://edstokenizedsecuritiesrails.com/concepts/post-trade-reg-nms-model): In this model a tokenized share is the same share as the normal one. It trades on the same exchanges and only the record-keeping behind it changes.
 - [Token primitives](https://edstokenizedsecuritiesrails.com/concepts/token-primitives): The basic technical building blocks that tokenized stocks are made of, and which projects use which.
+- [Tokenized Securities Venues (TSVs)](https://edstokenizedsecuritiesrails.com/concepts/tsv): A Tokenized Securities Venue (TSV) trades tokenized stocks onchain and is exempt from the SEC definition of exchange, 17 Sep 2026 to 17 Sep 2031.
 
 ## Topics
 - [Corporate actions & dividends](https://edstokenizedsecuritiesrails.com/topics/corporate-actions-and-dividends): How dividends, stock splits and votes reach you depends on how the token is built. This page compares the approaches.
@@ -103,6 +104,7 @@ Curated by [Edward Yavno](https://edstokenizedsecuritiesrails.com/about)
 - [Zerohash](https://edstokenizedsecuritiesrails.com/infrastructure/zerohash): Zerohash sells brokerages the plumbing to offer tokenized assets to their customers.
 
 ## Changelog entries
+- [2026-12-13: New page on Tokenized Securities Venues (TSVs), with a status table of all five filers](https://edstokenizedsecuritiesrails.com/changelog/2026-12-13-tsv-concept-page): New concept page Tokenized Securities Venues (TSVs).
 - [2026-12-13: OKXICE objectors now 68, Innovation Exemption end date stated, TSV LLC commencement wording corrected](https://edstokenizedsecuritiesrails.com/changelog/2026-12-13-innovation-exemption-corrections): Three factual corrections, from primary sources.
 - [2026-12-12: Buyer checklist gaps cut from 25 to 16 using SEC and FINRA filings, issuer terms and docs](https://edstokenizedsecuritiesrails.com/changelog/2026-12-12-checklist-gap-pass): The remaining gaps on What to check before you buy a tokenized stock were researched again on 12 Dec 2026 in sources the first pass had not used: EDGAR…
 - [2026-12-12: bStocks collateral update frequency added to the buyer checklist (Binance FAQ)](https://edstokenizedsecuritiesrails.com/changelog/2026-12-12-bstocks-faq-collateral-frequency): The one open cell for bStocks on What to check before you buy a tokenized stock, how often the collateral check updates, is now answered from Binance's own…
