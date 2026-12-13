@@ -1,7 +1,7 @@
 ---
 title: Analyses
 description: Question-driven analysis pieces, human-curated and LLM-assisted, built from this wiki.
-last_checked: '2026-12-08'
+last_checked: '2026-12-13'
 ---
 
 Question-driven pieces built from the wiki's pages and sources, reviewed before publishing.

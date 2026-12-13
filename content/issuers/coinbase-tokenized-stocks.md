@@ -9,7 +9,7 @@ who_can_buy: Eligible jurisdictions outside the US; offered under Regulation S
 num_assets: 58 prospectuses listed on coinbase.com/tokenize (2026-10-17)
 structure_short: Beneficial claim, 1:1
 who_can_buy_short: Non-US (Reg S)
-last_checked: '2026-12-02'
+last_checked: '2026-12-09'
 title: Coinbase Tokenized Stocks
 tags:
 - issuers
@@ -17,7 +17,7 @@ type: issuer
 chain:
 - Base
 status: live
-last_updated: '2026-12-02'
+last_updated: '2026-12-09'
 description: Coinbase's stock tokens on Base are each backed by a real share held in custody.
 ---
 
@@ -26,7 +26,7 @@ description: Coinbase's stock tokens on Base are each backed by a real share hel
 > **Jurisdiction:** Abu Dhabi Global Market (FSRA-authorized, per Coinbase via Zerion)  
 > **Chain:** Base  
 > **Status:** live  
-> **Last updated:** 2026-12-02  
+> **Last updated:** 2026-12-09  
 
 | Field | Value |
 |---|---|
@@ -106,6 +106,14 @@ The offer is made in the ADGM to Authorised Participants only; no offer is made 
 
 These prospectuses do not name Base, B20 or any other specific blockchain. Like the ANTc prospectus, they refer only to a "Blockchain Network," and they do not say how these certificates relate to the B20 tokens already described on this page, beyond being issued by the same SPV and listed on the same issuer website. The ADGM list also shows other Coinbase Onchain SPV Ltd prospectuses dated 10–30 Nov 2026 that were not ingested here.
 
+## Buyer checklist facts (checked 9 Dec 2026)
+
+- **Redemption fees.** The Arcutis (ARQTC) prospectus of 1 Dec 2026 sets a creation fee of 0.01% and a redemption fee of 0.05% of the redemption amount ([prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-arqtc---1dec2026.pdf)). Minimum redemption sizes were not found in it.
+- **Voting.** Holders do not vote directly; the issuer may endeavour to vote on timely instructions from Vested Holders only ([prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-arqtc---1dec2026.pdf)).
+- **Who can redeem.** Buyers on the secondary market are Unvested Holders until they meet the Vesting Conditions, which include AML and KYC checks ([prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-arqtc---1dec2026.pdf)).
+- **Proof of reserves.** The prospectus describes intraday reconciliation of the blockchain against the legal register by the central securities depository, and names Deloitte & Touche (M.E.) LLP as auditor, but it references no reserve attestation ([prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-arqtc---1dec2026.pdf)). An Aave governance-forum assessment says no reserve attestation or systems-assurance report existed yet, citing Coinbase's due-diligence answers; that is a secondary source ([Aave governance forum](https://governance.aave.com/t/coinbase-b20-equities-on-base-assessments/25690)).
+- **Trading hours.** Token trading hours are not stated in the prospectus.
+
 ## What this means for holders
 - A B20 stock token is a beneficial claim on a share held in [[concepts/glossary#bankruptcy-remote|bankruptcy-remote]] custody, not a share on the company's register ([Coinbase](https://www.coinbase.com/tokenize); [Base](https://www.base.org/stocks)).
 - Offered outside the US only; dividends are reinvested through a [[concepts/glossary#multiplier|multiplier]] ([Base](https://www.base.org/stocks)).
@@ -152,4 +160,4 @@ Public originals for the facts on this page.
 - <https://governance.aave.com/t/aave-labs-180-day-report/26342>
 - <https://www.aave.com/blog/coinbase-tokenized-stocks>
 
-*Last checked 2026-12-02. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-09. Headline fields only; `unknown` means not yet verified from a source.*

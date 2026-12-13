@@ -3,11 +3,13 @@ title: BUIDL (adjacent fund precedent)
 type: comparison
 tags:
 - comparisons
-last_checked: '2026-11-20'
+last_checked: '2026-12-11'
 sources:
 - https://www.nasdaq.com/press-release/blackrock-launches-its-first-tokenized-fund-buidl-on-the-ethereum-network-2024-03-20
 - https://investors.securitize.io/news/news-details/2026/Securitize-and-Ethena-Launch-100-Million-Liquidity-Facility-for-BlackRocks-BUIDL/default.aspx
 - https://www.about.hsbc.com.hk/news-and-media/hsbc-redcoin-expands-into-wealth-with-tokenised-fund-access
+- https://www.sec.gov/Archives/edgar/data/97098/000119312526493369/d143094d40app.htm
+- https://x.com/Securitize/status/2131063412528415147
 description: BlackRock's tokenized money market fund, BUIDL, is an early example that later stock-token projects copied.
 ---
 
@@ -17,6 +19,10 @@ BlackRock's BUIDL fund (launched 20 Mar 2024) used Securitize as [[concepts/glos
 
 On 12 Nov 2026 Securitize and Ethena Labs announced a 24/7 liquidity facility for BUIDL, supported by Ethena and operated through Securitize. It lets eligible investors exchange BUIDL for supported stablecoins, including USDC, and convert those stablecoins back into BUIDL, outside traditional market hours. The facility launches with \$50 million of initial liquidity (\$25 million USDC and \$25 million BUIDL). The release says up to another \$50 million may be made available within about an hour, and that references to a "\$100 million facility" describe maximum capacity, not an amount continuously funded or immediately available ([Securitize](https://investors.securitize.io/news/news-details/2026/Securitize-and-Ethena-Launch-100-Million-Liquidity-Facility-for-BlackRocks-BUIDL/default.aspx)).
 
+On 10 Dec 2026 Securitize said BUIDL is now live on ADI Chain, which it called BUIDL's 10th network; the post does not list the other nine ([Securitize on X](https://x.com/Securitize/status/2131063412528415147)).
+
+**Dealer trading at \$1.00 around the clock: filed, not granted (10 Dec 2026).** BlackRock and Securitize Markets filed an application asking the SEC for an exemptive order from Section 22(d) and Rule 22c-1 of the Investment Company Act. It would let a registered broker-dealer (a "Dealer", including Securitize Markets or BlackRock's affiliated broker-dealer) buy and sell OnChain Shares of BlackRock government money market funds "from its own inventory of shares of the Funds on a continuous basis at a value of \$1.00 per share (plus or minus dealer compensation), rather than at the Funds' next calculated net asset value" ([SEC filing](https://www.sec.gov/Archives/edgar/data/97098/000119312526493369/d143094d40app.htm)). The funds named are BlackRock Select Treasury Based Liquidity Fund (BSTBL, [[concepts/glossary#transfer-agent|transfer agent]] BNY) and BlackRock Daily Reinvestment Stablecoin Reserve Vehicle (BRSRV, transfer agent Securitize Transfer Agent); BUIDL itself is not named. Each transfer agent keeps the official record "through a blockchain-integrated recordkeeping system", holders need a whitelisted wallet, and each dealer trade is recorded onchain and so flows into the fund's official register. Where an investor pays in stablecoins, the application says the dealer would not wait to convert them to dollars before delivering shares (within minutes), and lists 24/7 availability as a benefit. If the fund's shadow NAV deviates by 0.25% or more from \$1.00, the dealer service would be suspended or revert to next-NAV pricing. The application cites the SEC's 23 Feb 2026 order for WisdomTree Digital Trust (IC-35968) as precedent ([SEC filing](https://www.sec.gov/Archives/edgar/data/97098/000119312526493369/d143094d40app.htm)). It is an application only: the SEC has not issued a notice or an order.
+
 A later bank example is HSBC's 19 Nov 2026 launch of Class SD, a tokenised unit class of a Hong Kong dollar money market fund that eligible customers can buy with HSBC RedCoin from a minimum of HKD 100; see [[concepts/international|International regimes]] ([HSBC](https://www.about.hsbc.com.hk/news-and-media/hsbc-redcoin-expands-into-wealth-with-tokenised-fund-access)).
 
 ## Sources
@@ -25,3 +31,4 @@ Public originals for the facts on this page.
 - <https://www.nasdaq.com/press-release/blackrock-launches-its-first-tokenized-fund-buidl-on-the-ethereum-network-2024-03-20>
 - <https://investors.securitize.io/news/news-details/2026/Securitize-and-Ethena-Launch-100-Million-Liquidity-Facility-for-BlackRocks-BUIDL/default.aspx>
 - <https://www.about.hsbc.com.hk/news-and-media/hsbc-redcoin-expands-into-wealth-with-tokenised-fund-access>
+- <https://www.sec.gov/Archives/edgar/data/97098/000119312526493369/d143094d40app.htm>

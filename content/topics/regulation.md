@@ -2,12 +2,17 @@
 title: Regulation
 tags:
 - topics
-last_checked: '2026-12-02'
+last_checked: '2026-12-11'
 sources:
 - https://www.theglobalcity.uk/PositiveWebsite/media/research-downloads/20261118_CW-Letter.pdf
 - https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/
 - https://files.brokercheck.finra.org/firm/firm_288202.pdf
 - https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs
+- https://www.sec.gov/rules-regulations/2026/12/s7-2026-41
+- https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets
+- https://www.tresor.economie.gouv.fr/Articles/fd7b153f-b200-496d-aced-cdea7209feaa/files/e9bc58c0-7da7-4368-9443-c7ba8776ab7d
+- https://www.tresor.economie.gouv.fr/Articles/2026/12/07/publication-du-rapport-franco-allemand-sur-l-avenir-de-la-finance-numerique
+- https://www.sec.gov/newsroom/speeches-statements/selway-remarks-blockchain-association-120926
 description: The main US and international rule changes for tokenized securities, in date order.
 ---
 
@@ -26,9 +31,15 @@ December 2026 firm-level action (not a new rule): on 2 Dec 2026 Alpaca said FINR
 
 Transfer agent rules (proposed, Sep 2026): the SEC proposed amendments to its transfer agent rules (Release 34-106246, 1 Sep 2026, 91 FR 56946, File S7-2026-30), as cited in [Nasdaq's comment letter](https://www.sec.gov/comments/S7-2026-30/s7202630-1122619-3995826.pdf). Comment letters are advocacy, not law, and they diverge: Nasdaq (5 Nov) asks for interoperability between onchain and offchain master securityholder files and the national clearance and settlement system, and fungibility at the recordkeeping layer ([Nasdaq](https://www.sec.gov/comments/S7-2026-30/s7202630-1122619-3995826.pdf)); Coinbase (3 Nov) asks that holders be identifiable by wallet address without a mandatory name and mailing address, and that a blockchain record can be the master file ([Coinbase](https://www.sec.gov/comments/S7-2026-30/s7202630-1119719-3983946.pdf)); [[infrastructure/fairmint|Fairmint]] (3 Nov) proposes one recordkeeping transfer agent with co-transfer agents per venue and a functional test of "exclusive control" ([Fairmint](https://www.sec.gov/comments/S7-2026-30/s7202630-1120639-3987647.pdf)); Metrika (3 Nov) addresses keeping the master securityholder file on a public chain the transfer agent does not control, and asks the SEC to treat network risk as a material risk under Rule 17ad-12 calling for real-time monitoring, to treat exclusive control as covering the token's privileged functions (issue, cancel, freeze, force-transfer) and the off-chain address-to-holder mapping, to treat an item as posted when it reaches finality under the agent's documented standard, and to have Form TA-2 name the networks used ([Metrika letter](https://www.sec.gov/comments/S7-2026-30/s7202630-1119921-3984266.pdf)). The network-incident figures in that letter, including a 12 Aug 2026 Solana finality stall (roughly 29 percent of staked SOL offline; no blocks finalized for roughly half an hour) and five Solana protocol changes between 21 Aug and 21 Oct 2026, are Metrika's monitoring data. An official onchain register is already possible today (for example CNTN's); the name and mailing address baseline is the proposal's. Other letters, including from the Blockchain Association and the Crypto Council for Innovation, which Coinbase endorses, are on the [SEC comment page](https://www.sec.gov/rules-regulations/public-comments/s7-2026-30). Detail: [[build/trading-reference-architecture#holder-rights-and-compliance-controls|Holder rights and compliance controls]].
 
+Proposed rule, 8 Dec 2026: the SEC proposed amendments to the broker-dealer net capital, customer protection, books and records, reporting and notification rules so they cover tokenized securities and non-security crypto assets (Release 34-107081, File S7-2026-41). It would state in rule text when a broker-dealer has possession or control of a customer's tokenized securities, add a new Rule 15c3-6 for non-security crypto assets, and set a 2% haircut for payment stablecoins that comply with the GENIUS Act. It is a proposal, not a rule. Comments are due 60 days after Federal Register publication, a date the documents retrieved on 9 Dec 2026 do not give ([SEC](https://www.sec.gov/rules-regulations/2026/12/s7-2026-41); [press release 2026-126](https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets)). Detail: [[topics/custody#broker-dealer-custody-of-tokens|Custody]].
+
+Staff agenda, 9 Dec 2026 (a speech, not a Commission statement): Jamie Selway, Director of the SEC's Division of Trading and Markets, said his remarks "do not necessarily reflect the views of the Commission" and set out the Division's plans for the next two years. They are to develop recommendations for a framework that "distinguishes self-custodial wallet functions from brokerage activity"; to "evaluate potential changes to Regulation ATS, modifications to the 'exchange' definition, and recommendations for an updated approach to 'facilities' to further enable on-chain trading of tokenized securities"; to explore guidance or relief for secondary trading of assets associated with proposed Regulation Crypto Assets; to consider further rule changes for registrants; and to keep "core technology and infrastructure" out of the regulatory perimeter. None of these is a proposal yet ([SEC speech](https://www.sec.gov/newsroom/speeches-statements/selway-remarks-blockchain-association-120926)).
+
 Country-by-country status: [[topics/rules-by-jurisdiction|Rules by jurisdiction]].
 
 Outside the US (Sep to Nov 2026): South Korea published its tokenization roadmap (4 Sep 2026, [FSC](https://fsc.go.kr/eng/pr010101/87653)) and draft rules for the regime that starts 4 Feb 2027, with comments open to 11 Nov 2026 ([FSC](https://fsc.go.kr/eng/pr010101/87834)); the Reserve Bank of Australia consulted on settling tokenised assets in central bank money (3 Sep 2026, [RBA](https://www.rba.gov.au/payments-and-infrastructure/tokenised-money/the-role-of-rits-in-supporting-settlement-in-a-tokenised-ecosystem/pdf/the-role-of-rits-in-supporting-settlement-in-a-tokenised-ecosystem.pdf)). In the UK, on 18 Nov 2026 the Wholesale Digital Markets Champion welcomed an enabling amendment the government had laid to the Financial Services and Markets Bill, and said settlement finality and Companies Act register rules still need greater certainty before digitally native equities can be issued ([letter](https://www.theglobalcity.uk/PositiveWebsite/media/research-downloads/20261118_CW-Letter.pdf)). See [[concepts/international|International regimes]].
+
+Europe, 7 Dec 2026: the Franco-German Taskforce on the Future of Digital Finance delivered its final report to the French and German finance ministers. It is a set of recommendations, not law. Its headline asks are that the EU conclude its market integration package so the DLT Pilot Regime can scale, propose a "tokenisation service" for bringing existing securities onto DLT without reissuance, and bring legal fixes together in one omnibus package in 2028 ([report](https://www.tresor.economie.gouv.fr/Articles/fd7b153f-b200-496d-aced-cdea7209feaa/files/e9bc58c0-7da7-4368-9443-c7ba8776ab7d); [French Treasury](https://www.tresor.economie.gouv.fr/Articles/2026/12/07/publication-du-rapport-franco-allemand-sur-l-avenir-de-la-finance-numerique)). See [[concepts/international|International regimes]].
 
 ## Sources
 Public originals for the facts on this page.
@@ -37,3 +48,8 @@ Public originals for the facts on this page.
 - <https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/>
 - <https://files.brokercheck.finra.org/firm/firm_288202.pdf>
 - <https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs>
+- <https://www.sec.gov/rules-regulations/2026/12/s7-2026-41>
+- <https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets>
+- <https://www.tresor.economie.gouv.fr/Articles/fd7b153f-b200-496d-aced-cdea7209feaa/files/e9bc58c0-7da7-4368-9443-c7ba8776ab7d>
+- <https://www.tresor.economie.gouv.fr/Articles/2026/12/07/publication-du-rapport-franco-allemand-sur-l-avenir-de-la-finance-numerique>
+- <https://www.sec.gov/newsroom/speeches-statements/selway-remarks-blockchain-association-120926>

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-13",
  "source": "https://edstokenizedsecuritiesrails.com/database",
  "license": "CC BY 4.0",
  "records": [
@@ -7,11 +7,11 @@
    "name": "Backpack Securities",
    "type": "Issuer",
    "url": "https://edstokenizedsecuritiesrails.com/issuers/backpack",
-   "jurisdiction": "unknown",
+   "jurisdiction": "Introducing broker Backpack Securities Global Limited is a New Zealand corporation; clearing and custody in the US (Backpack support); the token-issuing SPV is not named",
    "structure": "NY UCC Article 8 security entitlements; selected names also tokenized 1:1 on Solana as separate instruments",
    "chains": "Solana",
    "who_can_buy": "Eligible verified Backpack users in supported regions; not US, UK, UAE, Japan or Backpack EU",
-   "last_checked": "2026-12-04"
+   "last_checked": "2026-12-12"
   },
   {
    "name": "bStocks",
@@ -21,7 +21,7 @@
    "structure": "Certificates over Shares (FSMR Sch.1 para 92), or Certificates over Units for the iShares Bitcoin Trust and iShares Future AI & Tech ETF bStocks; beneficial interest, not direct ownership of the underlying",
    "chains": "BNB Smart Chain",
    "who_can_buy": "Offer made only in ADGM; not to US persons (Reg S)",
-   "last_checked": "2026-12-02"
+   "last_checked": "2026-12-12"
   },
   {
    "name": "Coinbase Tokenized Stocks",
@@ -31,7 +31,7 @@
    "structure": "Beneficial claim on backing shares",
    "chains": "Base",
    "who_can_buy": "Eligible jurisdictions outside the US; offered under Regulation S",
-   "last_checked": "2026-12-02"
+   "last_checked": "2026-12-09"
   },
   {
    "name": "Crypto.com Tokenized Stocks",
@@ -39,9 +39,9 @@
    "url": "https://edstokenizedsecuritiesrails.com/issuers/crypto-com-tokenized-stocks",
    "jurisdiction": "Cyprus (EEA offering); other approved jurisdictions",
    "structure": "Derivative tracking the price of the underlying",
-   "chains": "unknown",
+   "chains": "Cronos EVM",
    "who_can_buy": "Eligible users in the EEA and other approved jurisdictions",
-   "last_checked": "2026-11-29"
+   "last_checked": "2026-12-12"
   },
   {
    "name": "Dinari dShares",
@@ -51,7 +51,7 @@
    "structure": "Tokens backed by custodied securities; jurisdiction-specific rights",
    "chains": "Ethereum, Arbitrum One, Avalanche C-Chain, Base, HyperEVM, HyperCore, Plume",
    "who_can_buy": "Eligible US investors (since 2026-08-04); international per Fensory (secondary)",
-   "last_checked": "2026-11-19"
+   "last_checked": "2026-12-12"
   },
   {
    "name": "Figure OPEN",
@@ -60,8 +60,8 @@
    "jurisdiction": "United States",
    "structure": "Blockchain-native equity",
    "chains": "Provenance",
-   "who_can_buy": "unknown",
-   "last_checked": "2026-11-29"
+   "who_can_buy": "Investors with a Figure Markets account who buy with YLDS (424(b)(4))",
+   "last_checked": "2026-12-12"
   },
   {
    "name": "Ondo Stocks (Ondo Global Markets)",
@@ -71,17 +71,17 @@
    "structure": "Structured notes giving economic exposure; no shareholder voting/information rights",
    "chains": "Ethereum, BNB Chain, Solana, (select tokens transferable to HyperEVM and Robinhood Chain via bridge)",
    "who_can_buy": "Excludes US persons and other prohibited jurisdictions (including Canada and the sanctioned jurisdictions listed in Ondo docs); Brazil, the EEA, Hong Kong, Malaysia, Singapore, Switzerland (entities only) and the UK require professional or qualified status",
-   "last_checked": "2026-12-03"
+   "last_checked": "2026-12-09"
   },
   {
    "name": "Reality (rANT / rTokens)",
    "type": "Issuer",
    "url": "https://edstokenizedsecuritiesrails.com/issuers/reality",
-   "jurisdiction": "unknown",
-   "structure": "Tokenized stock issued by Reality, per Bitget; Bitget says holding rANT is not equivalent to holding the share and does not automatically confer shareholder status or voting rights",
-   "chains": "unknown",
-   "who_can_buy": "Eligible users in permitted regions, not residents of restricted jurisdictions, per Bitget's IPO Prime announcement; US eligibility is not stated in the retrieved articles",
-   "last_checked": "2026-11-21"
+   "jurisdiction": "El Salvador; registered as a Digital Asset Service Provider, register number PSAD-0047 (Reality legal page); terms governed by Hong Kong law",
+   "structure": "Tokenized debt instrument (rToken) giving a contractual beneficial interest; legal title to the underlying stays with the broker-dealer; no voting, dividend or shareholder rights in the underlying (Reality terms and disclaimer)",
+   "chains": "Ethereum, Arbitrum One, Morph, Solana",
+   "who_can_buy": "Non-US persons only (Regulation S); not offered in Brazil (Reality terms); Bitget limits rANT to eligible users in permitted regions",
+   "last_checked": "2026-12-12"
   },
   {
    "name": "Robinhood Stock Tokens",
@@ -91,7 +91,7 @@
    "structure": "Debt securities",
    "chains": "Robinhood Chain",
    "who_can_buy": "Not US, Canada, UK, Switzerland; other restrictions apply",
-   "last_checked": "2026-12-02"
+   "last_checked": "2026-12-12"
   },
   {
    "name": "Securitize (issuer-sponsored shares)",
@@ -101,7 +101,7 @@
    "structure": "Securitize Stocks: UCC Article 8 security entitlements, 1:1 backed, via Securitize's broker-dealer; also issuer-sponsored shares",
    "chains": "Algorand (Exodus), Ethereum (per Zerion, secondary), Solana (per Zerion, secondary), Avalanche (per Zerion, secondary), XLayer (OKXICE TSV tokenizer role)",
    "who_can_buy": "Eligible investors in the United States, the European Union and other permitted jurisdictions (Securitize, 2 Nov 2026)",
-   "last_checked": "2026-12-04"
+   "last_checked": "2026-12-12"
   },
   {
    "name": "Superstate Opening Bell",
@@ -111,7 +111,7 @@
    "structure": "Actual company shares (e.g. Galaxy Class A common)",
    "chains": "Ethereum, Solana",
    "who_can_buy": "KYC-verified investors in self-custody wallets",
-   "last_checked": "2026-12-04"
+   "last_checked": "2026-12-12"
   },
   {
    "name": "Twin Assets",
@@ -121,7 +121,7 @@
    "structure": "Tokens that provide economic exposure to a reference financial asset (such as a US stock or ETF); they do not confer ownership or other rights over the underlying asset",
    "chains": "Twin's token terms say Twin Token operates on blockchains Twin designates on its website from time to time (unnamed in the terms)",
    "who_can_buy": "Eligible institutional or corporate partners only; not offered directly to retail customers; not offered or sold in the United States or to US persons",
-   "last_checked": "2026-11-27"
+   "last_checked": "2026-12-09"
   },
   {
    "name": "WisdomTree tokenized funds",
@@ -130,8 +130,8 @@
    "jurisdiction": "United States",
    "structure": "Tokenized registered fund shares (FUNDS, not single stocks)",
    "chains": "Solana, others (multi-chain)",
-   "who_can_buy": "unknown",
-   "last_checked": "2026-11-18"
+   "who_can_buy": "Individuals through the WisdomTree Prime app and institutions through WisdomTree Connect (US prospectus); three funds registered in Singapore for eligible institutional clients",
+   "last_checked": "2026-12-09"
   },
   {
    "name": "xStocks (Backed)",
@@ -141,7 +141,7 @@
    "structure": "Tokenized certificates/tracker tokens backed by custodied securities",
    "chains": "Solana, Ethereum, TON, Ink, X Layer, OP Mainnet (native mint and redeem, Optimism Foundation blog, 12 Nov 2026), (Tron, Mantle, BNB Chain announced as coming, Dec 2025)",
    "who_can_buy": "Eligible non-US persons; excluded in US, UK, Canada, Australia and sanctioned jurisdictions",
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-09"
   },
   {
    "name": "21X",
@@ -151,7 +151,7 @@
    "structure": "Regulated DLT trading and settlement venue with a fully onchain central limit order book",
    "chains": "unknown (multi-chain; pilot on a private-permissioned instance of Zero)",
    "who_can_buy": "Whitelisted wallets of admitted participants",
-   "last_checked": "2026-11-09"
+   "last_checked": "2026-12-09"
   },
   {
    "name": "Aave",
@@ -189,9 +189,9 @@
    "url": "https://edstokenizedsecuritiesrails.com/platforms-venues/bybit",
    "jurisdiction": "unknown",
    "structure": "unknown",
-   "chains": "unknown",
-   "who_can_buy": "unknown",
-   "last_checked": "2026-11-12"
+   "chains": "Solana and Mantle (xStock deposits and withdrawals)",
+   "who_can_buy": "Bybit users outside the regions its xStocks FAQ excludes (including the UK, the EEA, Japan and Australia)",
+   "last_checked": "2026-12-09"
   },
   {
    "name": "Formation Securities TSV",
@@ -229,9 +229,9 @@
    "url": "https://edstokenizedsecuritiesrails.com/platforms-venues/nasdaq-tokenized-securities",
    "jurisdiction": "United States",
    "structure": "Same security, tokenized form; same CUSIP/ticker/rights, same order book",
-   "chains": "unknown",
+   "chains": "Latitude ATS (planned, pending regulatory approval): Canton initially (Nasdaq); rule-based tokenized trading: unknown",
    "who_can_buy": "DTC Pilot eligible participants",
-   "last_checked": "2026-11-09"
+   "last_checked": "2026-12-10"
   },
   {
    "name": "NYSE / ICE tokenized securities",
@@ -239,9 +239,9 @@
    "url": "https://edstokenizedsecuritiesrails.com/platforms-venues/nyse-ice-tokenized-platform",
    "jurisdiction": "United States",
    "structure": "Same security, tokenized form (DTC pilot); planned 24/7 venue",
-   "chains": "Settlement ledger: Avalanche (for the clearing firm); issuance: multiple chains (unnamed)",
+   "chains": "Settlement ledger: Avalanche-based, run by clearing broker Clear Street (planned); issuance: multiple chains (unnamed)",
    "who_can_buy": "unknown",
-   "last_checked": "2026-11-13"
+   "last_checked": "2026-12-10"
   },
   {
    "name": "OKXICE TSV",
@@ -261,7 +261,7 @@
    "structure": "Broker-dealer custody, clearing and settlement of crypto assets incl. tokenized securities, plus an ATS",
    "chains": "unknown",
    "who_can_buy": "Customers of broker-dealers that clear through Prometheum Capital; ATS subscribers",
-   "last_checked": "2026-11-09"
+   "last_checked": "2026-12-09"
   },
   {
    "name": "Seturion",
@@ -271,7 +271,7 @@
    "structure": "Pan-European DLT settlement layer for trading venues (offchain trading, onchain settlement)",
    "chains": "Public and selected private chains (unnamed)",
    "who_can_buy": "unknown",
-   "last_checked": "2026-11-09"
+   "last_checked": "2026-12-09"
   },
   {
    "name": "TSV LLC",
@@ -291,7 +291,7 @@
    "structure": "US broker-dealer providing custody, clearing, settlement and brokerage APIs, including for digital asset securities after the 2 Dec 2026 FINRA CMA approval (Alpaca)",
    "chains": "unknown",
    "who_can_buy": "Broker API described as available to a network of over 300 broker partners, subject to applicable regulatory requirements (Alpaca, 2 Dec 2026); Trading API users \"will be able to\" hold and trade tokenized stocks, also subject to those requirements (forward-looking)",
-   "last_checked": "2026-12-03"
+   "last_checked": "2026-12-11"
   },
   {
    "name": "Broadridge",
@@ -301,7 +301,7 @@
    "structure": "Proxy voting, transfer agency and tokenization infrastructure",
    "chains": "unknown",
    "who_can_buy": "unknown",
-   "last_checked": "2026-11-18"
+   "last_checked": "2026-12-09"
   },
   {
    "name": "Chainlink tokenized equity feeds",
@@ -321,7 +321,7 @@
    "structure": "Security entitlements recorded on DLT",
    "chains": "At launch: Canton Network, Besu (DTCC private network); 2027: Stellar, Arc (Circle); Solana planned for the second half of 2027 (DTCC, 12 Nov 2026)",
    "who_can_buy": "DTC participants (20 signed at launch, 28 Oct 2026); clients of Participants cannot submit conversion orders or independently register wallets (DTCC FAQs, retrieved 14 Nov 2026)",
-   "last_checked": "2026-12-04"
+   "last_checked": "2026-12-09"
   },
   {
    "name": "Fairmint",
@@ -341,7 +341,7 @@
    "structure": "Digital transfer agent and broker-dealer infrastructure",
    "chains": "unknown",
    "who_can_buy": "unknown",
-   "last_checked": "2026-11-13"
+   "last_checked": "2026-12-11"
   },
   {
    "name": "Uniswap v4 permissioned pools",
@@ -351,7 +351,7 @@
    "structure": "Permissioned AMM hook",
    "chains": "unknown",
    "who_can_buy": "Allowlisted addresses (issuer-defined)",
-   "last_checked": "2026-11-11"
+   "last_checked": "2026-12-09"
   },
   {
    "name": "Vertalo",

@@ -1,6 +1,6 @@
 ---
 name: Backpack Securities
-jurisdiction: unknown
+jurisdiction: Introducing broker Backpack Securities Global Limited is a New Zealand corporation; clearing and custody in the US (Backpack support); the token-issuing SPV is not named
 product_name: Backpack Securities stocks and tokenized securities
 structure: NY UCC Article 8 security entitlements; selected names also tokenized 1:1 on Solana as separate instruments
 chains: Solana
@@ -8,28 +8,28 @@ who_can_buy: Eligible verified Backpack users in supported regions; not US, UK, 
 num_assets: unknown
 structure_short: Entitlements + 1:1 tokens
 who_can_buy_short: Non-US eligible users
-last_checked: '2026-12-04'
+last_checked: '2026-12-12'
 title: Backpack Securities
 tags:
 - issuers
 type: issuer
 chain: Solana
 status: Live; tokens accepted as Kamino collateral from 4 Nov 2026
-last_updated: '2026-12-04'
+last_updated: '2026-12-12'
 description: on Backpack you own a real share through a brokerage-style entitlement. You can also turn selected stocks into a separate 1:1 token on Solana and back again.
 ---
 
 > [!info] At a glance
 > **Type:** issuer  
-> **Jurisdiction:** unknown  
+> **Jurisdiction:** Introducing broker Backpack Securities Global Limited is a New Zealand corporation; clearing and custody in the US (Backpack support); the token-issuing SPV is not named  
 > **Chain:** Solana  
 > **Status:** Live; tokens accepted as Kamino collateral from 4 Nov 2026  
-> **Last updated:** 2026-12-04  
+> **Last updated:** 2026-12-12  
 
 | Field | Value |
 |---|---|
 | name | Backpack Securities |
-| jurisdiction | unknown |
+| jurisdiction | Introducing broker Backpack Securities Global Limited is a New Zealand corporation; clearing and custody in the US (Backpack support); the token-issuing SPV is not named |
 | product_name | Backpack Securities stocks and tokenized securities |
 | structure | NY UCC Article 8 security entitlements; selected names also tokenized 1:1 on Solana as separate instruments |
 | chains | Solana |
@@ -59,6 +59,13 @@ Backpack announced on 11 Nov 2026 that tokenized Anthropic stock (ANT) would com
 
 Compare with SPV-note and wrapper models in [[comparisons/implementations-by-model|Implementations by model]] and [[comparisons/trading-venue-architectures|Trading venue architectures]].
 
+## Buyer checklist facts (checked 9 Dec 2026, updated 12 Dec 2026)
+
+- **Who runs it.** "The introducing broker is Backpack Securities Global Limited, a New Zealand corporation." RQD Clearing, LLC (CRD 134284) and Atomic Vault Securities, LLC (CRD 317194) clear and custody; both are SEC-registered broker-dealers and FINRA and SIPC members ([Backpack legal framework](https://support.backpack.exchange/backpack-securities/real-ownership-and-legal-framework)).
+- **What the token is.** Backpack's comparison table describes its tokenized securities as a "Claim on SPV holding the underlying assets," redeemable for the shares they represent through Backpack Securities ([Backpack support](https://support.backpack.exchange/backpack-securities/tokenized-securities)). Backpack's Issuer Terms (effective 10 Jun 2026, linked from its [User Agreement page](https://support.backpack.exchange/legal/general-legal/user-agreement)) name the issuer as "Trek Nexus Markets Ltd, a British Virgin Islands business company", which holds the shares as bare trustee; the tokens are "digital receipts" of a pro rata beneficial entitlement under that trust, and "The Company and the Tokens are not registered with, endorsed, or approved by the British Virgin Islands Financial Services Commission or any other regulatory authority" ([Backpack Securities issuer terms](https://drive.google.com/file/d/1stJoNwPAOaHDbFmL72OGSkAxyCf-_RCo/view)). The risk disclosure adds that, ordinarily, the issuer recognises only Trek Forge Ltd, a Backpack affiliate, as the beneficiary entitled to redeem, not the onchain holder, unless a defined contingency such as Backpack's insolvency occurs ([Backpack issuer risk disclosure](https://drive.google.com/file/d/1Bw7oNVFsrqu8SE41-xAIJfPJnhdNnNms/view)). No attestation for the trust assets was found.
+- **Voting.** "Shareholder voting is not currently available in your Backpack account" ([Backpack legal framework](https://support.backpack.exchange/backpack-securities/real-ownership-and-legal-framework)).
+- **Dividends on the token.** Dividends are reinvested through a rebase on the ex-dividend date, raising the shares each token represents ([Backpack support](https://support.backpack.exchange/backpack-securities/tokenized-securities)).
+
 ## What this means for holders
 - In the account you hold an Article 8 entitlement; the onchain token is a separate instrument redeemable 1:1 ([Backpack](https://learn.backpack.exchange/articles/what-is-backpack-securities)).
 - Not available in the US, UK, UAE, Japan or Backpack EU ([Backpack](https://learn.backpack.exchange/articles/what-is-backpack-securities)).
@@ -79,5 +86,10 @@ Public originals for the facts on this page.
 - <https://docs.backpack.exchange/#section/Stock-Trading/Deferred-settlement>
 - <https://pond.dflow.net/equities/introduction>
 - <https://www.theblock.co/news/web3/2026-12-01-moonpays-dflow-api-tokenized-stock-trading-solana-448231>
+- <https://support.backpack.exchange/backpack-securities/tokenized-securities>
+- <https://support.backpack.exchange/backpack-securities/real-ownership-and-legal-framework>
+- <https://support.backpack.exchange/legal/general-legal/user-agreement>
+- <https://drive.google.com/file/d/1stJoNwPAOaHDbFmL72OGSkAxyCf-_RCo/view>
+- <https://drive.google.com/file/d/1Bw7oNVFsrqu8SE41-xAIJfPJnhdNnNms/view>
 
-*Last checked 2026-12-04. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-12. Headline fields only; `unknown` means not yet verified from a source.*

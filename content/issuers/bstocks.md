@@ -9,7 +9,7 @@ who_can_buy: Offer made only in ADGM; not to US persons (Reg S)
 num_assets: 104 on RWA.xyz (third-party tracker, Nov 2026)
 structure_short: Certificates over shares
 who_can_buy_short: ADGM only; not US
-last_checked: '2026-12-02'
+last_checked: '2026-12-12'
 title: bStocks
 tags:
 - issuers
@@ -17,7 +17,7 @@ type: issuer
 chain:
 - BNB Smart Chain
 status: live (admitted to FSRA Official List)
-last_updated: '2026-12-02'
+last_updated: '2026-12-12'
 description: bStocks are certificates backed one-for-one by real US shares held at a custodian.
 ---
 
@@ -26,7 +26,7 @@ description: bStocks are certificates backed one-for-one by real US shares held 
 > **Jurisdiction:** Abu Dhabi Global Market  
 > **Chain:** BNB Smart Chain  
 > **Status:** live (admitted to FSRA Official List)  
-> **Last updated:** 2026-12-02  
+> **Last updated:** 2026-12-12  
 
 | Field | Value |
 |---|---|
@@ -61,6 +61,12 @@ The FSRA approved prospectuses for Take-Two Interactive Software bStocks on 27 N
 - iShares Future AI & Tech ETF bStocks (list ticker ARTYB) — Certificates over Units representing a beneficial interest in units of iShares Future AI & Tech ETF (ARTY, NYSE Arca), ISIN AE000A4AYP89. The prospectus names the issuer of the underlying as iShares Future AI & Tech ETF, c/o BlackRock Fund Advisors. That is what ARTYB is, from the document ([prospectus, 24 Nov 2026](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings---prospectus---24-november---ishares_future_ai__tech_etf_bstocks.pdf)).
 
 The ADGM list labels all four "Certificates over Shares"; the IBIT and ARTY prospectuses themselves say "Certificates over Units," and the wording above follows those prospectuses. Rights, the Multiplier for cash distributions, the absence of voting rights, Nest Trading Limited as minting and redemption agent, USDT settlement on the RIE and USDC for issuance and redemption are the same as in the other US-listed bStocks prospectuses. The same 24 Nov date on the ADGM list also shows iShares Semiconductor ETF bStocks (SOXXB) and iShares Expanded Tech-Software Sector ETF bStocks (IGVB), which were not ingested here.
+
+## Buyer checklist facts (checked 9 Dec 2026, updated 12 Dec 2026)
+
+- **Fees.** The NVIDIA and Tencent prospectuses say "No redemption fee is currently applicable" ([NVIDIA prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf); [Tencent prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech_holdings_-_prospectus_-_30_november_-_tencent_bstocks.pdf)). Minimum redemption sizes were not found in them. Binance's buying guide gives minimum orders of 5 USDT on Spot, \$5 when buying the underlying share and converting it, and \$0.10 through Binance Convert, and describes "zero-fee 1:1 conversion to the underlying share" (Binance's description, [Binance Blog, 21 Oct 2026](https://www.binance.com/en/blog/markets/7938718877635190290)).
+- **Off-hours prices.** When the home market is closed, trading bands on Nest's RIE and MTF reference the underlying's last closing price with about a 20% buffer, not a live price ([NVIDIA prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf); [Tencent prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech_holdings_-_prospectus_-_30_november_-_tencent_bstocks.pdf)). Binance's FAQ says that when the US market is closed, bStocks prices "are determined by supply and demand on Binance" and may move independently of the underlying's last close, and that a bStock's price may differ from the price of the underlying security ([Binance bStocks FAQ](https://www.binance.com/en/support/faq/detail/f0c03cd6509a4085b4cce1636f16be38)).
+- **Proof of reserves.** Binance publishes a self-published, per-token collateral dashboard. It says "Each bStock token is backed one-to-one by the underlying equity held in custody" and that it "is not the proof of reserve page for Binance.com" ([Binance Proof of Collateral](https://www.binance.com/en/proof-of-collateral/bStocks)). For each token it shows a reserve ratio, "Equities in Custody", "Tokenized Securities" in circulation, a last-updated time and the BEP20 contract. Read in a browser on 9 Dec 2026, it listed 120 bStocks (115 US, 5 Hong Kong). Every ratio was 100% except SOXSB at 101%, and many rows showed slightly fewer tokens than shares, for example 20,845 AAPL against 20,844 AAPLB and 1,445,918 NVDA against 1,445,674 NVDAB. These are Binance's own figures. Most rows were updated late on 9 Dec 2026 (the page gives no time zone), but some were weeks old, such as NOKB (21 Oct) and KORUB (2 Nov). The dashboard names no custodian, issuer, auditor or attestation firm, links no methodology or attestation reports, and states no update frequency. Binance's bStocks FAQ, updated 1 Dec 2026 and read in a browser on 12 Dec 2026, says the page "is updated daily" and calls it a "Daily Proof of Collateral, publicly verifiable", but also says collateral information is "expected to be published periodically" and "may not reflect real-time settlement, pending transactions, corporate actions"; the stale rows seen on 9 Dec do not fit a daily refresh for every token. The FAQ names no outside auditor or attestation for the collateral; the only audit it mentions is of the smart contract, by unnamed "Tier-1 security firms" ([Binance bStocks FAQ](https://www.binance.com/en/support/faq/detail/f0c03cd6509a4085b4cce1636f16be38)). The prospectuses name Crowe Mak LLP as the issuer's auditor and describe no reserve attestation.
 
 ## What this means for holders
 - bStocks are certificates from BTECH Holdings backed 1:1, admitted to the ADGM FSRA Official List ([ADGM prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf)).
@@ -124,5 +130,8 @@ Public originals for the facts on this page.
 - <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings---prospectus---24-november---freedom_holding_bstocks.pdf>
 - <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings---prospectus---24-november---ishares_bitcoin_trust_bstocks.pdf>
 - <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings---prospectus---24-november---ishares_future_ai__tech_etf_bstocks.pdf>
+- <https://www.binance.com/en/proof-of-collateral/bStocks>
+- <https://www.binance.com/en/blog/markets/7938718877635190290>
+- <https://www.binance.com/en/support/faq/detail/f0c03cd6509a4085b4cce1636f16be38>
 
-*Last checked 2026-12-02. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-12. Headline fields only; `unknown` means not yet verified from a source.*

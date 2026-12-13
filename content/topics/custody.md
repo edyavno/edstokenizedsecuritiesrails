@@ -2,7 +2,7 @@
 title: Custody
 tags:
 - topics
-last_checked: 2026-12-07
+last_checked: 2026-12-11
 sources:
 - https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live
 - https://zerion.io/blog/best-tokenized-stock-platforms/
@@ -26,6 +26,11 @@ sources:
 - https://www.sec.gov/Archives/edgar/data/931488/000110465926130527/tm2611404d12_sb.htm
 - https://data.sec.gov/submissions/CIK0000931488.json
 - https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf
+- https://www.sec.gov/rules-regulations/2026/12/s7-2026-41
+- https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets
+- https://www.sec.gov/files/34-107081-fact-sheet.pdf
+- https://www.sec.gov/files/rules/proposed/2026/34-107081.pdf
+- https://www.sec.gov/newsroom/speeches-statements/selway-remarks-blockchain-association-120926
 description: Who holds the real share, and who controls the token, differs by model. This page shows who keeps what.
 ---
 
@@ -85,12 +90,25 @@ Tokens are backed 1:1 by securities held at [[concepts/glossary#dtc|DTC]], and D
 ## Broker-dealer custody of tokens
 SEC staff will not object to a broker-dealer treating itself as having "physical possession" of a crypto asset security under Rule 15c3-3(b)(1) if conditions are met, chiefly control of the private keys and safeguards against their theft or loss ([SEC staff statement, 17 Dec 2025](https://www.sec.gov/newsroom/speeches-statements/trading-markets-121725-statement-custody-crypto-asset-securities-broker-dealers)). This is a staff statement, not a rule.
 
+On 8 Dec 2026 the SEC proposed to put this into rule text (Release 34-107081, File S7-2026-41). It is a proposal, not a rule, and nothing in it is in force. Comments are due 60 days after the proposing release is published in the Federal Register; the documents retrieved on 9 Dec 2026 give no publication date, so there is no comment deadline yet ([SEC rule page](https://www.sec.gov/rules-regulations/2026/12/s7-2026-41); [press release 2026-126](https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets)). What it would do, per the SEC's fact sheet and proposing release ([fact sheet](https://www.sec.gov/files/34-107081-fact-sheet.pdf); [proposing release](https://www.sec.gov/files/rules/proposed/2026/34-107081.pdf)):
+
+- **Possession and control (Rule 15c3-3).** A broker-dealer would have "possession" of a customer's fully paid or excess-margin tokenized security when it holds the token for the customer by controlling the keys, without using an outside control location. It would have "control" when the security sits at one of the Rule 15c3-3(c) control locations, which the proposal modernises. The word "physical" would come out of "physical possession" and references to certificates would be removed. A customer could also demand delivery of fully paid tokenized securities to a destination the customer specifies, on full payment of any debt to the broker-dealer, subject to the same limits as for certificated securities.
+- **Definition.** A "tokenized security" would be a financial instrument within the definition of "security" that is formatted as or represented by a crypto asset, where the record of ownership is kept in whole or in part on or through one or more crypto networks. The release treats it as a security under the Exchange Act.
+- **Non-security crypto assets.** A new Rule 15c3-6 (with 15c3-6a), closely modelled on Rule 15c3-3, would set possession-or-control and reserve requirements for broker-dealers that hold customers' non-security crypto assets. That is a separate category from the tokenized stocks this wiki covers.
+- **Capital.** A 2% net-capital haircut for payment stablecoins that meet the GENIUS Act and 100% for those that do not. For tokenized securities the release says the capital rules are technologically neutral: an issuer-sponsored token would generally get the same haircut as the traditional security (15% in its listed-equity example), while a third-party token would be judged case by case on whether it has the same trading market, liquidity, depth and continuity as the underlying security.
+- **Records.** Rule 17a-3 would add onchain data fields for tokenized securities and non-security crypto assets: the transaction hash, wallet and smart-contract addresses, the block timestamp and a digital token identifier.
+
+The proposing release runs to 543 pages; this section covers the custody, capital and records parts only and does not summarise its economic analysis or request-for-comment questions. The release does not name Securitize, Dinari, tZERO, Alpaca or Ondo; it mentions a few crypto trading firms only in a footnote and a rulemaking-petition citation.
+
+Next steps (staff plan, not a proposal): on 9 Dec 2026 the SEC's Trading and Markets Director said the Division will develop recommendations for a framework that "distinguishes self-custodial wallet functions from brokerage activity", speaking for himself and not the Commission ([SEC speech](https://www.sec.gov/newsroom/speeches-statements/selway-remarks-blockchain-association-120926)).
+
 ## Vendors
 [[infrastructure/alpaca|Alpaca]] is a US broker-dealer whose 2 Dec 2026 post says FINRA approved its continuing membership application to custody, clear and trade digital asset securities, including tokenized stocks ([Alpaca](https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/)). [[infrastructure/zerohash|Zerohash]] markets a tokenization engine to brokerages ([Zerohash](https://zerohash.com/industries/brokerages)).
 
 ## What this means for holders
 - With a [[concepts/glossary#wrapper|wrapper]], your protection depends on the issuer's [[concepts/glossary#custodian|custodian]] and whether the structure is [[concepts/glossary#bankruptcy-remote|bankruptcy-remote]].
 - Platform custody and token custody are separate questions: a venue can list a token without holding it (e.g. [[platforms-venues/okxice-tsv|OKXICE]]).
+- To compare who holds the backing shares, what you can redeem and what attestation each issuer describes across 14 issuers, see [[comparisons/tokenized-stock-buyer-checklist|What to check before you buy a tokenized stock]].
 
 ## What if the issuer, custodian or my wallet has a problem?
 
@@ -129,3 +147,8 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/Archives/edgar/data/931488/000110465926130527/tm2611404d12_sb.htm>
 - <https://data.sec.gov/submissions/CIK0000931488.json>
 - <https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf>
+- <https://www.sec.gov/rules-regulations/2026/12/s7-2026-41>
+- <https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets>
+- <https://www.sec.gov/files/34-107081-fact-sheet.pdf>
+- <https://www.sec.gov/files/rules/proposed/2026/34-107081.pdf>
+- <https://www.sec.gov/newsroom/speeches-statements/selway-remarks-blockchain-association-120926>

@@ -1,0 +1,19 @@
+---
+title: '2026-12-12: Buyer checklist gaps cut from 25 to 16 using SEC and FINRA filings, issuer terms and docs'
+date: 2026-12-12
+tags:
+- changelog
+last_checked: '2026-12-12'
+description: 'The remaining gaps on What to check before you buy a tokenized stock were researched again on 12 Dec 2026 in sources the first pass had not used: EDGAR…'
+---
+
+The remaining gaps on [[comparisons/tokenized-stock-buyer-checklist|What to check before you buy a tokenized stock]] were researched again on 12 Dec 2026 in sources the first pass had not used: EDGAR full-text search, Form CRS filings, issuer terms linked from support sites, and the Markdown versions of issuer docs. Questions with a gap fell from 25 to 16 across the 14 issuers. Each new fact is also on the issuer page.
+
+- [[issuers/superstate-opening-bell|Superstate Opening Bell]]: Exodus's transfer-agency agreement with Superstate, filed with the SEC, covers dividends in cash or shares (possibly stablecoins in future) at each shareholder's election, and has Superstate help distribute proxy materials. That is one issuer's agreement ([Exodus–Superstate agreement](https://www.sec.gov/Archives/edgar/data/1821534/000182153426000009/digitaltransferagencyagree.htm)). Broadridge said Galaxy would use its on-chain proxy voting for its May 2026 meeting ([Broadridge](https://www.broadridge.com/press-release/2026/broadridge-live-with-on-chain-governance)).
+- [[issuers/securitize|Securitize]]: Securitize Markets' Form CRS says a token converts to direct registration only if the stock's issuer permits it, and the issuer sets the terms. It also says the shares sit at BNY Mellon and are reconciled one-for-one by the firm itself, which is not an attestation ([Form CRS](https://files.brokercheck.finra.org/crs_283256.pdf)).
+- [[issuers/backpack|Backpack]]: its issuer terms name Trek Nexus Markets Ltd, a British Virgin Islands company acting as bare trustee and not registered with any regulator. Ordinarily only a Backpack affiliate, not the onchain holder, may redeem ([Backpack issuer terms](https://drive.google.com/file/d/1stJoNwPAOaHDbFmL72OGSkAxyCf-_RCo/view)).
+- [[issuers/dinari|Dinari]]: Dinari says it trades only on regulated US exchanges and ATSs through the overnight session, using official exchange data, and that weekend orders may rest on its own order book ([Dinari pricing and quotes](https://docs.dinari.com/docs/pricing-quotes); [Dinari order types](https://docs.dinari.com/docs/order-type)).
+- [[issuers/figure-open|Figure]]: the ATS price may differ materially from the Nasdaq price, with no assurance of parity ([Figure 424(b)(4)](https://www.sec.gov/Archives/edgar/data/2064124/000162828026008786/figure-blockchain424b4.htm)). [[issuers/reality|Reality]] says each trade is matched by buying or selling the share in real time through brokers ([Reality](https://realityfinance.xyz/info/docs/rtokens/irf)).
+- [[issuers/robinhood-stock-tokens|Robinhood]]: its own November 2026 chart shows token trading in every session, including 15.63% on weekends and holidays ([Robinhood Crypto on X](https://x.com/RobinhoodCrypto/status/2130744726248935849)).
+- Minimums: [[issuers/crypto-com-tokenized-stocks|Crypto.com]] starts at \$1 with 0% commission ([Crypto.com Help Center](https://help.crypto.com/en/articles/15855813-about-crypto-com-tokenized-stocks-eea)). Binance gives 5 USDT, \$5 and \$0.10 minimums for the three ways to buy [[issuers/bstocks|bStocks]] ([Binance Blog](https://www.binance.com/en/blog/markets/7938718877635190290)).
+- Still not disclosed after this pass: off-hours pricing for Superstate, Coinbase, Crypto.com and Twin; token hours for Coinbase and Twin; Twin's chains; minimums for Dinari, Coinbase redemptions and Reality; how often Dinari, Crypto.com, Reality and bStocks check reserves; and any reserve attestation for Securitize, Coinbase, Backpack or Superstate's register.

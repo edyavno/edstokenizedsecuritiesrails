@@ -8,14 +8,14 @@ who_can_buy: unknown
 num_assets: unknown
 structure_short: Governance + transfer agent (B2B)
 who_can_buy_short: B2B
-last_checked: '2026-11-18'
+last_checked: '2026-12-09'
 title: Broadridge
 tags:
 - infrastructure
 type: infrastructure
 chain: unknown
 status: NYSE partner announced 2 Nov 2026; platform awaiting approval
-last_updated: '2026-11-18'
+last_updated: '2026-12-09'
 description: Broadridge runs most shareholder voting in the US, and plans to let holders of tokenized NYSE shares vote from their wallets.
 ---
 
@@ -24,7 +24,7 @@ description: Broadridge runs most shareholder voting in the US, and plans to let
 > **Jurisdiction:** United States  
 > **Chain:** unknown  
 > **Status:** NYSE partner announced 2 Nov 2026; platform awaiting approval  
-> **Last updated:** 2026-11-18  
+> **Last updated:** 2026-12-09  
 
 | Field | Value |
 |---|---|
@@ -58,6 +58,8 @@ The standard's own site, Onchain Rights, describes two building blocks: Onchain 
 
 This is an announced workflow, not a launched service; the release gives no go-live date. In it Broadridge says it processes "more than \$350 billion in tokenized repo daily," a different figure from the \$360B quoted on 2 Nov above; both are Broadridge's own counts.
 
+**DTCC (7 Dec 2026):** DTCC and Broadridge announced a collaboration on on-chain asset servicing and governance for tokenized securities, beginning with proxy voting for equities tokenized through the DTCC Tokenization Service. Broadridge's proxy servicing standard and smart contracts would connect DTC-tokenized equities to meeting agendas, voting rules and verifiable results through ProxyVote and ProxyEdge, chain-agnostic; launch is planned for the first half of 2027 pending any necessary regulatory review and approval. Broadridge has tested the smart-contract capability in the DTCC Launchpad environment, and the release calls it the first service provider to collaborate with DTCC on on-chain proxy voting. It is an announced plan, not a live service ([DTCC](https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance); [[infrastructure/dtcc-tokenization-pilot|DTCC Tokenization Service]]).
+
 It is one of six NYSE transfer agent partners as of 2 Nov 2026 ([[platforms-venues/nyse-ice-tokenized-platform#transfer-agent-partners|NYSE / ICE]]).
 
 *Reference information only, not investment advice.*
@@ -73,5 +75,6 @@ Public originals for the facts on this page.
 - <https://www.onchainrights.org/>
 - <https://www.onchainrights.org/docs>
 - <https://www.broadridge.com/press-release/2026/broadridge-to-enable-institutional-trading-of-dtcc-tokenized-securities>
+- <https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance>
 
-*Last checked 2026-11-18. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-09. Headline fields only; `unknown` means not yet verified from a source.*
