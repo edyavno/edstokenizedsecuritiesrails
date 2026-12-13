@@ -181,7 +181,7 @@
    "structure": "Issuer-sponsored shares recorded at the registry level",
    "chains": "unknown",
    "who_can_buy": "unknown",
-   "last_checked": "2026-12-02"
+   "last_checked": "2026-12-13"
   },
   {
    "name": "Bybit",
@@ -251,7 +251,7 @@
    "structure": "Permissioned AMM (Uniswap v4 hook)",
    "chains": "XLayer",
    "who_can_buy": "Eligible U.S.-based OKX Inc. customers who complete identity verification, activate a CeDeFi Wallet and complete OKX Inc. onboarding; access is subject to geographic and other eligibility requirements, and uses soulbound tokens per the TSV notice",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-13"
   },
   {
    "name": "Prometheum",
@@ -281,7 +281,7 @@
    "structure": "Permissioned concentrated-liquidity AMM (Tradecraft, Uniswap v3-style)",
    "chains": "Canton",
    "who_can_buy": "Approved Canton parties verified by the issuer's transfer agent plus TSV LLC screening",
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-13"
   },
   {
    "name": "Alpaca",

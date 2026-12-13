@@ -68,11 +68,11 @@ Read https://edstokenizedsecuritiesrails.com/llms-full.txt. Cite page URLs and s
 - **Going deeper?** Concepts: [[concepts/legal-taxonomy|Legal taxonomy]] · [[concepts/token-primitives|Token primitives]] · [[concepts/post-trade-reg-nms-model|Post-trade (Reg NMS) model]] · [[concepts/international|International]]. Standards: [[comparisons/implementations-by-model|Implementations by model]] · [[standards/erc-3643|ERC-3643]] · [[standards/erc-1400|ERC-1400]] · [[standards/solana-token-2022|Token-2022]] · [[standards/b20|B20]]. Topics: [[topics/legal-structures|Legal structures]] · [[topics/custody|Custody]] · [[topics/settlement-and-matching|Settlement & matching]] · [[topics/regulation|Regulation]] · [[topics/corporate-actions-and-dividends|Corporate actions & dividends]]
 
 ## Latest changes
+- [2026-12-13: OKXICE objectors now 68, Innovation Exemption end date stated, TSV LLC commencement wording corrected](/changelog/2026-12-13-innovation-exemption-corrections)
 - [2026-12-12: Buyer checklist gaps cut from 25 to 16 using SEC and FINRA filings, issuer terms and docs](/changelog/2026-12-12-checklist-gap-pass)
 - [2026-12-12: bStocks collateral update frequency added to the buyer checklist (Binance FAQ)](/changelog/2026-12-12-bstocks-faq-collateral-frequency)
 - [2026-12-11: BlackRock dealer-trading application (filed), SEC staff agenda, Alpaca Short to Mint, Figure DTC-or-onchain AAA notes, out-of-hours collateral and more](/changelog/2026-12-11-blackrock-dealer-application-selway-agenda-short-to-mint-figure-onchain-notes)
 - [2026-12-10: Nasdaq announces Latitude ATS, a planned venue for issuer-sponsored tokenized stocks](/changelog/2026-12-10-nasdaq-latitude-ats)
-- [2026-12-10: Clear Street named clearing broker for NYSE's planned tokenized-equity ATS](/changelog/2026-12-10-clear-street-nyse-digital-ats-clearing-broker)
 
 See [[whats-changed|What changed]] by week, or the full [[changelog/index|changelog]].
 
@@ -111,7 +111,7 @@ A free weekly email on what changed in tokenized securities.
 URL: https://edstokenizedsecuritiesrails.com/overview
 description: How tokenized securities fit together (issuance, trading, settlement, custody, regulation), why tokenize, and what is new compared with traditional rails.
 type: overview
-last_checked: 2026-11-18
+last_checked: 2026-12-13
 
 <figure class="explainer-video">
 <video controls preload="none" playsinline poster="/diagrams/explainer/edstsr-explainer-poster.jpg" width="1920" height="1080" style="width:100%;height:auto" aria-label="54-second explainer video: how tokenized securities work">
@@ -168,7 +168,7 @@ There are two ways to put a share on a ledger, and which one you hold decides wh
 > - Usually no voting rights ([SEC staff](https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities)).
 > - You rely on that firm to keep the share safe and to [[concepts/glossary#redeem|redeem]] it ([WEF](https://www.weforum.org/publications/asset-tokenization-in-financial-markets-the-next-generation-of-value-exchange/)). If it fails, you can lose money even if the company behind the share is fine: Robinhood warns its EU stock-token buyers they could lose up to their full investment if Robinhood becomes insolvent ([Robinhood EU](https://robinhood.com/eu/en/support/articles/stock-tokens-faq/)).
 > - The token can trade at a different price from the share.
-> - The company behind the share may not have agreed: 67 companies had objected to tokens of their shares on OKXICE by 5 Nov 2026 ([[platforms-venues/okxice-tsv#which-issuers-have-objected-to-okxice-trading-their-stock|OKXICE objections]]).
+> - The company behind the share may not have agreed: 68 companies had objected to tokens of their shares on OKXICE by 10 Dec 2026 ([[platforms-venues/okxice-tsv#which-issuers-have-objected-to-okxice-trading-their-stock|OKXICE objections]]).
 
 The legal wrapper decides what the holder actually owns. More: [[concepts/legal-taxonomy|Legal taxonomy]], [[topics/legal-structures|Legal structures]] and [[comparisons/implementations-by-model|implementations by model]].
 
@@ -1103,6 +1103,7 @@ Grouped by week (weeks start Monday), newest first.
 A free weekly email with these headlines. [[subscribe|Subscribe]].
 
 ## Week of 7 Dec 2026
+- **[OKXICE objectors now 68, Innovation Exemption end date stated, TSV LLC commencement wording corrected](/changelog/2026-12-13-innovation-exemption-corrections)**
 - **[Buyer checklist gaps cut from 25 to 16 using SEC and FINRA filings, issuer terms and docs](/changelog/2026-12-12-checklist-gap-pass)**
 - **[bStocks collateral update frequency added to the buyer checklist (Binance FAQ)](/changelog/2026-12-12-bstocks-faq-collateral-frequency)**
 - **[BlackRock dealer-trading application (filed), SEC staff agenda, Alpaca Short to Mint, Figure DTC-or-onchain AAA notes, out-of-hours collateral and more](/changelog/2026-12-11-blackrock-dealer-application-selway-agenda-short-to-mint-figure-onchain-notes)**
@@ -1464,17 +1465,17 @@ last_checked: 2026-12-13
 | [21X](/platforms-venues/21x) | Venue/rule | EU | DLT TSS, onchain order book | unknown (multi-chain; p… | Whitelisted participants | 2026-12-09 |
 | [Aave](/platforms-venues/aave) | Venue/rule | unknown | Lending protocol (Equities Hu… | Base, Ethereum | Equities Hub, eligible no… | 2026-11-25 |
 | [Bitget](/platforms-venues/bitget) | Venue/rule | unknown | Venue (CEX) | unknown | Bitget eligible users | 2026-11-21 |
-| [Bullish Exchange](/platforms-venues/bullish) | Venue/rule | Gibraltar | Venue (CEX), direct shares | unknown | unknown | 2026-12-02 |
+| [Bullish Exchange](/platforms-venues/bullish) | Venue/rule | Gibraltar | Venue (CEX), direct shares | unknown | unknown | 2026-12-13 |
 | [Bybit](/platforms-venues/bybit) | Venue/rule | unknown | Venue (CEX) | Solana and Mantle (xSto… | Non-restricted regions | 2026-12-09 |
 | [Formation Securities TSV](/platforms-venues/formation-securities) | Venue/rule | United States | TSV, permissioned AMM | Solana | Permissioned participants | 2026-11-13 |
 | [Equity perps (Hyperliquid HIP-3, Ostium)](/platforms-venues/hyperliquid-equity-perps) | Venue/rule | unknown | Synthetic perps | Hyperliquid, Arbitrum | unknown | 2026-11-19 |
 | [Kraken](/platforms-venues/kraken) | Venue/rule | unknown | Venue (CEX) | unknown | Non-US eligible | 2026-11-20 |
 | [Nasdaq tokenized securities rule](/platforms-venues/nasdaq-tokenized-securities) | Venue/rule | United States | Same security, tokenized form | Latitude ATS (planned… | DTC pilot participants | 2026-12-10 |
 | [NYSE / ICE tokenized securities](/platforms-venues/nyse-ice-tokenized-platform) | Venue/rule | United States | Exchange rule + planned venue | Settlement ledger: Aval… | unknown | 2026-12-10 |
-| [OKXICE TSV](/platforms-venues/okxice-tsv) | Venue/rule | United States | TSV, permissioned AMM | XLayer | Eligible US OKX customers | 2026-11-25 |
+| [OKXICE TSV](/platforms-venues/okxice-tsv) | Venue/rule | United States | TSV, permissioned AMM | XLayer | Eligible US OKX customers | 2026-12-13 |
 | [Prometheum](/platforms-venues/prometheum) | Venue/rule | United States | Broker-dealer clearing + ATS | unknown | Via broker-dealers | 2026-12-09 |
 | [Seturion](/platforms-venues/seturion) | Venue/rule | EU | Settlement layer (EU) | Public and selected pri… | Venues, banks, brokers | 2026-12-09 |
-| [TSV LLC](/platforms-venues/tsv-llc) | Venue/rule | United States | TSV, permissioned AMM | Canton | Approved participants | 2026-11-20 |
+| [TSV LLC](/platforms-venues/tsv-llc) | Venue/rule | United States | TSV, permissioned AMM | Canton | Approved participants | 2026-12-13 |
 | [Alpaca](/infrastructure/alpaca) | Infra | United States | US BD custody and clearing, i… | unknown | B2B (broker partners and… | 2026-12-11 |
 | [Broadridge](/infrastructure/broadridge) | Infra | United States | Governance + transfer agent… | unknown | B2B | 2026-12-09 |
 | [Chainlink tokenized equity feeds](/infrastructure/chainlink-equity-feeds) | Infra | unknown | Oracle / price feeds | unknown | n/a | 2026-11-23 |
@@ -1493,6 +1494,7 @@ last_checked: 2026-12-13
 
 Public changes, every entry in the vault as of each publish. See [[whats-changed|What changed]] for the week-by-week view.
 
+- [2026-12-13: OKXICE objectors now 68, Innovation Exemption end date stated, TSV LLC commencement wording corrected](/changelog/2026-12-13-innovation-exemption-corrections)
 - [2026-12-12: Buyer checklist gaps cut from 25 to 16 using SEC and FINRA filings, issuer terms and docs](/changelog/2026-12-12-checklist-gap-pass)
 - [2026-12-12: bStocks collateral update frequency added to the buyer checklist (Binance FAQ)](/changelog/2026-12-12-bstocks-faq-collateral-frequency)
 - [2026-12-11: BlackRock dealer-trading application (filed), SEC staff agenda, Alpaca Short to Mint, Figure DTC-or-onchain AAA notes, out-of-hours collateral and more](/changelog/2026-12-11-blackrock-dealer-application-selway-agenda-short-to-mint-figure-onchain-notes)
@@ -2096,7 +2098,7 @@ Public originals for the facts on this page.
 URL: https://edstokenizedsecuritiesrails.com/concepts/innovation-exemption
 description: The SEC now lets a few approved onchain venues trade tokens of US stocks, for a limited time and under conditions.
 type: concept
-last_checked: 2026-12-07
+last_checked: 2026-12-13
 
 *In plain English: The SEC now lets a few approved onchain venues trade tokens of US stocks, for a limited time and under conditions. This page explains how that works and who objects.*
 
@@ -2105,7 +2107,7 @@ On 17 Sep 2026 the SEC issued an order (Rel. 34-106402, File 4-927) granting tem
 - **Covered Firm** liquidity providers are exempt from the definition of "dealer".
 - **Conditions** include U.S. person and OFAC compliance, a 30-day public notice, issuer notice and objection for third-party tokens, same rights as the underlying, public auditable [[concepts/glossary#smart-contract|smart contracts]] on a permissionless ledger, and synchronized halts ([SEC order](https://business.cch.com/srd/34-106402091726.pdf)).
 - **Caps**: Tier 1 cannot exceed 75 symbols and 0.25 percent of prior-month average daily share volume; Tier 2 cannot exceed 250 symbols and 2.5 percent ([SEC order](https://business.cch.com/srd/34-106402091726.pdf); [Skadden](https://www.skadden.com/insights/publications/2026/09/sec-innovation-exemption-establishes)).
-- Synthetics are excluded; the order expires five years after publication ([SEC order](https://business.cch.com/srd/34-106402091726.pdf)).
+- Synthetics are excluded. The exemptions are effective from 17 Sep 2026 until 17 Sep 2031 ([SEC order, section V](https://business.cch.com/srd/34-106402091726.pdf)); the order was issued on 17 Sep 2026 and published in the Federal Register on 22 Sep 2026 (91 FR 60168, [Federal Register](https://www.federalregister.gov/documents/2026/09/22/2026-19388/order-granting-temporary-conditional-exemptive-relief-pursuant-to-section-36a1-of-the-securities)).
 
 Chairman Atkins framed it as a bridge to durable rulemaking ([statement](https://business.cch.com/srd/SECgov_StatementontheInnovationExemption_ABridgeTowardDurableRulemaking091726.pdf)). Law-firm analyses: [Skadden](https://www.skadden.com/insights/publications/2026/09/sec-innovation-exemption-establishes), [Davis Polk](https://www.davispolk.com/insights/client-update/sec-s-innovation-exemption-opens-path-tokenized-stock-trading), [WilmerHale](https://www.wilmerhale.com/en/insights/client-alerts/20261005-the-innovation-exemption-arrives-sec-clears-a-conditional-path-for-onchain-trading-of-tokenized-nms-stocks).
 
@@ -2113,7 +2115,7 @@ Chairman Atkins framed it as a bridge to durable rulemaking ([statement](https:/
 The SEC lists five TSV notices as of 25 Nov 2026 (page last reviewed or updated that day): TSV LLC (23 Sep 2026), OKXICE TSV (4 Oct 2026), Kephas Corporation d/b/a Perpetuals.com (14 Oct 2026), Formation Securities LLC (9 Nov 2026) and Fairmint TSV LLC (23 Nov 2026) ([SEC](https://www.sec.gov/about/divisions-offices/division-trading-markets/innovation-exemption)). Inclusion on the list does not mean the person meets the TSV definition or the exemption conditions ([SEC](https://www.sec.gov/about/divisions-offices/division-trading-markets/innovation-exemption)). TSV LLC revised its notice on 19 Oct (v1.1) and 23 Oct 2026 (v1.2): it will run on Canton with USDC and SBC as paired assets at commencement, and the issuer's transfer agent handles participant verification and minting ([TSV LLC](https://www.tokenizedstockvenue.com/notice.html)). Version 1.3 (29 Oct 2026) names its first stock, tokenized Canton Strategic Holdings (Nasdaq: CNTN), with Fairmint TA LLC as transfer agent; because the issuer's own transfer agent tokenizes the shares with the issuer's authorization, the third-party objection window does not apply ([TSV LLC notice v1.3](https://www.tokenizedstockvenue.com/notice.html)). CNTN's 8-K press release said trading was expected as early as 2 Nov 2026 ([CNTN 8-K](https://www.sec.gov/Archives/edgar/data/1861657/000149315226049196/ex99-1.htm)); first trades of issuer-sponsored tokenized CNTN on TSV LLC were announced on 4 Nov 2026 (see [[platforms-venues/tsv-llc|TSV LLC]]). [[platforms-venues/formation-securities|Formation Securities]] published a 9 Nov 2026 notice for a Solana-based permissioned Orca AMM; trading had not commenced as of that notice ([Formation notice](https://www.formationsecurities.com/notice.pdf)). On 11 Nov 2026 OKX announced that [[platforms-venues/okxice-tsv|OKXICE TSV]] is due to begin trading on 23 Nov 2026 for eligible U.S. customers, with more than 70 assets expected to be listed; the post does not say every asset will be available on day one ([OKX](https://www.okx.com/en-us/learn/okxice-tsv-launch)). [[infrastructure/fairmint|Fairmint TSV LLC]] appears on the list with a 23 Nov 2026 submission date; its public notice, published that day, says it has not commenced operations and that trading will not begin until at least 30 calendar days after the notice is published ([SEC](https://www.sec.gov/about/divisions-offices/division-trading-markets/innovation-exemption); [Fairmint notice](https://www.fairmint.com/tokenized-securities-venue/notice/)).
 
 ## Issuer objection
-For third-party tokens, the issuer gets notice and can object during the 30-day window ([SEC order](https://business.cch.com/srd/34-106402091726.pdf)). Explainer applied to the first notice: [Dida Labs](https://didalabs.com/tokenized-stock-objection/) (analysis). First test: by 21 Oct 2026, 16 issuers, including Goldman Sachs, Microsoft, Alphabet and McDonald's, had objected to OKXICE listings ([CNBC](https://www.cnbc.com/2026/10/21/tokenized-stocks-us-companies-object.html), news). By OKXICE's 28 Oct notice the count was 38, including JPMorgan, Coca-Cola, Walmart and Eli Lilly ([OKXICE notice, 28 Oct](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.28.pdf)); by its 30 Oct notice it was 50, adding NVIDIA, Costco, Micron and NIKE among others ([OKXICE notice, 30 Oct](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf)). As of the 5 Nov 2026 notice, the list had 67 issuers (Alphabet counted once) ([OKXICE notice, 5 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf)). This page uses that notice's count of 67.
+For third-party tokens, the issuer gets notice and can object during the 30-day window ([SEC order](https://business.cch.com/srd/34-106402091726.pdf)). Explainer applied to the first notice: [Dida Labs](https://didalabs.com/tokenized-stock-objection/) (analysis). First test: by 21 Oct 2026, 16 issuers, including Goldman Sachs, Microsoft, Alphabet and McDonald's, had objected to OKXICE listings ([CNBC](https://www.cnbc.com/2026/10/21/tokenized-stocks-us-companies-object.html), news). By OKXICE's 28 Oct notice the count was 38, including JPMorgan, Coca-Cola, Walmart and Eli Lilly ([OKXICE notice, 28 Oct](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.28.pdf)); by its 30 Oct notice it was 50, adding NVIDIA, Costco, Micron and NIKE among others ([OKXICE notice, 30 Oct](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf)). As of the 5 Nov 2026 notice, the list had 67 issuers (Alphabet counted once) ([OKXICE notice, 5 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf)). The 20 Nov notice listed the same 67 ([OKXICE notice, 20 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.20.pdf)). OKXICE's 10 Dec 2026 notice lists 68: the same 67 plus one new entry, Roundhill Memory ETF (DRAM), with nothing removed ([OKXICE notice, 10 Dec](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf)). This page uses the 10 Dec notice's count of 68.
 
 How the opt-out works for issuers, per Nasdaq's FAQ ([Nasdaq](https://www.nasdaq.com/docs/listings/faq-sec-innovation-exemption), last updated 29 Sep 2026): the TSV must send notice to the address of the issuer's principal executive offices on its Exchange Act reports; the issuer has 30 calendar days from receipt to object; the objection goes directly to that venue, and Nasdaq can't file it for them. Notices and [[concepts/glossary#opt-out-issuer-objection|opt-outs]] are per TSV, with no blanket opt-out. Nasdaq says it intends to opt Nasdaq, Inc. out of TSVs, and warns that TSVs don't have to show best prices or report trades until 10 minutes after they happen.
 
@@ -2125,7 +2127,7 @@ A timely objection can keep that company's stock off *that* Tokenized Securities
 
 - **30-day window, per venue.** For third-party tokens, the TSV must send notice to the issuer, and the issuer has 30 calendar days from receipt to object. The objection goes to that venue. Notices and opt-outs are per TSV; there is no blanket opt-out ([SEC order 34-106402](https://www.sec.gov/files/rules/exorders/2026/34-106402.pdf); [Nasdaq issuer FAQ](https://www.nasdaq.com/docs/listings/faq-sec-innovation-exemption), last updated 29 Sep 2026).
 - **Not a bar on issuer-sponsored or DTC routes.** Those are separate paths. An issuer-sponsored token is tokenized with the issuer's authorization (for example, CNTN on TSV LLC, where the third-party objection window does not apply because the issuer's own transfer agent tokenizes the shares). DTC Tokenized Entitlements are minted on a participant's instruction against securities already held at DTC. An objection at one TSV does not, by itself, change those routes.
-- **OKXICE's objector count.** As of OKXICE's 5 Nov 2026 notice, 67 issuers had objected (Alphabet counted once). This page uses that notice's count of 67, consistent with the [[platforms-venues/okxice-tsv|OKXICE]] page ([OKXICE notice, 5 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf)).
+- **OKXICE's objector count.** As of OKXICE's 10 Dec 2026 notice, 68 issuers had objected (Alphabet counted once), up from 67 in the 5 Nov and 20 Nov notices; the one addition is Roundhill Memory ETF (DRAM). This page uses the 10 Dec notice's count of 68, consistent with the [[platforms-venues/okxice-tsv|OKXICE]] page ([OKXICE notice, 10 Dec](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf)).
 - **What an objection does not automatically stop.** Offshore wrapped tokens and equity perpetual futures have not, in the sources cited on this page, required this TSV objection. CNBC's contrast, already noted above, is that offshore volume is mostly perps and wrapped tokens that never needed issuer permission, while the US TSV path gives issuers a say ([CNBC](https://www.cnbc.com/2026/10/21/tokenized-stocks-us-companies-object.html)).
 
 ## What are senators asking the SEC? (13 Nov 2026)
@@ -2227,6 +2229,7 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/newsroom/speeches-statements/uyeda-remarks-investor-advisory-committee-meeting-120326>
 - <https://www.sec.gov/about/advisory-committees/investor-advisory-committee/iac120326-agenda>
 - <https://www.fairmint.com/blog/letter-to-senators-on-the-secs-innovation-exemption/>
+- <https://www.federalregister.gov/documents/2026/09/22/2026-19388/order-granting-temporary-conditional-exemptive-relief-pursuant-to-section-36a1-of-the-securities>
 
 ========================================================================
 # International regimes
@@ -6169,15 +6172,15 @@ type: venue
 jurisdiction: Gibraltar
 chain: unknown
 status: live (first trades 2026-08-12)
-last_updated: 2026-12-02
-last_checked: 2026-12-02
+last_updated: 2026-12-13
+last_checked: 2026-12-13
 
 > [!info] At a glance
 > **Type:** venue  
 > **Jurisdiction:** Gibraltar  
 > **Chain:** unknown  
 > **Status:** live (first trades 2026-08-12)  
-> **Last updated:** 2026-12-02  
+> **Last updated:** 2026-12-13  
 
 | Field | Value |
 |---|---|
@@ -6202,7 +6205,7 @@ On 9 Nov 2026 Bullish appointed Stacey Cunningham, former President of NYSE Grou
 ## Why it matters
 - **The register.** Bullish is buying Equiniti, a transfer agent that keeps companies' official shareholder records, for \$4.2B. The deal is expected to close in January 2027 ([Bullish](https://www.bullish.com/us/news-insights/leading-market-infrastructure-firms-form-coalition-to-advance-issuer-sponsored-tokenized-securities)). Once it closes, Bullish will own the business that records who holds the shares. Equiniti is also one of NYSE's transfer agent partners for issuer-sponsored tokens as of 2 Nov 2026, so it backs a rival venue too ([[platforms-venues/nyse-ice-tokenized-platform#transfer-agent-partners|NYSE / ICE]]; [Crypto Briefing](https://cryptobriefing.com/nyse-expands-tokenization-push-with-firms-serving-nearly-99-of-sp-500/)).
 - **The model the rules favor.** The SEC's [[concepts/innovation-exemption|Innovation Exemption]] requires a tokenized stock to carry the same rights as the share, and lets issuers object to tokens made without them ([SEC order](https://www.sec.gov/files/rules/exorders/2026/34-106402.pdf)). Through the [[concepts/issuer-sponsored-token-coalition|Issuer Sponsored Token Coalition]], Bullish pushes tokens issued by the company itself and tied to its register ([Bullish](https://www.bullish.com/us/news-insights/leading-market-infrastructure-firms-form-coalition-to-advance-issuer-sponsored-tokenized-securities)).
-- **No objection problem.** Third-party tokens can be blocked: 67 issuers had objected to [[platforms-venues/okxice-tsv|OKXICE]] by 5 Nov 2026 ([OKXICE notice](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf)). Issuer-sponsored tokens skip that step.
+- **No objection problem.** Third-party tokens can be blocked: 68 issuers had objected to [[platforms-venues/okxice-tsv|OKXICE]] by 10 Dec 2026 ([OKXICE notice](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf)). Issuer-sponsored tokens skip that step.
 - **First live example.** Canton Strategic Holdings (CNTN) is sponsoring its own token on [[platforms-venues/tsv-llc|TSV LLC]], with Fairmint as transfer agent ([CNTN 8-K](https://www.sec.gov/Archives/edgar/data/1861657/000149315226049196/ex99-1.htm); [TSV notice](https://www.tokenizedstockvenue.com/notice.html)). That deal doesn't involve the coalition.
 - **Nothing issued yet that we've found.** We haven't found any security issued through the coalition so far. It's a non-binding working group ([Bullish](https://www.bullish.com/us/news-insights/leading-market-infrastructure-firms-form-coalition-to-advance-issuer-sponsored-tokenized-securities)).
 - *Analysis, not reported fact:* if issuer-sponsored tokens catch on, Bullish could earn twice, from register and tokenization work through Equiniti and from trading on its exchange. Bullish hasn't said this.
@@ -6223,7 +6226,7 @@ Public originals for the facts on this page.
 - <https://www.globenewswire.com/news-release/2026/11/09/3398203/0/en/bullish-appoints-former-nyse-president-stacey-cunningham-as-president.html>
 - <https://www.bullish.com/news-insights/bullish-to-bring-subvisual-team-in-house-to-accelerate-the-digitization-of-the-global-equity-market>
 
-*Last checked 2026-12-02. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-13. Headline fields only; `unknown` means not yet verified from a source.*
 
 ========================================================================
 # Bybit
@@ -6662,15 +6665,15 @@ type: venue
 jurisdiction: United States (TSV Exemption)
 chain: XLayer
 status: Live; launched 2026-11-23 at noon ET, per OKX
-last_updated: 2026-11-25
-last_checked: 2026-11-25
+last_updated: 2026-12-13
+last_checked: 2026-12-13
 
 > [!info] At a glance
 > **Type:** venue  
 > **Jurisdiction:** United States (TSV Exemption)  
 > **Chain:** XLayer  
 > **Status:** Live; launched 2026-11-23 at noon ET, per OKX  
-> **Last updated:** 2026-11-25  
+> **Last updated:** 2026-12-13  
 
 | Field | Value |
 |---|---|
@@ -6735,13 +6738,13 @@ The fee schedule on [okx.com/okxicetsv](https://www.okx.com/okxicetsv) lists a c
 In the first 24 hours after the noon ET launch on 23 Nov 2026 (through noon ET on 24 Nov), the six launch USDC pools recorded 3,314 trades worth about \$2.55 million. Just over half of that dollar volume traded outside regular U.S. market hours. The full breakdown, including prices and pool sizes, is in [[analyses/okxice-tsv-first-24-hours|OKXICE TSV's first 24 hours]]. Figures are from the venue's public TSV API, pulled around 12:30 PM ET on 24 Nov 2026 ([transaction-list](https://web3.okx.com/api/v6/explorer/tsv/transaction-list), [daily-statistics](https://web3.okx.com/api/v6/explorer/tsv/daily-statistics)). The same 24 Nov pull found that the daily-statistics feed, which had been empty the evening before, was now populated, and that the asset list still showed only the same six launch USDC pools ([asset-list](https://web3.okx.com/api/v6/explorer/tsv/asset-list)).
 
 ## Which issuers have objected to OKXICE trading their stock?
-OKXICE's public notice of 20 Nov 2026 still lists **67** issuers that objected (Alphabet counted once), the same count and names as the 5 Nov notice ([OKXICE notice, 20 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.20.pdf); [OKXICE notice, 5 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf)). The 5 Nov notice listed **67** issuers, up from 50 on 30 Oct. The 17 additions include Amazon, Apple, Tesla, Netflix, Meta, Palantir, S&P Global, KLA, Super Micro, Nebius, Boeing, ServiceNow, Lam Research, Home Depot, GE Vernova and SpaceX. That notice itself gave no trading start date ([OKXICE notice, 5 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf)). The same notice describes the venue as Uniswap v4 pools on XLayer, a public blockchain, with 24/7 operation planned ([OKXICE notice, 5 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf)). An OKX announcement of 11 Nov set a beginning date of 23 Nov 2026; OKX later said the venue opened at noon ET that day (see [[#when-did-okxice-tsv-launch|When did OKXICE TSV launch?]]).
+OKXICE's public notice of 10 Dec 2026 lists **68** issuers that objected (Alphabet counted once): the same 67 as in the 20 Nov notice plus one new entry, Roundhill Memory ETF (DRAM), with nothing removed ([OKXICE notice, 10 Dec](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf); [OKXICE notice, 20 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.20.pdf)). The 20 Nov notice had listed 67, the same count and names as the 5 Nov notice ([OKXICE notice, 20 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.20.pdf); [OKXICE notice, 5 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf)). The 5 Nov notice listed **67** issuers, up from 50 on 30 Oct. The 17 additions include Amazon, Apple, Tesla, Netflix, Meta, Palantir, S&P Global, KLA, Super Micro, Nebius, Boeing, ServiceNow, Lam Research, Home Depot, GE Vernova and SpaceX. That notice itself gave no trading start date ([OKXICE notice, 5 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf)). The same notice describes the venue as Uniswap v4 pools on XLayer, a public blockchain, with 24/7 operation planned ([OKXICE notice, 5 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf)). An OKX announcement of 11 Nov set a beginning date of 23 Nov 2026; OKX later said the venue opened at noon ET that day (see [[#when-did-okxice-tsv-launch|When did OKXICE TSV launch?]]).
 
-CoinDesk tallied objections from 56 of the 62 companies on the original list, which differs from the 67 objectors on the 5 Nov notice; CoinDesk also reported that total objections reached 67, including companies outside that initial selection ([CoinDesk](https://www.coindesk.com/business/2026/11/10/okxice-to-debut-tokenized-stock-trading-with-strategy-coinbase-circle-this-month)). This page keeps the notice's count of 67.
+CoinDesk tallied objections from 56 of the 62 companies on the original list, which differs from the 67 objectors on the 5 Nov notice; CoinDesk also reported that total objections reached 67, including companies outside that initial selection ([CoinDesk](https://www.coindesk.com/business/2026/11/10/okxice-to-debut-tokenized-stock-trading-with-strategy-coinbase-circle-this-month)). This page keeps OKXICE's own notice count, which is 68 in the 10 Dec 2026 notice.
 
 Applied Optoelectronics is the one issuer in this record to have given an on-the-record reason. A spokesperson previously told Fortune that the framework's potential impact on the stock's pricing, liquidity and volatility remained unclear, and that the company was concerned investors might mistakenly believe it sponsored or endorsed the offering: "At this stage, we don't see a clear benefit to AOI or our shareholders that justifies these uncertainties" ([Fortune](https://fortune.com/2026/11/05/apple-home-depot-list-objectors-tokenized-stock-plan-nyse-owner/), 5 Nov 2026). Fortune's own objector counts in that article differ from the 5 Nov notice and are not used here.
 
-A 23 Nov 2026 CNBC article, citing people involved in talks with some of the companies, reported that the 30-day objection window left issuers little time to decide. Seth Ginns, chief investment officer at Franklin Templeton's crypto arm, told CNBC the high number of rejections reflected that window falling during earnings season and the midterms, and that issuers were asking for time rather than closing the door. Ran Grushkowsky, CEO of MassPay, said some of his clients' concern was how 24/7 trading would affect the timing of corporate announcements ([CNBC](https://www.cnbc.com/2026/11/23/tokenized-stocks-face-pushback-as-nyse-nasdaq-pivot-for-a-new-market-.html)). This page keeps the 20 Nov notice's count of 67 and does not use the article's own objector counts.
+A 23 Nov 2026 CNBC article, citing people involved in talks with some of the companies, reported that the 30-day objection window left issuers little time to decide. Seth Ginns, chief investment officer at Franklin Templeton's crypto arm, told CNBC the high number of rejections reflected that window falling during earnings season and the midterms, and that issuers were asking for time rather than closing the door. Ran Grushkowsky, CEO of MassPay, said some of his clients' concern was how 24/7 trading would affect the timing of corporate announcements ([CNBC](https://www.cnbc.com/2026/11/23/tokenized-stocks-face-pushback-as-nyse-nasdaq-pivot-for-a-new-market-.html)). This page keeps OKXICE's own notice count (68 in the 10 Dec 2026 notice) and does not use the article's own objector counts.
 
 OKXICE's public notice of 30 Oct 2026 lists **50** issuers that objected, up from 38 on 28 Oct. New since 28 Oct: CrowdStrike, Corning, Micron, IREN, USA Rare Earth, Bloom Energy, NIKE, NVIDIA, Palo Alto Networks, Costco, Reddit and Hewlett Packard Enterprise. That notice also gave no trading start date ([OKXICE notice, 30 Oct](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf)).
 
@@ -6762,7 +6765,7 @@ On 5 Mar 2026, before the TSV notices, Intercontinental Exchange announced a str
 - Each token is described as a security entitlement backed one-to-one by an underlying share, with applicable shareholder rights including dividends, voting and corporate actions ([OKX](https://www.okx.com/en-us/learn/okxice-tsv-launch-going-live)).
 - Trade data for the preceding 30 days is published freely in machine-readable form at [okx.com/okxicetsv](https://www.okx.com/okxicetsv), and through a no-login public API documented in the [OKX OnchainOS TSV data reference](https://web3.okx.com/onchainos/dev-docs/market/onchaindata-tsv-reference) ([OKXICE notice, 20 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.20.pdf)).
 - In the first 24 hours after the noon ET launch, the six launch pools recorded 3,314 trades worth about \$2.55 million, with just over half of that dollar volume outside regular U.S. market hours. See [[analyses/okxice-tsv-first-24-hours|OKXICE TSV's first 24 hours]].
-- Issuers can object to third-party tokens of their stock: 67 had objected as of the 20 Nov 2026 notice, the same count as on 5 Nov, which can keep those stocks off the venue ([OKXICE notice, 20 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.20.pdf)).
+- Issuers can object to third-party tokens of their stock: 68 had objected as of the 10 Dec 2026 notice (67 in the 5 and 20 Nov notices), which can keep those stocks off the venue ([OKXICE notice, 10 Dec](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf)).
 
 *Reference information only, not investment advice.*
 
@@ -6783,7 +6786,7 @@ Public originals for the facts on this page.
 - <https://medium.com/securitize/the-tsv-stack-you-bring-execution-and-liquidity-we-bring-the-stock-b2cb64c744ed>
 - <https://www.cnbc.com/2026/11/23/tokenized-stocks-face-pushback-as-nyse-nasdaq-pivot-for-a-new-market-.html>
 
-*Last checked 2026-11-25. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-13. Headline fields only; `unknown` means not yet verified from a source.*
 
 ========================================================================
 # Prometheum
@@ -6902,15 +6905,15 @@ type: venue
 jurisdiction: United States (TSV Exemption)
 chain: Canton
 status: Operating; first trades (CNTN) executed 2026-11-04
-last_updated: 2026-11-20
-last_checked: 2026-11-20
+last_updated: 2026-12-13
+last_checked: 2026-12-13
 
 > [!info] At a glance
 > **Type:** venue  
 > **Jurisdiction:** United States (TSV Exemption)  
 > **Chain:** Canton  
 > **Status:** Operating; first trades (CNTN) executed 2026-11-04  
-> **Last updated:** 2026-11-20  
+> **Last updated:** 2026-12-13  
 
 | Field | Value |
 |---|---|
@@ -6939,7 +6942,7 @@ Version 1.3 of the notice (29 Oct 2026) names tokenized Canton Strategic Holding
 CNTN's press release (filed with its 8-K, 29 Oct 2026) says Fairmint will issue the tokenized shares, keep the official onchain ownership record and run compliance on every transfer; holders would get the same rights as holders of CNTN on Nasdaq; trading is expected "as early as Monday, November 2" ([CNTN 8-K](https://www.sec.gov/Archives/edgar/data/1861657/000149315226049196/ex99-1.htm)). Fairmint TA LLC's SEC transfer-agent file number is 084-06901 ([CNTN 8-K](https://www.sec.gov/Archives/edgar/data/1861657/000149315226049196/ex99-1.htm)). The notice itself still said on 29 Oct that operations had not commenced and no assets were available for trading ([TSV LLC notice v1.3](https://www.tokenizedstockvenue.com/notice.html)).
 
 ## First trades (4 Nov 2026)
-CNTN announced the first trades of its issuer-sponsored tokenized common stock on TSV LLC on 4 Nov 2026, through a permissioned pool on the Tradecraft AMM, settled atomically on Canton ([CNTN release](https://www.prnewswire.com/news-releases/first-trades-of-tokenized-us-equity-under-sec-innovation-exemption-executed-on-the-canton-network-302929795.html)):
+TSV LLC's own notice, version 1.4 dated 4 Nov 2026, was "Published under Section II.C(1) of the TSV Exemption to disclose that TSV LLC has commenced making tokenized NMS stock of Canton Strategic Holdings, Inc. (Nasdaq: CNTN) available for trading" ([TSV LLC notice, revision history](https://www.tokenizedstockvenue.com/notice.html)). CNTN also announced the first trades of its issuer-sponsored tokenized common stock on TSV LLC on 4 Nov 2026, through a permissioned pool on the Tradecraft AMM, settled atomically on Canton ([CNTN release](https://www.prnewswire.com/news-releases/first-trades-of-tokenized-us-equity-under-sec-innovation-exemption-executed-on-the-canton-network-302929795.html)):
 - **Seller:** Five North, an existing shareholder, which asked for its shares to be registered in tokenized form. [[infrastructure/fairmint|Fairmint]], for the company, recorded them with Five North's verified Loop Wallet, "moving its position from a broker-dealer account onto the Company's onchain shareholder register" ([CNTN release](https://www.prnewswire.com/news-releases/first-trades-of-tokenized-us-equity-under-sec-innovation-exemption-executed-on-the-canton-network-302929795.html)).
 - **Buyer:** DRW Cumberland. **Liquidity provider:** Flowdesk Liquidity Solutions LLC, in the pool ([CNTN release](https://www.prnewswire.com/news-releases/first-trades-of-tokenized-us-equity-under-sec-innovation-exemption-executed-on-the-canton-network-302929795.html)).
 - **Size and price:** not disclosed ([CNTN release](https://www.prnewswire.com/news-releases/first-trades-of-tokenized-us-equity-under-sec-innovation-exemption-executed-on-the-canton-network-302929795.html)).
@@ -6951,12 +6954,12 @@ CNTN announced the first trades of its issuer-sponsored tokenized common stock o
 How the register side works, step by step: [[build/trading-reference-architecture#issuer-sponsored-register-permissions-and-recovery|Issuer-sponsored register]].
 
 ## Notice versions
-- v1.0, 23 Sep 2026: initial notice. v1.1, 19 Oct: affiliate, liquidity, verification, paired assets and other changes. v1.2, 23 Oct: ledger disclosures. v1.3, 29 Oct: names CNTN and Fairmint TA LLC ([TSV LLC notice v1.3](https://www.tokenizedstockvenue.com/notice.html)).
+- v1.0, 23 Sep 2026: initial notice. v1.1, 19 Oct: affiliate, liquidity, verification, paired assets and other changes. v1.2, 23 Oct: ledger disclosures. v1.3, 29 Oct: names CNTN and Fairmint TA LLC ([TSV LLC notice v1.3](https://www.tokenizedstockvenue.com/notice.html)). v1.4, 4 Nov: TSV LLC discloses that it has commenced making CNTN available for trading. v1.5, 4 Nov: adds a pool identifiers link. v1.6, 2 Dec: register treatment of pooled shares, including for tokenized CNTN ([TSV LLC notice, revision history](https://www.tokenizedstockvenue.com/notice.html)).
 
 ## What this means for holders
 - Tokenized CNTN would be issued by the company's own transfer agent, and the press release says it carries the same rights as Nasdaq-held shares ([CNTN 8-K](https://www.sec.gov/Archives/edgar/data/1861657/000149315226049196/ex99-1.htm)).
 - Only approved, verified participants can trade, against USDC or SBC stablecoins ([TSV LLC notice v1.3](https://www.tokenizedstockvenue.com/notice.html)).
-- Trading started on 4 Nov 2026 with CNTN; only transfer-agent-verified, allowlisted holders can trade, and trades settle atomically ([CNTN release](https://www.prnewswire.com/news-releases/first-trades-of-tokenized-us-equity-under-sec-innovation-exemption-executed-on-the-canton-network-302929795.html)).
+- Trading started on 4 Nov 2026 with CNTN ([TSV LLC notice v1.4](https://www.tokenizedstockvenue.com/notice.html)); only transfer-agent-verified, allowlisted holders can trade, and trades settle atomically ([CNTN release](https://www.prnewswire.com/news-releases/first-trades-of-tokenized-us-equity-under-sec-innovation-exemption-executed-on-the-canton-network-302929795.html)).
 - Reference information only, not investment advice.
 
 ## Sources
@@ -6968,7 +6971,7 @@ Public originals for the facts on this page.
 - <https://www.prnewswire.com/news-releases/first-trades-of-tokenized-us-equity-under-sec-innovation-exemption-executed-on-the-canton-network-302929795.html>
 - <https://www.globenewswire.com/news-release/2026/11/20/3407521/0/en/fairmint-announces-plans-for-fairmint-tsv-a-venue-connecting-amms-to-issuer-sponsored-tokenized-shares-with-tradecraft-as-first-amm.html>
 
-*Last checked 2026-11-20. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-13. Headline fields only; `unknown` means not yet verified from a source.*
 
 ========================================================================
 # Alpaca
@@ -7597,6 +7600,18 @@ Public originals for the facts on this page.
 - <https://www.bullish.com/us/news-insights/issuer-sponsored-token-coalition-gains-momentum-as-qrt-vertalo-and-zerohash-join>
 
 *Last checked 2026-11-29. Headline fields only; `unknown` means not yet verified from a source.*
+
+========================================================================
+# 2026-12-13: OKXICE objectors now 68, Innovation Exemption end date stated, TSV LLC commencement wording corrected
+URL: https://edstokenizedsecuritiesrails.com/changelog/2026-12-13-innovation-exemption-corrections
+description: Three factual corrections, from primary sources.
+last_checked: 2026-12-13
+
+Three factual corrections, from primary sources.
+
+- **OKXICE objectors: 68, not 67.** OKXICE's public notice of 10 Dec 2026 lists 68 issuers that have objected (Alphabet counted once): the same 67 as in the 5 Nov and 20 Nov notices plus one new entry, Roundhill Memory ETF (DRAM). Nothing was removed ([OKXICE notice, 10 Dec](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf)). Updated on [[concepts/innovation-exemption|Innovation Exemption]], [[platforms-venues/okxice-tsv|OKXICE TSV]], [[platforms-venues/bullish|Bullish]], the [[overview|overview]] and the index.
+- **Innovation Exemption end date.** The wiki said the order expires "five years after publication". The SEC order says the exemptions are effective from 17 Sep 2026 until 17 Sep 2031 ([SEC order, section V](https://business.cch.com/srd/34-106402091726.pdf)). It was issued on 17 Sep 2026 and published in the Federal Register on 22 Sep 2026 (91 FR 60168, [Federal Register](https://www.federalregister.gov/documents/2026/09/22/2026-19388/order-granting-temporary-conditional-exemptive-relief-pursuant-to-section-36a1-of-the-securities)). Updated on [[concepts/innovation-exemption|Innovation Exemption]].
+- **TSV LLC began trading on 4 Nov 2026.** [[platforms-venues/tsv-llc|TSV LLC]]'s own notice, version 1.4 dated 4 Nov 2026, says it "has commenced making tokenized NMS stock of Canton Strategic Holdings, Inc. (Nasdaq: CNTN) available for trading" ([TSV LLC notice](https://www.tokenizedstockvenue.com/notice.html)). The page now cites that notice alongside the company's press release, which announced the first trades, and lists notice versions 1.4 to 1.6.
 
 ========================================================================
 # 2026-12-12: Buyer checklist gaps cut from 25 to 16 using SEC and FINRA filings, issuer terms and docs

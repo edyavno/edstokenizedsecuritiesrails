@@ -8,14 +8,14 @@ who_can_buy: unknown
 num_assets: 1 (BLSH) at launch
 structure_short: Venue (CEX), direct shares
 who_can_buy_short: unknown
-last_checked: '2026-12-02'
+last_checked: '2026-12-13'
 title: Bullish Exchange
 tags:
 - platforms-venues
 type: venue
 chain: unknown
 status: live (first trades 2026-08-12)
-last_updated: '2026-12-02'
+last_updated: '2026-12-13'
 description: Bullish runs a crypto exchange in Gibraltar where its own shares now trade as tokens that are real, registered shares.
 ---
 
@@ -24,7 +24,7 @@ description: Bullish runs a crypto exchange in Gibraltar where its own shares no
 > **Jurisdiction:** Gibraltar  
 > **Chain:** unknown  
 > **Status:** live (first trades 2026-08-12)  
-> **Last updated:** 2026-12-02  
+> **Last updated:** 2026-12-13  
 
 | Field | Value |
 |---|---|
@@ -49,7 +49,7 @@ On 9 Nov 2026 Bullish appointed Stacey Cunningham, former President of NYSE Grou
 ## Why it matters
 - **The register.** Bullish is buying Equiniti, a transfer agent that keeps companies' official shareholder records, for \$4.2B. The deal is expected to close in January 2027 ([Bullish](https://www.bullish.com/us/news-insights/leading-market-infrastructure-firms-form-coalition-to-advance-issuer-sponsored-tokenized-securities)). Once it closes, Bullish will own the business that records who holds the shares. Equiniti is also one of NYSE's transfer agent partners for issuer-sponsored tokens as of 2 Nov 2026, so it backs a rival venue too ([[platforms-venues/nyse-ice-tokenized-platform#transfer-agent-partners|NYSE / ICE]]; [Crypto Briefing](https://cryptobriefing.com/nyse-expands-tokenization-push-with-firms-serving-nearly-99-of-sp-500/)).
 - **The model the rules favor.** The SEC's [[concepts/innovation-exemption|Innovation Exemption]] requires a tokenized stock to carry the same rights as the share, and lets issuers object to tokens made without them ([SEC order](https://www.sec.gov/files/rules/exorders/2026/34-106402.pdf)). Through the [[concepts/issuer-sponsored-token-coalition|Issuer Sponsored Token Coalition]], Bullish pushes tokens issued by the company itself and tied to its register ([Bullish](https://www.bullish.com/us/news-insights/leading-market-infrastructure-firms-form-coalition-to-advance-issuer-sponsored-tokenized-securities)).
-- **No objection problem.** Third-party tokens can be blocked: 67 issuers had objected to [[platforms-venues/okxice-tsv|OKXICE]] by 5 Nov 2026 ([OKXICE notice](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf)). Issuer-sponsored tokens skip that step.
+- **No objection problem.** Third-party tokens can be blocked: 68 issuers had objected to [[platforms-venues/okxice-tsv|OKXICE]] by 10 Dec 2026 ([OKXICE notice](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf)). Issuer-sponsored tokens skip that step.
 - **First live example.** Canton Strategic Holdings (CNTN) is sponsoring its own token on [[platforms-venues/tsv-llc|TSV LLC]], with Fairmint as transfer agent ([CNTN 8-K](https://www.sec.gov/Archives/edgar/data/1861657/000149315226049196/ex99-1.htm); [TSV notice](https://www.tokenizedstockvenue.com/notice.html)). That deal doesn't involve the coalition.
 - **Nothing issued yet that we've found.** We haven't found any security issued through the coalition so far. It's a non-binding working group ([Bullish](https://www.bullish.com/us/news-insights/leading-market-infrastructure-firms-form-coalition-to-advance-issuer-sponsored-tokenized-securities)).
 - *Analysis, not reported fact:* if issuer-sponsored tokens catch on, Bullish could earn twice, from register and tokenization work through Equiniti and from trading on its exchange. Bullish hasn't said this.
@@ -70,4 +70,4 @@ Public originals for the facts on this page.
 - <https://www.globenewswire.com/news-release/2026/11/09/3398203/0/en/bullish-appoints-former-nyse-president-stacey-cunningham-as-president.html>
 - <https://www.bullish.com/news-insights/bullish-to-bring-subvisual-team-in-house-to-accelerate-the-digitization-of-the-global-equity-market>
 
-*Last checked 2026-12-02. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-13. Headline fields only; `unknown` means not yet verified from a source.*

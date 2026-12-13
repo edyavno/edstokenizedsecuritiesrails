@@ -8,14 +8,14 @@ who_can_buy: Eligible U.S.-based OKX Inc. customers who complete identity verifi
 num_assets: 6 Tokenized NMS Stocks at launch (COIN, SECZ, MSTR, BTGO, HOOD, CRCL), each paired with USDC; 113 assets confirmed for a rolling rollout (OKX, 23 Nov 2026)
 structure_short: TSV, permissioned AMM
 who_can_buy_short: Eligible US OKX customers
-last_checked: '2026-11-25'
+last_checked: '2026-12-13'
 title: OKXICE TSV
 tags:
 - platforms-venues
 type: venue
 chain: XLayer
 status: Live; launched 2026-11-23 at noon ET, per OKX
-last_updated: '2026-11-25'
+last_updated: '2026-12-13'
 seo_title: 'OKXICE TSV: tokenized US stock trading on X Layer'
 description: OKXICE is an onchain venue for tokenized US stocks under the SEC's Innovation Exemption, using Uniswap pools on X Layer. Trading opened at noon ET on 23 Nov 2026.
 ---
@@ -25,7 +25,7 @@ description: OKXICE is an onchain venue for tokenized US stocks under the SEC's 
 > **Jurisdiction:** United States (TSV Exemption)  
 > **Chain:** XLayer  
 > **Status:** Live; launched 2026-11-23 at noon ET, per OKX  
-> **Last updated:** 2026-11-25  
+> **Last updated:** 2026-12-13  
 
 | Field | Value |
 |---|---|
@@ -90,13 +90,13 @@ The fee schedule on [okx.com/okxicetsv](https://www.okx.com/okxicetsv) lists a c
 In the first 24 hours after the noon ET launch on 23 Nov 2026 (through noon ET on 24 Nov), the six launch USDC pools recorded 3,314 trades worth about \$2.55 million. Just over half of that dollar volume traded outside regular U.S. market hours. The full breakdown, including prices and pool sizes, is in [[analyses/okxice-tsv-first-24-hours|OKXICE TSV's first 24 hours]]. Figures are from the venue's public TSV API, pulled around 12:30 PM ET on 24 Nov 2026 ([transaction-list](https://web3.okx.com/api/v6/explorer/tsv/transaction-list), [daily-statistics](https://web3.okx.com/api/v6/explorer/tsv/daily-statistics)). The same 24 Nov pull found that the daily-statistics feed, which had been empty the evening before, was now populated, and that the asset list still showed only the same six launch USDC pools ([asset-list](https://web3.okx.com/api/v6/explorer/tsv/asset-list)).
 
 ## Which issuers have objected to OKXICE trading their stock?
-OKXICE's public notice of 20 Nov 2026 still lists **67** issuers that objected (Alphabet counted once), the same count and names as the 5 Nov notice ([OKXICE notice, 20 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.20.pdf); [OKXICE notice, 5 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf)). The 5 Nov notice listed **67** issuers, up from 50 on 30 Oct. The 17 additions include Amazon, Apple, Tesla, Netflix, Meta, Palantir, S&P Global, KLA, Super Micro, Nebius, Boeing, ServiceNow, Lam Research, Home Depot, GE Vernova and SpaceX. That notice itself gave no trading start date ([OKXICE notice, 5 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf)). The same notice describes the venue as Uniswap v4 pools on XLayer, a public blockchain, with 24/7 operation planned ([OKXICE notice, 5 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf)). An OKX announcement of 11 Nov set a beginning date of 23 Nov 2026; OKX later said the venue opened at noon ET that day (see [[#when-did-okxice-tsv-launch|When did OKXICE TSV launch?]]).
+OKXICE's public notice of 10 Dec 2026 lists **68** issuers that objected (Alphabet counted once): the same 67 as in the 20 Nov notice plus one new entry, Roundhill Memory ETF (DRAM), with nothing removed ([OKXICE notice, 10 Dec](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf); [OKXICE notice, 20 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.20.pdf)). The 20 Nov notice had listed 67, the same count and names as the 5 Nov notice ([OKXICE notice, 20 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.20.pdf); [OKXICE notice, 5 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf)). The 5 Nov notice listed **67** issuers, up from 50 on 30 Oct. The 17 additions include Amazon, Apple, Tesla, Netflix, Meta, Palantir, S&P Global, KLA, Super Micro, Nebius, Boeing, ServiceNow, Lam Research, Home Depot, GE Vernova and SpaceX. That notice itself gave no trading start date ([OKXICE notice, 5 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf)). The same notice describes the venue as Uniswap v4 pools on XLayer, a public blockchain, with 24/7 operation planned ([OKXICE notice, 5 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf)). An OKX announcement of 11 Nov set a beginning date of 23 Nov 2026; OKX later said the venue opened at noon ET that day (see [[#when-did-okxice-tsv-launch|When did OKXICE TSV launch?]]).
 
-CoinDesk tallied objections from 56 of the 62 companies on the original list, which differs from the 67 objectors on the 5 Nov notice; CoinDesk also reported that total objections reached 67, including companies outside that initial selection ([CoinDesk](https://www.coindesk.com/business/2026/11/10/okxice-to-debut-tokenized-stock-trading-with-strategy-coinbase-circle-this-month)). This page keeps the notice's count of 67.
+CoinDesk tallied objections from 56 of the 62 companies on the original list, which differs from the 67 objectors on the 5 Nov notice; CoinDesk also reported that total objections reached 67, including companies outside that initial selection ([CoinDesk](https://www.coindesk.com/business/2026/11/10/okxice-to-debut-tokenized-stock-trading-with-strategy-coinbase-circle-this-month)). This page keeps OKXICE's own notice count, which is 68 in the 10 Dec 2026 notice.
 
 Applied Optoelectronics is the one issuer in this record to have given an on-the-record reason. A spokesperson previously told Fortune that the framework's potential impact on the stock's pricing, liquidity and volatility remained unclear, and that the company was concerned investors might mistakenly believe it sponsored or endorsed the offering: "At this stage, we don't see a clear benefit to AOI or our shareholders that justifies these uncertainties" ([Fortune](https://fortune.com/2026/11/05/apple-home-depot-list-objectors-tokenized-stock-plan-nyse-owner/), 5 Nov 2026). Fortune's own objector counts in that article differ from the 5 Nov notice and are not used here.
 
-A 23 Nov 2026 CNBC article, citing people involved in talks with some of the companies, reported that the 30-day objection window left issuers little time to decide. Seth Ginns, chief investment officer at Franklin Templeton's crypto arm, told CNBC the high number of rejections reflected that window falling during earnings season and the midterms, and that issuers were asking for time rather than closing the door. Ran Grushkowsky, CEO of MassPay, said some of his clients' concern was how 24/7 trading would affect the timing of corporate announcements ([CNBC](https://www.cnbc.com/2026/11/23/tokenized-stocks-face-pushback-as-nyse-nasdaq-pivot-for-a-new-market-.html)). This page keeps the 20 Nov notice's count of 67 and does not use the article's own objector counts.
+A 23 Nov 2026 CNBC article, citing people involved in talks with some of the companies, reported that the 30-day objection window left issuers little time to decide. Seth Ginns, chief investment officer at Franklin Templeton's crypto arm, told CNBC the high number of rejections reflected that window falling during earnings season and the midterms, and that issuers were asking for time rather than closing the door. Ran Grushkowsky, CEO of MassPay, said some of his clients' concern was how 24/7 trading would affect the timing of corporate announcements ([CNBC](https://www.cnbc.com/2026/11/23/tokenized-stocks-face-pushback-as-nyse-nasdaq-pivot-for-a-new-market-.html)). This page keeps OKXICE's own notice count (68 in the 10 Dec 2026 notice) and does not use the article's own objector counts.
 
 OKXICE's public notice of 30 Oct 2026 lists **50** issuers that objected, up from 38 on 28 Oct. New since 28 Oct: CrowdStrike, Corning, Micron, IREN, USA Rare Earth, Bloom Energy, NIKE, NVIDIA, Palo Alto Networks, Costco, Reddit and Hewlett Packard Enterprise. That notice also gave no trading start date ([OKXICE notice, 30 Oct](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf)).
 
@@ -117,7 +117,7 @@ On 5 Mar 2026, before the TSV notices, Intercontinental Exchange announced a str
 - Each token is described as a security entitlement backed one-to-one by an underlying share, with applicable shareholder rights including dividends, voting and corporate actions ([OKX](https://www.okx.com/en-us/learn/okxice-tsv-launch-going-live)).
 - Trade data for the preceding 30 days is published freely in machine-readable form at [okx.com/okxicetsv](https://www.okx.com/okxicetsv), and through a no-login public API documented in the [OKX OnchainOS TSV data reference](https://web3.okx.com/onchainos/dev-docs/market/onchaindata-tsv-reference) ([OKXICE notice, 20 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.20.pdf)).
 - In the first 24 hours after the noon ET launch, the six launch pools recorded 3,314 trades worth about \$2.55 million, with just over half of that dollar volume outside regular U.S. market hours. See [[analyses/okxice-tsv-first-24-hours|OKXICE TSV's first 24 hours]].
-- Issuers can object to third-party tokens of their stock: 67 had objected as of the 20 Nov 2026 notice, the same count as on 5 Nov, which can keep those stocks off the venue ([OKXICE notice, 20 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.20.pdf)).
+- Issuers can object to third-party tokens of their stock: 68 had objected as of the 10 Dec 2026 notice (67 in the 5 and 20 Nov notices), which can keep those stocks off the venue ([OKXICE notice, 10 Dec](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf)).
 
 *Reference information only, not investment advice.*
 
@@ -138,4 +138,4 @@ Public originals for the facts on this page.
 - <https://medium.com/securitize/the-tsv-stack-you-bring-execution-and-liquidity-we-bring-the-stock-b2cb64c744ed>
 - <https://www.cnbc.com/2026/11/23/tokenized-stocks-face-pushback-as-nyse-nasdaq-pivot-for-a-new-market-.html>
 
-*Last checked 2026-11-25. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-13. Headline fields only; `unknown` means not yet verified from a source.*
