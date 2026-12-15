@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-15",
  "source": "https://edstokenizedsecuritiesrails.com/database",
  "license": "CC BY 4.0",
  "records": [
@@ -201,7 +201,7 @@
    "structure": "Permissioned concentrated-liquidity AMM (licensed Orca) plus licensed Orca router, on Solana",
    "chains": "Solana",
    "who_can_buy": "Permissioned retail and institutional participants after KYC/KYB, sanctions, AML/CFT and wallet screening; tokenizer approval also required to hold tokens",
-   "last_checked": "2026-11-13"
+   "last_checked": "2026-12-14"
   },
   {
    "name": "Equity perps (Hyperliquid HIP-3, Ostium)",

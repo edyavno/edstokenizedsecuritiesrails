@@ -56,6 +56,14 @@ xStocks are tokenized stocks and ETFs issued by Backed in Jersey, each backed 1:
 ## What are xStocks?
 Stock and ETF tokens issued by Backed Assets (JE) Limited, backed 1:1 by the underlying asset. They launched on Bybit, Kraken and [[concepts/glossary#solana|Solana]] DeFi on 30 June 2025 ([PR Newswire](https://www.prnewswire.com/news-releases/backeds-xstocks-go-live-today-on-bybit-kraken-and-solana-defi-302494374.html)).
 
+## Who owns xStocks?
+
+xStocks are issued by Backed Assets (JE) Limited, a Jersey company. On 2 Dec 2025 Kraken announced that it had agreed to acquire Backed Finance AG, Backed's parent ([Kraken](https://blog.kraken.com/news/backed-acquisition); [Business Wire](https://www.businesswire.com/news/home/20251202666578/en/Kraken-to-Acquire-Backed-Accelerating-xStocks-Expansion-and-Unlocking-Global-Demand-for-Tokenized-Equities)); completion is not confirmed on this page. Recent xStocks announcements, such as the 11 Nov 2026 UK and EU expansion, come from Payward, Kraken's parent company ([Payward](https://www.payward.com/press-release/xstocks-uk-eu-equities)).
+
+## Could you buy xStocks in the Anthropic IPO?
+
+Eligible Kraken clients outside the US, UK, Canada, Japan, Australia, New Zealand and sanctioned jurisdictions could submit interest in ANTx through Kraken IPO Access, at the offering price plus a 5% spread. Allocation was not guaranteed and was decided by the IPO underwriters based on demand. ANTx is a Backed tracker certificate that gives price exposure, not an Anthropic share ([Kraken](https://support.kraken.com/articles/anthropic-ipo-access)). See the Anthropic IPO table below.
+
 ## Acquisition, asset counts and recent developments
 **Acquisition.** On 2 December 2025 Kraken announced it **agreed to acquire** Backed Finance AG ([Kraken](https://blog.kraken.com/news/backed-acquisition); [Business Wire](https://www.businesswire.com/news/home/20251202666578/en/Kraken-to-Acquire-Backed-Accelerating-xStocks-Expansion-and-Unlocking-Global-Demand-for-Tokenized-Equities)); completion not confirmed here.
 

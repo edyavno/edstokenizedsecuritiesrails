@@ -1,7 +1,7 @@
 ---
 title: Subscribe
 description: A free weekly email on what changed in tokenized securities.
-last_checked: '2026-12-13'
+last_checked: '2026-12-15'
 ---
 
 A free weekly email on what changed in tokenized securities. Leave your email and we'll add you to the list.

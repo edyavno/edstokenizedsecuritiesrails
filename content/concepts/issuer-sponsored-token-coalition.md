@@ -1,7 +1,7 @@
 ---
 title: Issuer Sponsored Token Coalition
 type: concept
-description: Industry working group formed by Bullish and Equiniti in Sep 2026 to set standards for issuer-sponsored tokenized securities.
+description: Bullish and Equiniti formed this group on 24 Sep 2026; 12 firms as of 17 Nov 2026 back issuer-sponsored tokenized stocks tied to the official share register.
 tags:
 - concepts
 last_checked: '2026-11-17'
@@ -21,7 +21,7 @@ The Issuer Sponsored Token Coalition is a group of exchanges, brokers and market
 
 Bullish and Equiniti formed the Issuer Sponsored Token Coalition on 24 Sep 2026, a week after the SEC's [[concepts/innovation-exemption|Innovation Exemption]] ([Bullish](https://www.bullish.com/us/news-insights/leading-market-infrastructure-firms-form-coalition-to-advance-issuer-sponsored-tokenized-securities)). It backs the [[concepts/glossary#issuer-sponsored-token|issuer-sponsored token]] model, where the token is tied to the company's official shareholder register kept by its [[concepts/glossary#transfer-agent|transfer agent]] ([Bullish](https://www.bullish.com/us/news-insights/leading-market-infrastructure-firms-form-coalition-to-advance-issuer-sponsored-tokenized-securities)).
 
-## Members
+## Who is in the Issuer Sponsored Token Coalition?
 - **Founding (24 Sep 2026):** Bullish and Equiniti, with Alpaca, Apex Fintech Solutions and DriveWealth ([Bullish](https://www.bullish.com/us/news-insights/leading-market-infrastructure-firms-form-coalition-to-advance-issuer-sponsored-tokenized-securities)).
 - **Joined 26 Oct 2026:** Qube Research & Technologies (QRT), [[infrastructure/vertalo|Vertalo]] and [[infrastructure/zerohash|zerohash]] ([Bullish](https://www.bullish.com/us/news-insights/issuer-sponsored-token-coalition-gains-momentum-as-qrt-vertalo-and-zerohash-join)).
 - **Joined 17 Nov 2026:** DRW (via Cumberland, its digital asset business), Flow Traders, SoFi and [[issuers/superstate-opening-bell|Superstate]] ([Bullish](https://www.bullish.com/us/news-insights/issuer-token-coalition-surges-to-12-firms-as-drw-flow-traders-sofi-and-superstate-join)).
@@ -49,6 +49,20 @@ Bullish and Equiniti hosted an issuer briefing in the NYSE Boardroom on 27 Oct 2
 Founding member Equiniti also joined NYSE's network of transfer agents for issuer-sponsored tokens on 2 Nov 2026, alongside Broadridge, Computershare, Superstate (which joined the coalition on 17 Nov 2026), Securitize and tZERO ([[platforms-venues/nyse-ice-tokenized-platform#transfer-agent-partners|NYSE / ICE]]; [Crypto Briefing](https://cryptobriefing.com/nyse-expands-tokenization-push-with-firms-serving-nearly-99-of-sp-500/)).
 
 The 17 Nov 2026 release says the coalition's next phase will define standards through collaboration work streams, including liquidity mechanics, standards and tech architecture, and building out a commercially viable ecosystem to support issuer tokens. Flow Traders' Ruben Brons said the firm is joining to bring "a liquidity provider's view on what it takes for them to be reliably liquid, including when traditional markets are closed" (Bullish release of 17 Nov 2026, linked in the member list above; [Bullish](https://www.bullish.com/us/news-insights/issuer-token-coalition-surges-to-12-firms-as-drw-flow-traders-sofi-and-superstate-join)).
+
+## Frequently asked questions
+
+### Who founded the Issuer Sponsored Token Coalition?
+
+Bullish and Equiniti formed it on 24 Sep 2026, with Alpaca, Apex Fintech Solutions and DriveWealth among the first participants ([Bullish](https://www.bullish.com/us/news-insights/leading-market-infrastructure-firms-form-coalition-to-advance-issuer-sponsored-tokenized-securities)). After DRW, Flow Traders, SoFi and Superstate joined on 17 Nov 2026, the coalition had 12 firms ([Bullish](https://www.bullish.com/us/news-insights/issuer-token-coalition-surges-to-12-firms-as-drw-flow-traders-sofi-and-superstate-join)).
+
+### Do issuer-sponsored tokens go through DTCC?
+
+No. Issuer-sponsored tokens are tied to the company's official shareholder register kept by its [[concepts/glossary#transfer-agent|transfer agent]] ([Bullish](https://www.bullish.com/us/news-insights/leading-market-infrastructure-firms-form-coalition-to-advance-issuer-sponsored-tokenized-securities)). Getting shares onto that register means moving them out of [[concepts/glossary#dtc|DTC]]'s nominee Cede & Co. through the Direct Registration System (DRS). The SEC approved DTC's DRS modernization, which is designed to cut DRS processing "from days to minutes", on an accelerated basis on 18 Nov 2026, with implementation no later than 30 Jun 2027 ([Federal Register, 23 Nov 2026](https://www.federalregister.gov/documents/2026/11/23/2026-23743/self-regulatory-organizations-the-depository-trust-company-notice-of-filing-of-partial-amendment-no)).
+
+### What is Equiniti's role?
+
+Equiniti co-founded the coalition with Bullish and co-announced its later member additions. Its stated position is that the transfer agent stays the legal record of ownership and the blockchain is a representation layer, not the system of record ([Equiniti](https://equiniti.com/us/public/transfer-agent-services/equiniti-x-tokenization/)). It also joined NYSE's network of transfer agents for issuer-sponsored tokens on 2 Nov 2026.
 
 Why Bullish is backing this: see [[platforms-venues/bullish#why-it-matters|Bullish: Why it matters]].
 
