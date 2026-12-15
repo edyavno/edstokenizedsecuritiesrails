@@ -4,7 +4,7 @@ type: concept
 description: Plain-English definitions of the jargon used on this wiki, from allowlist to wrapper.
 tags:
 - concepts
-last_checked: '2026-11-13'
+last_checked: '2026-12-14'
 sources:
 - https://www.federalregister.gov/documents/2026/10/05/2026-20301/self-regulatory-organizations-the-depository-trust-company-notice-of-filing-of-proposed-rule-change
 - https://www.sec.gov/comments/SR-DTC-2026-012/srdtc2026012-1108719-3924407.pdf
@@ -13,7 +13,6 @@ sources:
 - https://app.rwa.xyz/treasuries
 - https://blog.base.org/tokenized-stocks
 - https://business.cch.com/srd/34-106402091726.pdf
-- https://communications.dtcc.com/rs/669-QIL-921/images/DTCC%20Tokenization%20Service%20At-a-Glance.pdf
 - https://docs.base.org/build-on-base/integrate-defi/list-tokenized-stocks
 - https://docs.chain.link/data-feeds/tokenized-equity-feeds
 - https://docs.ondo.finance/ondo-stocks/legal-and-regulatory
@@ -29,7 +28,6 @@ sources:
 - https://solana.com/docs/tokens/extensions/transfer-hook
 - https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf
 - https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox
-- https://www.bis.org/cpmi/publ/d225.htm
 - https://www.bis.org/publ/arpdf/ar2025e3.htm
 - https://www.broadridge.com/press-release/2025/broadridge-distributed-ledger-repo-platform-november
 - https://www.coinbase.com/tokenize
@@ -57,6 +55,12 @@ sources:
 - https://learn.backpack.exchange/blog/tokenized-nvidia-nvda
 - https://api.coinbase.com/v1/tokenized-stocks
 - https://medium.com/securitize/the-tsv-stack-you-bring-execution-and-liquidity-we-bring-the-stock-b2cb64c744ed
+- https://www.federalregister.gov/documents/2026/11/23/2026-23743/self-regulatory-organizations-the-depository-trust-company-notice-of-filing-of-partial-amendment-no
+- https://www.admin.ch/en/nsb?id=84035
+- https://www.dtcc.com/clearing-and-settlement-services/equities-clearing-services
+- https://www.sec.gov/newsroom/press-releases/2023-29
+- https://help.coinbase.com/en/coinbase/other-topics/other/base
+- https://docs.ondo.finance/api-reference/overview
 ---
 
 This glossary gives short definitions of the tokenized securities terms this wiki uses, A to Z, each linked to a source and to the pages that go deeper.
@@ -78,7 +82,7 @@ A list of approved wallet addresses. A permissioned token only moves to wallets 
 *Related:* [[standards/erc-3643|ERC-3643 (T-REX)]] · [[topics/who-can-buy|Who can buy]]
 
 ### AMM (automated market maker)
-An onchain pool, also called a liquidity pool: a smart contract that holds two assets and sets prices by a formula, so traders swap against the pool instead of being matched with a buyer or seller. ([BIS CPMI](https://www.bis.org/cpmi/publ/d225.htm))
+An onchain pool, also called a liquidity pool: a smart contract that holds two assets and sets prices by a pricing algorithm, so traders swap against the pool instead of being matched with a buyer or seller. ([SEC order](https://www.sec.gov/files/rules/exorders/2026/34-106402.pdf))
 
 *Related:* [[infrastructure/uniswap-permissioned-pools|Uniswap v4 permissioned pools]] · [[concepts/innovation-exemption|Innovation Exemption and the onchain-venue (TSV) model]] · [[platforms-venues/okxice-tsv|OKXICE TSV]]
 
@@ -110,7 +114,7 @@ Set up so that if the parent company fails, its creditors cannot reach the asset
 *Related:* [[topics/custody|Custody]]
 
 ### Base
-A layer 2 blockchain built on Ethereum and run by Coinbase. ([Base docs](https://docs.base.org/build-on-base/integrate-defi/list-tokenized-stocks))
+A layer 2 blockchain built on Ethereum and incubated by Coinbase. ([Coinbase Help](https://help.coinbase.com/en/coinbase/other-topics/other/base))
 
 *Related:* [[standards/b20|Coinbase B20]] · [[issuers/coinbase-tokenized-stocks|Coinbase Tokenized Stocks]]
 
@@ -137,7 +141,7 @@ The token standard DTCC's Tokenization Service uses on the Canton Network (it us
 *Related:* [[infrastructure/dtcc-tokenization-pilot|DTCC Tokenization Service]]
 
 ### CCP
-A central counterparty, or clearinghouse. It steps between buyer and seller so each side faces it instead of each other, and nets trades to reduce how much cash and stock must move. ([FSB 2024](https://www.fsb.org/uploads/P221024-2.pdf))
+A central counterparty, or clearinghouse. It steps between buyer and seller so each side faces it instead of each other, and nets trades to reduce how much cash and stock must move. ([DTCC](https://www.dtcc.com/clearing-and-settlement-services/equities-clearing-services))
 
 *Related:* [[topics/settlement-and-matching|Settlement & matching]]
 
@@ -194,7 +198,7 @@ A UK Bank of England and FCA sandbox, running until January 2029, where firms ca
 *Related:* [[topics/rules-by-jurisdiction|Rules by jurisdiction]]
 
 ### Direct Registration System (DRS)
-DTC's system for moving shares between its nominee [[concepts/glossary#cede--co|Cede & Co.]] and the holder's own name on the issuer's books, kept by the [[concepts/glossary#transfer-agent|transfer agent]]. DTC has proposed cutting its processing "from days to minutes". ([SEC notice](https://www.federalregister.gov/documents/2026/10/05/2026-20301/self-regulatory-organizations-the-depository-trust-company-notice-of-filing-of-proposed-rule-change))
+DTC's system for moving shares between its nominee [[concepts/glossary#cede--co|Cede & Co.]] and the holder's own name on the issuer's books, kept by the [[concepts/glossary#transfer-agent|transfer agent]]. DTC proposed cutting its processing "from days to minutes" ([SEC notice](https://www.federalregister.gov/documents/2026/10/05/2026-20301/self-regulatory-organizations-the-depository-trust-company-notice-of-filing-of-proposed-rule-change)); the SEC approved the proposal on 18 Nov 2026, with implementation expected no later than 30 Jun 2027 ([Federal Register](https://www.federalregister.gov/documents/2026/11/23/2026-23743/self-regulatory-organizations-the-depository-trust-company-notice-of-filing-of-partial-amendment-no)).
 
 *Related:* [[infrastructure/dtcc-tokenization-pilot|DTCC / DTC tokenization pilot]] · [[issuers/securitize|Securitize]]
 
@@ -209,12 +213,12 @@ An EU framework that lets approved market infrastructures trade and settle token
 *Related:* [[topics/rules-by-jurisdiction|Rules by jurisdiction]] · [[concepts/international|International regimes]]
 
 ### DTC
-The Depository Trust Company, the US central securities depository. It runs a tokenization pilot under an SEC no-action letter. ([SEC Nasdaq approval](https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf))
+The Depository Trust Company, the US central securities depository. It runs the DTCC Tokenization Service, live since 28 Oct 2026 under an SEC no-action letter. ([DTC notice DAS-001](https://files.dtcc.com/download/assets/DAS-001/8a31d732d2d311f1a30ef632b7f70f6d); [SEC Nasdaq approval](https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf))
 
 *Related:* [[infrastructure/dtcc-tokenization-pilot|DTCC / DTC tokenization pilot]]
 
 ### DTCC
-The Depository Trust & Clearing Corporation, parent of DTC. It provides clearing and settlement for most US stock trades. ([DTCC](https://communications.dtcc.com/rs/669-QIL-921/images/DTCC%20Tokenization%20Service%20At-a-Glance.pdf))
+The Depository Trust & Clearing Corporation, parent of DTC. It provides clearing, settlement and asset servicing for US equities and fixed income. ([DTCC](https://www.dtcc.com/clearing-and-settlement-services/equities-clearing-services))
 
 *Related:* [[infrastructure/dtcc-tokenization-pilot|DTCC / DTC tokenization pilot]]
 
@@ -241,7 +245,7 @@ A draft Ethereum standard suite for security tokens, with transfer checks, docum
 *Related:* [[standards/erc-1400|ERC-1400 / ERC-1410]]
 
 ### ERC-20
-The basic Ethereum token standard. Most tokens, including many stock tokens, follow it or extend it. ([Ondo docs](https://docs.ondo.finance/ondo-stocks/overview))
+The basic Ethereum token standard. Most tokens, including many stock tokens, follow it or extend it. ([Robinhood docs](https://docs.robinhood.com/chain/building-with-stock-tokens/); [Ondo API overview](https://docs.ondo.finance/api-reference/overview))
 
 *Related:* [[concepts/token-primitives|Token primitives]]
 
@@ -273,7 +277,7 @@ Permission from the SEC to do something an existing rule would otherwise forbid,
 ## F
 
 ### FINMA
-Switzerland's financial market regulator. It licenses DLT trading facilities under the DLT Act in force since 1 August 2021. ([FINMA](https://www.finma.ch/en/authorisation/fintech/dlt-handelssystem/))
+Switzerland's financial market regulator. It licenses DLT trading facilities under the DLT Act in force since 1 August 2021. ([FINMA](https://www.finma.ch/en/authorisation/fintech/dlt-handelssystem/); [Federal Council](https://www.admin.ch/en/nsb?id=84035))
 
 *Related:* [[topics/rules-by-jurisdiction|Rules by jurisdiction]]
 
@@ -321,7 +325,7 @@ Know your customer: identity checks a firm must run before letting you open an a
 ## L
 
 ### Layer 2
-A blockchain that runs on top of another (usually Ethereum) to make transactions cheaper and faster. Base is one. Also written L2. ([Base docs](https://docs.base.org/build-on-base/integrate-defi/list-tokenized-stocks))
+A blockchain that runs on top of another (usually Ethereum) to make transactions cheaper and faster. Base is one. Also written L2. ([Coinbase Help](https://help.coinbase.com/en/coinbase/other-topics/other/base))
 
 *Related:* [[standards/b20|Coinbase B20]]
 
@@ -358,7 +362,7 @@ A fund that invests in very short-term, low-risk debt such as Treasury bills. Ma
 *Related:* [[issuers/wisdomtree|WisdomTree tokenized funds]] · [[comparisons/buidl-precedent|BUIDL (adjacent fund precedent)]]
 
 ### Multiplier
-A number that converts one token into shares of the underlying stock. It changes after splits or reinvested dividends so token balances stay the same while each token is worth more or fewer shares. Also called rebasing. ([xStocks docs](https://docs.xstocks.fi/developers/multipliers))
+A number that converts one token into shares of the underlying stock. It changes after splits or reinvested dividends, so each token is worth more or fewer shares. On Solana and TON the onchain balance stays fixed and wallets apply the multiplier; on EVM chains the xStocks contract adjusts balances itself. ([xStocks docs](https://docs.xstocks.fi/developers/multipliers))
 
 *Related:* [[topics/corporate-actions-and-dividends|Corporate actions & dividends]]
 
@@ -370,7 +374,7 @@ A token that is the security itself: the token balance is the official register 
 *Related:* [[concepts/legal-taxonomy|Legal taxonomy of tokenized securities]] · [[overview|Tokenized securities: how it fits together]]
 
 ### Netting
-Adding up all of a firm's trades and settling only the difference. It cuts how much cash and stock must move, but needs a central party and time. ([FSB 2024](https://www.fsb.org/uploads/P221024-2.pdf))
+Adding up all of a firm's trades and settling only the difference. It cuts how much cash and stock must move, but needs a central party and time. ([DTCC](https://www.dtcc.com/clearing-and-settlement-services/equities-clearing-services))
 
 *Related:* [[topics/settlement-and-matching|Settlement & matching]]
 
@@ -397,7 +401,7 @@ Under the Innovation Exemption, a company's right to stop a venue (TSV) from tra
 *Related:* [[concepts/innovation-exemption|Innovation Exemption]] · [[platforms-venues/okxice-tsv|OKXICE TSV]]
 
 ### Oracle
-A service that feeds outside data into a blockchain so smart contracts can use it. For tokenized stocks that means a reference price plus market status (open, closed or halted), so a venue can stop trading when the primary market stops. ([Chainlink](https://docs.chain.link/data-feeds/tokenized-equity-feeds))
+A service that feeds outside data into a blockchain so smart contracts can use it. For tokenized stocks that means a reference price, which can be smoothed or stale outside market hours. Chainlink says users should add a separate market-status source, so a venue can stop trading when the primary market stops. ([Chainlink](https://docs.chain.link/data-feeds/tokenized-equity-feeds))
 
 *Related:* [[infrastructure/chainlink-equity-feeds|Chainlink tokenized equity feeds]] · [[build/trading-reference-architecture|Reference architecture for trading]]
 
@@ -525,7 +529,7 @@ A token that is a separate security, such as a note or swap, that tracks a stock
 ## T
 
 ### T+1
-Trade date plus one business day: the current US settlement cycle for most stock trades. ([FSB 2024](https://www.fsb.org/uploads/P221024-2.pdf))
+Trade date plus one business day: the current US settlement cycle for most stock trades, in place since 28 May 2024. ([SEC](https://www.sec.gov/newsroom/press-releases/2023-29))
 
 *Related:* [[topics/settlement-and-matching|Settlement & matching]]
 
@@ -598,7 +602,6 @@ Public originals for the facts on this page.
 - <https://app.rwa.xyz/treasuries>
 - <https://blog.base.org/tokenized-stocks>
 - <https://business.cch.com/srd/34-106402091726.pdf>
-- <https://communications.dtcc.com/rs/669-QIL-921/images/DTCC%20Tokenization%20Service%20At-a-Glance.pdf>
 - <https://docs.base.org/build-on-base/integrate-defi/list-tokenized-stocks>
 - <https://docs.chain.link/data-feeds/tokenized-equity-feeds>
 - <https://docs.ondo.finance/ondo-stocks/legal-and-regulatory>
@@ -614,7 +617,6 @@ Public originals for the facts on this page.
 - <https://solana.com/docs/tokens/extensions/transfer-hook>
 - <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf>
 - <https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox>
-- <https://www.bis.org/cpmi/publ/d225.htm>
 - <https://www.bis.org/publ/arpdf/ar2025e3.htm>
 - <https://www.broadridge.com/press-release/2025/broadridge-distributed-ledger-repo-platform-november>
 - <https://www.coinbase.com/tokenize>
@@ -641,3 +643,9 @@ Public originals for the facts on this page.
 - <https://learn.backpack.exchange/blog/tokenized-nvidia-nvda>
 - <https://api.coinbase.com/v1/tokenized-stocks>
 - <https://medium.com/securitize/the-tsv-stack-you-bring-execution-and-liquidity-we-bring-the-stock-b2cb64c744ed>
+- <https://www.federalregister.gov/documents/2026/11/23/2026-23743/self-regulatory-organizations-the-depository-trust-company-notice-of-filing-of-partial-amendment-no>
+- <https://www.admin.ch/en/nsb?id=84035>
+- <https://www.dtcc.com/clearing-and-settlement-services/equities-clearing-services>
+- <https://www.sec.gov/newsroom/press-releases/2023-29>
+- <https://help.coinbase.com/en/coinbase/other-topics/other/base>
+- <https://docs.ondo.finance/api-reference/overview>

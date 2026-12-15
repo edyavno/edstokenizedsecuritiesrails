@@ -38,10 +38,16 @@ The DTCC Tokenization Service (DTS) is DTC's pilot, launched on 28 Oct 2026, tha
 | who_can_buy | DTC participants (20 signed at launch, 28 Oct 2026); clients of Participants cannot submit conversion orders or independently register wallets (DTCC FAQs, retrieved 14 Nov 2026) |
 | num_assets | 34 securities at launch (~\$30T eligible): select Russell 1000 equities, ETFs, Treasuries |
 
-DTC operates a tokenization pilot under a 11 Dec 2025 SEC no-action letter ([SEC](https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf)); 24X Exchange filed rules referencing it ([SEC](https://www.sec.gov/rules-regulations/self-regulatory-organization-rulemaking/sr-24x-2026-20)).
-
 ## What is the DTCC Tokenization Service?
 The DTCC Tokenization Service (DTS) is a DTC service, live since 28 Oct 2026, that converts eligible DTC-held securities into tokenized security entitlements on the Canton Network and DTCC's private Besu network, and back again ([DTCC](https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live)). Only DTC Participants use it directly (20 had signed agreements at launch), and it operates under an SEC staff no-action letter dated 11 Dec 2025 ([DTCC](https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live); [SEC NAL](https://www.sec.gov/files/tm/no-action/dtc-nal-121125.pdf)).
+
+## Who can use the DTCC Tokenization Service?
+
+Only DTC Participants use it directly, and 20 had signed agreements at the 28 Oct 2026 launch, with more to be onboarded on a rolling basis ([DTCC](https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live)). Clients of Participants cannot submit conversion orders or register wallets themselves ([DTCC FAQs](https://www.dtcc.com/products-and-services/digital-assets/tokenization/hub)).
+
+## Which securities are eligible?
+
+The SEC staff no-action letter of 11 Dec 2025 lets DTC tokenize Russell 1000 stocks, exchange-traded funds tracking major indices, and U.S. Treasury securities ([SEC NAL](https://www.sec.gov/files/tm/no-action/dtc-nal-121125.pdf); [DTCC](https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live)). At launch, 34 of those securities were available to tokenize.
 
 ## DTC no-action letter (11 Dec 2025)
 Staff relief lets DTC participants record security entitlements on [[concepts/glossary#dlt|DLT]] ("Tokenized Entitlements") for Russell 1000 stocks, major-index [[concepts/glossary#etf|ETFs]] and Treasuries; tokens have no collateral or settlement value for Net Debit Cap / Collateral Monitor ([SEC NAL](https://www.sec.gov/files/tm/no-action/dtc-nal-121125.pdf); [Mayer Brown](https://www.mayerbrown.com/-/media/files/perspectives-events/publications/2025/12/sec-staff-no-action-relief-for-dtc-pilot-provides-a-pathway-for-tokenized-securities.pdf)). The letter is withdrawn three years from the date DTC launches the service ([SEC NAL](https://www.sec.gov/files/tm/no-action/dtc-nal-121125.pdf)).
@@ -61,7 +67,7 @@ DTC launched the DTCC Tokenization Service (DTS) on 28 Oct 2026 ([DTCC](https://
 Scope at launch follows the Day 1 tear sheet below ([DTCC tear sheet](https://dtcclearning.com/documents/dtcc-digital-assets/digital-asset-solutions/tokenization-service/5699-dtcc-tokenization-service-product-tear-sheet-and-high-level-roadmap/file.html)).
 
 ## Progress
-DTCC said the service was designed with feedback from more than 50 firms, with limited production trades planned for July 2026 and launch in October 2026 ([DTCC](https://www.dtcc.com/press-releases/2026/dtcc-advances-development-of-new-tokenization-service)). About 40 firms took part in live production trades; the 28 Oct go-live release says "more than 30 firms" completed the initial limited-production trades ([DTCC](https://www.dtcc.com/digital-assets/tokenization/live-production-trades); [DTCC press](https://www.dtcc.com/news/2026/july/15/dtcc-turns-tokenization-into-reality)).
+DTCC said the service was designed with feedback from more than 50 firms, with limited production trades planned for July 2026 and launch in October 2026 ([DTCC](https://www.dtcc.com/press-releases/2026/dtcc-advances-development-of-new-tokenization-service)). 24X Exchange filed rules referencing the pilot ([SEC](https://www.sec.gov/rules-regulations/self-regulatory-organization-rulemaking/sr-24x-2026-20)). About 40 firms took part in live production trades; the 28 Oct go-live release says "more than 30 firms" completed the initial limited-production trades ([DTCC](https://www.dtcc.com/digital-assets/tokenization/live-production-trades); [DTCC press](https://www.dtcc.com/news/2026/july/15/dtcc-turns-tokenization-into-reality)).
 
 On 23 Oct 2026 DTCC posted a Day 1 product tear sheet and an online user guide to its Learning Center ([DTCC tear sheet](https://dtcclearning.com/documents/dtcc-digital-assets/digital-asset-solutions/tokenization-service/5699-dtcc-tokenization-service-product-tear-sheet-and-high-level-roadmap/file.html)).
 
@@ -136,6 +142,7 @@ Public originals for the facts on this page.
 - <https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-to-connect-with-solana>
 - <https://www.dtcc.com/products-and-services/digital-assets/tokenization/hub>
 - <https://files.dtcc.com/download/assets/25240-26/306b2894da2f11f192c2a2d2c72ada28>
+- <https://wholesale.banking.societegenerale.com/fileadmin/user_upload/groupe_AMER/pdf/Societe_Generale_Completes_Tokenized_US_Treasury_Collateral_Transaction_on_Canton.pdf>
 - <https://www.theblock.co/news/markets/2026-11-04-morgan-stanley-among-first-banks-to-tokenize-us-equities-treasurys-through-dtccs-service-432633>
 - <https://alpaca.markets/blog/alpaca-joins-launch-of-dtcc-tokenization-service/>
 - <https://files.dtcc.com/download/assets/evaluation-framework-l1-l2-blockchain-networks.pdf/8e9c53b2965e11f19a98ca3087bcb34c>

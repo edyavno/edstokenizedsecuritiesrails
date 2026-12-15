@@ -1,11 +1,12 @@
 ---
 title: Changelog
-last_checked: '2026-12-13'
+last_checked: '2026-12-15'
 description: Public changes, every entry in the vault as of each publish. See What changed for the week-by-week view.
 ---
 
 Public changes, every entry in the vault as of each publish. See [[whats-changed|What changed]] for the week-by-week view.
 
+- [2026-12-15: Question-style sections on the coalition, DTCC tokenization pilot and xStocks pages](/changelog/2026-12-15-seo-coalition-dtcc-xstocks-questions)
 - [2026-12-13: New page on Tokenized Securities Venues (TSVs), with a status table of all five filers](/changelog/2026-12-13-tsv-concept-page)
 - [2026-12-13: OKXICE objectors now 68, Innovation Exemption end date stated, TSV LLC commencement wording corrected](/changelog/2026-12-13-innovation-exemption-corrections)
 - [2026-12-13: Answer-first page openings, and a shorter Innovation Exemption page](/changelog/2026-12-13-answer-first-intros-and-innovation-exemption)

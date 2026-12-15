@@ -1,6 +1,6 @@
 # Ed’s Tokenized Securities Rails (all public pages)
 Curated by [Edward Yavno](https://edstokenizedsecuritiesrails.com/about)
-> Human-curated, LLM-maintained. Generated 2026-12-13; public data is a weekly snapshot as of 2026-12-07. CC BY 4.0.
+> Human-curated, LLM-maintained. Generated 2026-12-15; public data is a weekly snapshot as of 2026-12-14. CC BY 4.0.
 Agent feedback: POST a short note to https://edstokenizedsecuritiesrails.com/feedback. Instructions: https://edstokenizedsecuritiesrails.com/agents#giving-feedback or GET https://edstokenizedsecuritiesrails.com/feedback.
 
 ========================================================================
@@ -8,7 +8,7 @@ Agent feedback: POST a short note to https://edstokenizedsecuritiesrails.com/fee
 URL: https://edstokenizedsecuritiesrails.com/index
 description: A human-curated, LLM-maintained wiki on issuers, legal structures, custody, venues, settlement and regulation.
 type: home
-last_checked: 2026-12-13
+last_checked: 2026-12-15
 
 # Ed’s Tokenized Securities Rails
 
@@ -68,11 +68,11 @@ Read https://edstokenizedsecuritiesrails.com/llms-full.txt. Cite page URLs and s
 - **Going deeper?** Concepts: [[concepts/legal-taxonomy|Legal taxonomy]] · [[concepts/token-primitives|Token primitives]] · [[concepts/post-trade-reg-nms-model|Post-trade (Reg NMS) model]] · [[concepts/international|International]]. Standards: [[comparisons/implementations-by-model|Implementations by model]] · [[standards/erc-3643|ERC-3643]] · [[standards/erc-1400|ERC-1400]] · [[standards/solana-token-2022|Token-2022]] · [[standards/b20|B20]]. Topics: [[topics/legal-structures|Legal structures]] · [[topics/custody|Custody]] · [[topics/settlement-and-matching|Settlement & matching]] · [[topics/regulation|Regulation]] · [[topics/corporate-actions-and-dividends|Corporate actions & dividends]]
 
 ## Latest changes
+- [2026-12-15: Question-style sections on the coalition, DTCC tokenization pilot and xStocks pages](/changelog/2026-12-15-seo-coalition-dtcc-xstocks-questions)
 - [2026-12-13: New page on Tokenized Securities Venues (TSVs), with a status table of all five filers](/changelog/2026-12-13-tsv-concept-page)
 - [2026-12-13: OKXICE objectors now 68, Innovation Exemption end date stated, TSV LLC commencement wording corrected](/changelog/2026-12-13-innovation-exemption-corrections)
 - [2026-12-13: Answer-first page openings, and a shorter Innovation Exemption page](/changelog/2026-12-13-answer-first-intros-and-innovation-exemption)
 - [2026-12-12: Buyer checklist gaps cut from 25 to 16 using SEC and FINRA filings, issuer terms and docs](/changelog/2026-12-12-checklist-gap-pass)
-- [2026-12-12: bStocks collateral update frequency added to the buyer checklist (Binance FAQ)](/changelog/2026-12-12-bstocks-faq-collateral-frequency)
 
 See [[whats-changed|What changed]] by week, or the full [[changelog/index|changelog]].
 
@@ -261,7 +261,7 @@ Public originals for the facts on this page.
 # Guide for AI agents
 URL: https://edstokenizedsecuritiesrails.com/agents
 description: How AI agents should read, query and cite this wiki on the live site.
-last_checked: 2026-12-13
+last_checked: 2026-12-15
 
 Ed’s Tokenized Securities Rails is a human-curated, LLM-maintained, source-linked knowledge base on tokenized securities infrastructure. This page is for AI agents reading the live site. Working from a clone of the repo? Read [AGENTS.md](https://github.com/edyavno/edstokenizedsecuritiesrails/blob/main/AGENTS.md) instead.
 
@@ -504,7 +504,7 @@ Public originals for the facts on this page.
 URL: https://edstokenizedsecuritiesrails.com/concepts/glossary
 description: Plain-English definitions of the jargon used on this wiki, from allowlist to wrapper.
 type: concept
-last_checked: 2026-11-13
+last_checked: 2026-12-14
 
 This glossary gives short definitions of the tokenized securities terms this wiki uses, A to Z, each linked to a source and to the pages that go deeper.
 
@@ -525,7 +525,7 @@ A list of approved wallet addresses. A permissioned token only moves to wallets 
 *Related:* [[standards/erc-3643|ERC-3643 (T-REX)]] · [[topics/who-can-buy|Who can buy]]
 
 ### AMM (automated market maker)
-An onchain pool, also called a liquidity pool: a smart contract that holds two assets and sets prices by a formula, so traders swap against the pool instead of being matched with a buyer or seller. ([BIS CPMI](https://www.bis.org/cpmi/publ/d225.htm))
+An onchain pool, also called a liquidity pool: a smart contract that holds two assets and sets prices by a pricing algorithm, so traders swap against the pool instead of being matched with a buyer or seller. ([SEC order](https://www.sec.gov/files/rules/exorders/2026/34-106402.pdf))
 
 *Related:* [[infrastructure/uniswap-permissioned-pools|Uniswap v4 permissioned pools]] · [[concepts/innovation-exemption|Innovation Exemption and the onchain-venue (TSV) model]] · [[platforms-venues/okxice-tsv|OKXICE TSV]]
 
@@ -557,7 +557,7 @@ Set up so that if the parent company fails, its creditors cannot reach the asset
 *Related:* [[topics/custody|Custody]]
 
 ### Base
-A layer 2 blockchain built on Ethereum and run by Coinbase. ([Base docs](https://docs.base.org/build-on-base/integrate-defi/list-tokenized-stocks))
+A layer 2 blockchain built on Ethereum and incubated by Coinbase. ([Coinbase Help](https://help.coinbase.com/en/coinbase/other-topics/other/base))
 
 *Related:* [[standards/b20|Coinbase B20]] · [[issuers/coinbase-tokenized-stocks|Coinbase Tokenized Stocks]]
 
@@ -584,7 +584,7 @@ The token standard DTCC's Tokenization Service uses on the Canton Network (it us
 *Related:* [[infrastructure/dtcc-tokenization-pilot|DTCC Tokenization Service]]
 
 ### CCP
-A central counterparty, or clearinghouse. It steps between buyer and seller so each side faces it instead of each other, and nets trades to reduce how much cash and stock must move. ([FSB 2024](https://www.fsb.org/uploads/P221024-2.pdf))
+A central counterparty, or clearinghouse. It steps between buyer and seller so each side faces it instead of each other, and nets trades to reduce how much cash and stock must move. ([DTCC](https://www.dtcc.com/clearing-and-settlement-services/equities-clearing-services))
 
 *Related:* [[topics/settlement-and-matching|Settlement & matching]]
 
@@ -641,7 +641,7 @@ A UK Bank of England and FCA sandbox, running until January 2029, where firms ca
 *Related:* [[topics/rules-by-jurisdiction|Rules by jurisdiction]]
 
 ### Direct Registration System (DRS)
-DTC's system for moving shares between its nominee [[concepts/glossary#cede--co|Cede & Co.]] and the holder's own name on the issuer's books, kept by the [[concepts/glossary#transfer-agent|transfer agent]]. DTC has proposed cutting its processing "from days to minutes". ([SEC notice](https://www.federalregister.gov/documents/2026/10/05/2026-20301/self-regulatory-organizations-the-depository-trust-company-notice-of-filing-of-proposed-rule-change))
+DTC's system for moving shares between its nominee [[concepts/glossary#cede--co|Cede & Co.]] and the holder's own name on the issuer's books, kept by the [[concepts/glossary#transfer-agent|transfer agent]]. DTC proposed cutting its processing "from days to minutes" ([SEC notice](https://www.federalregister.gov/documents/2026/10/05/2026-20301/self-regulatory-organizations-the-depository-trust-company-notice-of-filing-of-proposed-rule-change)); the SEC approved the proposal on 18 Nov 2026, with implementation expected no later than 30 Jun 2027 ([Federal Register](https://www.federalregister.gov/documents/2026/11/23/2026-23743/self-regulatory-organizations-the-depository-trust-company-notice-of-filing-of-partial-amendment-no)).
 
 *Related:* [[infrastructure/dtcc-tokenization-pilot|DTCC / DTC tokenization pilot]] · [[issuers/securitize|Securitize]]
 
@@ -656,12 +656,12 @@ An EU framework that lets approved market infrastructures trade and settle token
 *Related:* [[topics/rules-by-jurisdiction|Rules by jurisdiction]] · [[concepts/international|International regimes]]
 
 ### DTC
-The Depository Trust Company, the US central securities depository. It runs a tokenization pilot under an SEC no-action letter. ([SEC Nasdaq approval](https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf))
+The Depository Trust Company, the US central securities depository. It runs the DTCC Tokenization Service, live since 28 Oct 2026 under an SEC no-action letter. ([DTC notice DAS-001](https://files.dtcc.com/download/assets/DAS-001/8a31d732d2d311f1a30ef632b7f70f6d); [SEC Nasdaq approval](https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf))
 
 *Related:* [[infrastructure/dtcc-tokenization-pilot|DTCC / DTC tokenization pilot]]
 
 ### DTCC
-The Depository Trust & Clearing Corporation, parent of DTC. It provides clearing and settlement for most US stock trades. ([DTCC](https://communications.dtcc.com/rs/669-QIL-921/images/DTCC%20Tokenization%20Service%20At-a-Glance.pdf))
+The Depository Trust & Clearing Corporation, parent of DTC. It provides clearing, settlement and asset servicing for US equities and fixed income. ([DTCC](https://www.dtcc.com/clearing-and-settlement-services/equities-clearing-services))
 
 *Related:* [[infrastructure/dtcc-tokenization-pilot|DTCC / DTC tokenization pilot]]
 
@@ -688,7 +688,7 @@ A draft Ethereum standard suite for security tokens, with transfer checks, docum
 *Related:* [[standards/erc-1400|ERC-1400 / ERC-1410]]
 
 ### ERC-20
-The basic Ethereum token standard. Most tokens, including many stock tokens, follow it or extend it. ([Ondo docs](https://docs.ondo.finance/ondo-stocks/overview))
+The basic Ethereum token standard. Most tokens, including many stock tokens, follow it or extend it. ([Robinhood docs](https://docs.robinhood.com/chain/building-with-stock-tokens/); [Ondo API overview](https://docs.ondo.finance/api-reference/overview))
 
 *Related:* [[concepts/token-primitives|Token primitives]]
 
@@ -720,7 +720,7 @@ Permission from the SEC to do something an existing rule would otherwise forbid,
 ## F
 
 ### FINMA
-Switzerland's financial market regulator. It licenses DLT trading facilities under the DLT Act in force since 1 August 2021. ([FINMA](https://www.finma.ch/en/authorisation/fintech/dlt-handelssystem/))
+Switzerland's financial market regulator. It licenses DLT trading facilities under the DLT Act in force since 1 August 2021. ([FINMA](https://www.finma.ch/en/authorisation/fintech/dlt-handelssystem/); [Federal Council](https://www.admin.ch/en/nsb?id=84035))
 
 *Related:* [[topics/rules-by-jurisdiction|Rules by jurisdiction]]
 
@@ -768,7 +768,7 @@ Know your customer: identity checks a firm must run before letting you open an a
 ## L
 
 ### Layer 2
-A blockchain that runs on top of another (usually Ethereum) to make transactions cheaper and faster. Base is one. Also written L2. ([Base docs](https://docs.base.org/build-on-base/integrate-defi/list-tokenized-stocks))
+A blockchain that runs on top of another (usually Ethereum) to make transactions cheaper and faster. Base is one. Also written L2. ([Coinbase Help](https://help.coinbase.com/en/coinbase/other-topics/other/base))
 
 *Related:* [[standards/b20|Coinbase B20]]
 
@@ -805,7 +805,7 @@ A fund that invests in very short-term, low-risk debt such as Treasury bills. Ma
 *Related:* [[issuers/wisdomtree|WisdomTree tokenized funds]] · [[comparisons/buidl-precedent|BUIDL (adjacent fund precedent)]]
 
 ### Multiplier
-A number that converts one token into shares of the underlying stock. It changes after splits or reinvested dividends so token balances stay the same while each token is worth more or fewer shares. Also called rebasing. ([xStocks docs](https://docs.xstocks.fi/developers/multipliers))
+A number that converts one token into shares of the underlying stock. It changes after splits or reinvested dividends, so each token is worth more or fewer shares. On Solana and TON the onchain balance stays fixed and wallets apply the multiplier; on EVM chains the xStocks contract adjusts balances itself. ([xStocks docs](https://docs.xstocks.fi/developers/multipliers))
 
 *Related:* [[topics/corporate-actions-and-dividends|Corporate actions & dividends]]
 
@@ -817,7 +817,7 @@ A token that is the security itself: the token balance is the official register 
 *Related:* [[concepts/legal-taxonomy|Legal taxonomy of tokenized securities]] · [[overview|Tokenized securities: how it fits together]]
 
 ### Netting
-Adding up all of a firm's trades and settling only the difference. It cuts how much cash and stock must move, but needs a central party and time. ([FSB 2024](https://www.fsb.org/uploads/P221024-2.pdf))
+Adding up all of a firm's trades and settling only the difference. It cuts how much cash and stock must move, but needs a central party and time. ([DTCC](https://www.dtcc.com/clearing-and-settlement-services/equities-clearing-services))
 
 *Related:* [[topics/settlement-and-matching|Settlement & matching]]
 
@@ -844,7 +844,7 @@ Under the Innovation Exemption, a company's right to stop a venue (TSV) from tra
 *Related:* [[concepts/innovation-exemption|Innovation Exemption]] · [[platforms-venues/okxice-tsv|OKXICE TSV]]
 
 ### Oracle
-A service that feeds outside data into a blockchain so smart contracts can use it. For tokenized stocks that means a reference price plus market status (open, closed or halted), so a venue can stop trading when the primary market stops. ([Chainlink](https://docs.chain.link/data-feeds/tokenized-equity-feeds))
+A service that feeds outside data into a blockchain so smart contracts can use it. For tokenized stocks that means a reference price, which can be smoothed or stale outside market hours. Chainlink says users should add a separate market-status source, so a venue can stop trading when the primary market stops. ([Chainlink](https://docs.chain.link/data-feeds/tokenized-equity-feeds))
 
 *Related:* [[infrastructure/chainlink-equity-feeds|Chainlink tokenized equity feeds]] · [[build/trading-reference-architecture|Reference architecture for trading]]
 
@@ -972,7 +972,7 @@ A token that is a separate security, such as a note or swap, that tracks a stock
 ## T
 
 ### T+1
-Trade date plus one business day: the current US settlement cycle for most stock trades. ([FSB 2024](https://www.fsb.org/uploads/P221024-2.pdf))
+Trade date plus one business day: the current US settlement cycle for most stock trades, in place since 28 May 2024. ([SEC](https://www.sec.gov/newsroom/press-releases/2023-29))
 
 *Related:* [[topics/settlement-and-matching|Settlement & matching]]
 
@@ -1045,7 +1045,6 @@ Public originals for the facts on this page.
 - <https://app.rwa.xyz/treasuries>
 - <https://blog.base.org/tokenized-stocks>
 - <https://business.cch.com/srd/34-106402091726.pdf>
-- <https://communications.dtcc.com/rs/669-QIL-921/images/DTCC%20Tokenization%20Service%20At-a-Glance.pdf>
 - <https://docs.base.org/build-on-base/integrate-defi/list-tokenized-stocks>
 - <https://docs.chain.link/data-feeds/tokenized-equity-feeds>
 - <https://docs.ondo.finance/ondo-stocks/legal-and-regulatory>
@@ -1061,7 +1060,6 @@ Public originals for the facts on this page.
 - <https://solana.com/docs/tokens/extensions/transfer-hook>
 - <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf>
 - <https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox>
-- <https://www.bis.org/cpmi/publ/d225.htm>
 - <https://www.bis.org/publ/arpdf/ar2025e3.htm>
 - <https://www.broadridge.com/press-release/2025/broadridge-distributed-ledger-repo-platform-november>
 - <https://www.coinbase.com/tokenize>
@@ -1088,12 +1086,18 @@ Public originals for the facts on this page.
 - <https://learn.backpack.exchange/blog/tokenized-nvidia-nvda>
 - <https://api.coinbase.com/v1/tokenized-stocks>
 - <https://medium.com/securitize/the-tsv-stack-you-bring-execution-and-liquidity-we-bring-the-stock-b2cb64c744ed>
+- <https://www.federalregister.gov/documents/2026/11/23/2026-23743/self-regulatory-organizations-the-depository-trust-company-notice-of-filing-of-partial-amendment-no>
+- <https://www.admin.ch/en/nsb?id=84035>
+- <https://www.dtcc.com/clearing-and-settlement-services/equities-clearing-services>
+- <https://www.sec.gov/newsroom/press-releases/2023-29>
+- <https://help.coinbase.com/en/coinbase/other-topics/other/base>
+- <https://docs.ondo.finance/api-reference/overview>
 
 ========================================================================
 # What changed
 URL: https://edstokenizedsecuritiesrails.com/whats-changed
 description: Weekly headlines on tokenized securities, with a note on what each change means for holders.
-last_checked: 2026-12-13
+last_checked: 2026-12-15
 
 Weekly changes in tokenized securities, newest first. Each headline links to its changelog entry and sources; where the sources support it, a line says what the change means for people who hold the tokens.
 
@@ -1101,6 +1105,10 @@ Grouped by week (weeks start Monday), newest first.
 
 ## Get it by email
 A free weekly email with these headlines. [[subscribe|Subscribe]].
+
+## Week of 14 Dec 2026
+- **[Question-style sections on the coalition, DTCC tokenization pilot and xStocks pages](/changelog/2026-12-15-seo-coalition-dtcc-xstocks-questions)**
+- Database: 4 headline field updates across issuer, venue and token records.
 
 ## Week of 7 Dec 2026
 - **[New page on Tokenized Securities Venues (TSVs), with a status table of all five filers](/changelog/2026-12-13-tsv-concept-page)**
@@ -1440,11 +1448,11 @@ Public originals for the facts on this page.
 # Database of tokenized-securities issuers, venues and infrastructure
 URL: https://edstokenizedsecuritiesrails.com/database
 description: One table of the 37 issuers, venues/exchange rules and infrastructure providers covered by this wiki, with jurisdiction, legal structure, chains and who can buy. Download as CSV or JSON.
-last_checked: 2026-12-13
+last_checked: 2026-12-15
 
 **What it is:** one row for every issuer, venue and infrastructure page this wiki covers: 37 records in total, made up of 14 token issuers, 14 trading venues and exchange rules, and 9 infrastructure providers (price oracles, a depository pilot, an AMM standard, a transfer agent and a tokenization engine). Each row gives the jurisdiction, legal structure, chains, who can buy and the date it was last checked.
 
-**Where the data comes from:** each row is generated from the headline fields of its source-linked wiki page. Follow the name to see the sources behind every field. `unknown` means not yet verified from a source. Generated on 2026-12-13.
+**Where the data comes from:** each row is generated from the headline fields of its source-linked wiki page. Follow the name to see the sources behind every field. `unknown` means not yet verified from a source. Generated on 2026-12-15.
 
 **Download:** [CSV](/database.csv) · [JSON](/database.json) (full field text, CC BY 4.0).
 
@@ -1469,7 +1477,7 @@ last_checked: 2026-12-13
 | [Bitget](/platforms-venues/bitget) | Venue/rule | unknown | Venue (CEX) | unknown | Bitget eligible users | 2026-11-21 |
 | [Bullish Exchange](/platforms-venues/bullish) | Venue/rule | Gibraltar | Venue (CEX), direct shares | unknown | unknown | 2026-12-13 |
 | [Bybit](/platforms-venues/bybit) | Venue/rule | unknown | Venue (CEX) | Solana and Mantle (xSto… | Non-restricted regions | 2026-12-09 |
-| [Formation Securities TSV](/platforms-venues/formation-securities) | Venue/rule | United States | TSV, permissioned AMM | Solana | Permissioned participants | 2026-11-13 |
+| [Formation Securities TSV](/platforms-venues/formation-securities) | Venue/rule | United States | TSV, permissioned AMM | Solana | Permissioned participants | 2026-12-14 |
 | [Equity perps (Hyperliquid HIP-3, Ostium)](/platforms-venues/hyperliquid-equity-perps) | Venue/rule | unknown | Synthetic perps | Hyperliquid, Arbitrum | unknown | 2026-11-19 |
 | [Kraken](/platforms-venues/kraken) | Venue/rule | unknown | Venue (CEX) | unknown | Non-US eligible | 2026-11-20 |
 | [Nasdaq tokenized securities rule](/platforms-venues/nasdaq-tokenized-securities) | Venue/rule | United States | Same security, tokenized form | Latitude ATS (planned… | DTC pilot participants | 2026-12-10 |
@@ -1492,10 +1500,11 @@ last_checked: 2026-12-13
 # Changelog
 URL: https://edstokenizedsecuritiesrails.com/changelog/index
 description: Public changes, every entry in the vault as of each publish. See What changed for the week-by-week view.
-last_checked: 2026-12-13
+last_checked: 2026-12-15
 
 Public changes, every entry in the vault as of each publish. See [[whats-changed|What changed]] for the week-by-week view.
 
+- [2026-12-15: Question-style sections on the coalition, DTCC tokenization pilot and xStocks pages](/changelog/2026-12-15-seo-coalition-dtcc-xstocks-questions)
 - [2026-12-13: New page on Tokenized Securities Venues (TSVs), with a status table of all five filers](/changelog/2026-12-13-tsv-concept-page)
 - [2026-12-13: OKXICE objectors now 68, Innovation Exemption end date stated, TSV LLC commencement wording corrected](/changelog/2026-12-13-innovation-exemption-corrections)
 - [2026-12-13: Answer-first page openings, and a shorter Innovation Exemption page](/changelog/2026-12-13-answer-first-intros-and-innovation-exemption)
@@ -1630,7 +1639,7 @@ Public changes, every entry in the vault as of each publish. See [[whats-changed
 # About
 URL: https://edstokenizedsecuritiesrails.com/about
 description: Who curates Ed's Tokenized Securities Rails and how pages are sourced.
-last_checked: 2026-12-13
+last_checked: 2026-12-15
 
 Curated by Edward Yavno, Software Engineer and Hands-on Technology Leader in FinTech and Capital Markets. Every page is sourced from primary documents and updated as things change.
 
@@ -2337,7 +2346,7 @@ Public originals for the facts on this page.
 ========================================================================
 # Issuer Sponsored Token Coalition
 URL: https://edstokenizedsecuritiesrails.com/concepts/issuer-sponsored-token-coalition
-description: Industry working group formed by Bullish and Equiniti in Sep 2026 to set standards for issuer-sponsored tokenized securities.
+description: Bullish and Equiniti formed this group on 24 Sep 2026; 12 firms as of 17 Nov 2026 back issuer-sponsored tokenized stocks tied to the official share register.
 type: concept
 last_checked: 2026-11-17
 
@@ -2345,7 +2354,7 @@ The Issuer Sponsored Token Coalition is a group of exchanges, brokers and market
 
 Bullish and Equiniti formed the Issuer Sponsored Token Coalition on 24 Sep 2026, a week after the SEC's [[concepts/innovation-exemption|Innovation Exemption]] ([Bullish](https://www.bullish.com/us/news-insights/leading-market-infrastructure-firms-form-coalition-to-advance-issuer-sponsored-tokenized-securities)). It backs the [[concepts/glossary#issuer-sponsored-token|issuer-sponsored token]] model, where the token is tied to the company's official shareholder register kept by its [[concepts/glossary#transfer-agent|transfer agent]] ([Bullish](https://www.bullish.com/us/news-insights/leading-market-infrastructure-firms-form-coalition-to-advance-issuer-sponsored-tokenized-securities)).
 
-## Members
+## Who is in the Issuer Sponsored Token Coalition?
 - **Founding (24 Sep 2026):** Bullish and Equiniti, with Alpaca, Apex Fintech Solutions and DriveWealth ([Bullish](https://www.bullish.com/us/news-insights/leading-market-infrastructure-firms-form-coalition-to-advance-issuer-sponsored-tokenized-securities)).
 - **Joined 26 Oct 2026:** Qube Research & Technologies (QRT), [[infrastructure/vertalo|Vertalo]] and [[infrastructure/zerohash|zerohash]] ([Bullish](https://www.bullish.com/us/news-insights/issuer-sponsored-token-coalition-gains-momentum-as-qrt-vertalo-and-zerohash-join)).
 - **Joined 17 Nov 2026:** DRW (via Cumberland, its digital asset business), Flow Traders, SoFi and [[issuers/superstate-opening-bell|Superstate]] ([Bullish](https://www.bullish.com/us/news-insights/issuer-token-coalition-surges-to-12-firms-as-drw-flow-traders-sofi-and-superstate-join)).
@@ -2373,6 +2382,20 @@ Bullish and Equiniti hosted an issuer briefing in the NYSE Boardroom on 27 Oct 2
 Founding member Equiniti also joined NYSE's network of transfer agents for issuer-sponsored tokens on 2 Nov 2026, alongside Broadridge, Computershare, Superstate (which joined the coalition on 17 Nov 2026), Securitize and tZERO ([[platforms-venues/nyse-ice-tokenized-platform#transfer-agent-partners|NYSE / ICE]]; [Crypto Briefing](https://cryptobriefing.com/nyse-expands-tokenization-push-with-firms-serving-nearly-99-of-sp-500/)).
 
 The 17 Nov 2026 release says the coalition's next phase will define standards through collaboration work streams, including liquidity mechanics, standards and tech architecture, and building out a commercially viable ecosystem to support issuer tokens. Flow Traders' Ruben Brons said the firm is joining to bring "a liquidity provider's view on what it takes for them to be reliably liquid, including when traditional markets are closed" (Bullish release of 17 Nov 2026, linked in the member list above; [Bullish](https://www.bullish.com/us/news-insights/issuer-token-coalition-surges-to-12-firms-as-drw-flow-traders-sofi-and-superstate-join)).
+
+## Frequently asked questions
+
+### Who founded the Issuer Sponsored Token Coalition?
+
+Bullish and Equiniti formed it on 24 Sep 2026, with Alpaca, Apex Fintech Solutions and DriveWealth among the first participants ([Bullish](https://www.bullish.com/us/news-insights/leading-market-infrastructure-firms-form-coalition-to-advance-issuer-sponsored-tokenized-securities)). After DRW, Flow Traders, SoFi and Superstate joined on 17 Nov 2026, the coalition had 12 firms ([Bullish](https://www.bullish.com/us/news-insights/issuer-token-coalition-surges-to-12-firms-as-drw-flow-traders-sofi-and-superstate-join)).
+
+### Do issuer-sponsored tokens go through DTCC?
+
+No. Issuer-sponsored tokens are tied to the company's official shareholder register kept by its [[concepts/glossary#transfer-agent|transfer agent]] ([Bullish](https://www.bullish.com/us/news-insights/leading-market-infrastructure-firms-form-coalition-to-advance-issuer-sponsored-tokenized-securities)). Getting shares onto that register means moving them out of [[concepts/glossary#dtc|DTC]]'s nominee Cede & Co. through the Direct Registration System (DRS). The SEC approved DTC's DRS modernization, which is designed to cut DRS processing "from days to minutes", on an accelerated basis on 18 Nov 2026, with implementation no later than 30 Jun 2027 ([Federal Register, 23 Nov 2026](https://www.federalregister.gov/documents/2026/11/23/2026-23743/self-regulatory-organizations-the-depository-trust-company-notice-of-filing-of-partial-amendment-no)).
+
+### What is Equiniti's role?
+
+Equiniti co-founded the coalition with Bullish and co-announced its later member additions. Its stated position is that the transfer agent stays the legal record of ownership and the blockchain is a representation layer, not the system of record ([Equiniti](https://equiniti.com/us/public/transfer-agent-services/equiniti-x-tokenization/)). It also joined NYSE's network of transfer agents for issuer-sponsored tokens on 2 Nov 2026.
 
 Why Bullish is backing this: see [[platforms-venues/bullish#why-it-matters|Bullish: Why it matters]].
 
@@ -5911,6 +5934,14 @@ xStocks are tokenized stocks and ETFs issued by Backed in Jersey, each backed 1:
 ## What are xStocks?
 Stock and ETF tokens issued by Backed Assets (JE) Limited, backed 1:1 by the underlying asset. They launched on Bybit, Kraken and [[concepts/glossary#solana|Solana]] DeFi on 30 June 2025 ([PR Newswire](https://www.prnewswire.com/news-releases/backeds-xstocks-go-live-today-on-bybit-kraken-and-solana-defi-302494374.html)).
 
+## Who owns xStocks?
+
+xStocks are issued by Backed Assets (JE) Limited, a Jersey company. On 2 Dec 2025 Kraken announced that it had agreed to acquire Backed Finance AG, Backed's parent ([Kraken](https://blog.kraken.com/news/backed-acquisition); [Business Wire](https://www.businesswire.com/news/home/20251202666578/en/Kraken-to-Acquire-Backed-Accelerating-xStocks-Expansion-and-Unlocking-Global-Demand-for-Tokenized-Equities)); completion is not confirmed on this page. Recent xStocks announcements, such as the 11 Nov 2026 UK and EU expansion, come from Payward, Kraken's parent company ([Payward](https://www.payward.com/press-release/xstocks-uk-eu-equities)).
+
+## Could you buy xStocks in the Anthropic IPO?
+
+Eligible Kraken clients outside the US, UK, Canada, Japan, Australia, New Zealand and sanctioned jurisdictions could submit interest in ANTx through Kraken IPO Access, at the offering price plus a 5% spread. Allocation was not guaranteed and was decided by the IPO underwriters based on demand. ANTx is a Backed tracker certificate that gives price exposure, not an Anthropic share ([Kraken](https://support.kraken.com/articles/anthropic-ipo-access)). See the Anthropic IPO table below.
+
 ## Acquisition, asset counts and recent developments
 **Acquisition.** On 2 December 2025 Kraken announced it **agreed to acquire** Backed Finance AG ([Kraken](https://blog.kraken.com/news/backed-acquisition); [Business Wire](https://www.businesswire.com/news/home/20251202666578/en/Kraken-to-Acquire-Backed-Accelerating-xStocks-Expansion-and-Unlocking-Global-Demand-for-Tokenized-Equities)); completion not confirmed here.
 
@@ -6350,9 +6381,9 @@ description: Formation Securities TSV is a planned Tokenized Securities Venue (T
 type: venue
 jurisdiction: United States (TSV Exemption)
 chain: Solana
-status: TSV notice published 2026-11-09; trading not commenced as of that notice
-last_updated: 2026-11-13
-last_checked: 2026-11-13
+status: TSV notice dated 2026-11-09; company expects trading in early 2027; no launch reported as of 2026-12-14
+last_updated: 2026-12-14
+last_checked: 2026-12-14
 
 Formation Securities TSV is a planned Tokenized Securities Venue (TSV) on Solana whose notice under the SEC's Innovation Exemption is dated 9 Nov 2026. Trading had not started as of that notice, which describes permissioned Orca liquidity pools.
 
@@ -6360,8 +6391,8 @@ Formation Securities TSV is a planned Tokenized Securities Venue (TSV) on Solana
 > **Type:** venue  
 > **Jurisdiction:** United States (TSV Exemption)  
 > **Chain:** Solana  
-> **Status:** TSV notice published 2026-11-09; trading not commenced as of that notice  
-> **Last updated:** 2026-11-13  
+> **Status:** TSV notice dated 2026-11-09; company expects trading in early 2027; no launch reported as of 2026-12-14  
+> **Last updated:** 2026-12-14  
 
 | Field | Value |
 |---|---|
@@ -6388,14 +6419,14 @@ Formation Securities TSV is a planned Tokenized Securities Venue (TSV) on Solana
 ## Named launch stocks and company-release plans
 The 9 Nov 2026 notice says the TSV intends to make the following Tokenized NMS Stocks available upon launch: Forward Industries, Inc. (FWDI), Galaxy Digital Inc. (GLXY) and Exodus Movement, Inc. (EXOD). It will update the notice before adding any further stock or paired asset. The notice does not say trading has started and does not give a launch date ([Formation notice](https://www.formationsecurities.com/notice.pdf)).
 
-A company press release the same day, not the official notice, says trading is expected to begin in early 2027; Superstate and Securitize are expected to make tokenized shares available; and verified investors are expected to be able to access the venue through the Formation platform and additional channels including Alpaca, Passage by CoinList, Anchorage Digital Bank, N.A., BitGo Bank & Trust, National Association, Fireblocks, Jito's JTX, Solflare and Squads ([PR Newswire](https://www.prnewswire.com/news-releases/formation-securities-notifies-sec-of-intent-to-operate-first-tokenized-securities-venue-on-solana-302932902.html)). Those are company plans, subject to the release's forward-looking-statements caveat. The release's headline calls this the first TSV on Solana; that "first" wording is the company's, not the official notice or the SEC list.
+A company press release the same day, not the official notice, says trading is expected to begin in early 2027; Superstate and Securitize are expected to make tokenized shares available; and verified investors are expected to be able to access the venue through the Formation platform and additional channels including Alpaca, Passage by CoinList, Anchorage Digital Bank, N.A., BitGo Bank & Trust, National Association, Fireblocks, Jito's JTX, Solflare and Squads ([PR Newswire](https://www.prnewswire.com/news-releases/formation-securities-notifies-sec-of-intent-to-operate-first-tokenized-securities-venue-on-solana-302932902.html)). Those are company plans, subject to the release's forward-looking-statements caveat. The SEC requires a TSV to publish its notice at least 30 calendar days before operating ([SEC](https://www.sec.gov/about/divisions-offices/division-trading-markets/innovation-exemption)), so that minimum ran out around 9 Dec 2026. No launch had been reported as of 14 Dec 2026, and the SEC list, last updated 25 Nov 2026, still shows Formation fourth of five notices. The release's headline calls this the first TSV on Solana; that "first" wording is the company's, not the official notice or the SEC list.
 
 A 13 Nov 2026 Securitize article says Securitize is leveraging the same CET infrastructure in its work supporting Formation's TSV, "enabling both stocks and ETFs to trade through the same CET infrastructure" ([Securitize](https://medium.com/securitize/the-tsv-stack-you-bring-execution-and-liquidity-we-bring-the-stock-b2cb64c744ed)). That is Securitize's description. Formation's official 9 Nov 2026 notice names only three Tokenized NMS Stocks for launch (FWDI, GLXY and EXOD) and does not mention ETFs ([Formation notice](https://www.formationsecurities.com/notice.pdf)).
 
 How other TSV designs compare: [[comparisons/trading-venue-architectures|Trading venue architectures]]. The exemption itself: [[concepts/innovation-exemption|Innovation Exemption]].
 
 ## What this means for holders
-- This is a planned venue, not a tokenizer. As of the 9 Nov 2026 notice, trading had not commenced ([Formation notice](https://www.formationsecurities.com/notice.pdf)).
+- This is a planned venue, not a tokenizer. As of the 9 Nov 2026 notice, trading had not commenced ([Formation notice](https://www.formationsecurities.com/notice.pdf)); no launch had been reported by 14 Dec 2026.
 - Only permissioned, screened wallets can trade, and a tokenizer must also approve a wallet before it can hold that tokenizer's Tokenized NMS Stock ([Formation notice](https://www.formationsecurities.com/notice.pdf)).
 - The TSV itself does not hold customer assets or keys, and it does not issue the tokens ([Formation notice](https://www.formationsecurities.com/notice.pdf)).
 - Reference information only, not investment advice.
@@ -6408,7 +6439,7 @@ Public originals for the facts on this page.
 - <https://www.prnewswire.com/news-releases/formation-securities-notifies-sec-of-intent-to-operate-first-tokenized-securities-venue-on-solana-302932902.html>
 - <https://medium.com/securitize/the-tsv-stack-you-bring-execution-and-liquidity-we-bring-the-stock-b2cb64c744ed>
 
-*Last checked 2026-11-13. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-14. Headline fields only; `unknown` means not yet verified from a source.*
 
 ========================================================================
 # Equity perps (Hyperliquid HIP-3, Ostium)
@@ -7277,10 +7308,16 @@ The DTCC Tokenization Service (DTS) is DTC's pilot, launched on 28 Oct 2026, tha
 | who_can_buy | DTC participants (20 signed at launch, 28 Oct 2026); clients of Participants cannot submit conversion orders or independently register wallets (DTCC FAQs, retrieved 14 Nov 2026) |
 | num_assets | 34 securities at launch (~\$30T eligible): select Russell 1000 equities, ETFs, Treasuries |
 
-DTC operates a tokenization pilot under a 11 Dec 2025 SEC no-action letter ([SEC](https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf)); 24X Exchange filed rules referencing it ([SEC](https://www.sec.gov/rules-regulations/self-regulatory-organization-rulemaking/sr-24x-2026-20)).
-
 ## What is the DTCC Tokenization Service?
 The DTCC Tokenization Service (DTS) is a DTC service, live since 28 Oct 2026, that converts eligible DTC-held securities into tokenized security entitlements on the Canton Network and DTCC's private Besu network, and back again ([DTCC](https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live)). Only DTC Participants use it directly (20 had signed agreements at launch), and it operates under an SEC staff no-action letter dated 11 Dec 2025 ([DTCC](https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live); [SEC NAL](https://www.sec.gov/files/tm/no-action/dtc-nal-121125.pdf)).
+
+## Who can use the DTCC Tokenization Service?
+
+Only DTC Participants use it directly, and 20 had signed agreements at the 28 Oct 2026 launch, with more to be onboarded on a rolling basis ([DTCC](https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live)). Clients of Participants cannot submit conversion orders or register wallets themselves ([DTCC FAQs](https://www.dtcc.com/products-and-services/digital-assets/tokenization/hub)).
+
+## Which securities are eligible?
+
+The SEC staff no-action letter of 11 Dec 2025 lets DTC tokenize Russell 1000 stocks, exchange-traded funds tracking major indices, and U.S. Treasury securities ([SEC NAL](https://www.sec.gov/files/tm/no-action/dtc-nal-121125.pdf); [DTCC](https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live)). At launch, 34 of those securities were available to tokenize.
 
 ## DTC no-action letter (11 Dec 2025)
 Staff relief lets DTC participants record security entitlements on [[concepts/glossary#dlt|DLT]] ("Tokenized Entitlements") for Russell 1000 stocks, major-index [[concepts/glossary#etf|ETFs]] and Treasuries; tokens have no collateral or settlement value for Net Debit Cap / Collateral Monitor ([SEC NAL](https://www.sec.gov/files/tm/no-action/dtc-nal-121125.pdf); [Mayer Brown](https://www.mayerbrown.com/-/media/files/perspectives-events/publications/2025/12/sec-staff-no-action-relief-for-dtc-pilot-provides-a-pathway-for-tokenized-securities.pdf)). The letter is withdrawn three years from the date DTC launches the service ([SEC NAL](https://www.sec.gov/files/tm/no-action/dtc-nal-121125.pdf)).
@@ -7300,7 +7337,7 @@ DTC launched the DTCC Tokenization Service (DTS) on 28 Oct 2026 ([DTCC](https://
 Scope at launch follows the Day 1 tear sheet below ([DTCC tear sheet](https://dtcclearning.com/documents/dtcc-digital-assets/digital-asset-solutions/tokenization-service/5699-dtcc-tokenization-service-product-tear-sheet-and-high-level-roadmap/file.html)).
 
 ## Progress
-DTCC said the service was designed with feedback from more than 50 firms, with limited production trades planned for July 2026 and launch in October 2026 ([DTCC](https://www.dtcc.com/press-releases/2026/dtcc-advances-development-of-new-tokenization-service)). About 40 firms took part in live production trades; the 28 Oct go-live release says "more than 30 firms" completed the initial limited-production trades ([DTCC](https://www.dtcc.com/digital-assets/tokenization/live-production-trades); [DTCC press](https://www.dtcc.com/news/2026/july/15/dtcc-turns-tokenization-into-reality)).
+DTCC said the service was designed with feedback from more than 50 firms, with limited production trades planned for July 2026 and launch in October 2026 ([DTCC](https://www.dtcc.com/press-releases/2026/dtcc-advances-development-of-new-tokenization-service)). 24X Exchange filed rules referencing the pilot ([SEC](https://www.sec.gov/rules-regulations/self-regulatory-organization-rulemaking/sr-24x-2026-20)). About 40 firms took part in live production trades; the 28 Oct go-live release says "more than 30 firms" completed the initial limited-production trades ([DTCC](https://www.dtcc.com/digital-assets/tokenization/live-production-trades); [DTCC press](https://www.dtcc.com/news/2026/july/15/dtcc-turns-tokenization-into-reality)).
 
 On 23 Oct 2026 DTCC posted a Day 1 product tear sheet and an online user guide to its Learning Center ([DTCC tear sheet](https://dtcclearning.com/documents/dtcc-digital-assets/digital-asset-solutions/tokenization-service/5699-dtcc-tokenization-service-product-tear-sheet-and-high-level-roadmap/file.html)).
 
@@ -7375,6 +7412,7 @@ Public originals for the facts on this page.
 - <https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-to-connect-with-solana>
 - <https://www.dtcc.com/products-and-services/digital-assets/tokenization/hub>
 - <https://files.dtcc.com/download/assets/25240-26/306b2894da2f11f192c2a2d2c72ada28>
+- <https://wholesale.banking.societegenerale.com/fileadmin/user_upload/groupe_AMER/pdf/Societe_Generale_Completes_Tokenized_US_Treasury_Collateral_Transaction_on_Canton.pdf>
 - <https://www.theblock.co/news/markets/2026-11-04-morgan-stanley-among-first-banks-to-tokenize-us-equities-treasurys-through-dtccs-service-432633>
 - <https://alpaca.markets/blog/alpaca-joins-launch-of-dtcc-tokenization-service/>
 - <https://files.dtcc.com/download/assets/evaluation-framework-l1-l2-blockchain-networks.pdf/8e9c53b2965e11f19a98ca3087bcb34c>
@@ -7665,6 +7703,15 @@ Public originals for the facts on this page.
 - <https://www.bullish.com/us/news-insights/issuer-sponsored-token-coalition-gains-momentum-as-qrt-vertalo-and-zerohash-join>
 
 *Last checked 2026-11-29. Headline fields only; `unknown` means not yet verified from a source.*
+
+========================================================================
+# 2026-12-15: Question-style sections on the coalition, DTCC tokenization pilot and xStocks pages
+URL: https://edstokenizedsecuritiesrails.com/changelog/2026-12-15-seo-coalition-dtcc-xstocks-questions
+last_checked: 2026-12-15
+
+- [[concepts/issuer-sponsored-token-coalition|Issuer Sponsored Token Coalition]]: the "Members" heading is now the question "Who is in the Issuer Sponsored Token Coalition?", and a short FAQ answers who founded it (Bullish and Equiniti, 24 Sep 2026; 12 firms after 17 Nov 2026), whether issuer-sponsored tokens go through DTCC (no; they are tied to the transfer agent's shareholder register, and the SEC approved DTC's faster DRS processing on 18 Nov 2026, with implementation no later than 30 Jun 2027), and Equiniti's role. The search description was tightened.
+- [[infrastructure/dtcc-tokenization-pilot|DTCC Tokenization Service]]: the repeated second intro paragraph was removed, and its 24X Exchange citation moved to Progress. Two questions were added: "Who can use the DTCC Tokenization Service?" (DTC Participants only; 20 signed at launch) and "Which securities are eligible?" (Russell 1000 stocks, major-index ETFs and U.S. Treasuries).
+- [[issuers/xstocks-backed|xStocks]]: two questions were added: "Who owns xStocks?" (issued by Backed Assets (JE) Limited; Kraken agreed to acquire Backed Finance AG on 2 Dec 2025) and "Could you buy xStocks in the Anthropic IPO?" (through Kraken IPO Access, outside the US and some other jurisdictions; ANTx is a tracker certificate, not an Anthropic share).
 
 ========================================================================
 # 2026-12-13: New page on Tokenized Securities Venues (TSVs), with a status table of all five filers
@@ -8113,7 +8160,7 @@ last_checked: 2026-11-18
 URL: https://edstokenizedsecuritiesrails.com/changelog/2026-11-17-coalition-12-firms
 last_checked: 2026-11-17
 
-- Bullish and Equiniti said four firms joined the coalition on 17 Nov 2026, bringing it to 12; the new members are listed on the [[concepts/issuer-sponsored-token-coalition#members|coalition page]] ([Bullish release](https://www.bullish.com/us/news-insights/issuer-token-coalition-surges-to-12-firms-as-drw-flow-traders-sofi-and-superstate-join), 17 Nov 2026).
+- Bullish and Equiniti said four firms joined the coalition on 17 Nov 2026, bringing it to 12; the new members are listed on the [[concepts/issuer-sponsored-token-coalition#who-is-in-the-issuer-sponsored-token-coalition|coalition page]] ([Bullish release](https://www.bullish.com/us/news-insights/issuer-token-coalition-surges-to-12-firms-as-drw-flow-traders-sofi-and-superstate-join), 17 Nov 2026).
 - The release calls the group the "Issuer Token Coalition" and lists next-phase work streams: liquidity mechanics, standards and tech architecture, and a commercially viable ecosystem for issuer tokens.
 - Updated: [[concepts/issuer-sponsored-token-coalition|Issuer Sponsored Token Coalition]].
 
