@@ -8,14 +8,14 @@ who_can_buy: Broker API described as available to a network of over 300 broker p
 num_assets: unknown
 structure_short: US BD custody and clearing, including digital asset securities
 who_can_buy_short: B2B (broker partners and API users), subject to regulatory requirements
-last_checked: '2026-12-11'
+last_checked: '2026-12-14'
 title: Alpaca
 tags:
 - infrastructure
 type: infrastructure
 chain: unknown
 status: FINRA CMA approved to custody, clear and trade digital asset securities, per Alpaca 2 Dec 2026; Broker API and Trading API tokenized-stock offers remain subject to applicable regulatory requirements
-last_updated: '2026-12-11'
+last_updated: '2026-12-14'
 description: Alpaca is a US broker-dealer that, on its own account, custodies the shares behind many tokenized stocks.
 ---
 
@@ -26,7 +26,7 @@ Alpaca is a US broker-dealer that, on its own account, custodies the shares behi
 > **Jurisdiction:** United States  
 > **Chain:** unknown  
 > **Status:** FINRA CMA approved to custody, clear and trade digital asset securities, per Alpaca 2 Dec 2026; Broker API and Trading API tokenized-stock offers remain subject to applicable regulatory requirements  
-> **Last updated:** 2026-12-11  
+> **Last updated:** 2026-12-14  
 
 | Field | Value |
 |---|---|
@@ -42,6 +42,9 @@ Alpaca Securities LLC, which does business as Alpaca Clearing, is a wholly owned
 
 ## Short to Mint on ITN (10 Dec 2026)
 Alpaca said eligible market makers can now mint tokens through ITN "even beyond owned long stock". The request is the normal ITN mint request: within the long position, longs are used and no short opens; above it, with Short to Mint enabled, "the excess becomes a negative position on the market maker account", the shares are journaled to the issuer's Alpaca account as an internal transfer, and the issuer mints tokens to the market maker's wallet. "No sell-short order hits the public market, and there is no market print through the order API." Alpaca checks that the account may short, that the stock is Easy-To-Borrow (ETB) at the time of the mint, and that equity stays above the greater of initial and maintenance margin; it is also subject to issuer authorization. The market maker later closes the short by buying to cover, delivering shares, redeeming tokens or borrowing. Alpaca's stated aim is weekend liquidity, when token markets are open and US exchanges are not ([Alpaca](https://alpaca.markets/blog/short-to-mint-itn-weekend-liquidity/)). Alpaca's authorized-participant guide, as retrieved on 11 Dec 2026, still describes only the standard flow, in which the AP must "have enough underlying position to mint" ([AP guide](https://docs.alpaca.markets/us/docs/tokenization-guide-for-authorized-participant)).
+
+## Weekend trading on Bruce ATS (11 Dec 2026)
+On 11 Dec 2026 Alpaca said it executed "the world's first fractional weekend US equity trade" using the Bruce ATS weekend data feed, "a proof-of-concept milestone ahead of the full launch of 24/7 trading". Broader Broker API partner and Trading API availability "is expected in Q1 2027", with market data for extended and weekend sessions "from day one" ([Alpaca](https://alpaca.markets/blog/alpaca-executes-worlds-first-fractional-weekend-trade/)). This is US stock trading, not tokens. Alpaca's own risk text says weekend orders may see price swings, partial executions or delays, and fractional trading may be limited. Bruce ATS runs Friday 8:00 p.m. to Monday 4:00 a.m. ET ([Bruce](https://www.brucemarkets.com/markets-go-seven-days-a-week-starting-december-11-in-historic-shift/); [[topics/settlement-and-matching|Settlement & matching]]).
 
 ## FINRA approval to custody and clear digital asset securities (2 Dec 2026)
 
@@ -93,5 +96,7 @@ Public originals for the facts on this page.
 - <https://www.youtube.com/watch?v=c8VAgn88uqs>
 - <https://www.sec.gov/rules-regulations/2026/12/s7-2026-41>
 - <https://alpaca.markets/blog/short-to-mint-itn-weekend-liquidity/>
+- <https://alpaca.markets/blog/alpaca-executes-worlds-first-fractional-weekend-trade/>
+- <https://www.brucemarkets.com/markets-go-seven-days-a-week-starting-december-11-in-historic-shift/>
 
-*Last checked 2026-12-11. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-14. Headline fields only; `unknown` means not yet verified from a source.*

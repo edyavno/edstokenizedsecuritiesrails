@@ -1,0 +1,22 @@
+---
+title: Equiniti Digital Share Bridge SEC relief, SEC broker-dealer Fed Reg, Robinhood PGA, Canton DvP, AWS+CRE, xPO, Coinbase iShares, Bullish/Equiniti, tZERO BENJI, WTGXX on Tempo
+date: 2026-12-18
+type: changelog
+tags:
+- changelog
+last_checked: '2026-12-18'
+description: Ingested 10 approved items into the vault for the Sunday 20 Dec 2026 publish.
+---
+
+Ingested 10 approved items into the vault for the Sunday 20 Dec 2026 publish:
+
+1. **Equiniti Digital Share Bridge SEC Corp Fin no-action relief (18 Dec 2026):** Section 5 Securities Act enforcement-only staff position (Exchange Act not addressed) for two-way reformatting between traditional DTC-held shares (via an Equiniti omnibus custody account and issuer treasury sub-account capped at 20% of DTC-held shares) and tokenized shares on the issuer's register; planned early 2027; near-real-time 24/7 speed applies only inside the same DTC participant (broker-to-broker FOP is same-day during business hours). Added NYSE and Clear Street to [[concepts/issuer-sponsored-token-coalition|Issuer Sponsored Token Coalition]] (also branded Digital Shares Coalition), plus updates on [[topics/regulation|Regulation]], [[platforms-venues/bullish|Bullish]], [[topics/custody|Custody]], [[topics/legal-structures|Legal structures]], and [[comparisons/implementations-by-model|Implementations by model]].
+2. **SEC Broker-Dealer Financial Responsibility Rules — Federal Register (17 Dec 2026):** Updated [[topics/regulation|Regulation]], [[topics/custody|Custody]], and [[topics/legal-structures|Legal structures]] with Release 34-107081 / 91 FR 83412 / Doc. 2026-25711 and the 16 Feb 2027 comment deadline.
+3. **Robinhood Chain Priority Gas Auction & Fast Feed (17 Dec 2026):** Added mainnet PGA (EIP-1559 tips, arrival tie-break) and WETH-ticketed Fast Feed docs to [[issuers/robinhood-stock-tokens|Robinhood Stock Tokens]], [[comparisons/trading-venue-architectures|Trading venue architectures]], and [[topics/settlement-and-matching|Settlement and matching]].
+4. **Canton Network Cross-Synchronizer DvP Example:** Added two-phase reassignment onto a shared Settlement Sync for atomic Daml DvP to [[topics/settlement-and-matching|Settlement and matching]], [[comparisons/trading-venue-architectures|Trading venue architectures]], and [[infrastructure/dtcc-tokenization-pilot|DTCC Tokenization Service]].
+5. **AWS + Chainlink CRE Verifiable Controls (17 Dec 2026):** Added pre-action price/reserve/rule verification reference design (off-chain attestations vs on-chain collateral, testnet `sSPY`) to [[infrastructure/chainlink-equity-feeds|Chainlink]], [[topics/custody|Custody]], and [[concepts/token-primitives|Token primitives]].
+6. **Payward / Kraken xPO Private-Market Platform (17 Dec 2026, pre-launch):** Added Bermuda SPV debt-obligation structure, non-US exclusions, and Jan 2027 target (\$1B+ across first three offerings) to [[issuers/xstocks-backed|xStocks]], [[platforms-venues/kraken|Kraken]], [[topics/legal-structures|Legal structures]], [[topics/who-can-buy|Who can buy]], and [[comparisons/implementations-by-model|Implementations by model]].
+7. **Coinbase Tokenized Stocks on Base + 11 BlackRock iShares ETFs (16 Dec 2026):** Added Coinbase Onchain SPV, Ltd iShares-referencing tokens (separate products, not ETF shares) and company-reported milestones (200+ stocks, \$11B+ cumulative Base DEX volume, \$1B+ weekly) to [[issuers/coinbase-tokenized-stocks|Coinbase Tokenized Stocks]], [[comparisons/reported-trading-volume-by-venue|Reported trading volume]], [[comparisons/tokenized-stocks-compared|Tokenized stocks compared]], and [[topics/legal-structures|Legal structures]].
+8. **Bullish \$4.2B Equiniti acquisition approved (17 Dec 2026):** Added all regulatory approvals received and 6 Jan 2027 expected closing to [[platforms-venues/bullish|Bullish]], [[concepts/issuer-sponsored-token-coalition|Coalition]], and [[topics/custody|Custody]].
+9. **tZERO first third-party US distributor of Franklin Templeton BENJI / FOBXX (17 Dec 2026):** Added to [[infrastructure/tzero|tZERO]], [[comparisons/buidl-precedent|BUIDL precedent]], and [[topics/who-can-buy|Who can buy]].
+10. **WisdomTree WTGXX native launch on Tempo via Privy Earn API (16 Dec 2026):** Added TIP-20 token standard, Privy Earn API, OUSD/USDC conversion, and WisdomTree Securities 24/7 principal liquidity to [[issuers/wisdomtree|WisdomTree]], [[concepts/token-primitives|Token primitives]], and [[comparisons/implementations-by-model|Implementations by model]].

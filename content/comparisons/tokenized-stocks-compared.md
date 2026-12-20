@@ -32,6 +32,7 @@ sources:
 - https://www.adgm.com/globalassets/market-disclosure/content/anouncement/admission-of-securities-to-the-official-list--btech-holdings-limited_06_12_2026_18-11-40.pdf
 - https://x.com/RobinhoodCrypto/status/2127817905492443285
 - https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech_holdings_-_prospectus_-_30_november_-_tencent_bstocks.pdf
+- https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base
 ---
 
 *Updated 26 Nov 2026.*
@@ -110,6 +111,10 @@ You hold a certificate over shares issued by BTECH Holdings Ltd, admitted to the
 
 The offer is made only in ADGM, and the certificates may not be offered, sold or transferred in the United States or to US persons ([NVIDIA bStocks prospectus, 11 Jun 2026](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf)). Eligible holders may submit a Redemption Order on the Binance platform to the Redemption Agent, Nest Trading Limited. The corresponding share is transferred to the redeeming holder's sub-account in Nest Trading Limited's omnibus account at Alpaca; the Hong Kong bStocks prospectuses of 30 Nov 2026 name Tiger Brokers (HK) Global Limited as custodian and broker instead ([Tencent bStocks prospectus, 30 Nov 2026](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech_holdings_-_prospectus_-_30_november_-_tencent_bstocks.pdf)). There is no direct redemption channel with the issuer, other than market makers ([NVIDIA bStocks prospectus, 11 Jun 2026](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf)). See the [[issuers/bstocks|bStocks]] page.
 
+## What do you hold with Coinbase Tokenized Stocks on Base?
+
+Issued by Coinbase Onchain SPV, Ltd (ADGM-licensed, eligible non-US jurisdictions only), each token represents a 1:1 beneficial claim on an underlying share or ETF share held in trust with a regulated custodian. On 16 Dec 2026 Coinbase reported more than 200 liquid stocks live on Base (plus over \$11 billion cumulative Base DEX volume, company-reported) and added tokens referencing 11 BlackRock iShares ETFs, noting explicitly that "these tokens are separate products and not shares of the underlying iShares ETFs" ([Coinbase blog, 16 Dec 2026](https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base)). See [[issuers/coinbase-tokenized-stocks|Coinbase Tokenized Stocks]].
+
 ## How should you choose?
 
 Match the product to the question you care about most, then read the issuer's own terms before buying. If shareholder voting rights matter, only Dinari dShares and Securitize Stocks in this table document votes or voting entitlements passed through under the product terms; bStocks can be redeemed into the underlying share but the prospectus says holders do not have shareholder voting rights. If you are a US person, the offshore products (xStocks, Ondo Stocks, Robinhood Stock Tokens and bStocks) are not offered to you, even when an app or exchange shows them.
@@ -173,3 +178,4 @@ Public originals for the facts on this page.
 - <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf>
 - <https://www.adgm.com/globalassets/market-disclosure/content/anouncement/admission-of-securities-to-the-official-list--btech-holdings-limited_06_12_2026_18-11-40.pdf>
 - <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech_holdings_-_prospectus_-_30_november_-_tencent_bstocks.pdf>
+- <https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base>

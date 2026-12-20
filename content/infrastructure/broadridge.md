@@ -8,14 +8,14 @@ who_can_buy: unknown
 num_assets: unknown
 structure_short: Governance + transfer agent (B2B)
 who_can_buy_short: B2B
-last_checked: '2026-12-09'
+last_checked: '2026-12-17'
 title: Broadridge
 tags:
 - infrastructure
 type: infrastructure
 chain: unknown
 status: NYSE partner announced 2 Nov 2026; platform awaiting approval
-last_updated: '2026-12-09'
+last_updated: '2026-12-17'
 description: Broadridge runs most US shareholder voting and plans to let holders of tokenized NYSE shares vote from their wallets once NYSE's platform launches.
 ---
 
@@ -26,7 +26,7 @@ Broadridge runs most US shareholder voting and plans to let holders of tokenized
 > **Jurisdiction:** United States  
 > **Chain:** unknown  
 > **Status:** NYSE partner announced 2 Nov 2026; platform awaiting approval  
-> **Last updated:** 2026-12-09  
+> **Last updated:** 2026-12-17  
 
 | Field | Value |
 |---|---|
@@ -63,6 +63,12 @@ Announced, not launched; no go-live date. The release says Broadridge processes 
 ## DTCC on-chain proxy voting (7 Dec 2026)
 DTCC and Broadridge announced on-chain asset servicing and governance for tokenized securities, starting with proxy voting for equities tokenized through the DTCC Tokenization Service. Broadridge's proxy servicing standard and smart contracts would connect DTC-tokenized equities to meeting agendas, voting rules and verifiable results through ProxyVote and ProxyEdge, chain-agnostic; launch planned for the first half of 2027 pending regulatory review. Tested in the DTCC Launchpad environment; the release calls Broadridge the first service provider to collaborate with DTCC on on-chain proxy voting. A plan, not a live service ([DTCC](https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance)).
 
+## Superstate's digital transfer agent clients (15 Dec 2026)
+Broadridge and [[issuers/superstate-opening-bell|Superstate]] announced that Superstate's digital [[concepts/glossary#transfer-agent|transfer agent]] clients will get direct access to Broadridge's proxy solution, so issuers can deliver proxy materials and support voting for eligible shareholders "from issuance" ([Broadridge](https://www.broadridge.com/press-release/2026/broadridge-and-superstate-to-collaborate-on-tokenized-securities)).
+- It extends the proxy services the two firms provided for holders of Galaxy's tokenized shares at Galaxy's annual meeting to more issuers.
+- They will also explore tokenized funds and securitized notes, integrations with DLX, and whether Broadridge's traditional transfer agency could serve Superstate's clients.
+- The release puts DLR at "more than \$397 billion of repos a day", another Broadridge count.
+
 ## Issuers
 One of six NYSE transfer agent partners as of 2 Nov 2026 ([[platforms-venues/nyse-ice-tokenized-platform#transfer-agent-partners|NYSE / ICE]]).
 
@@ -79,5 +85,6 @@ Public originals for the facts on this page.
 - <https://www.onchainrights.org/docs>
 - <https://www.broadridge.com/press-release/2026/broadridge-to-enable-institutional-trading-of-dtcc-tokenized-securities>
 - <https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance>
+- <https://www.broadridge.com/press-release/2026/broadridge-and-superstate-to-collaborate-on-tokenized-securities>
 
-*Last checked 2026-12-09. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-17. Headline fields only; `unknown` means not yet verified from a source.*

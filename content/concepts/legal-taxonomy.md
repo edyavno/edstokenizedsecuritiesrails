@@ -3,7 +3,7 @@ title: Legal taxonomy of tokenized securities
 type: concept
 tags:
 - concepts
-last_checked: '2026-12-09'
+last_checked: '2026-12-14'
 sources:
 - https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities
 - https://www.sidley.com/en/insights/newsupdates/2026/01/sec-staff-unveils-a-playbook-for-tokenized-securities
@@ -29,6 +29,7 @@ sources:
 - https://docs.trade.xyz/architecture
 - https://docs.ostium.com/protocol/how-ostium-works
 - https://www.sec.gov/rules-regulations/2026/12/s7-2026-41
+- https://www.finra.org/rules-guidance/guidance/reports/2027-finra-annual-regulatory-oversight-report/crypto
 description: The SEC staff statement of 28 Jan 2026 sorts tokenized stocks into issuer-sponsored and third-party types, and the type decides what you actually own.
 ---
 
@@ -39,6 +40,7 @@ The SEC staff statement of 28 Jan 2026 ([SEC](https://www.sec.gov/newsroom/speec
 - **Third-party tokenization**, split into:
   - **Custodial / security entitlement**: a third party holds the security and the token evidences an entitlement (e.g. UCC Article 8). Examples: Securitize Stocks, Coinbase [[concepts/glossary#b20|B20]], [[concepts/glossary#dtc|DTC]] Tokenized Entitlements ([[concepts/post-trade-reg-nms-model|post-trade model]]). Kimber Digital Securities has described a planned token that would record a customer's security entitlement against the broker-dealer, with a matching entitlement at DTC (company release, 10 Nov 2026; the release says these capabilities are under development) ([PR Newswire](https://www.prnewswire.com/news-releases/kimber-digital-securities-becomes-a-registered-broker-dealer-bringing-real-us-securities-onchain-302935166.html)).
   - **Synthetic / linked**: the token is a separate security (e.g. a note) or security-based swap referencing the stock. Examples: [[issuers/ondo-global-markets|Ondo Stocks]] (notes), Robinhood Stock Tokens (debt securities), bStocks (certificates).
+- FINRA's 2027 oversight report (7 Dec 2026) uses a two-way split for member firms: securities tokenized "by or on behalf of the issuers" and securities tokenized "by third parties unaffiliated with the issuers". It does not subdivide the third-party group ([FINRA](https://www.finra.org/rules-guidance/guidance/reports/2027-finra-annual-regulatory-oversight-report/crypto); findings on [[topics/regulation|Regulation]]).
 - Format does not change legal obligations ([SEC](https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities); analysis: [Sidley](https://www.sidley.com/en/insights/newsupdates/2026/01/sec-staff-unveils-a-playbook-for-tokenized-securities), [Jones Day](https://www.jonesday.com/en/insights/2026/02/sec-staff-provides-its-views-on-taxonomies-associated-with-tokenized-securities)).
 
 ## How must a broker-dealer hold tokenized securities?
@@ -111,3 +113,4 @@ Public originals for the facts on this page.
 - <https://docs.trade.xyz/architecture>
 - <https://docs.ostium.com/protocol/how-ostium-works>
 - <https://www.sec.gov/rules-regulations/2026/12/s7-2026-41>
+- <https://www.finra.org/rules-guidance/guidance/reports/2027-finra-annual-regulatory-oversight-report/crypto>

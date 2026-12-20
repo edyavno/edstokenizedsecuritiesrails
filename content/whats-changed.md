@@ -1,7 +1,7 @@
 ---
 title: What changed
 description: Weekly headlines on tokenized securities, with a note on what each change means for holders.
-last_checked: '2026-12-15'
+last_checked: '2026-12-20'
 ---
 
 Weekly changes in tokenized securities, newest first. Each headline links to its changelog entry and sources; where the sources support it, a line says what the change means for people who hold the tokens.
@@ -12,8 +12,13 @@ Grouped by week (weeks start Monday), newest first.
 A free weekly email with these headlines. [[subscribe|Subscribe]].
 
 ## Week of 14 Dec 2026
+- **[Equiniti Digital Share Bridge SEC relief, SEC broker-dealer Fed Reg, Robinhood PGA, Canton DvP, AWS+CRE, xPO, Coinbase iShares, Bullish/Equiniti, tZERO BENJI, WTGXX on Tempo](/changelog/2026-12-18-equiniti-bridge-sec-fedreg-rh-canton-cre-xpo-coinbase-tzero-wtgxx)**
+- **[SEC staff letter on tokenized ETF shares, NantX NMS ATS plan, tokenised commercial paper on Pontes, onchain proxy for Superstate issuers, USDC settlement plan, NYSE data onchain](/changelog/2026-12-17-tokenized-etf-letter-nantx-pythagore-proxy-usdc-settlement-nyse-data)**
+- **[buyer checklist answers on token identity and trading hours; NYSE vs Nasdaq rows on tokens and issuer consent](/changelog/2026-12-17-buyer-checklist-token-identity-hours-venue-rows)**
 - **[Question-style sections on the coalition, DTCC tokenization pilot and xStocks pages](/changelog/2026-12-15-seo-coalition-dtcc-xstocks-questions)**
-- Database: 4 headline field updates across issuer, venue and token records.
+- **[SEC approved DTC's DRS update, trade.xyz's ANT perp converted, glossary corrections](/changelog/2026-12-14-reverify-drs-approval-ant-conversion-glossary-fixes)**
+- **[FINRA's tokenized securities split, EU Parliament committee vote, Canton NFT standard, weekend US stock trading, Uniswap volume](/changelog/2026-12-14-finra-split-eu-committee-vote-cip-0133-weekend-trading-uniswap-volume)**
+- Database: 7 headline field updates across issuer, venue and token records.
 
 ## Week of 7 Dec 2026
 - **[New page on Tokenized Securities Venues (TSVs), with a status table of all five filers](/changelog/2026-12-13-tsv-concept-page)**

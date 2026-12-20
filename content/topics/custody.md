@@ -2,7 +2,7 @@
 title: Custody
 tags:
 - topics
-last_checked: 2026-12-11
+last_checked: 2026-12-17
 sources:
 - https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live
 - https://zerion.io/blog/best-tokenized-stock-platforms/
@@ -30,6 +30,13 @@ sources:
 - https://www.sec.gov/files/34-107081-fact-sheet.pdf
 - https://www.sec.gov/files/rules/proposed/2026/34-107081.pdf
 - https://www.sec.gov/newsroom/speeches-statements/selway-remarks-blockchain-association-120926
+- https://www.globenewswire.com/news-release/2026/12/11/3419925/0/en/fairmint-s-open-nft-standard-for-finance-wins-approval-from-canton-super-validators.html
+- https://www.nantx.com/
+- https://www.sec.gov/Archives/edgar/data/1859001/000121465926005986/wtd51126485apos.htm
+- https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security
+- https://aws.amazon.com/blogs/web3/verifiable-controls-for-tokenized-assets-with-aws-and-the-chainlink-runtime-environment/
+- https://investors.bullish.com/news-releases/news-release-details/bullish-receives-required-regulatory-approvals-equiniti-deal
+- https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826
 description: 'Custody of a tokenized stock covers two questions: who holds the real share behind the token, and who controls the token itself.'
 ---
 
@@ -58,7 +65,11 @@ For tokens that are claims on real shares, those shares sit with a custodian or 
 Backed models hold the underlying shares with a [[concepts/glossary#custodian|custodian]] or broker-dealer ([[issuers/ondo-global-markets|Ondo]]: US broker-dealers; Dinari: registered US broker-dealer; Coinbase: bankruptcy-remote structure) ([Zerion](https://zerion.io/blog/best-tokenized-stock-platforms/), secondary; [Fensory](https://fensory.com/best/tokenized-stocks-platforms), secondary). SEC staff note holders of third-party tokens may face risks, such as the third party's bankruptcy, that holders of the underlying share would not ([SEC staff statement, 28 Jan 2026](https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities)).
 
 ## Issuer-sponsored models
-These replace custody with a transfer-agent register: the token is the ownership record (see [[issuers/securitize|Securitize]], [[issuers/superstate-opening-bell|Superstate]]). Where that register sits on a public chain the transfer agent does not control, recordkeeping controls become a custody issue too. Metrika's 3 Nov 2026 comment letter on the SEC transfer agent proposal (File S7-2026-30; advocacy, not law) asks the SEC to treat network risk as material under Rule 17ad-12, count the token's privileged functions and the off-chain address-to-holder mapping as exclusive control, treat an item as posted at the agent's documented finality standard, and reconcile supply across networks against the control book ([Metrika letter](https://www.sec.gov/comments/S7-2026-30/s7202630-1119921-3984266.pdf)). Its incident figures are Metrika's monitoring data.
+These replace custody with a transfer-agent register: the token is the ownership record (see [[issuers/securitize|Securitize]], [[issuers/superstate-opening-bell|Superstate]]). Where that register sits on a public chain the transfer agent does not control, recordkeeping controls become a custody issue too. Metrika's 3 Nov 2026 comment letter on the SEC transfer agent proposal (File S7-2026-30; advocacy, not law) asks the SEC to treat network risk as material under Rule 17ad-12, count the token's privileged functions and the off-chain address-to-holder mapping as exclusive control, treat an item as posted at the agent's documented finality standard, and reconcile supply across networks against the control book ([Metrika letter](https://www.sec.gov/comments/S7-2026-30/s7202630-1119921-3984266.pdf)). Its incident figures are Metrika's monitoring data. On Canton, Fairmint's CIP-0133 (approved 8 Dec 2026) is planned to let holders share a wallet-viewable proof of ownership while the official register stays the record ([[infrastructure/fairmint|Fairmint]]; [Fairmint release](https://www.globenewswire.com/news-release/2026/12/11/3419925/0/en/fairmint-s-open-nft-standard-for-finance-wins-approval-from-canton-super-validators.html)).
+
+Two US designs announced on 15 Dec 2026, neither live, add variants. NantX would have a holder's broker withdraw shares from DTC into [[concepts/glossary#direct-registration-system-drs|direct registration]], with BlockAgent, a digital co-transfer agent, recording them on the issuer's register in the holder's name before they trade ([NantX](https://www.nantx.com/)). A planned WisdomTree ETF would keep one share class in two formats: DTC-held shares on the books of BNY in DTC's name, and Tokenized Shares kept by WisdomTree Transfers, Inc., whose records plus the onchain records are the official record ([485APOS](https://www.sec.gov/Archives/edgar/data/1859001/000121465926005986/wtd51126485apos.htm); [[issuers/wisdomtree|WisdomTree]]).
+
+A third planned design (18 Dec 2026, not yet live) is Equiniti's **Digital Share Bridge**, which received SEC Corp Fin staff Section 5 no-action relief: instead of moving shares out of DTC via DRS, Equiniti holds an omnibus custody account at a DTC-participant custodian with an issuer treasury sub-account (capped at 20% of DTC-held shares) while delivering tokenized shares on the issuer's register; Bullish received all required regulatory approvals on 17 Dec 2026 for its \$4.2 billion Equiniti acquisition, expected to close 6 Jan 2027 ([SEC staff response](https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826); [Bullish](https://investors.bullish.com/news-releases/news-release-details/bullish-receives-required-regulatory-approvals-equiniti-deal); [[concepts/issuer-sponsored-token-coalition#equiniti-digital-share-bridge-and-sec-staff-no-action-relief-18-dec-2026|details]]).
 
 ## Register follows the token: a registered sovereign bond (Marshall Islands, Nov 2026)
 Tokens can sit in any wallet, but only the transfer agent's own register decides who is the bondholder; a wallet that has not registered gets no rights. The Republic of the Marshall Islands registered, under Schedule B of the Securities Act of 1933, up to US\$30,000,000 more of its "tokenized perpetual adjustable-rate secured bonds" (prospectus dated 20 Nov 2026; EDGAR shows effective 30 Nov 2026) ([prospectus](https://www.sec.gov/Archives/edgar/data/931488/000110465926130527/tm2611404d12_sb.htm); [EDGAR submissions record](https://data.sec.gov/submissions/CIK0000931488.json)). A further issue of an existing series, partly sold under Regulation S; registration is not SEC approval. A sovereign bond, not a stock token.
@@ -85,7 +96,7 @@ Tokens are backed 1:1 by securities held at [[concepts/glossary#dtc|DTC]], which
 ## Broker-dealer custody of tokens
 SEC staff will not object to a broker-dealer treating itself as having "physical possession" of a crypto asset security under Rule 15c3-3(b)(1) if conditions are met, chiefly control of the private keys and safeguards against theft or loss ([SEC staff statement, 17 Dec 2025](https://www.sec.gov/newsroom/speeches-statements/trading-markets-121725-statement-custody-crypto-asset-securities-broker-dealers)). A staff statement, not a rule.
 
-On 8 Dec 2026 the SEC proposed to put this into rule text (Release 34-107081, File S7-2026-41). A proposal, nothing in force; comments are due 60 days after Federal Register publication, and documents retrieved on 9 Dec 2026 give no publication date, so no deadline yet ([SEC rule page](https://www.sec.gov/rules-regulations/2026/12/s7-2026-41); [press release 2026-126](https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets)). Per the SEC's fact sheet and proposing release ([fact sheet](https://www.sec.gov/files/34-107081-fact-sheet.pdf); [proposing release](https://www.sec.gov/files/rules/proposed/2026/34-107081.pdf)):
+On 8 Dec 2026 the SEC proposed to put this into rule text (Release 34-107081, File S7-2026-41). A proposal, nothing in force: documents retrieved on 9 Dec 2026 gave no Federal Register date, and the proposal was published in the Federal Register on 17 Dec 2026 (91 FR 83412, Doc. 2026-25711), opening the 60-day comment period through **16 Feb 2027** ([Federal Register](https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security); [SEC rule page](https://www.sec.gov/rules-regulations/2026/12/s7-2026-41); [press release 2026-126](https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets)). Per the SEC's fact sheet and proposing release ([fact sheet](https://www.sec.gov/files/34-107081-fact-sheet.pdf); [proposing release](https://www.sec.gov/files/rules/proposed/2026/34-107081.pdf)):
 
 | Topic | What the proposal would do |
 |---|---|
@@ -98,6 +109,7 @@ On 8 Dec 2026 the SEC proposed to put this into rule text (Release 34-107081, Fi
 The proposing release runs to 543 pages; this covers custody, capital and records only, not its economic analysis or request-for-comment questions. It does not name Securitize, Dinari, tZERO, Alpaca or Ondo. **Next steps (staff plan):** on 9 Dec 2026 the SEC's Trading and Markets Director, speaking for himself, said the Division will develop recommendations for a framework that "distinguishes self-custodial wallet functions from brokerage activity" ([SEC speech](https://www.sec.gov/newsroom/speeches-statements/selway-remarks-blockchain-association-120926)).
 
 ## Vendors
+- **AWS and Chainlink Runtime Environment (CRE) (17 Dec 2026 reference design):** An AWS Web3 Blog architecture contrasts off-chain custodian/CSD reserve attestations (validated across independent reporters before posting onchain, noting assurance still depends on the accuracy of the underlying sources) with direct on-chain collateral checks before minting, transfer or redemption ([AWS Web3 Blog](https://aws.amazon.com/blogs/web3/verifiable-controls-for-tokenized-assets-with-aws-and-the-chainlink-runtime-environment/)). See [[infrastructure/chainlink-equity-feeds|Chainlink]].
 [[infrastructure/alpaca|Alpaca]] is a US broker-dealer with the FINRA approval above. [[infrastructure/zerohash|Zerohash]] markets a tokenization engine to brokerages ([Zerohash](https://zerohash.com/industries/brokerages)).
 
 ## What this means for holders
@@ -148,3 +160,9 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/files/34-107081-fact-sheet.pdf>
 - <https://www.sec.gov/files/rules/proposed/2026/34-107081.pdf>
 - <https://www.sec.gov/newsroom/speeches-statements/selway-remarks-blockchain-association-120926>
+- <https://www.globenewswire.com/news-release/2026/12/11/3419925/0/en/fairmint-s-open-nft-standard-for-finance-wins-approval-from-canton-super-validators.html>
+- <https://www.sec.gov/Archives/edgar/data/1859001/000121465926005986/wtd51126485apos.htm>
+- <https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security>
+- <https://aws.amazon.com/blogs/web3/verifiable-controls-for-tokenized-assets-with-aws-and-the-chainlink-runtime-environment/>
+- <https://investors.bullish.com/news-releases/news-release-details/bullish-receives-required-regulatory-approvals-equiniti-deal>
+- <https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826>

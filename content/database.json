@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-20",
  "source": "https://edstokenizedsecuritiesrails.com/database",
  "license": "CC BY 4.0",
  "records": [
@@ -91,7 +91,7 @@
    "structure": "Debt securities",
    "chains": "Robinhood Chain",
    "who_can_buy": "Not US, Canada, UK, Switzerland; other restrictions apply",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-14"
   },
   {
    "name": "Securitize (issuer-sponsored shares)",
@@ -111,7 +111,7 @@
    "structure": "Actual company shares (e.g. Galaxy Class A common)",
    "chains": "Ethereum, Solana",
    "who_can_buy": "KYC-verified investors in self-custody wallets",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-17"
   },
   {
    "name": "Twin Assets",
@@ -129,9 +129,9 @@
    "url": "https://edstokenizedsecuritiesrails.com/issuers/wisdomtree",
    "jurisdiction": "United States",
    "structure": "Tokenized registered fund shares (FUNDS, not single stocks)",
-   "chains": "Solana, others (multi-chain)",
+   "chains": "Solana, Tempo, others (multi-chain)",
    "who_can_buy": "Individuals through the WisdomTree Prime app and institutions through WisdomTree Connect (US prospectus); three funds registered in Singapore for eligible institutional clients",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-17"
   },
   {
    "name": "xStocks (Backed)",
@@ -141,7 +141,7 @@
    "structure": "Tokenized certificates/tracker tokens backed by custodied securities",
    "chains": "Solana, Ethereum, TON, Ink, X Layer, OP Mainnet (native mint and redeem, Optimism Foundation blog, 12 Nov 2026), (Tron, Mantle, BNB Chain announced as coming, Dec 2025)",
    "who_can_buy": "Eligible non-US persons; excluded in US, UK, Canada, Australia and sanctioned jurisdictions",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-17"
   },
   {
    "name": "21X",
@@ -211,7 +211,7 @@
    "structure": "Synthetic perpetual futures on equities and indices; no share custody",
    "chains": "Hyperliquid (HyperCore), Arbitrum (Ostium)",
    "who_can_buy": "unknown",
-   "last_checked": "2026-11-19"
+   "last_checked": "2026-12-14"
   },
   {
    "name": "Kraken",
@@ -291,7 +291,7 @@
    "structure": "US broker-dealer providing custody, clearing, settlement and brokerage APIs, including for digital asset securities after the 2 Dec 2026 FINRA CMA approval (Alpaca)",
    "chains": "unknown",
    "who_can_buy": "Broker API described as available to a network of over 300 broker partners, subject to applicable regulatory requirements (Alpaca, 2 Dec 2026); Trading API users \"will be able to\" hold and trade tokenized stocks, also subject to those requirements (forward-looking)",
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-14"
   },
   {
    "name": "Broadridge",
@@ -301,7 +301,7 @@
    "structure": "Proxy voting, transfer agency and tokenization infrastructure",
    "chains": "unknown",
    "who_can_buy": "unknown",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-17"
   },
   {
    "name": "Chainlink tokenized equity feeds",
@@ -331,7 +331,7 @@
    "structure": "Transfer agent keeping the official onchain shareholder register (issuer-sponsored shares)",
    "chains": "Canton",
    "who_can_buy": "unknown",
-   "last_checked": "2026-11-27"
+   "last_checked": "2026-12-14"
   },
   {
    "name": "tZERO",
@@ -341,7 +341,7 @@
    "structure": "Digital transfer agent and broker-dealer infrastructure",
    "chains": "unknown",
    "who_can_buy": "unknown",
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-17"
   },
   {
    "name": "Uniswap v4 permissioned pools",

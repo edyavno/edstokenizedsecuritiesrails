@@ -22,6 +22,8 @@ sources:
 - https://ondo.finance/blog/introducing-ondo-prime
 - https://docs.ondo.finance/ondo-stocks/eligibility
 - https://docs.ondo.finance/ondo-stocks/onboarding-and-kyc
+- https://xstocks.fi/xpo
+- https://www.tzero.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized
 description: Who can buy a tokenized stock depends on where you live and how the token is built, and most offshore tokens exclude US persons.
 ---
 
@@ -52,9 +54,11 @@ No. Being able to reach a site, an app, or an onchain pool — including through
 
 This is reference information about those published terms, not legal advice, and not a description of how to get around them.
 
+Offshore pre-IPO token platforms carry similar or broader exclusions: Payward/Kraken's planned **xPO** private-market tokens (announced 17 Dec 2026, targeted Jan 2027) exclude the United States and US Persons as well as the EU, UK, Australia, Japan, Canada, UAE, and sanctioned countries, and are wholesale-only in New Zealand ([xStocks xPO](https://xstocks.fi/xpo)).
+
 ## How can US investors buy tokenized stocks?
 Through a US broker-dealer, through issuer-sponsored shares behind KYC and a transfer-agent whitelist, or as an approved participant on a permissioned Tokenized Securities Venue.
-- [[concepts/glossary#broker-dealer|Broker-dealer]] model: [[issuers/dinari|Dinari]] documents a US broker-dealer route.
+- [[concepts/glossary#broker-dealer|Broker-dealer]] model: [[issuers/dinari|Dinari]] documents a US broker-dealer route. For tokenized money market funds, on 17 Dec 2026 [[infrastructure/tzero|tZERO]] became the first third-party US distributor of Franklin Templeton's SEC-registered OnChain U.S. Government Money Fund (FOBXX / BENJI) for eligible US retail and institutional investors introduced via tZERO's B2B/B2B2C partners, RIAs, and broker-dealers ([tZERO](https://www.tzero.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized)).
 - Issuer-sponsored shares can admit eligible US investors, usually behind KYC and a transfer-agent whitelist. Exodus token holders can only trade with holders who passed the [[concepts/glossary#transfer-agent|transfer agent]]'s AML/KYC and were whitelisted ([Exodus offering circular](https://www.sec.gov/Archives/edgar/data/1821534/000114036121012255/nt10013846x18_253g2.htm)). WisdomTree's WTGXX allows transfers only between verified, whitelisted [[concepts/glossary#wallet|wallets]] ([WisdomTree FAQ](https://dataspanapi.wisdomtree.com/pdr/documents/WEBSITE_FUND_DETAILS/WDT/US/EN-US/WTGXX_3/)).
 - Tokenized Securities Venues under the [[concepts/innovation-exemption|Innovation Exemption]] are permissioned: access is limited to approved participants ([SEC order 34-106402](https://www.sec.gov/files/rules/exorders/2026/34-106402.pdf)). Securitize's 12 Nov 2026 comment letter argues that a pool allowlist only screens at the point of trade, so a verified buyer can withdraw to a self-hosted wallet and send the token to a sanctioned person; it asks the SEC to require permissioning in the token itself, with freeze, burn and reissue as the fallback ([Securitize](https://www.sec.gov/comments/S7-2026-32/4927-1134705-4042498.pdf)). That is advocacy, not a change to the order.
 
@@ -86,3 +90,5 @@ Public originals for the facts on this page.
 - <https://ondo.finance/blog/introducing-ondo-prime>
 - <https://docs.ondo.finance/ondo-stocks/eligibility>
 - <https://docs.ondo.finance/ondo-stocks/onboarding-and-kyc>
+- <https://xstocks.fi/xpo>
+- <https://www.tzero.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized>

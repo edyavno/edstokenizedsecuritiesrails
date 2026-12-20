@@ -2,7 +2,7 @@
 title: Corporate actions & dividends
 tags:
 - topics
-last_checked: '2026-12-09'
+last_checked: '2026-12-17'
 sources:
 - https://docs.base.org/build-on-base/integrate-defi/list-tokenized-stocks
 - https://docs.xstocks.fi/docs/dividends-and-stock-splits
@@ -32,6 +32,7 @@ sources:
 - https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities
 - https://x.com/Securitize/status/2128211688222757138
 - https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance
+- https://www.broadridge.com/press-release/2026/broadridge-and-superstate-to-collaborate-on-tokenized-securities
 description: Dividends, stock splits and votes reach tokenized stock holders in different ways, depending on how the token is built (see the overview).
 ---
 
@@ -59,6 +60,7 @@ Dividends, stock splits and votes reach tokenized stock holders in different way
 
 It depends on the legal structure (see the table above and [[concepts/legal-taxonomy|legal taxonomy]]). Tracker certificates and similar instruments typically have none; some security entitlements pass votes through under the product terms; issuer-sponsored tokens are, or feed, the official register, so voting follows the share.
 - **Securitize and Tesla (2 Dec 2026):** Securitize said holders were casting votes through Securitize Stocks ahead of Tesla's 3 Dec 2026 annual meeting ([Securitize on X](https://x.com/Securitize/status/2128211688222757138)). A commentator's description of the vote path is on the [[issuers/securitize#tesla-annual-meeting-vote-2-to-3-dec-2026|Securitize page]]; Securitize's own account was not found.
+- **Broadridge and Superstate (15 Dec 2026):** issuers that use [[issuers/superstate-opening-bell|Superstate]] as digital transfer agent get [[infrastructure/broadridge|Broadridge]] proxy voting and shareholder communications from issuance, extending the setup used for Galaxy's annual meeting ([Broadridge](https://www.broadridge.com/press-release/2026/broadridge-and-superstate-to-collaborate-on-tokenized-securities)).
 - **Notices are not votes:** the proposed Onchain Rights standard (Coinbase and [[infrastructure/broadridge|Broadridge]], 16 Nov 2026, also submitted as an EIP) delivers shareholder notices and corporate-action documents to wallets; its docs say the specifications "do not establish legal rights, calculate a particular holder's entitlement, determine eligibility, or submit votes and elections" and "doesn't take votes or move money"; "Onchain voting is the next phase." Implementation "will depend on the applicable share structure, intermediaries and legal requirements" ([Broadridge / PR Newswire](https://www.prnewswire.com/news-releases/coinbase-and-broadridge-publish-proposed-standard-for-onchain-shareholder-communications-broadridge-launches-data-oracle-302939893.html); [Onchain Rights docs](https://www.onchainrights.org/docs); [Onchain Rights](https://www.onchainrights.org/)). Its schema and EIP status are on [[infrastructure/broadridge|Broadridge]]; see also [[issuers/coinbase-tokenized-stocks|Coinbase tokenized stocks]] and [[concepts/token-primitives|token primitives]].
 
 ## Servicing infrastructure (proposals and pilots)
@@ -101,3 +103,4 @@ Public originals for the facts on this page.
 - <https://www.broadridge.com/press-release/2026/broadridge-brings-proxy-voting-to-dinaris-dshares-tokenized-us-equities>
 - <https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities>
 - <https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance>
+- <https://www.broadridge.com/press-release/2026/broadridge-and-superstate-to-collaborate-on-tokenized-securities>

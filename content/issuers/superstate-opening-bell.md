@@ -10,7 +10,7 @@ who_can_buy: KYC-verified investors in self-custody wallets
 num_assets: 3 on RWA.xyz
 structure_short: Issuer shares, TA record
 who_can_buy_short: KYC'd investors
-last_checked: '2026-12-12'
+last_checked: '2026-12-17'
 title: Superstate Opening Bell
 tags:
 - issuers
@@ -19,7 +19,7 @@ chain:
 - Ethereum
 - Solana
 status: live
-last_updated: '2026-12-12'
+last_updated: '2026-12-17'
 description: Superstate Opening Bell puts real company shares on a blockchain, with Superstate, an SEC-registered transfer agent, keeping the official register.
 ---
 
@@ -30,7 +30,7 @@ Superstate Opening Bell puts real company shares on a blockchain, with Superstat
 > **Jurisdiction:** unknown  
 > **Chain:** Ethereum, Solana  
 > **Status:** live  
-> **Last updated:** 2026-12-12  
+> **Last updated:** 2026-12-17  
 
 | Field | Value |
 |---|---|
@@ -60,6 +60,9 @@ Superstate, Formation (described in the release as "Formation by Orca") and Cord
 
 ## APRIME: an Apollo-linked credit fund (3 Dec 2026)
 On 3 Dec 2026 Superstate announced APRIME, an open-ended fund managed by Superstate Advisers LLC that gives qualified purchasers access to Apollo's rated, multi-asset structured-credit program, Apollo Multi-Asset Prime Securities (AMAPS), with daily subscriptions and redemptions. Shares come in traditional book-entry form or as tokens on Tempo, Solana and Ethereum, built on Superstate's FundOS platform. Superstate Services LLC is the transfer agent; for tokenized shares it records ownership onchain in its own recordkeeping system, and the release says holders can transfer them among allowlisted wallets and, "as integrations go live," use them as collateral in approved DeFi venues. Apollo gives limited, non-discretionary sub-advisory services and says it does not market or endorse the fund ([Superstate](https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities)). This is a private fund for qualified purchasers, not a stock token.
+
+## Proxy voting through Broadridge (15 Dec 2026)
+Superstate's digital transfer agent clients will be able to use [[infrastructure/broadridge|Broadridge]]'s proxy voting, shareholder communications and annual meeting services, so issuers can plan votes before they issue shares onchain; it extends the work done for Galaxy's annual meeting. Robert Leshner, Superstate's CEO: "Superstate issues the real registered shares and Broadridge handles the proxy" ([Broadridge](https://www.broadridge.com/press-release/2026/broadridge-and-superstate-to-collaborate-on-tokenized-securities)).
 
 ## Buyer checklist facts (checked 9 Dec 2026, updated 12 Dec 2026)
 
@@ -93,5 +96,6 @@ Public originals for the facts on this page.
 - <https://docs.superstate.com/issuers/opening-bell>
 - <https://www.sec.gov/Archives/edgar/data/1821534/000182153426000009/digitaltransferagencyagree.htm>
 - <https://www.broadridge.com/press-release/2026/broadridge-live-with-on-chain-governance>
+- <https://www.broadridge.com/press-release/2026/broadridge-and-superstate-to-collaborate-on-tokenized-securities>
 
-*Last checked 2026-12-12. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-17. Headline fields only; `unknown` means not yet verified from a source.*

@@ -50,6 +50,10 @@ On 19 Nov 2026 xStocks said it could only partially fill IPO Access requests, re
 
 On 18 Nov 2026 Payward, Inc. said it had entered into a definitive agreement to acquire Tribe Capital Management, Inc., a venture capital and asset manager with \$2.7 billion in assets under management; Tribe is expected to operate within Payward's Asset Management pillar, and Payward said it plans to develop private-market offerings that connect investment origination and asset management with capabilities across custody, trading, collateral, and tokenization. The transaction is expected to close in the first quarter of 2027, subject to customary closing conditions including required consents; financial terms were not disclosed, and no tokenized product was announced ([Payward](https://www.payward.com/press-release/payward-to-acquire-tribe-capital)). CNBC reported that Payward co-CEO Arjun Sethi is also chairman and co-founder of Tribe ([CNBC](https://www.cnbc.com/2026/11/19/acquisition-of-tribe-capital-flags-new-chapter-in-evolution-of-crypto-exchanges.html)).
 
+On 16 Dec 2026 Payward said an initial 88 Hong Kong-listed xStocks are available to eligible customers through Kraken and participating xStocks Alliance platforms ([Payward](https://www.payward.com/press-release/xstocks-hong-kong-equities)); see [[issuers/xstocks-backed|xStocks]].
+
+On 17 Dec 2026 Payward and Kraken introduced **xPO** (pre-launch; first three offerings targeted for January 2027 aiming to raise over \$1 billion combined), offering eligible non-US clients tokenized economic exposure to private companies through Kraken Launch and xStocks Alliance partners ([Kraken blog](https://blog.kraken.com/news/introducing-xpos); [xStocks xPO](https://xstocks.fi/xpo)). Each xPO is a debt obligation of Payward Digital Solutions Ltd. (Bermuda) backed 1:1 by shares in a Bermuda SPV cell, with no share ownership, voting rights, or pre-IPO redemption; excluded in the US (and to US Persons), EU, UK, Australia, Japan, Canada, and UAE. See [[issuers/xstocks-backed|xStocks]].
+
 ## What this means for holders
 - Kraken lists xStocks, so what you hold is an xStock with Backed's terms: see [[issuers/xstocks-backed|xStocks]].
 - Trading is 24/5 and tokens can be withdrawn to a self-custody [[concepts/glossary#wallet|wallet]] ([PR Newswire](https://www.prnewswire.com/news-releases/backeds-xstocks-go-live-today-on-bybit-kraken-and-solana-defi-302494374.html)).
@@ -67,5 +71,8 @@ Public originals for the facts on this page.
 - <https://support.kraken.com/articles/pre-ipo-perpetual-futures-faq>
 - <https://www.payward.com/press-release/payward-to-acquire-tribe-capital>
 - <https://www.cnbc.com/2026/11/19/acquisition-of-tribe-capital-flags-new-chapter-in-evolution-of-crypto-exchanges.html>
+- <https://www.payward.com/press-release/xstocks-hong-kong-equities>
+- <https://blog.kraken.com/news/introducing-xpos>
+- <https://xstocks.fi/xpo>
 
 *Last checked 2026-11-20. Headline fields only; `unknown` means not yet verified from a source.*

@@ -106,6 +106,13 @@ The offer is made in the ADGM to Authorised Participants only; no offer is made 
 
 These prospectuses do not name Base, B20 or any other specific blockchain. Like the ANTc prospectus, they refer only to a "Blockchain Network," and they do not say how these certificates relate to the B20 tokens already described on this page, beyond being issued by the same SPV and listed on the same issuer website. The ADGM list also shows other Coinbase Onchain SPV Ltd prospectuses dated 10–30 Nov 2026 that were not ingested here.
 
+## 11 BlackRock iShares ETF tokens and volume milestones (16 Dec 2026)
+
+On 16 Dec 2026 Coinbase expanded Coinbase Tokenized Stocks on Base with Coinbase-issued tokens referencing **11 BlackRock iShares ETFs** (covering international equities, US Treasuries, sector strategies, and commodities) ([Coinbase blog](https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base)).
+
+- **Structure:** Issued by Coinbase Onchain SPV, Ltd (eligible non-US jurisdictions only) and backed 1:1 by underlying ETF shares held in trust with a regulated custodian. Coinbase explicitly states that "these tokens are separate products and not shares of the underlying iShares ETFs." Once minted, they trade 24/7 permissionlessly in Base DeFi (e.g., Aerodrome, 0x, LiFi, KyberSwap) with self-custody.
+- **Company-reported figures (as of 16 Dec 2026, since August 2026 launch):** More than 200 liquid stocks live on Base, over \$11 billion in cumulative Base DEX trading volume, and over \$1 billion in weekly volume (all figures self-reported by Coinbase; see [[comparisons/reported-trading-volume-by-venue|Reported trading volume by venue]]).
+
 ## Buyer checklist facts (checked 9 Dec 2026)
 
 - **Redemption fees.** The Arcutis (ARQTC) prospectus of 1 Dec 2026 sets a creation fee of 0.01% and a redemption fee of 0.05% of the redemption amount ([prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-arqtc---1dec2026.pdf)). Minimum redemption sizes were not found in it.
@@ -159,5 +166,6 @@ Public originals for the facts on this page.
 - <https://governance.aave.com/t/arfc-collateral-factor-update-for-coinbase-tokenized-equities-on-base/26482>
 - <https://governance.aave.com/t/aave-labs-180-day-report/26342>
 - <https://www.aave.com/blog/coinbase-tokenized-stocks>
+- <https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base>
 
 *Last checked 2026-12-09. Headline fields only; `unknown` means not yet verified from a source.*
