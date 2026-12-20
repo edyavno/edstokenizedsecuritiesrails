@@ -3,7 +3,7 @@ title: Innovation Exemption and the onchain-venue (TSV) model
 type: concept
 tags:
 - concepts
-last_checked: '2026-12-13'
+last_checked: '2026-12-17'
 sources:
 - https://www.cnbc.com/2026/10/21/tokenized-stocks-us-companies-object.html
 - https://business.cch.com/srd/34-106402091726.pdf
@@ -50,6 +50,7 @@ sources:
 - https://www.fairmint.com/blog/letter-to-senators-on-the-secs-innovation-exemption/
 - https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf
 - https://www.federalregister.gov/documents/2026/09/22/2026-19388/order-granting-temporary-conditional-exemptive-relief-pursuant-to-section-36a1-of-the-securities
+- https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526
 description: The SEC's Innovation Exemption exempts onchain Tokenized Securities Venues (TSVs) from the definition of "exchange" from 17 Sep 2026 to 17 Sep 2031.
 ---
 
@@ -144,6 +145,9 @@ Skeptics want rulemaking instead of an order and issuer opt-in instead of opt-ou
 > - [Injective Labs](https://www.sec.gov/comments/4-927/4927-1161699-4108566.pdf): permissioned order books under existing conditions plus surveillance, self-trade prevention, Rule 612 ticks, LULD-keyed limits and protocol halts; seeks no relief for itself.
 > - [Aron letter](https://www.sec.gov/comments/4-927/4927-1169799-4156107.pdf) (4 pages, one issuer's view): prior written consent ("silence is not consent"), else proof of receipt, at least 90 days and notice to the general counsel; count offshore affiliates' volume; 1:1 backing at a qualified custodian with two-way exchange.
 
+## Tokenized ETF shares on TSVs (SEC staff letter, 15 Dec 2026)
+A 15 Dec 2026 SEC staff [[concepts/glossary#no-action-letter|no-action letter]] covers dealers buying and selling tokenized shares of the WisdomTree 500 Digital ETF "including on certain tokenized securities venues ('TSVs') operating in reliance on" this order, even though those shares "are not listed and traded on a national securities exchange" ([SEC staff letter](https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526)). It is a staff view, not a Commission action; details on [[issuers/wisdomtree|WisdomTree]].
+
 ## Stablecoin legs
 TSV pools pair against payment [[concepts/glossary#stablecoin|stablecoins]]. The GENIUS Act (S.1582, P.L. 119-27) defines permitted payment stablecoins and 1:1 reserves ([GENIUS Act](https://www.congress.gov/119/bills/s1582/BILLS-119s1582enr.htm)) and takes effect on 18 Jan 2027, as does the OCC's final rule for issuers under its jurisdiction ([OCC](https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html); [Federal Register](https://www.federalregister.gov/documents/2026/10/23/2026-21706/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the), FR Doc. 2026-21706).
 
@@ -195,3 +199,4 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/about/advisory-committees/investor-advisory-committee/iac120326-agenda>
 - <https://www.fairmint.com/blog/letter-to-senators-on-the-secs-innovation-exemption/>
 - <https://www.federalregister.gov/documents/2026/09/22/2026-19388/order-granting-temporary-conditional-exemptive-relief-pursuant-to-section-36a1-of-the-securities>
+- <https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526>

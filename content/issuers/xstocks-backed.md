@@ -15,7 +15,7 @@ who_can_buy: Eligible non-US persons; excluded in US, UK, Canada, Australia and 
 num_assets: 'Company counts differ by source and date: Kraken FAQ listed 131 as of 25 Oct 2026; Payward''s 11 Nov 2026 UK/EU release claims more than 1,500 tokenized assets; Payward''s 11 Nov 2026 DAX 40 release claims more than 1,300 xStocks; the 12 Nov 2026 Optimism blog claims 1,500+ (attributed there to Dune)'
 structure_short: Backed tracker tokens
 who_can_buy_short: Non-US eligible
-last_checked: '2026-12-09'
+last_checked: '2026-12-17'
 title: xStocks (Backed)
 tags:
 - issuers
@@ -29,7 +29,7 @@ chain:
 - OP Mainnet (native mint and redeem, Optimism Foundation blog, 12 Nov 2026)
 - (Tron, Mantle, BNB Chain announced as coming, Dec 2025)
 status: live (since 2025-06-30)
-last_updated: '2026-12-09'
+last_updated: '2026-12-17'
 seo_title: 'xStocks (Backed): tokenized stocks and ETFs explained'
 description: xStocks are tokenized stocks and ETFs issued by Backed in Jersey, each backed 1:1 by the listed security.
 ---
@@ -41,7 +41,7 @@ xStocks are tokenized stocks and ETFs issued by Backed in Jersey, each backed 1:
 > **Jurisdiction:** Jersey  
 > **Chain:** Solana, Ethereum, TON, Ink, X Layer, OP Mainnet (native mint and redeem, Optimism Foundation blog, 12 Nov 2026), (Tron, Mantle, BNB Chain announced as coming, Dec 2025)  
 > **Status:** live (since 2025-06-30)  
-> **Last updated:** 2026-12-09  
+> **Last updated:** 2026-12-17  
 
 | Field | Value |
 |---|---|
@@ -77,6 +77,7 @@ Eligible Kraken clients outside the US, UK, Canada, Japan, Australia, New Zealan
 | 11 Nov 2026 (DAX 40 release) | "more than 1,300 xStocks" | "over \$1 billion" | "more than \$45 billion" | "more than 500,000" | [Payward](https://www.payward.com/press-release/xstocks-dax-40) |
 | 11 Nov 2026 (UK/EU release) | past 1,500 tokenized assets | over \$1.1 billion | past \$45 billion | more than 550,000 | [Payward](https://www.payward.com/press-release/xstocks-uk-eu-equities) |
 | 12 Nov 2026 (Optimism post) | 1,500+ (cites Dune) | — | "\$46B+" since June 2025 | — | [Optimism](https://optimism.io/blog/xstocks-native-op-mainnet-ether-fi-launch) |
+| 16 Dec 2026 (Hong Kong release) | initial 88 Hong Kong-listed assets added (total not stated) | over \$1.1 billion | more than \$51 billion total transaction volume | more than 668,000 unique holders | [Payward](https://www.payward.com/press-release/xstocks-hong-kong-equities) |
 
 A figure of 1,100 assets advertised earlier ([Zerion](https://zerion.io/blog/best-tokenized-stock-platforms/), secondary) is unverified and not used. Dated volume figures and earlier marks: [[comparisons/reported-trading-volume-by-venue|Reported trading volume by venue]].
 
@@ -86,11 +87,15 @@ A figure of 1,100 assets advertised earlier ([Zerion](https://zerion.io/blog/bes
 - Hundreds of Hong Kong-listed equities to follow in the coming weeks; in 2027, subject to approval, the London Stock Exchange intends to list xStocks and start trading on LSE 24. Eligibility is unchanged: not available in the UK, the US or to US persons.
 - **DAX 40 (same day):** tokenized equities for every DAX 40 constituent, "immediately available on 360X, a company of Deutsche Börse Group, as well as Xetra-Gold as xStocks"; examples SAPx, SIEx, ALV.DEx, DTE.DEx. Payward calls 360X "the Deutsche Börse-backed venue regulated under the EU's DLT Pilot Regime since February 2026"; that describes the venue, not a new Pilot Regime authorisation for this admission.
 
+**16 Dec 2026, Hong Kong (Payward).** xStocks deployed an initial 88 assets representing Hong Kong-listed companies, its first major Asian market, through Payward Services' partnership with GTN; each is "backed 1:1 by the underlying publicly listed shares, held with a regulated custodian" (Payward's description). They are available to eligible customers through Kraken and participating xStocks Alliance platforms, subject to jurisdictional restrictions; more Hong Kong names, then South Korea and other APAC markets, are planned. The volume, holder and AUM figures in the table are self-reported ([Payward](https://www.payward.com/press-release/xstocks-hong-kong-equities)).
+
 **12 Nov 2026, Optimism (joint with xStocks and ether.fi).** The full 1,500+ catalog has been natively minted and redeemed on OP Mainnet for several months, with no OFT bridge, covering the full Russell 1,000 plus examples such as NVDAx, TSLAx, QQQx, SPYx and TBLLx. ether.fi, which offered wrapped xStocks in summer 2026, went live with native mint and redeem in-app that day. xStocks is deployed on 12 chains (not listed). Not available in the US, the UK or other restricted jurisdictions.
 
 **Custody statements (11 Nov 2026).** Kraken's FAQ says underlying shares are held by Alpaca Securities LLC (FINRA-regulated, SIPC member), with supplemental coverage by Lloyd's of London up to \$175 million aggregate and InCore Bank as secondary custodian, and that the SPV structure is designed so users can claim the underlying value directly with Alpaca if Kraken or Backed goes bankrupt. That wording is not in the official xStocks FAQ, which says "regulated custodians" unnamed ([Kraken FAQ](https://support.kraken.com/articles/xstocks-faq); [xStocks FAQ](https://docs.xstocks.fi/docs/frequently-asked-questions)). Recorded side by side, not reconciled.
 
 **Corporate actions** use a [[concepts/glossary#multiplier|multiplier]] ([xStocks docs](https://docs.xstocks.fi/developers/multipliers)): dividends are reinvested net of withholding and raise it ([xStocks docs](https://docs.xstocks.fi/docs/dividends-and-stock-splits)); no voting rights ([Kraken FAQ](https://support.kraken.com/articles/xstocks-faq)). See [[topics/corporate-actions-and-dividends|corporate actions]]; integration: [integration](https://docs.xstocks.fi/docs/exchange-integration), [OpenAPI](https://docs.xstocks.fi/apis/openapi.md).
+
+**17 Dec 2026, xPO private-market tokenization platform (pre-launch).** Payward and Kraken introduced **xPO**, a pre-IPO tokenization offering built on the xStocks framework, with the first three offerings expected in January 2027 targeting over \$1 billion combined ([Kraken blog](https://blog.kraken.com/news/introducing-xpos); [xStocks xPO](https://xstocks.fi/xpo)). Each xPO is a debt obligation of Payward Digital Solutions Ltd. (PDSL, licensed by the Bermuda Monetary Authority), backed 1:1 by private-company shares held in a segregated cell of a Bermuda segregated accounts company (ring-fenced SPV). Tokens give economic exposure only — no share ownership, no voting or governance rights (the SPV votes in line with management for the time being), and no redemption while the company stays private. Planned at launch on Solana, Ink, and X Layer via Kraken Launch and xStocks Alliance partners (allocation fee up to 5% may apply; post-sale liquidity not guaranteed; not registered with local securities regulators; excluded in the US / to US Persons, EU, UK, Australia, Japan, Canada, UAE, and sanctioned countries; wholesale only in New Zealand).
 
 ## Primary market and trading routes
 - **ITN issuer value:** "xstocks" is one of the issuer values in Alpaca's Instant Tokenization Network mint API ([Alpaca mint API](https://docs.alpaca.markets/us/reference/posttokenizationmintbroker); [[build/trading-reference-architecture#primary-market-mint-and-redeem-broker-custodied-model|mint and redeem, step by step]]); that shows xStocks is set up as an ITN issuer, not which custodian holds all backing shares.
@@ -152,5 +157,8 @@ Public originals for the facts on this page.
 - <https://docs.xstocks.fi/docs/product-legal-overview>
 - <https://backed.fi/news-updates/chainlink-proof-of-reserve-is-now-active>
 - <https://docs.xstocks.fi/apis/openapi/proof-of-reserves>
+- <https://www.payward.com/press-release/xstocks-hong-kong-equities>
+- <https://blog.kraken.com/news/introducing-xpos>
+- <https://xstocks.fi/xpo>
 
-*Last checked 2026-12-09. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-17. Headline fields only; `unknown` means not yet verified from a source.*

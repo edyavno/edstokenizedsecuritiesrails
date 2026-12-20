@@ -8,14 +8,14 @@ who_can_buy: unknown
 num_assets: unknown
 structure_short: Onchain transfer agent
 who_can_buy_short: B2B (issuers)
-last_checked: '2026-11-27'
+last_checked: '2026-12-14'
 title: Fairmint
 tags:
 - infrastructure
 type: infrastructure
 chain: Canton
-status: Transfer agent for tokenized CNTN; first trades 4 Nov 2026. Fairmint TSV LLC notice filed 23 Nov 2026; not yet operating
-last_updated: '2026-11-27'
+status: Transfer agent for tokenized CNTN; first trades 4 Nov 2026. Fairmint TSV LLC notice filed 23 Nov 2026; not yet operating. CIP-0133 (Fairmint-authored Canton NFT standard for shareholder proof) approved 8 Dec 2026
+last_updated: '2026-12-14'
 description: Fairmint is an SEC-registered transfer agent that keeps the official shareholder list for Canton Strategic Holdings (CNTN) onchain.
 ---
 
@@ -25,8 +25,8 @@ Fairmint is an SEC-registered transfer agent that keeps the official shareholder
 > **Type:** infrastructure  
 > **Jurisdiction:** United States  
 > **Chain:** Canton  
-> **Status:** Transfer agent for tokenized CNTN; first trades 4 Nov 2026. Fairmint TSV LLC notice filed 23 Nov 2026; not yet operating  
-> **Last updated:** 2026-11-27  
+> **Status:** Transfer agent for tokenized CNTN; first trades 4 Nov 2026. Fairmint TSV LLC notice filed 23 Nov 2026; not yet operating. CIP-0133 (Fairmint-authored Canton NFT standard for shareholder proof) approved 8 Dec 2026  
+> **Last updated:** 2026-12-14  
 
 | Field | Value |
 |---|---|
@@ -53,6 +53,12 @@ On 20 Nov 2026 Fairmint announced plans for Fairmint TSV LLC, a wholly owned sub
 - The shares would be authorized by the issuer and recorded by Fairmint TA, an SEC-registered transfer agent (file no. 084-06901), so each holder appears on the issuer's register. Venue activities would be separate from Fairmint TA's transfer-agent services ([GlobeNewswire](https://www.globenewswire.com/news-release/2026/11/20/3407521/0/en/fairmint-announces-plans-for-fairmint-tsv-a-venue-connecting-amms-to-issuer-sponsored-tokenized-shares-with-tradecraft-as-first-amm.html)).
 - Trading would start on [[concepts/glossary#canton|Canton]], with Ethereum planned next. Tradecraft, developed by Obsidian Software LLC, would be the first AMM; the release says Tradecraft's technology already powers the existing [[platforms-venues/tsv-llc|TSV LLC]] venue ([GlobeNewswire](https://www.globenewswire.com/news-release/2026/11/20/3407521/0/en/fairmint-announces-plans-for-fairmint-tsv-a-venue-connecting-amms-to-issuer-sponsored-tokenized-shares-with-tradecraft-as-first-amm.html)).
 - Fairmint TSV LLC published a public TSV notice on 23 Nov 2026 and intends to operate under the SEC [[concepts/innovation-exemption|Innovation Exemption]] (Release No. 34-106402). The SEC lists Fairmint TSV LLC as the fifth written notice of intent to operate as a TSV, with a 23 Nov 2026 submission date; the page was last reviewed or updated on 25 Nov 2026 ([SEC](https://www.sec.gov/about/divisions-offices/division-trading-markets/innovation-exemption)). Inclusion on that list does not mean the person meets the TSV definition or the exemption conditions ([SEC](https://www.sec.gov/about/divisions-offices/division-trading-markets/innovation-exemption)). The notice says Fairmint TSV has not commenced operations, that no trading is available, and that trading will not begin until at least 30 calendar days after the notice is published; trading access will be permissioned ([Fairmint notice](https://www.fairmint.com/tokenized-securities-venue/notice/)).
+
+## CIP-0133: open NFT standard for shareholder proof (approved 8 Dec 2026)
+Canton's Super Validators approved CIP-0133 on 8 Dec 2026. Fairmint wrote it, so this is its own description. It gives wallets and apps one shared way to identify, display and handle one-of-a-kind financial assets on [[concepts/glossary#canton|Canton]] ([Fairmint release, 11 Dec 2026](https://www.globenewswire.com/news-release/2026/12/11/3419925/0/en/fairmint-s-open-nft-standard-for-finance-wins-approval-from-canton-super-validators.html)).
+- **First use:** Fairmint TA "will first use" it to give shareholders proof of ownership for shares it records onchain, which they can view and share from a compatible wallet, including with lenders considering the shares as collateral. The release gives no go-live date, so treat it as planned.
+- **The register stays the record:** "The issuer's official shareholder register remains the authoritative record of ownership." Fairmint TA, on the issuer's instructions, can mint, burn or revoke the certificate; share transfers are recorded separately in the register.
+- **Process:** public comment opened 6 Oct 2026; 5North sponsored it. Approving Super Validators named include Tradeweb, DRW, Digital Asset, MPCH, Valmar, 7Ridge and SBI. Kaiko, Tradecraft and Loop Wallet plan to build on it.
 
 ## How the register works (Fairmint's own description)
 - Holders are registered shareholders on the official register, not beneficial owners through a broker-dealer, per Fairmint's CEO ([Joris Delanoue on X](https://x.com/Joris_DLN/status/2117932047511539849), attributed).
@@ -91,5 +97,6 @@ Public originals for the facts on this page.
 - <https://www.globenewswire.com/news-release/2026/11/20/3407521/0/en/fairmint-announces-plans-for-fairmint-tsv-a-venue-connecting-amms-to-issuer-sponsored-tokenized-shares-with-tradecraft-as-first-amm.html>
 - <https://www.sec.gov/about/divisions-offices/division-trading-markets/innovation-exemption>
 - <https://www.fairmint.com/tokenized-securities-venue/notice/>
+- <https://www.globenewswire.com/news-release/2026/12/11/3419925/0/en/fairmint-s-open-nft-standard-for-finance-wins-approval-from-canton-super-validators.html>
 
-*Last checked 2026-11-27. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-14. Headline fields only; `unknown` means not yet verified from a source.*

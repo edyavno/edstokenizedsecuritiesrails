@@ -1,12 +1,17 @@
 ---
 title: Changelog
-last_checked: '2026-12-15'
+last_checked: '2026-12-20'
 description: Public changes, every entry in the vault as of each publish. See What changed for the week-by-week view.
 ---
 
 Public changes, every entry in the vault as of each publish. See [[whats-changed|What changed]] for the week-by-week view.
 
+- [Equiniti Digital Share Bridge SEC relief, SEC broker-dealer Fed Reg, Robinhood PGA, Canton DvP, AWS+CRE, xPO, Coinbase iShares, Bullish/Equiniti, tZERO BENJI, WTGXX on Tempo](/changelog/2026-12-18-equiniti-bridge-sec-fedreg-rh-canton-cre-xpo-coinbase-tzero-wtgxx)
+- [2026-12-17: SEC staff letter on tokenized ETF shares, NantX NMS ATS plan, tokenised commercial paper on Pontes, onchain proxy for Superstate issuers, USDC settlement plan, NYSE data onchain](/changelog/2026-12-17-tokenized-etf-letter-nantx-pythagore-proxy-usdc-settlement-nyse-data)
+- [2026-12-17: buyer checklist answers on token identity and trading hours; NYSE vs Nasdaq rows on tokens and issuer consent](/changelog/2026-12-17-buyer-checklist-token-identity-hours-venue-rows)
 - [2026-12-15: Question-style sections on the coalition, DTCC tokenization pilot and xStocks pages](/changelog/2026-12-15-seo-coalition-dtcc-xstocks-questions)
+- [2026-12-14: SEC approved DTC's DRS update, trade.xyz's ANT perp converted, glossary corrections](/changelog/2026-12-14-reverify-drs-approval-ant-conversion-glossary-fixes)
+- [2026-12-14: FINRA's tokenized securities split, EU Parliament committee vote, Canton NFT standard, weekend US stock trading, Uniswap volume](/changelog/2026-12-14-finra-split-eu-committee-vote-cip-0133-weekend-trading-uniswap-volume)
 - [2026-12-13: New page on Tokenized Securities Venues (TSVs), with a status table of all five filers](/changelog/2026-12-13-tsv-concept-page)
 - [2026-12-13: OKXICE objectors now 68, Innovation Exemption end date stated, TSV LLC commencement wording corrected](/changelog/2026-12-13-innovation-exemption-corrections)
 - [2026-12-13: Answer-first page openings, and a shorter Innovation Exemption page](/changelog/2026-12-13-answer-first-intros-and-innovation-exemption)

@@ -120,9 +120,19 @@ sources:
 - https://www.binance.com/en/blog/markets/7938718877635190290
 - https://x.com/RobinhoodCrypto/status/2130744726248935849
 - https://www.binance.com/en/support/faq/detail/f0c03cd6509a4085b4cce1636f16be38
+- https://www.okx.com/en-us/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading
+- https://www.okx.com/en-us/help/unified-tokenized-stocks
+- https://www.okx.com/en-us/help/unified-tokenized-stock-trading-terms-and-conditions
+- https://blog.kraken.com/product/xstocks/eu-uk-and-hong-kong-listed-companies
+- https://support.kraken.com/gb/articles/market-hours-explained
+- https://cryptobriefing.com/token-terminal-tokenized-stocks-market-breakdown/
+- https://docs.robinhood.com/chain/contracts/
+- https://docs.xstocks.fi/apis/openapi
+- https://docs.xstocks.fi/apis/openapi/assets/list_public_assets
+- https://docs.ondo.finance/api-reference/assets/get-all-contract-addresses-across-networks
 ---
 
-*Updated 12 Dec 2026 (second update); remaining gaps re-researched in filings, issuer terms and docs.*
+*Updated 12 Dec 2026 (second update); remaining gaps re-researched in filings, issuer terms and docs. Updated 17 Dec 2026 with two new FAQ answers: how to tell which token you hold, and when it trades and what sets the price off-hours.*
 
 Two tokens with the same ticker can be very different products. One may be the share itself, another a claim on a share that a broker holds, and others a debt note, a certificate or a derivative. Each answers differently when you want to sell, redeem or vote. Check seven things before you buy: who issues it, what you actually own, how the backing is held and proven, whether you can redeem it, what happens when the stock market is closed, what happens to dividends and votes, and whether you are allowed to buy it. This page answers each question for 14 issuers that have pages on this wiki, with a source link on every answer. Where the wiki has no sourced answer, the cell says "Not disclosed" or "Not tracked" instead of guessing.
 
@@ -323,6 +333,14 @@ Sometimes, and it depends on the issuer and on who you are. xStocks documents in
 
 Often the token does, but the issuer's mint and redeem window may not. xStocks tokens [can be traded on secondary markets 24/7](https://docs.xstocks.fi/docs/frequently-asked-questions) while issuer mint and redeem is normally 24/5. Ondo's platform is generally open from 8:05 pm ET Sunday to 7:59 pm ET Friday, with a separate [Off-Hours session](https://docs.ondo.finance/ondo-stocks/off-hours-trading) for weekends and holidays on a limited set of assets. [Backpack](https://learn.backpack.exchange/articles/what-is-backpack-securities) and [Crypto.com](https://crypto.com/us/company-news/tokenized-stocks-eea-launch) say selected or all of their stocks trade 24/7, and Robinhood's own chart put 15.63% of November 2026 Stock Token trading on weekends and holidays ([Robinhood Crypto on X](https://x.com/RobinhoodCrypto/status/2130744726248935849)). Off-hours prices can diverge from the underlying's next open, and Ondo says so in its own pricing docs ([Ondo pricing](https://docs.ondo.finance/ondo-stocks/token-and-quote-pricing)).
 
+### When does it trade, and what sets the price off-hours?
+
+It depends on the platform, not the stock, and on 16 Dec 2026 two platforms showed opposite rules. Kraken said its new UK-, EU- and Hong Kong-listed xStocks each trade "during its home market's trading hours" ([Kraken](https://blog.kraken.com/product/xstocks/eu-uk-and-hong-kong-listed-companies)). For UK and EU xStocks Kraken's support page says you "can't buy, sell or convert them" when the exchange is closed, nor on weekends or that exchange's holidays; London runs 8:00 AM to 4:30 PM and Xetra, Euronext Paris, Madrid, Amsterdam and Borsa Italiana 9:00 AM to 5:30 PM CET ([Kraken support](https://support.kraken.com/gb/articles/market-hours-explained), last updated 11 Nov 2026). That page does not spell out Hong Kong hours. Kraken's US-listed xStocks run 24/5, ten of them also 24/7 on Kraken Pro, and Kraken says their off-hours prices come from the live extended-hours prices of the underlying stock, not the previous close ([Kraken support](https://support.kraken.com/gb/articles/market-hours-explained)).
+
+OKX's Unified Tokenized Stocks, powered by xStocks, trade 24/7 including weekends. Outside US market hours, "pricing is based on the last close plus a market estimate", with wider spreads and price-protection limits ([OKX announcement](https://www.okx.com/en-us/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading); [OKX help page](https://www.okx.com/en-us/help/unified-tokenized-stocks)). The pages checked do not say how OKX makes the estimate.
+
+So the same kind of xStocks token can be closed on one platform and open on another. Kraken stops when the home exchange does; OKX stays open and prices off an estimate. In both cases the secondary price is set by buyers and sellers on that platform, not by the issuer ([xStocks FAQ](https://docs.xstocks.fi/docs/frequently-asked-questions)). Check the platform's own hours page for the exact asset you hold. For other issuers see the question above and [[topics/settlement-and-matching#what-prices-a-stock-token-when-the-market-is-closed|What prices a stock token when the market is closed?]].
+
 ### Do tokenized stock holders get dividends and votes?
 
 Dividends are usually reinvested rather than paid out: xStocks, Ondo, Robinhood, bStocks and Coinbase reinvest through a [[concepts/glossary#multiplier|multiplier]] or total-return adjustment, Dinari pays cash dividends with USDC support, and Securitize paid Apple's dividend in USDC on Solana ([Dinari](https://dinari.com/blog/dinari-launches-724-tokenized-stocks-available-to-u-s-investors-and-businesses); [Bitquery](https://bitquery.io/investigations/securitize-apple-dividend-onchain)). Votes are rarer. xStocks, Ondo, Robinhood, Crypto.com, bStocks, Twin and Reality give holders no voting rights, per their own documents, and Backpack says voting is not yet available. Superstate Opening Bell holders are shareholders of record: one issuer's agreement with Superstate covers dividends in cash or shares and proxy distribution ([Exodus–Superstate agreement](https://www.sec.gov/Archives/edgar/data/1821534/000182153426000009/digitaltransferagencyagree.htm)). Figure's blockchain stock and WisdomTree's fund shares carry one vote per share ([Figure 424(b)(4)](https://www.sec.gov/Archives/edgar/data/2064124/000162828026008786/figure-blockchain424b4.htm); [WisdomTree prospectus](https://www.sec.gov/Archives/edgar/data/1859001/000121465926000312/wtd17260497.htm)). Coinbase's issuer may vote on timely instructions from Vested Holders ([prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-arqtc---1dec2026.pdf)). Dinari holders can vote the underlying shares through [Broadridge](https://www.broadridge.com/press-release/2026/broadridge-brings-proxy-voting-to-dinaris-dshares-tokenized-us-equities), and Securitize said holders were casting [Tesla votes](https://x.com/Securitize/status/2128211688222757138) in December 2026. See [[topics/corporate-actions-and-dividends#do-stock-tokens-come-with-voting-rights|Do stock tokens come with voting rights?]].
@@ -338,6 +356,17 @@ Eligibility splits by issuer. [Dinari](https://dinari.com/blog/dinari-launches-7
 ### Is a tokenized stock the same as owning the share?
 
 Not necessarily. Superstate's tokenized GLXY and Figure's stock are the share recorded on a register, Securitize and Backpack give a security entitlement, Coinbase and bStocks give a certificate with a beneficial interest, and xStocks, Ondo, Robinhood, Crypto.com and Twin give exposure without ownership. See [[concepts/legal-taxonomy|Legal taxonomy]] for the categories.
+
+### One stock, many tokens: how do I tell which one I hold and who issued it?
+
+Check the token's contract address, on its exact network, against the issuer's own published list. Do not go by the name, ticker or logo. Several issuers can tokenize the same stock, so one stock can have many tokens: Token Terminal data, as reported by [Crypto Briefing](https://cryptobriefing.com/token-terminal-tokenized-stocks-market-breakdown/) on 12 Dec 2026, counted six separate tokenized versions of Cloudflare (third-party data, not verified here). Robinhood's docs say "a token with a matching name/ticker but a different contract address is not a Robinhood Stock Token" ([Robinhood Chain docs](https://docs.robinhood.com/chain/contracts/)).
+
+1. **Find the issuer, not just the venue.** The app or exchange that shows a token is usually not its issuer. Question 1 above lists who issues each of the 14.
+2. **Compare the full address on the right network.** Robinhood lists its stock-token contracts on a docs page. xStocks returns token addresses per network from a public assets API that needs no login ([xStocks API reference](https://docs.xstocks.fi/apis/openapi); [List All Assets](https://docs.xstocks.fi/apis/openapi/assets/list_public_assets)). Ondo documents an endpoint that returns contract addresses across networks, and it takes an API key ([Ondo docs](https://docs.ondo.finance/api-reference/assets/get-all-contract-addresses-across-networks)). Open the issuer's page yourself instead of trusting a link someone sent you.
+3. **Know which kind of token it is.** In a third-party token an outside firm issues tokens backed by shares it holds; Token Terminal's grouping, as reported, puts xStocks, Ondo and Binance's bStocks among the largest. An [[concepts/glossary#issuer-sponsored-token|issuer-sponsored token]] comes from the company itself and ties to its own register ([[concepts/issuer-sponsored-token-coalition|Issuer Sponsored Token Coalition]]). Token Terminal data, as reported, put third-party issuance at about \$2.9 billion and issuer-sponsored at about \$1.5 billion, with Bullish about \$1.3 billion of that. This is third-party data about how the market splits, not a ranking of which tokens to hold.
+4. **Check whether the venue merges tokens.** OKX said on 16 Dec 2026 that where tokenized versions of the same stock are issued by multiple providers, it "may consolidate them into a single on-exchange asset", on one order book under one set of corporate-action rules ([OKX announcement](https://www.okx.com/en-us/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading)). OKX says it supports xStocks today and may add issuers, that "Unified Tokenized Stock is not a separate token issued by OKX", and that on withdrawal "you may not receive back the same issuer's token you originally deposited" ([OKX help page](https://www.okx.com/en-us/help/unified-tokenized-stocks)). Your balance there is shown in shares under one ticker such as xAAPL, while the issuer's own token is AAPLx, and OKX's terms name the issuer in an Issuer Schedule ([OKX terms](https://www.okx.com/en-us/help/unified-tokenized-stock-trading-terms-and-conditions)). The ticker alone does not tell you which issuer stands behind your position.
+
+Matching an address shows who issued a token. It does not make the token safe, endorsed by this wiki or a good buy. Read what you own (question 2), custody (question 3) and redemption (question 4) separately.
 
 ## What this means for holders
 
@@ -467,3 +496,10 @@ Public originals for the facts on this page.
 - <https://drive.google.com/file/d/1stJoNwPAOaHDbFmL72OGSkAxyCf-_RCo/view>
 - <https://www.binance.com/en/blog/markets/7938718877635190290>
 - <https://www.binance.com/en/support/faq/detail/f0c03cd6509a4085b4cce1636f16be38>
+- <https://blog.kraken.com/product/xstocks/eu-uk-and-hong-kong-listed-companies>
+- <https://support.kraken.com/gb/articles/market-hours-explained>
+- <https://cryptobriefing.com/token-terminal-tokenized-stocks-market-breakdown/>
+- <https://docs.robinhood.com/chain/contracts/>
+- <https://docs.xstocks.fi/apis/openapi>
+- <https://docs.xstocks.fi/apis/openapi/assets/list_public_assets>
+- <https://docs.ondo.finance/api-reference/assets/get-all-contract-addresses-across-networks>

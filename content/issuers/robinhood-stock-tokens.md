@@ -9,7 +9,7 @@ who_can_buy: Not US, Canada, UK, Switzerland; other restrictions apply
 num_assets: 190+ (Robinhood)
 structure_short: Tokenised debt securities
 who_can_buy_short: Non-US; excl. CA, UK, CH
-last_checked: '2026-12-12'
+last_checked: '2026-12-14'
 title: Robinhood Stock Tokens
 tags:
 - issuers
@@ -17,7 +17,7 @@ type: issuer
 chain:
 - Robinhood Chain
 status: live
-last_updated: '2026-12-12'
+last_updated: '2026-12-14'
 description: Robinhood Stock Tokens are tokenised debt securities issued in Jersey that track a stock's price, with no shareholder rights.
 ---
 
@@ -28,7 +28,7 @@ Robinhood Stock Tokens are tokenised debt securities issued in Jersey that track
 > **Jurisdiction:** Jersey  
 > **Chain:** Robinhood Chain  
 > **Status:** live  
-> **Last updated:** 2026-12-12  
+> **Last updated:** 2026-12-14  
 
 | Field | Value |
 |---|---|
@@ -59,6 +59,16 @@ Since 27 Oct 2026, 11 Robinhood Stock Tokens (e.g. NVDArh) have Uniswap v4 Stabl
 On 1 Dec 2026 Robinhood Crypto announced in-kind subscription and redemption for certain Stock Tokens, "a new service offered by Alpaca." From that day eligible market makers can use shares they already hold to subscribe for supported Stock Tokens, or redeem supported Stock Tokens for underlying shares, through Alpaca. They move between shares and tokens directly instead of selling one for cash to buy the other, subject to corporate action pauses; Robinhood says this means faster movement between onchain and traditional markets and more control over the price at which a market maker acquires tokens. The service is offered by Alpaca and is available only to eligible market makers that onboard directly with Alpaca, with eligibility set by Alpaca under its terms; it is not available to retail investors. The tokens themselves are unchanged: tokenised debt securities issued by Robinhood Assets (Jersey) Limited that confer no ownership of or rights in the underlying shares ([Robinhood Crypto on X](https://x.com/RobinhoodCrypto/status/2127817905492443285)).
 
 This follows the 9 Nov 2026 supplement above, which lets the issuer deliver the underlying to an Authorised Participant on an Investor Redemption Option and accept it on issuance, and the CEO's 14 Sep 2026 statement that in-kind redemption was coming. The announcement itself does not name the supported tokens, fees, settlement timing or the market makers onboarded, and does not say how the Alpaca service relates to the Authorised Participant mechanics in the prospectus; those details are unknown. Ordinary holders are unaffected: they still redeem for cash. See also the [[build/trading-reference-architecture|reference architecture]] for how Alpaca's broker-side mint and redeem network works.
+
+## Robinhood Chain ordering: Priority Gas Auction and Fast Feed (17 Dec 2026)
+
+On 17 Dec 2026 Robinhood Chain switched its mainnet sequencer ordering policy from first-come, first-served (FCFS) to a **Priority Gas Auction (PGA)** (tip collection began 17:15 UTC; testnet activated 14 Dec) and launched its paid **Fast Feed** (first ticket round at 17:00 UTC) ([Priority Gas Auction docs](https://docs.robinhood.com/chain/priority-gas-auction); [Sequencer Feed docs](https://docs.robinhood.com/chain/sequencer-feed)).
+
+- **Priority Gas Auction:** Senders bid for earlier transaction ordering via the standard EIP-1559 `maxPriorityFeePerGas` tip paid in ETH on L2 execution gas (tips are optional; base fee floor is 0.02 gwei; higher tips go first and ties break by earlier arrival at the sequencer). Block time, gas limits, and the private mempool do not change.
+- **Sequencer Feed:** Alongside free open Public and Public Backup feeds, market makers can buy one-hour round tickets in WETH onchain for the **Fast Feed**, which streams transactions, receipts, and logs as soon as the sequencer executes them (saving roughly 10 ms versus waiting on a local node). Tickets use EIP-4844-style variable pricing (target 25, cap 200 per round) with simultaneous delivery to all subscribers.
+
+## Weekend trading of US stocks on Bruce ATS (Dec 2026)
+This concerns ordinary US equities, not the tokens above. Robinhood is a backer of Bruce ATS, which began a Friday-to-Monday weekend session on 11 Dec 2026. Robinhood's Steve Quirk said "Coming soon, Robinhood customers will be able to trade select equities 24/7, including weekends"; the Bruce release says Robinhood begins internal testing and aims to launch to all customers "in the coming weeks" ([Bruce](https://www.brucemarkets.com/markets-go-seven-days-a-week-starting-december-11-in-historic-shift/)). CEO Vlad Tenev posted on 12 Dec 2026: "First weekend trade on Robinhood? Done. Excited to bring 24/7 trading to our customers soon." ([Vlad Tenev on X](https://x.com/vladtenev/status/2131645291522904350)). These sources give no launch date.
 
 ## Anthropic Stock Token (19 Nov 2026)
 Robinhood CEO Vlad Tenev posted on 19 Nov 2026 that Robinhood's Anthropic Stock Token was "already live on Robinhood Chain", adding that Stock Tokens "are tokenized debt securities" not available in the US or to US persons and restricted elsewhere, including Canada, the UK and Switzerland ([Vlad Tenev on X](https://x.com/vladtenev/status/2123560388318912562)). The Final Terms dated 19 Nov 2026 cover Series 218 (ISIN JE00C0C8R651), up to USD 5 billion of tokenised securities linked to Anthropic, PBC, issued by Robinhood Assets (Jersey) Limited, with the securities ledger at 0xbbB6c29bCc3a1028A2B54310DF73F4F7A3bcB373 on Robinhood Chain. They name Bitstamp Global Ltd. as the only Authorised Offeror and Alpaca Securities LLC as custodian and broker, set the investor fee at 0.00% with no management fee, and base the redemption amount on the Nasdaq price. Collateral "primarily comprises the Underlying", and the shares "may be lent out to the Prime Borrower" against collateral. Investors "do not have any shareholder rights" and "are not entitled to exercise voting rights" ([Final Terms](https://cdn.robinhood.com/assets/robinhood/legal/rhj_final_terms_for_tokenised_debt_securities_linked_to_anthropic_pbc.pdf)). The issuer site lists a 0.05% redemption fee from 90 days after the date of issuance ([RHJ](https://docs.robinhood.com/rhj/product)). See [[comparisons/implementations-by-model|Implementations by model]].
@@ -100,5 +110,8 @@ Public originals for the facts on this page.
 - <https://docs.robinhood.com/rhj/faq>
 - <https://cdn.robinhood.com/assets/robinhood/legal/rhj_base_prospectus_supplement_09_november_2026.pdf>
 - <https://cdn.robinhood.com/assets/robinhood/legal/rhj_final_terms_for_tokenised_debt_securities_linked_to_t_rowe_price_technology_etf.pdf>
+- <https://www.brucemarkets.com/markets-go-seven-days-a-week-starting-december-11-in-historic-shift/>
+- <https://docs.robinhood.com/chain/priority-gas-auction>
+- <https://docs.robinhood.com/chain/sequencer-feed>
 
-*Last checked 2026-12-12. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-14. Headline fields only; `unknown` means not yet verified from a source.*

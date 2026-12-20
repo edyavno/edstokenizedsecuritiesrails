@@ -8,14 +8,14 @@ who_can_buy: unknown
 num_assets: unknown
 structure_short: Transfer agent + broker-dealer (B2B)
 who_can_buy_short: B2B
-last_checked: '2026-12-11'
+last_checked: '2026-12-17'
 title: tZERO
 tags:
 - infrastructure
 type: infrastructure
 chain: unknown
 status: NYSE design partner (MOU, Aug 2026); approval pending
-last_updated: '2026-12-11'
+last_updated: '2026-12-17'
 description: tZERO builds transfer-agent and broker-dealer plumbing for tokenized shares and is a design partner for NYSE's planned tokenized platform.
 ---
 
@@ -26,7 +26,7 @@ tZERO builds transfer-agent and broker-dealer plumbing for tokenized shares and 
 > **Jurisdiction:** United States  
 > **Chain:** unknown  
 > **Status:** NYSE design partner (MOU, Aug 2026); approval pending  
-> **Last updated:** 2026-12-11  
+> **Last updated:** 2026-12-17  
 
 | Field | Value |
 |---|---|
@@ -50,7 +50,13 @@ The SEC's 8 Dec 2026 proposal (Release 34-107081) would state in rule text how a
 
 tZERO is the qualified custodian embedded in NAVRA's wallets. NAVRA said on 10 Dec 2026 that an asset manager holding the onchain AAA notes of Figure's FIGRE Trust 2026-HE13 securitization used that custody while the notes stayed on Provenance ([NAVRA](https://www.navra.com/insights/navra-aaa-bonds-onchain); see [[issuers/figure-open#aaa-notes-held-at-dtc-or-onchain-figre-trust-2026-he13-dec-2026|Figure]]).
 
+On 15 Dec 2026 tZERO announced plans with Circle to use Arc, Circle's Layer-1 blockchain, as a settlement chain for its ATS and transfer agent infrastructure, with USDC as the default digital-dollar settlement asset for issuance, secondary trading and investor distributions. They also plan to explore DvP settlement, Circle's CCTP for cross-chain USDC transfers, and Circle Managed Payments for fiat-to-USDC conversion. The plan is "subject to definitive agreements, applicable regulatory analysis, compliance approvals and phased implementation" ([tZERO](https://www.tzero.com/news/tzero-and-circle-to-bring-usdc-settlement-to-tokenized-financial-markets)).
+
+tZERO Securities, LLC operates Lynq, a settlement and collateral network on Avalanche. On 14 Dec 2026 Lynq said QCP moved tokenized Treasury fund shares (TFND) to Clear Street, its FCM, as futures collateral after US banking hours ([Lynq](https://lynq.network/tokenized-collateral-sent-as-derivatives-margin-to-clear-street-on-lynq-enabling-cme-futures-trading-outside-of-us-banking-hours/)); more on [[topics/settlement-and-matching|Settlement & matching]].
+
 *Reference information only, not investment advice.*
+
+On 17 Dec 2026 tZERO announced an agreement with Franklin Templeton making tZERO the first third-party US distributor of the Franklin OnChain U.S. Government Money Fund (FOBXX), whose shares are represented by BENJI tokens on Franklin Templeton's Benji Technology Platform ([tZERO](https://www.tzero.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized)). The integration opens FOBXX (an SEC-registered money market fund with 24/7 access, daily 365-day onchain dividends, peer-to-peer share transfers, and intraday yield accrued by the second on transfer) to eligible US retail and institutional investors introduced via tZERO's B2B and B2B2C partners, RIAs, asset managers, and broker-dealers.
 
 ## Sources
 Public originals for the facts on this page.
@@ -60,5 +66,8 @@ Public originals for the facts on this page.
 - <https://www.tzero.com/news/tzero-receives-cftc-approval-to-operate-regulated-derivatives-exchange-and-achieves-first-earn>
 - <https://www.sec.gov/rules-regulations/2026/12/s7-2026-41>
 - <https://www.navra.com/insights/navra-aaa-bonds-onchain>
+- <https://www.tzero.com/news/tzero-and-circle-to-bring-usdc-settlement-to-tokenized-financial-markets>
+- <https://lynq.network/tokenized-collateral-sent-as-derivatives-margin-to-clear-street-on-lynq-enabling-cme-futures-trading-outside-of-us-banking-hours/>
+- <https://www.tzero.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized>
 
-*Last checked 2026-12-11. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-17. Headline fields only; `unknown` means not yet verified from a source.*

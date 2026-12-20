@@ -2,7 +2,7 @@
 title: Ed’s Tokenized Securities Rails
 description: A human-curated, LLM-maintained wiki on issuers, legal structures, custody, venues, settlement and regulation.
 type: home
-last_checked: '2026-12-15'
+last_checked: '2026-12-20'
 ---
 
 # Ed’s Tokenized Securities Rails
@@ -63,11 +63,11 @@ Read https://edstokenizedsecuritiesrails.com/llms-full.txt. Cite page URLs and s
 - **Going deeper?** Concepts: [[concepts/legal-taxonomy|Legal taxonomy]] · [[concepts/token-primitives|Token primitives]] · [[concepts/post-trade-reg-nms-model|Post-trade (Reg NMS) model]] · [[concepts/international|International]]. Standards: [[comparisons/implementations-by-model|Implementations by model]] · [[standards/erc-3643|ERC-3643]] · [[standards/erc-1400|ERC-1400]] · [[standards/solana-token-2022|Token-2022]] · [[standards/b20|B20]]. Topics: [[topics/legal-structures|Legal structures]] · [[topics/custody|Custody]] · [[topics/settlement-and-matching|Settlement & matching]] · [[topics/regulation|Regulation]] · [[topics/corporate-actions-and-dividends|Corporate actions & dividends]]
 
 ## Latest changes
+- [Equiniti Digital Share Bridge SEC relief, SEC broker-dealer Fed Reg, Robinhood PGA, Canton DvP, AWS+CRE, xPO, Coinbase iShares, Bullish/Equiniti, tZERO BENJI, WTGXX on Tempo](/changelog/2026-12-18-equiniti-bridge-sec-fedreg-rh-canton-cre-xpo-coinbase-tzero-wtgxx)
+- [2026-12-17: SEC staff letter on tokenized ETF shares, NantX NMS ATS plan, tokenised commercial paper on Pontes, onchain proxy for Superstate issuers, USDC settlement plan, NYSE data onchain](/changelog/2026-12-17-tokenized-etf-letter-nantx-pythagore-proxy-usdc-settlement-nyse-data)
+- [2026-12-17: buyer checklist answers on token identity and trading hours; NYSE vs Nasdaq rows on tokens and issuer consent](/changelog/2026-12-17-buyer-checklist-token-identity-hours-venue-rows)
 - [2026-12-15: Question-style sections on the coalition, DTCC tokenization pilot and xStocks pages](/changelog/2026-12-15-seo-coalition-dtcc-xstocks-questions)
-- [2026-12-13: New page on Tokenized Securities Venues (TSVs), with a status table of all five filers](/changelog/2026-12-13-tsv-concept-page)
-- [2026-12-13: OKXICE objectors now 68, Innovation Exemption end date stated, TSV LLC commencement wording corrected](/changelog/2026-12-13-innovation-exemption-corrections)
-- [2026-12-13: Answer-first page openings, and a shorter Innovation Exemption page](/changelog/2026-12-13-answer-first-intros-and-innovation-exemption)
-- [2026-12-12: Buyer checklist gaps cut from 25 to 16 using SEC and FINRA filings, issuer terms and docs](/changelog/2026-12-12-checklist-gap-pass)
+- [2026-12-14: SEC approved DTC's DRS update, trade.xyz's ANT perp converted, glossary corrections](/changelog/2026-12-14-reverify-drs-approval-ant-conversion-glossary-fixes)
 
 See [[whats-changed|What changed]] by week, or the full [[changelog/index|changelog]].
 

@@ -3,13 +3,16 @@ title: BUIDL (adjacent fund precedent)
 type: comparison
 tags:
 - comparisons
-last_checked: '2026-12-11'
+last_checked: '2026-12-14'
 sources:
 - https://www.nasdaq.com/press-release/blackrock-launches-its-first-tokenized-fund-buidl-on-the-ethereum-network-2024-03-20
 - https://investors.securitize.io/news/news-details/2026/Securitize-and-Ethena-Launch-100-Million-Liquidity-Facility-for-BlackRocks-BUIDL/default.aspx
 - https://www.about.hsbc.com.hk/news-and-media/hsbc-redcoin-expands-into-wealth-with-tokenised-fund-access
 - https://www.sec.gov/Archives/edgar/data/97098/000119312526493369/d143094d40app.htm
 - https://x.com/Securitize/status/2131063412528415147
+- https://www.franklintempleton.lu/press-releases/news-room/2026/franklin-templeton-launches-tokenised-euro-money-market-fund
+- https://en.paperjam.lu/article/franklin-templeton-launches-a-tokenised-money-market-fund-in-euros
+- https://www.tzero.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized
 description: BUIDL, BlackRock's tokenized money market fund launched on 20 Mar 2024, is an early precedent that later tokenized stock projects copied.
 ---
 
@@ -25,6 +28,10 @@ On 10 Dec 2026 Securitize said BUIDL is now live on ADI Chain, which it called B
 
 A later bank example is HSBC's 19 Nov 2026 launch of Class SD, a tokenised unit class of a Hong Kong dollar money market fund that eligible customers can buy with HSBC RedCoin from a minimum of HKD 100; see [[concepts/international|International regimes]] ([HSBC](https://www.about.hsbc.com.hk/news-and-media/hsbc-redcoin-expands-into-wealth-with-tokenised-fund-access)).
 
+**A euro retail example (23 Nov 2026).** Franklin Templeton launched the Franklin OnChain Euro Liquidity Fund, a Luxembourg UCITS short-term LVNAV money market fund aiming at a EUR 1 NAV per share. Its release says it extends the Benji suite into euro money market investments, alongside a US government fund of the same umbrella launched in Feb 2025. Shares are issued only as tokens; ownership and transfers are recorded through Benji, and subscriptions and redemptions go through whitelisted wallets. Retail investors in seven EU countries can buy it ([Franklin Templeton](https://www.franklintempleton.lu/press-releases/news-room/2026/franklin-templeton-launches-tokenised-euro-money-market-fund); [Paperjam](https://en.paperjam.lu/article/franklin-templeton-launches-a-tokenised-money-market-fund-in-euros); details on [[concepts/international|International regimes]]).
+
+**Third-party US distribution for BENJI (17 Dec 2026).** [[infrastructure/tzero|tZERO]] announced an agreement with Franklin Templeton making tZERO the first third-party US distributor of the SEC-registered Franklin OnChain U.S. Government Money Fund (FOBXX / BENJI), extending Benji Technology Platform access to eligible US retail and institutional investors via tZERO's B2B/B2B2C partners, RIAs, and broker-dealers ([tZERO](https://www.tzero.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized)).
+
 ## Sources
 Public originals for the facts on this page.
 
@@ -32,3 +39,6 @@ Public originals for the facts on this page.
 - <https://investors.securitize.io/news/news-details/2026/Securitize-and-Ethena-Launch-100-Million-Liquidity-Facility-for-BlackRocks-BUIDL/default.aspx>
 - <https://www.about.hsbc.com.hk/news-and-media/hsbc-redcoin-expands-into-wealth-with-tokenised-fund-access>
 - <https://www.sec.gov/Archives/edgar/data/97098/000119312526493369/d143094d40app.htm>
+- <https://www.franklintempleton.lu/press-releases/news-room/2026/franklin-templeton-launches-tokenised-euro-money-market-fund>
+- <https://en.paperjam.lu/article/franklin-templeton-launches-a-tokenised-money-market-fund-in-euros>
+- <https://www.tzero.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized>

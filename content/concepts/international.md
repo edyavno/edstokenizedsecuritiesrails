@@ -3,7 +3,7 @@ title: International regimes
 type: concept
 tags:
 - concepts
-last_checked: '2026-12-11'
+last_checked: '2026-12-17'
 sources:
 - https://www.esma.europa.eu/sites/default/files/2025-06/ESMA75-117376770-460_Report_on_the_functioning_and_review_of_the_DLTR_-_Art.14.pdf
 - https://www.esma.europa.eu/press-news/esma-news/esma-suggests-amendments-dlt-pilot-regime-make-it-permanent
@@ -57,6 +57,10 @@ sources:
 - https://www.euroclear.com/newsandinsights/en/press/2026/mr-35-euroclear-and-lch-pilot-out-of-hours-collateral-mobility-through-tokenisation.html
 - https://investors.securitize.io/news/news-details/2026/Securitize-and-Finstreet-Announce-Strategic-Partnership-to-Expand-Access-to-Tokenized-Capital-Markets/default.aspx
 - https://x.com/Securitize/status/2130824930174636263
+- https://www.europarl.europa.eu/news/en/press-room/20261204IPR49246/economics-committee-backs-eu-level-supervision-for-and-integration
+- https://www.franklintempleton.lu/press-releases/news-room/2026/franklin-templeton-launches-tokenised-euro-money-market-fund
+- https://en.paperjam.lu/article/franklin-templeton-launches-a-tokenised-money-market-fund-in-euros
+- https://www.euroclear.com/newsandinsights/en/press/2026/mr-37-bdf-and-euroclear-bring-tokenised-commercial-paper-into-live-market-use.html
 description: Outside the US, tokenized securities rules range from the EU's DLT Pilot Regime to the UK's dated tokenisation plans and Japan's DLT sandbox.
 ---
 
@@ -65,7 +69,7 @@ Outside the US, tokenized securities rules range from the EU's DLT Pilot Regime 
 | Region | What this page covers | Latest dated item |
 |---|---|---|
 | [Global](#global) | IOSCO monitoring report; offshore issuer domiciles; cross-border cash-leg pointers | Nov 2026 |
-| [European Union](#european-union) | DLT Pilot Regime; Clearstream and Euroclear network plan; Euroclear and LCH pilot (EU and UK); Eurosystem collateral; Franco-German report; 21X, Seturion, Amundi, standards group, ECB TRM | 8 Dec 2026 |
+| [European Union](#european-union) | DLT Pilot Regime; Clearstream and Euroclear network plan; Euroclear and LCH pilot (EU and UK); Eurosystem collateral; Franco-German report; Parliament ECON committee vote; Franklin euro fund; 21X, Seturion, Amundi, standards group, ECB TRM | 8 Dec 2026 |
 | [United Kingdom](#united-kingdom) | Tokenisation Roadmap; future settlement regime; Project Athena; stablecoins as sandbox settlement assets (Circle's claim) | 8 Dec 2026 |
 | [Ireland](#ireland) | Central Bank of Ireland DP12 feedback | Nov 2026 |
 | [Switzerland](#switzerland) | Swiss Financial Ledger exploratory project | 24 Nov 2026 |
@@ -89,6 +93,8 @@ ESMA's 2025 review found low uptake, with only [[concepts/glossary#csd|CSD]] Pra
 
 ### Pontes: central bank money settlement
 On 26 Oct 2026 the European Stability Mechanism (ESM) settled a €1bn digital benchmark bond through Pontes, the Eurosystem platform that settles DLT trades in central bank money (live since 21 Sep 2026). Clearstream ran the bond on its D7 DLT platform with the cash leg paid in TARGET (T2); the Bundesbank was issuing and paying agent. The bond can move to traditional settlement via T2S and is expected to be eligible as Eurosystem and Eurex collateral ([Deutsche Börse release](https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/ESM-is-first-European-supranational-issuer-to-settle-DLT-based-bond-issuance-on-Eurosystem-s-Pontes-platform-with-Bundesbank-and-Clearstream-5660764)).
+
+On 15 Dec 2026 Banque de France and Euroclear launched the operational infrastructure for tokenised Negotiable European Commercial Paper (NEU CP) under Project Pythagore. NEU CP is the largest euro short-term debt market in the EU, with about €300 billion outstanding. The first issues were scheduled for that week, with eight issuers expected in the first wave, including Crédit Agricole S.A., BRED Banque Populaire, BPI France, Caisse des Dépôts et Consignations and SFIL. Euroclear's DLT supports the lifecycle from issuance to redemption, and Pythagore is "the first use case to leverage Pontes' tokenisation features", settling [[concepts/glossary#dvp|delivery versus payment]] in central bank money. The aim is to make tokenised issuance part of the existing NEU CP market "rather than as a separate digital market" ([Euroclear](https://www.euroclear.com/newsandinsights/en/press/2026/mr-37-bdf-and-euroclear-bring-tokenised-commercial-paper-into-live-market-use.html)). These are short-term debt securities, not stocks.
 
 ### Clearstream and Euroclear network plan (7 Dec 2026)
 Clearstream and Euroclear announced plans to develop jointly an EU-based network for digitally native and tokenized assets: a common technical layer using distributed ledger technology that initially connects the two and is designed to give other issuance platforms, market infrastructures and financial institutions access "on equal terms" as participation expands. The first phase is "targeted to become operational in 2028" and is subject to regulatory and legal approvals. The first use case is digitally native and tokenized Eurobonds, and each firm keeps its own platforms, its regulated issuance and custody roles and its client relationships. It is a plan, not a live service, and it covers bonds, not tokenized stocks ([Deutsche Börse release](https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Clearstream-and-Euroclear-to-Develop-a-European-Network-for-Digital-Assets-5811676)).
@@ -114,6 +120,13 @@ Finance ministers Roland Lescure and Lars Klingbeil received the report in Berli
 | 5 | Central bank money | Build on Pontes and extend TARGET Services towards continuous operation; Pontes works only within T2 business hours today |
 | 6 | Standards | The European Tokenisation Standards Group should prioritise gateways between DLT platforms and existing infrastructure, with common standards from early 2028 |
 
+### European Parliament ECON committee vote on the market integration package (7 Dec 2026)
+**A committee position only; Council talks are still to come.** The Economic and Monetary Affairs Committee backed its negotiating position on the Market Integration and Supervision Package. The three texts must still be negotiated with the Council before they become law ([European Parliament](https://www.europarl.europa.eu/news/en/press-room/20261204IPR49246/economics-committee-backs-eu-level-supervision-for-and-integration)).
+- **Supervision:** ESMA's powers would extend to central counterparties, CSDs, significant trading venues, significant crypto-asset service providers and DLT trading and settlement systems (DLT TSS). National authorities keep some monitoring duties during a transition. The master regulation passed 38 to 8.
+- **DLT Pilot Regime:** simpler authorisation for DLT operators, the pilot's threshold raised to EUR 300 billion, and the Commission asked, under certain conditions, to set a timetable for phasing the pilot out.
+- **Where that sits:** the Franco-German report says the Council's 9 Oct 2026 approach already gives a EUR 300 billion cap (up to EUR 500 billion by delegated act) against the Commission's EUR 100 billion proposal, so the committee's figure matches the Council's ([report](https://www.tresor.economie.gouv.fr/Articles/fd7b153f-b200-496d-aced-cdea7209feaa/files/e9bc58c0-7da7-4368-9443-c7ba8776ab7d)).
+- **Next:** negotiating mandates were due to be announced at the start of the December 2026 plenary; this wiki has not checked the outcome.
+
 ### Other EU items (Oct to Nov 2026)
 | Date | Who | What |
 |---|---|---|
@@ -121,6 +134,7 @@ Finance ministers Roland Lescure and Lars Klingbeil received the report in Berli
 | 20 Oct 2026 | Boerse Stuttgart Group | BaFin DLT trading and settlement system licence for Seturion, letting connected venues offer tokenized assets without their own DLT licence ([Boerse Stuttgart](https://group.boerse-stuttgart.com/en/seturion-blog/boerse-stuttgart-group-obtains-dlt-tss-license-and-lays-regulatory-basis-for-seturion/)); see [[platforms-venues/seturion|Seturion]] |
 | 5 Nov 2026 | Amundi | Tokenised share class of a flagship European equity index fund on public Ethereum, built with CACEIS's tokenisation technology, within the fund's existing operating model ([Amundi](https://about.amundi.com/article/amundi-extends-tokenisation-index-investing)) |
 | 9 Nov 2026 | ECB, European Commission, ESMA | Call for nominations (due 27 Nov 2026) to an industry-chaired European Tokenisation Standards Group, with the three as observers, to develop common standards and a compliance-monitoring framework ([ESMA](https://www.esma.europa.eu/press-news/esma-news/eu-seeks-nominations-stakeholder-group-tokenisation-standards-finance)) |
+| 23 Nov 2026 | Franklin Templeton | Franklin OnChain Euro Liquidity Fund: a Luxembourg UCITS short-term LVNAV money market fund aiming at a EUR 1 NAV, with ownership and transfers between approved wallets recorded on Franklin's Benji platform; retail in Austria, France, Germany, Luxembourg, the Netherlands, Portugal and Spain, institutional in Italy and Switzerland ([Franklin Templeton](https://www.franklintempleton.lu/press-releases/news-room/2026/franklin-templeton-launches-tokenised-euro-money-market-fund)); see [[comparisons/buidl-precedent|BUIDL and other tokenized fund precedents]] |
 | 24 Nov 2026 | ECB | Tokenisation Reference Model (TRM), a discussion framework, not a binding rulebook, feeding the Standards Group: legal, governance, semantic, operational and infrastructural domains; five target capabilities (interoperability, transferability, portability, controllability, composability); the November 2026 paper *Introduction to the ECB Tokenisation Reference Model* adds three clusters and eight standardisation layers ([ECB news](https://www.ecb.europa.eu/press/intro/news/html/ecb.mipnews261124.en.html); [TRM paper](https://www.ecb.europa.eu/pub/pdf/other/ecb.introproposalTRM2026.en.pdf)) |
 
 ## United Kingdom
@@ -244,3 +258,7 @@ Public originals for the facts on this page.
 - <https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox/digital-securities-sandbox-dashboard>
 - <https://www.euroclear.com/newsandinsights/en/press/2026/mr-35-euroclear-and-lch-pilot-out-of-hours-collateral-mobility-through-tokenisation.html>
 - <https://investors.securitize.io/news/news-details/2026/Securitize-and-Finstreet-Announce-Strategic-Partnership-to-Expand-Access-to-Tokenized-Capital-Markets/default.aspx>
+- <https://www.europarl.europa.eu/news/en/press-room/20261204IPR49246/economics-committee-backs-eu-level-supervision-for-and-integration>
+- <https://www.franklintempleton.lu/press-releases/news-room/2026/franklin-templeton-launches-tokenised-euro-money-market-fund>
+- <https://en.paperjam.lu/article/franklin-templeton-launches-a-tokenised-money-market-fund-in-euros>
+- <https://www.euroclear.com/newsandinsights/en/press/2026/mr-37-bdf-and-euroclear-bring-tokenised-commercial-paper-into-live-market-use.html>

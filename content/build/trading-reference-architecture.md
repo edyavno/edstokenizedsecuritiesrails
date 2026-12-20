@@ -4,7 +4,7 @@ type: build
 description: This reference architecture shows how a tokenized stock trading system fits together, from investor onboarding to updating the official record.
 tags:
 - build
-last_checked: '2026-12-11'
+last_checked: '2026-12-14'
 sources:
 - https://www.sec.gov/files/rules/exorders/2026/34-106402.pdf
 - https://eips.ethereum.org/EIPS/eip-3643
@@ -57,6 +57,8 @@ sources:
 - https://www.nasdaq.com/press-release/nasdaq-launch-issuer-centric-venue-tokenized-equities-2026-12-10
 - https://www.nasdaq.com/products/digital-liquidity-networks/latitude-ats
 - https://alpaca.markets/blog/short-to-mint-itn-weekend-liquidity/
+- https://www.globenewswire.com/news-release/2026/12/11/3419925/0/en/fairmint-s-open-nft-standard-for-finance-wins-approval-from-canton-super-validators.html
+- https://docs.digitalasset.com/registry/features/allowlist
 ---
 
 This reference architecture shows how a tokenized stock trading system fits together, from investor onboarding to updating the official record.
@@ -247,6 +249,7 @@ Terms: [[concepts/glossary#transfer-agent|transfer agent]] · [[concepts/glossar
 3. **Trade:** the venue is separate. TSV LLC runs a permissioned pool on the Tradecraft AMM; on 4 Nov a buyer bought from the seller with a pool liquidity provider, settled atomically on Canton (size and price not disclosed). See [[platforms-venues/tsv-llc|TSV LLC]].
 4. **Transfer-agent powers:** record, correct, freeze or stop, reverse or cancel, and produce a true copy of the master record ([Fairmint letter](https://www.sec.gov/comments/S7-2026-30/s7202630-1120639-3987647.pdf), its proposed definition of "exclusive control").
 5. **Lost key:** "Lose it, and the transfer agent can verify it's you & restore your shares" ([Joris Delanoue on X](https://x.com/Joris_DLN/status/2116483159587992022), attributed); "A lost or compromised key should not change who owns the security" (Fairmint letter).
+6. **Proof in a wallet (planned):** CIP-0133, approved by Canton's Super Validators on 8 Dec 2026, would let Fairmint TA give holders a wallet-viewable proof of ownership to share with lenders. The register stays the record; the release gives no go-live date ([Fairmint release](https://www.globenewswire.com/news-release/2026/12/11/3419925/0/en/fairmint-s-open-nft-standard-for-finance-wins-approval-from-canton-super-validators.html); [[infrastructure/fairmint|Fairmint]]).
 
 The SEC's transfer agent proposal would add a holder name and mailing address baseline, which Coinbase opposes ([Coinbase letter](https://www.sec.gov/comments/S7-2026-30/s7202630-1119719-3983946.pdf)).
 
@@ -345,7 +348,7 @@ See [[infrastructure/broadridge|Broadridge]] (including its "first US platform" 
 **Allowlists and transfer approvals**
 | Who | Control |
 |---|---|
-| DA Registry (Canton) | Allowlists, blocklists and transfer approvals tied to external KYC and AML providers; "more than 30 issuers and tokenization platforms" (company claim) ([Digital Asset](https://blog.digitalasset.com/press-release/openassets-and-digital-asset-partner)) |
+| DA Registry (Canton) | Allowlists, blocklists and transfer approvals tied to external KYC and AML providers; "more than 30 issuers and tokenization platforms" (company claim) ([Digital Asset](https://blog.digitalasset.com/press-release/openassets-and-digital-asset-partner)). Its docs (undated, read 14 Dec 2026): credential rules set per instrument decide who may hold, receive, transfer, mint or redeem; the protocol checks credentials before a transaction executes; administration can be delegated to compliance providers ([DA Registry docs](https://docs.digitalasset.com/registry/features/allowlist)) |
 | OKXICE TSV | Operations team adds and removes wallets and can pause pools with a single-signature admin key; upgrades, new pools and liquidity withdrawals need multi-signature ([OKXICE notice, 5 Nov](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf)) |
 | Fairmint (CNTN) | Transfer agent runs the allow list of verified holders and wallets |
 | [[platforms-venues/formation-securities\|Formation Securities]] | Solana Token-2022 transfer hooks (9 Nov 2026 notice); the hook doesn't change pricing, ticks or trade size ([Formation notice](https://www.formationsecurities.com/notice.pdf)) |
@@ -407,3 +410,5 @@ Public originals for the facts on this page.
 - <https://www.nasdaq.com/press-release/nasdaq-launch-issuer-centric-venue-tokenized-equities-2026-12-10>
 - <https://www.nasdaq.com/products/digital-liquidity-networks/latitude-ats>
 - <https://alpaca.markets/blog/short-to-mint-itn-weekend-liquidity/>
+- <https://www.globenewswire.com/news-release/2026/12/11/3419925/0/en/fairmint-s-open-nft-standard-for-finance-wins-approval-from-canton-super-validators.html>
+- <https://docs.digitalasset.com/registry/features/allowlist>

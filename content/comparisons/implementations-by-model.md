@@ -3,7 +3,7 @@ title: Implementations compared by model
 type: comparison
 tags:
 - comparisons
-last_checked: '2026-12-02'
+last_checked: '2026-12-17'
 sources:
 - https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities
 - https://docs.dinari.com/docs/us
@@ -58,6 +58,11 @@ sources:
 - https://www.bitget.com/price/anthropic-tokenized-stock-reality
 - https://cdn.robinhood.com/assets/robinhood/legal/rhj_base_prospectus_supplement_09_november_2026.pdf
 - https://x.com/RobinhoodCrypto/status/2127817905492443285
+- https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526
+- https://www.wisdomtree.com/onchain/insights/blog/no-action-letter-for-tokenized-etfs
+- https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826
+- https://xstocks.fi/xpo
+- https://ir.wisdomtree.com/news-events/press-releases/detail/821/wisdomtree-privy-and-tempo-bring-tokenized-money-market
 description: This comparison groups tokenized stock projects by legal model in one table, including what a holder can redeem each token into.
 ---
 
@@ -122,7 +127,14 @@ Under the [[concepts/legal-taxonomy|SEC staff taxonomy]], that is a custodial se
 
 **Permissioned at the edges, open in the middle (announced design).** Exposure on Solana, announced 16 Nov 2026 by [[issuers/superstate-opening-bell|Superstate]], Formation and Corda, gates only minting and burning to authorized non-US persons; once minted, the tokens move permissionlessly in Solana DeFi. That differs from the issuer-sponsored rows above, where holders themselves must be approved. Its disclaimer says holders have no claim on the backing asset, the issuer or Superstate. No Exposure Token was live as of the announcement ([Superstate](https://superstate.com/newsroom/superstate-formation-and-corda-join-forces-to-launch-exposure-the-official-solana-rwa-launchpad); [Exposure](https://exposuretokens.com/)).
 
+**One fund share, two recordkeeping formats (SEC staff no-action letter, 15 Dec 2026).** For a planned [[issuers/wisdomtree|WisdomTree]] ETF, SEC staff accepted tokenized shares and DTC-held shares as one class ([SEC staff letter](https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526)). WisdomTree describes it as an issuer-sponsored model in which "the token is the fund share itself" ([WisdomTree](https://www.wisdomtree.com/onchain/insights/blog/no-action-letter-for-tokenized-etfs)), so it sits with the natively issued rows, for a fund rather than a single stock.
+
 For a five-product view by legal claim, eligibility and redemption, see [[comparisons/tokenized-stocks-compared|Tokenized stocks compared]].
+
+**December 2026 model additions (not yet all live):**
+- **Equiniti Digital Share Bridge (issuer-sponsored reformatting, planned early 2027):** SEC Corp Fin staff Section 5 no-action relief (18 Dec 2026) allows two-way reformatting between DTC-held shares (parked in an issuer treasury sub-account at a DTC-participant custodian, capped at 20% of DTC-held shares) and issuer-register tokens without DRS; same security, identical rights, same holder ([SEC staff response](https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826); [[concepts/issuer-sponsored-token-coalition|Coalition]]).
+- **Payward / Kraken xPO (private-market wrapped debt, pre-launch, targeted Jan 2027):** Bermuda SPV debt obligations backed 1:1 by private-company shares; economic exposure only, no voting or pre-IPO redemption, non-US ([xStocks xPO](https://xstocks.fi/xpo); [[issuers/xstocks-backed|xStocks]]).
+- **WisdomTree WTGXX on Tempo (native registered fund token, live 16 Dec 2026):** SEC-registered money market fund issued natively as a TIP-20 token on Tempo with token-layer permissioning, distributed via Privy's Earn API alongside stablecoin payments ([WisdomTree](https://ir.wisdomtree.com/news-events/press-releases/detail/821/wisdomtree-privy-and-tempo-bring-tokenized-money-market); [[issuers/wisdomtree|WisdomTree]]).
 
 ## How were Anthropic's tokenized products built? (IPO day, 19 Nov 2026)
 
@@ -211,3 +223,8 @@ Public originals for the facts on this page.
 - <https://www.bitget.com/spotlight/ipo-prime>
 - <https://www.bitget.com/price/anthropic-tokenized-stock-reality>
 - <https://cdn.robinhood.com/assets/robinhood/legal/rhj_base_prospectus_supplement_09_november_2026.pdf>
+- <https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526>
+- <https://www.wisdomtree.com/onchain/insights/blog/no-action-letter-for-tokenized-etfs>
+- <https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826>
+- <https://xstocks.fi/xpo>
+- <https://ir.wisdomtree.com/news-events/press-releases/detail/821/wisdomtree-privy-and-tempo-bring-tokenized-money-market>
