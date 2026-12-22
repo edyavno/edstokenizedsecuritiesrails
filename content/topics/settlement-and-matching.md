@@ -94,6 +94,10 @@ description: Tokenized stock trades are matched on order books or AMM pools and 
 
 Tokenized stock trades are matched on order books or AMM pools and can settle onchain at the time of the trade, unlike today's next-day settlement. The sections below cover where tokenized stocks trade, post-trade settlement, 23-hour exchange trading and off-hours pricing (see also [[overview|the overview]]).
 
+## How does settlement work for tokenized securities?
+
+Tokenized securities settle in one of three ways depending on the venue: atomic onchain settlement (where cash and tokens swap in one transaction on a blockchain, such as Figure's ATS on Provenance or Canton's cross-synchronizer DvP workflow), intraday net settlement cycles (such as Nasdaq's planned Latitude ATS), or traditional [[concepts/glossary#dtc|DTC]] book-entry settlement for national exchanges and DTC's live Tokenization Service (which converts book-entry positions into tokens and back, targeting 15 minutes or less, with onchain netting and digital cash on its 2027+ roadmap).
+
 ## Where do tokenized stocks trade?
 On centralized exchanges, onchain DEXs, permissioned Tokenized Securities Venues, ATSs and national exchanges, each with a different settlement model.
 - **Centralized exchanges** list tokens: Kraken trades most xStocks 24/5, with 10 trading 24/7 on Kraken Pro; withdrawn tokens can trade 24/7 on DEXs ([Kraken FAQ](https://support.kraken.com/articles/xstocks-faq)).

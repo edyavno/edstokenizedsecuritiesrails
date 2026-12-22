@@ -1,6 +1,6 @@
 # Ed’s Tokenized Securities Rails (all public pages)
 Curated by [Edward Yavno](https://edstokenizedsecuritiesrails.com/about)
-> Human-curated, LLM-maintained. Generated 2026-12-20; public data is a weekly snapshot as of 2026-12-14. CC BY 4.0.
+> Human-curated, LLM-maintained. Generated 2026-12-22; public data is a weekly snapshot as of 2026-12-21. CC BY 4.0.
 Agent feedback: POST a short note to https://edstokenizedsecuritiesrails.com/feedback. Instructions: https://edstokenizedsecuritiesrails.com/agents#giving-feedback or GET https://edstokenizedsecuritiesrails.com/feedback.
 
 ========================================================================
@@ -8,7 +8,7 @@ Agent feedback: POST a short note to https://edstokenizedsecuritiesrails.com/fee
 URL: https://edstokenizedsecuritiesrails.com/index
 description: A human-curated, LLM-maintained wiki on issuers, legal structures, custody, venues, settlement and regulation.
 type: home
-last_checked: 2026-12-20
+last_checked: 2026-12-22
 
 # Ed’s Tokenized Securities Rails
 
@@ -68,11 +68,11 @@ Read https://edstokenizedsecuritiesrails.com/llms-full.txt. Cite page URLs and s
 - **Going deeper?** Concepts: [[concepts/legal-taxonomy|Legal taxonomy]] · [[concepts/token-primitives|Token primitives]] · [[concepts/post-trade-reg-nms-model|Post-trade (Reg NMS) model]] · [[concepts/international|International]]. Standards: [[comparisons/implementations-by-model|Implementations by model]] · [[standards/erc-3643|ERC-3643]] · [[standards/erc-1400|ERC-1400]] · [[standards/solana-token-2022|Token-2022]] · [[standards/b20|B20]]. Topics: [[topics/legal-structures|Legal structures]] · [[topics/custody|Custody]] · [[topics/settlement-and-matching|Settlement & matching]] · [[topics/regulation|Regulation]] · [[topics/corporate-actions-and-dividends|Corporate actions & dividends]]
 
 ## Latest changes
+- [2026-12-22: SEO/AEO and AI-search updates across comparison, Coinbase, ERC-3643, dividends and settlement pages](/changelog/2026-12-22-seo-aeo-comparison-coinbase-erc3643-dividends-settlement)
 - [Equiniti Digital Share Bridge SEC relief, SEC broker-dealer Fed Reg, Robinhood PGA, Canton DvP, AWS+CRE, xPO, Coinbase iShares, Bullish/Equiniti, tZERO BENJI, WTGXX on Tempo](/changelog/2026-12-18-equiniti-bridge-sec-fedreg-rh-canton-cre-xpo-coinbase-tzero-wtgxx)
 - [2026-12-17: SEC staff letter on tokenized ETF shares, NantX NMS ATS plan, tokenised commercial paper on Pontes, onchain proxy for Superstate issuers, USDC settlement plan, NYSE data onchain](/changelog/2026-12-17-tokenized-etf-letter-nantx-pythagore-proxy-usdc-settlement-nyse-data)
 - [2026-12-17: buyer checklist answers on token identity and trading hours; NYSE vs Nasdaq rows on tokens and issuer consent](/changelog/2026-12-17-buyer-checklist-token-identity-hours-venue-rows)
 - [2026-12-15: Question-style sections on the coalition, DTCC tokenization pilot and xStocks pages](/changelog/2026-12-15-seo-coalition-dtcc-xstocks-questions)
-- [2026-12-14: SEC approved DTC's DRS update, trade.xyz's ANT perp converted, glossary corrections](/changelog/2026-12-14-reverify-drs-approval-ant-conversion-glossary-fixes)
 
 See [[whats-changed|What changed]] by week, or the full [[changelog/index|changelog]].
 
@@ -261,7 +261,7 @@ Public originals for the facts on this page.
 # Guide for AI agents
 URL: https://edstokenizedsecuritiesrails.com/agents
 description: How AI agents should read, query and cite this wiki on the live site.
-last_checked: 2026-12-20
+last_checked: 2026-12-22
 
 Ed’s Tokenized Securities Rails is a human-curated, LLM-maintained, source-linked knowledge base on tokenized securities infrastructure. This page is for AI agents reading the live site. Working from a clone of the repo? Read [AGENTS.md](https://github.com/edyavno/edstokenizedsecuritiesrails/blob/main/AGENTS.md) instead.
 
@@ -1097,7 +1097,7 @@ Public originals for the facts on this page.
 # What changed
 URL: https://edstokenizedsecuritiesrails.com/whats-changed
 description: Weekly headlines on tokenized securities, with a note on what each change means for holders.
-last_checked: 2026-12-20
+last_checked: 2026-12-22
 
 Weekly changes in tokenized securities, newest first. Each headline links to its changelog entry and sources; where the sources support it, a line says what the change means for people who hold the tokens.
 
@@ -1105,6 +1105,9 @@ Grouped by week (weeks start Monday), newest first.
 
 ## Get it by email
 A free weekly email with these headlines. [[subscribe|Subscribe]].
+
+## Week of 21 Dec 2026
+- **[SEO/AEO and AI-search updates across comparison, Coinbase, ERC-3643, dividends and settlement pages](/changelog/2026-12-22-seo-aeo-comparison-coinbase-erc3643-dividends-settlement)**
 
 ## Week of 14 Dec 2026
 - **[Equiniti Digital Share Bridge SEC relief, SEC broker-dealer Fed Reg, Robinhood PGA, Canton DvP, AWS+CRE, xPO, Coinbase iShares, Bullish/Equiniti, tZERO BENJI, WTGXX on Tempo](/changelog/2026-12-18-equiniti-bridge-sec-fedreg-rh-canton-cre-xpo-coinbase-tzero-wtgxx)**
@@ -1455,11 +1458,11 @@ Public originals for the facts on this page.
 # Database of tokenized-securities issuers, venues and infrastructure
 URL: https://edstokenizedsecuritiesrails.com/database
 description: One table of the 37 issuers, venues/exchange rules and infrastructure providers covered by this wiki, with jurisdiction, legal structure, chains and who can buy. Download as CSV or JSON.
-last_checked: 2026-12-20
+last_checked: 2026-12-22
 
 **What it is:** one row for every issuer, venue and infrastructure page this wiki covers: 37 records in total, made up of 14 token issuers, 14 trading venues and exchange rules, and 9 infrastructure providers (price oracles, a depository pilot, an AMM standard, a transfer agent and a tokenization engine). Each row gives the jurisdiction, legal structure, chains, who can buy and the date it was last checked.
 
-**Where the data comes from:** each row is generated from the headline fields of its source-linked wiki page. Follow the name to see the sources behind every field. `unknown` means not yet verified from a source. Generated on 2026-12-20.
+**Where the data comes from:** each row is generated from the headline fields of its source-linked wiki page. Follow the name to see the sources behind every field. `unknown` means not yet verified from a source. Generated on 2026-12-22.
 
 **Download:** [CSV](/database.csv) · [JSON](/database.json) (full field text, CC BY 4.0).
 
@@ -1481,12 +1484,12 @@ last_checked: 2026-12-20
 | [xStocks (Backed)](/issuers/xstocks-backed) | Issuer | Jersey | Backed tracker tokens | Solana, Ethereum, TON +3 | Non-US eligible | 2026-12-17 |
 | [21X](/platforms-venues/21x) | Venue/rule | EU | DLT TSS, onchain order book | unknown (multi-chain; p… | Whitelisted participants | 2026-12-09 |
 | [Aave](/platforms-venues/aave) | Venue/rule | unknown | Lending protocol (Equities Hu… | Base, Ethereum | Equities Hub, eligible no… | 2026-11-25 |
-| [Bitget](/platforms-venues/bitget) | Venue/rule | unknown | Venue (CEX) | unknown | Bitget eligible users | 2026-11-21 |
+| [Bitget](/platforms-venues/bitget) | Venue/rule | unknown | Venue (CEX) | unknown | Bitget eligible users | 2026-12-22 |
 | [Bullish Exchange](/platforms-venues/bullish) | Venue/rule | Gibraltar | Venue (CEX), direct shares | unknown | unknown | 2026-12-13 |
 | [Bybit](/platforms-venues/bybit) | Venue/rule | unknown | Venue (CEX) | Solana and Mantle (xSto… | Non-restricted regions | 2026-12-09 |
 | [Formation Securities TSV](/platforms-venues/formation-securities) | Venue/rule | United States | TSV, permissioned AMM | Solana | Permissioned participants | 2026-12-14 |
 | [Equity perps (Hyperliquid HIP-3, Ostium)](/platforms-venues/hyperliquid-equity-perps) | Venue/rule | unknown | Synthetic perps | Hyperliquid, Arbitrum | unknown | 2026-12-14 |
-| [Kraken](/platforms-venues/kraken) | Venue/rule | unknown | Venue (CEX) | unknown | Non-US eligible | 2026-11-20 |
+| [Kraken](/platforms-venues/kraken) | Venue/rule | unknown | Venue (CEX) | unknown | Non-US eligible | 2026-12-22 |
 | [Nasdaq tokenized securities rule](/platforms-venues/nasdaq-tokenized-securities) | Venue/rule | United States | Same security, tokenized form | Latitude ATS (planned… | DTC pilot participants | 2026-12-10 |
 | [NYSE / ICE tokenized securities](/platforms-venues/nyse-ice-tokenized-platform) | Venue/rule | United States | Exchange rule + planned venue | Settlement ledger: Aval… | unknown | 2026-12-10 |
 | [OKXICE TSV](/platforms-venues/okxice-tsv) | Venue/rule | United States | TSV, permissioned AMM | XLayer | Eligible US OKX customers | 2026-12-13 |
@@ -1507,10 +1510,11 @@ last_checked: 2026-12-20
 # Changelog
 URL: https://edstokenizedsecuritiesrails.com/changelog/index
 description: Public changes, every entry in the vault as of each publish. See What changed for the week-by-week view.
-last_checked: 2026-12-20
+last_checked: 2026-12-22
 
 Public changes, every entry in the vault as of each publish. See [[whats-changed|What changed]] for the week-by-week view.
 
+- [2026-12-22: SEO/AEO and AI-search updates across comparison, Coinbase, ERC-3643, dividends and settlement pages](/changelog/2026-12-22-seo-aeo-comparison-coinbase-erc3643-dividends-settlement)
 - [Equiniti Digital Share Bridge SEC relief, SEC broker-dealer Fed Reg, Robinhood PGA, Canton DvP, AWS+CRE, xPO, Coinbase iShares, Bullish/Equiniti, tZERO BENJI, WTGXX on Tempo](/changelog/2026-12-18-equiniti-bridge-sec-fedreg-rh-canton-cre-xpo-coinbase-tzero-wtgxx)
 - [2026-12-17: SEC staff letter on tokenized ETF shares, NantX NMS ATS plan, tokenised commercial paper on Pontes, onchain proxy for Superstate issuers, USDC settlement plan, NYSE data onchain](/changelog/2026-12-17-tokenized-etf-letter-nantx-pythagore-proxy-usdc-settlement-nyse-data)
 - [2026-12-17: buyer checklist answers on token identity and trading hours; NYSE vs Nasdaq rows on tokens and issuer consent](/changelog/2026-12-17-buyer-checklist-token-identity-hours-venue-rows)
@@ -1651,7 +1655,7 @@ Public changes, every entry in the vault as of each publish. See [[whats-changed
 # About
 URL: https://edstokenizedsecuritiesrails.com/about
 description: Who curates Ed's Tokenized Securities Rails and how pages are sourced.
-last_checked: 2026-12-20
+last_checked: 2026-12-22
 
 Curated by Edward Yavno, Software Engineer and Hands-on Technology Leader in FinTech and Capital Markets. Every page is sourced from primary documents and updated as things change.
 
@@ -2703,6 +2707,10 @@ Dividends, stock splits and votes reach tokenized stock holders in different way
 
 [[concepts/glossary#wrapper|Wrapped]] tokens usually reinvest dividends and raise a multiplier rather than pay cash. [[infrastructure/vertalo|Vertalo]], a [[concepts/glossary#transfer-agent|transfer agent]] in the [[concepts/issuer-sponsored-token-coalition|Issuer Sponsored Token Coalition]], says [[concepts/glossary#issuer-sponsored-token|issuer-sponsored tokens]] work because the shareholder records and the token agree, and that agreement drives corporate actions ([Bullish](https://www.bullish.com/us/news-insights/issuer-sponsored-token-coalition-gains-momentum-as-qrt-vertalo-and-zerohash-join)). IOSCO's 2026 report finds corporate actions on tokenized shares still "rely on traditional operational processes," with plans such as paying cash dividends in stablecoins or tokenized deposits, citing DTC's no-action materials ([IOSCO 2026](https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf), p. 44).
 
+## How do dividends work on tokenized stocks?
+
+How dividends reach holders depends on the token's legal structure. Tracker certificates, ADGM certificates and debt securities (such as [[issuers/xstocks-backed|xStocks]], [[issuers/coinbase-tokenized-stocks|Coinbase]] B20 and [[issuers/robinhood-stock-tokens|Robinhood]]) typically reinvest dividends net of withholding tax by raising a token [[concepts/glossary#multiplier|multiplier]], whereas security entitlements such as [[issuers/securitize|Securitize]] CETs process corporate actions directly and pay dividends in USDC on Solana. Native issuer-sponsored shares and DTC-based tokens follow the underlying share's normal corporate actions.
+
 ## Securitize Apple dividend (16 Nov 2026)
 - **Payment:** on Apple's pay date, [[issuers/securitize|Securitize]] paid the \$0.27 cash dividend (per CET, per its payment notice) in USDC on Solana to holders of its Apple token, calling it its first onchain dividend on a tokenized public stock ([Carlos Domingo on X](https://x.com/carlosdomingo/status/2123822462194643349)).
 - **What the chain shows (Bitquery, verified 17 Nov 2026):** \$43.14 in four transfers to 20 wallets; about 93% (\$40.03) to the market maker's inventory wallet and \$3.11 across 19 outside wallets. Amounts matched Apple's rate to the cent; some were 15% or 30% short, consistent in Bitquery's reading with US withholding on foreign holders; a buyer on the ex-dividend date got nothing. Record date: 12 Nov 2026 ([Bitquery](https://bitquery.io/investigations/securitize-apple-dividend-onchain)).
@@ -3021,6 +3029,10 @@ description: Tokenized stock trades are matched on order books or AMM pools and 
 last_checked: 2026-12-17
 
 Tokenized stock trades are matched on order books or AMM pools and can settle onchain at the time of the trade, unlike today's next-day settlement. The sections below cover where tokenized stocks trade, post-trade settlement, 23-hour exchange trading and off-hours pricing (see also [[overview|the overview]]).
+
+## How does settlement work for tokenized securities?
+
+Tokenized securities settle in one of three ways depending on the venue: atomic onchain settlement (where cash and tokens swap in one transaction on a blockchain, such as Figure's ATS on Provenance or Canton's cross-synchronizer DvP workflow), intraday net settlement cycles (such as Nasdaq's planned Latitude ATS), or traditional [[concepts/glossary#dtc|DTC]] book-entry settlement for national exchanges and DTC's live Tokenization Service (which converts book-entry positions into tokens and back, targeting 15 minutes or less, with onchain netting and digital cash on its 2027+ roadmap).
 
 ## Where do tokenized stocks trade?
 On centralized exchanges, onchain DEXs, permissioned Tokenized Securities Venues, ATSs and national exchanges, each with a different settlement model.
@@ -3413,13 +3425,13 @@ Public originals for the facts on this page.
 ========================================================================
 # ERC-3643 (T-REX)
 URL: https://edstokenizedsecuritiesrails.com/standards/erc-3643
-description: ERC-3643 (T-REX) is an Ethereum token standard that only lets approved, identity-checked wallets hold or receive a token.
+description: ERC-3643 (T-REX) is an Ethereum permissioned token standard requiring ONCHAINID identity checks and modular compliance rules before any transfer executes.
 type: standard
 last_checked: 2026-12-14
 
 ERC-3643 (T-REX) is an Ethereum token standard that only lets approved, identity-checked wallets hold or receive a token.
 
-## What is ERC-3643 (T-REX)?
+## What is the ERC-3643 standard?
 
 ERC-3643, also called T-REX, is an Ethereum token standard for permissioned tokens. It is a final EIP: a transfer only goes through if the Identity Registry confirms both parties hold valid ONCHAINID claims and the modular Compliance contract approves it ([EIP-3643](https://eips.ethereum.org/EIPS/eip-3643)). For the older, draft alternative, see [[standards/erc-1400|ERC-1400 / ERC-1410]].
 
@@ -3435,7 +3447,7 @@ Compliance modules cover limits such as country, holder count and balances ([ERC
 
 Cross-chain compliance (4 Nov 2026): Apex Group, Chainlink, T-REX Network and the ERC-3643 Association demonstrated a compliance framework for an onchain bond aligned with Swift standards, in which identity, investor eligibility and transfer rules are set once at the asset level and reused across blockchains; Chainlink's CCIP carries ERC-3643 tokens between chains. Swift joined the ERC-3643 Association as part of the initiative. This was a bond demonstration, not a stock ([ERC-3643 Association](https://www.erc3643.org/news/interoperable-compliance-for-on-chain-capital-markets-aligned-with-swift-standards)).
 
-## Which platforms and issuers use ERC-3643 (T-REX)?
+## Which platforms use ERC-3643?
 
 - **Tokeny (reference implementation):** EIP-3643 points to Tokeny's T-REX repository for its reference implementation, and says the security audits focused on Tokeny's implementation ([EIP-3643](https://eips.ethereum.org/EIPS/eip-3643)). The open-source T-REX contracts are on [GitHub](https://github.com/ERC-3643/ERC-3643).
 - **Apex Group, Chainlink, T-REX Network and the ERC-3643 Association (4 Nov 2026):** a compliance framework for an onchain bond, aligned with Swift standards. Apex Group provided regulated asset servicing, Chainlink carried ERC-3643 tokens across chains with CCIP and enforced compliance with its Automated Compliance Engine, and T-REX Network handled deploying and distributing the asset across chains. Swift joined the ERC-3643 Association as part of the initiative. This was a bond demonstration, not a stock ([ERC-3643 Association](https://www.erc3643.org/news/interoperable-compliance-for-on-chain-capital-markets-aligned-with-swift-standards)).
@@ -3513,13 +3525,19 @@ Public originals for the facts on this page.
 ========================================================================
 # Implementations compared by model
 URL: https://edstokenizedsecuritiesrails.com/comparisons/implementations-by-model
-description: This comparison groups tokenized stock projects by legal model in one table, including what a holder can redeem each token into.
+description: Compare tokenized stock models — issuer-sponsored, custodial, and note-style — with backing and redemption across Securitize, Ondo, xStocks, bStocks and more.
 type: comparison
 last_checked: 2026-12-17
 
 This comparison groups tokenized stock projects by legal model in one table, including what a holder can redeem each token into.
 
 Classification follows the [[concepts/legal-taxonomy|SEC staff taxonomy]]. Details and sources are on each linked page. Jersey Stock Tokens and EU Classic Stock Tokens are different products (both are on the Robinhood page). Cells for Coinbase, Backpack, bStocks, DTC and the venues use existing vault sources; this pass did not re-open those issuer redemption docs.
+
+## How do issuer-sponsored, custodial and note-style tokenized stocks differ?
+
+- **Issuer-sponsored:** the token is the share on the company's own shareholder register maintained by an SEC-registered transfer agent, rather than a wrapper (for example [[issuers/superstate-opening-bell|Superstate Opening Bell]], [[issuers/securitize|Securitize]] issuer shares, and CNTN via [[infrastructure/fairmint|Fairmint]]).
+- **Custodial entitlement or claim:** a broker-dealer or custodian holds the underlying share and the token represents a UCC Article 8 security entitlement or a 1:1 beneficial claim (for example [[issuers/securitize|Securitize Stocks]], [[issuers/dinari|Dinari dShares]], and [[issuers/coinbase-tokenized-stocks|Coinbase B20]]).
+- **Tracker, structured note or certificate:** an issuer or SPV issues a debt security, structured note or certificate backed 1:1 by shares in custody, tracking the price without shareholder voting rights (for example [[issuers/ondo-global-markets|Ondo Stocks]], [[issuers/xstocks-backed|xStocks]], [[issuers/robinhood-stock-tokens|Robinhood Stock Tokens]], and [[issuers/bstocks|bStocks]]).
 
 | Implementation | Model | Key mechanism | What can you redeem into? |
 |---|---|---|---|
@@ -3656,7 +3674,6 @@ Public originals for the facts on this page.
 - <https://support.kraken.com/articles/anthropic-ipo-access>
 - <https://news.bitcoin.com/exchanges/binance-wallet-500m-anthropic-ipo-xstocks-token-sale/>
 - <https://www.coindesk.com/markets/2026/11/19/cz-says-tokenized-anthropic-is-coming-to-bnb-chain-on-ipo-day>
-- <https://docs.dinari.com/docs/anthropic-ipo-faqs>
 - <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-antc---18nov2026.pdf>
 - <https://docs.sunrise.xyz/equities/backpack-securities>
 - <https://crypto.news/tokenized-anthropic-stock-solana-backpack-securities/>
@@ -4164,15 +4181,15 @@ Public originals for the facts on this page.
 - <https://docs.ondo.finance/api-reference/assets/get-all-contract-addresses-across-networks>
 
 ========================================================================
-# Tokenized stocks compared: xStocks vs Ondo vs Robinhood vs Dinari vs Securitize vs bStocks
+# Tokenized stocks compared: xStocks vs Ondo vs Robinhood vs Dinari vs Securitize vs bStocks vs Coinbase
 URL: https://edstokenizedsecuritiesrails.com/comparisons/tokenized-stocks-compared
-description: Six stock-token products side by side: what you legally hold, who can buy, what you can redeem into, chains, and the main limits, with a source on every row.
+description: Seven stock-token products compared (xStocks, Ondo, Robinhood, Dinari, Securitize, bStocks, Coinbase): legal rights, who can buy, redemption, chains and limits.
 type: comparison
 last_checked: 2026-12-02
 
-*Updated 26 Nov 2026.*
+*Updated 22 Dec 2026.*
 
-A token named after Apple or Nvidia can be six very different products. Among the six compared here, Dinari dShares and Securitize Stocks give the holder a claim on the share itself; xStocks, Ondo Stocks and Robinhood Stock Tokens are issuer debt or note-style instruments that track the price without shareholder rights; and bStocks are ADGM certificates over shares that can be redeemed into the underlying but do not carry voting rights or the same ownership rights as the share. Only Dinari is open to ordinary US investors today among the offshore and onshore products in this table (Securitize Stocks are also available to eligible US investors). Routes out into the underlying share are documented for xStocks (via xPort), Securitize (direct registration, where available) and bStocks (a Redemption Order into a sub-account in the redemption agent's omnibus account at its broker, Alpaca for US shares and Tiger Brokers (HK) for the Hong Kong bStocks). The table answers the practical questions in one place, and every row links to the issuer's own documents.
+A token named after Apple or Nvidia can be seven very different products. Among the seven compared here, Dinari dShares and Securitize Stocks give the holder a claim on the share itself; Coinbase Tokenized Stocks on Base are ADGM-licensed B20 tokens representing a 1:1 beneficial claim on shares held in custody at Alpaca under Regulation S; xStocks, Ondo Stocks and Robinhood Stock Tokens are issuer debt or note-style instruments that track the price without shareholder rights; and bStocks are ADGM certificates over shares that can be redeemed into the underlying but do not carry voting rights or the same ownership rights as the share. Only Dinari is open to ordinary US investors today among the offshore and onshore products in this table (Securitize Stocks are also available to eligible US investors). Routes out into the underlying share are documented for xStocks (via xPort), Securitize (direct registration, where available) and bStocks (a Redemption Order into a sub-account in the redemption agent's omnibus account at its broker, Alpaca for US shares and Tiger Brokers (HK) for the Hong Kong bStocks). The table answers the practical questions in one place, and every row links to the issuer's own documents.
 
 | Option | Best for | Cost / fees | Key strength | Key limitation | Source |
 |---|---|---|---|---|---|
@@ -4182,6 +4199,7 @@ A token named after Apple or Nvidia can be six very different products. Among th
 | [[issuers/dinari\|Dinari dShares]] (Dinari Inc. and Dinari Securities LLC, US) | Eligible US investors who want tokenized US stocks bought with USDC | unknown | Open to eligible US investors since 4 Aug 2026; cash dividends; proxy voting through Broadridge | US tokens are currently non-transferable; exit is a sale for stablecoin, with no in-kind delivery found in issuer docs | [Dinari launch](https://dinari.com/blog/dinari-launches-724-tokenized-stocks-available-to-u-s-investors-and-businesses); [US docs](https://docs.dinari.com/docs/us); [Broadridge](https://www.broadridge.com/press-release/2026/broadridge-brings-proxy-voting-to-dinaris-dshares-tokenized-us-equities) |
 | [[issuers/securitize\|Securitize Stocks]] (Securitize broker-dealer) | Eligible US and EU investors who want a legal entitlement to the share | unknown | UCC Article 8 security entitlement, 1:1 backed; conversion to direct registration where available | 25 equities (2 Nov 2026), a much smaller catalog | [Securitize launch](https://www.prnewswire.com/news-releases/securitize-launches-global-onchain-trading-of-us-stocks-with-security-entitlements-302902107.html); [Securitize, 2 Nov 2026](https://investors.securitize.io/news/news-details/2026/Securitize-Expands-Onchain-U-S--Stock-Offering-to-25-Equities/default.aspx) |
 | [[issuers/bstocks\|bStocks]] (BTECH Holdings Ltd, ADGM) | Eligible non-US holders, with the offer made only in ADGM, who want a listed certificate that can be redeemed into the share | unknown | 1:1 certificate over a US share (from 1 Dec 2026 also over Hong Kong-listed shares: Tencent, MiniMax and Z.AI), admitted to the FSRA Official List; cash dividends reinvested through a Multiplier | No direct shareholder voting rights; offer made only in ADGM and not to US persons; redemption is through the Binance platform's Redemption Agent, not a direct channel to the issuer | [NVIDIA bStocks prospectus, 11 Jun 2026](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf); [ADGM admission notice, 11 Jun 2026](https://www.adgm.com/globalassets/market-disclosure/content/anouncement/admission-of-securities-to-the-official-list--btech-holdings-limited_06_12_2026_18-11-40.pdf); [Tencent bStocks prospectus, 30 Nov 2026](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech_holdings_-_prospectus_-_30_november_-_tencent_bstocks.pdf) |
+| [[issuers/coinbase-tokenized-stocks\|Coinbase Tokenized Stocks]] (Coinbase Onchain SPV Ltd, ADGM) | Eligible non-US holders on Base who want a 1:1 beneficial claim on US shares in regulated custody | unknown | 200+ liquid stocks live on Base plus 11 iShares ETF tokens (16 Dec 2026, company-reported); 1:1 bankruptcy-remote custody at Alpaca; dividends reinvested via multiplier | Offered outside the US under Regulation S, not to US persons; redemption rights limited to Vested Holders per prospectus | [Coinbase blog, 16 Dec 2026](https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base) |
 
 "Best for" describes who each product is built and documented for. It is not a recommendation.
 
@@ -4193,9 +4211,9 @@ Then check four things. Who may buy, because offshore products exclude US person
 
 ## How did we compare them?
 
-Each row uses only the issuer's own documents, prospectus or official release, as already recorded on this wiki's issuer pages and their raw snapshots; "unknown" means no fee or figure was found in those documents. Facts were last checked on the dates shown on each linked issuer page; this comparison was updated 26 Nov 2026.
+Each row uses only the issuer's own documents, prospectus or official release, as already recorded on this wiki's issuer pages and their raw snapshots; "unknown" means no fee or figure was found in those documents. Facts were last checked on the dates shown on each linked issuer page; this comparison was updated 22 Dec 2026.
 
-The six were chosen because they are the products readers most often ask about by name: whether a stock token is "a real share or an IOU", whether US residents can buy one, why one stock has several tickers, and how bStocks differ from xStocks. Issuer-sponsored shares on a company's own register (for example [[issuers/superstate-opening-bell|Superstate Opening Bell]]) and venues such as [[platforms-venues/okxice-tsv|OKXICE TSV]] are covered in [[comparisons/implementations-by-model|Implementations compared by model]].
+The seven were chosen because they are the products readers most often ask about by name: whether a stock token is "a real share or an IOU", whether US residents can buy one, why one stock has several tickers, and how bStocks differ from xStocks. Issuer-sponsored shares on a company's own register (for example [[issuers/superstate-opening-bell|Superstate Opening Bell]]) and venues such as [[platforms-venues/okxice-tsv|OKXICE TSV]] are covered in [[comparisons/implementations-by-model|Implementations compared by model]].
 
 ## What do you hold with xStocks?
 
@@ -4252,7 +4270,7 @@ Issued by Coinbase Onchain SPV, Ltd (ADGM-licensed, eligible non-US jurisdiction
 
 ## How should you choose?
 
-Match the product to the question you care about most, then read the issuer's own terms before buying. If shareholder voting rights matter, only Dinari dShares and Securitize Stocks in this table document votes or voting entitlements passed through under the product terms; bStocks can be redeemed into the underlying share but the prospectus says holders do not have shareholder voting rights. If you are a US person, the offshore products (xStocks, Ondo Stocks, Robinhood Stock Tokens and bStocks) are not offered to you, even when an app or exchange shows them.
+Match the product to the question you care about most, then read the issuer's own terms before buying. If shareholder voting rights matter, only Dinari dShares and Securitize Stocks in this table document votes or voting entitlements passed through under the product terms; bStocks can be redeemed into the underlying share but the prospectus says holders do not have shareholder voting rights. If you are a US person, the offshore products (xStocks, Ondo Stocks, Robinhood Stock Tokens, bStocks and Coinbase Tokenized Stocks on Base) are not offered to you, even when an app or exchange shows them.
 
 If you want a way out into real shares, xStocks (xPort, into an Alpaca account), Securitize (direct registration, where available) and bStocks (a Redemption Order into a sub-account in the redemption agent's omnibus account at its broker, Alpaca for US shares and Tiger Brokers (HK) for the Hong Kong bStocks) document one for eligible holders. If you want the widest catalog or the smallest ticket, Ondo lists the most names and starts at $1. A regular brokerage share remains the simplest way to hold a US stock.
 
@@ -4264,11 +4282,15 @@ For a seven-question checklist across 14 issuers, including custody proof and re
 
 ### Is a tokenized stock a real share?
 
-Usually not. Of the six here, xStocks, Ondo Stocks and Robinhood Stock Tokens are issuer instruments that track the price without shareholder rights; bStocks are ADGM certificates over shares that can be redeemed into the underlying but do not carry voting rights or the same ownership rights as the share; and Dinari dShares and Securitize Stocks give a claim on a share held in custody ([[concepts/legal-taxonomy|legal taxonomy]]).
+Usually not. Of the seven here, xStocks, Ondo Stocks and Robinhood Stock Tokens are issuer instruments that track the price without shareholder rights; bStocks are ADGM certificates over shares that can be redeemed into the underlying but do not carry voting rights or the same ownership rights as the share; Coinbase Tokenized Stocks on Base represent a 1:1 beneficial claim on shares held in custody at Alpaca under ADGM rules; and Dinari dShares and Securitize Stocks give a claim on a share held in custody ([[concepts/legal-taxonomy|legal taxonomy]]).
 
 ### Can US residents buy tokenized stocks?
 
-Yes, but only through US-registered routes. Dinari has offered dShares to eligible US investors since 4 Aug 2026, and Securitize Stocks are available to eligible US investors; xStocks, Ondo Stocks, Robinhood Stock Tokens and bStocks exclude US persons ([[topics/who-can-buy|who can buy]]).
+Yes, but only through US-registered routes. Dinari has offered dShares to eligible US investors since 4 Aug 2026, and Securitize Stocks are available to eligible US investors; xStocks, Ondo Stocks, Robinhood Stock Tokens, bStocks and Coinbase Tokenized Stocks on Base exclude US persons ([[topics/who-can-buy|who can buy]]).
+
+### Where can you trade tokenized stocks legally?
+
+It depends on where you live. Among the seven products compared here, eligible US investors have Dinari dShares (via Dinari Securities) and Securitize Stocks; eligible non-US investors have xStocks, Ondo Stocks, Robinhood Stock Tokens (EU/EEA), bStocks (ADGM) and Coinbase Tokenized Stocks on Base (Regulation S). None is open everywhere; see [[topics/who-can-buy|who can buy]] and each issuer's eligibility rules.
 
 ### Can I redeem a stock token for the actual share?
 
@@ -4625,7 +4647,6 @@ Public originals for the facts on this page.
 - <https://support.kraken.com/articles/anthropic-ipo-access>
 - <https://www.prnewswire.co.uk/news-releases/ondo-stocks-to-launch-anton-with-247-mint-and-redeem-live-on-ipo-day-302943767.html>
 - <https://docs.ondo.finance/ondo-stocks/legal-and-regulatory>
-- <https://docs.dinari.com/docs/anthropic-ipo-faqs>
 - <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-antc---18nov2026.pdf>
 - <https://governance.aave.com/t/arfc-expand-coinbase-tokenized-equities-on-base/26441>
 - <https://docs.sunrise.xyz/equities/backpack-securities>
@@ -5030,7 +5051,7 @@ Public originals for the facts on this page.
 ========================================================================
 # Coinbase Tokenized Stocks
 URL: https://edstokenizedsecuritiesrails.com/issuers/coinbase-tokenized-stocks
-description: Coinbase Tokenized Stocks are B20 tokens on Base, each a beneficial claim on a real US share held in bankruptcy-remote custody.
+description: Coinbase Tokenized Stocks are B20 tokens on Base backed 1:1 by US shares at Alpaca under ADGM FSRA rules; offered outside the US under Reg S, not to US persons.
 type: issuer
 jurisdiction: Abu Dhabi Global Market (FSRA-authorized, per Coinbase via Zerion)
 chain: Base
@@ -5076,6 +5097,18 @@ SPCXc, Coinbase's B20 tokenized SpaceX Class A shares per LlamaRisk, is treated 
 Open proposals as of 23 Nov 2026, not stated as executed: LlamaRisk on 18 Nov 2026 proposed adding NFLXc, ORCLc, PLTRc, AMDc, NOWc and MSTRc as collateral, and on 23 Nov 2026 proposed ANTc as well (see below) and a cut to six of the eight live collateral factors ([ARFC, expand](https://governance.aave.com/t/arfc-expand-coinbase-tokenized-equities-on-base/26441); [ARFC, collateral-factor update](https://governance.aave.com/t/arfc-collateral-factor-update-for-coinbase-tokenized-equities-on-base/26482)).
 
 John D'Agostino, head of strategy at Coinbase Institutional, said the initial offering covers about seven stocks and is planned to grow to 2,000 (a stated plan, not a launched figure) ([TheStreet via Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/tokenized-stocks-turn-share-collateral-165759306.html), news, 27 Oct 2026).
+
+## Who can buy Coinbase Tokenized Stocks?
+
+Eligible non-US investors under Regulation S; the tokens are not offered to US persons. The ADGM issuer named in the per-ticker prospectuses is Coinbase Onchain SPV Ltd, operating under an [[concepts/glossary#fsra-adgm|FSRA]] Financial Services Permission in Abu Dhabi Global Market ([ADGM](https://www.adgm.com/media/announcements/coinbase-establishes-its-tokenization-hub-in-abu-dhabi-with-financial-services-permission-from-the-financial-services-regulatory-authority); [Coinbase](https://www.coinbase.com/tokenize)).
+
+## How are Coinbase Tokenized Stocks backed and held?
+
+Each [[concepts/glossary#b20|B20]] token on Base represents a 1:1 beneficial claim on an underlying US share held in a [[concepts/glossary#bankruptcy-remote|bankruptcy-remote]] custody structure at Alpaca, a regulated broker and custodian ([Coinbase](https://www.coinbase.com/tokenize); [Base](https://www.base.org/stocks)).
+
+## Can you redeem Coinbase Tokenized Stocks for the underlying shares?
+
+Redemption rights are limited to Vested Holders under the per-ticker ADGM prospectuses, rather than all secondary-market holders. Cash dividends on the underlying shares are automatically reinvested through a token [[concepts/glossary#multiplier|multiplier]].
 
 ## Coinbase research view (Jan 2026)
 Coinbase Institutional's research team wrote that tokenized public equities were still under \$1B, versus about \$28B for tokenized Treasuries and private credit ([Coinbase Institutional, Major Trends in Tokenization](https://www.coinbase.com/institutional/research-insights/research/market-intelligence/major-trends-in-tokenization), 10 Jan 2026). It flagged three risks:
@@ -5325,7 +5358,6 @@ Public originals for the facts on this page.
 - <https://dinari.com/blog/dinari-launches-the-dinari-financial-network-an-omni-chain-orderbook-powered-by-avalanche>
 - <https://docs.dinari.com/docs/blockchain>
 - <https://www.broadridge.com/press-release/2026/broadridge-brings-proxy-voting-to-dinaris-dshares-tokenized-us-equities>
-- <https://docs.dinari.com/docs/anthropic-ipo-faqs>
 - <https://dinari.com/blog/anthropic-is-coming-to-dshares>
 - <https://www.sec.gov/rules-regulations/2026/12/s7-2026-41>
 - <https://docs.dinari.com/docs/trading-hours>
@@ -6457,8 +6489,8 @@ type: venue
 jurisdiction: unknown
 chain: unknown
 status: rANT listing announced for 19 Nov 2026 during US regular market hours, per Bitget
-last_updated: 2026-11-21
-last_checked: 2026-11-21
+last_updated: 2026-12-22
+last_checked: 2026-12-22
 
 Bitget is a crypto exchange that ran an Anthropic IPO subscription through IPO Prime and said it would list rANT, a Reality token, on 19 Nov 2026. Bitget said spot trading would start during US market hours.
 
@@ -6467,7 +6499,7 @@ Bitget is a crypto exchange that ran an Anthropic IPO subscription through IPO P
 > **Jurisdiction:** unknown  
 > **Chain:** unknown  
 > **Status:** rANT listing announced for 19 Nov 2026 during US regular market hours, per Bitget  
-> **Last updated:** 2026-11-21  
+> **Last updated:** 2026-12-22  
 
 | Field | Value |
 |---|---|
@@ -6509,7 +6541,7 @@ Public originals for the facts on this page.
 - <https://www.bitget.com/spotlight/ipo-prime>
 - <https://www.bitget.com/price/anthropic-tokenized-stock-reality>
 
-*Last checked 2026-11-21. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-22. Headline fields only; `unknown` means not yet verified from a source.*
 
 ========================================================================
 # Bullish Exchange
@@ -6774,8 +6806,8 @@ type: venue
 jurisdiction: unknown
 chain: unknown
 status: live (xStocks listed 2025-06-30)
-last_updated: 2026-11-20
-last_checked: 2026-11-20
+last_updated: 2026-12-22
+last_checked: 2026-12-22
 
 Kraken is a crypto exchange that has listed xStocks, Backed's tokenized stocks, since 30 Jun 2025, for eligible non-US customers.
 
@@ -6784,7 +6816,7 @@ Kraken is a crypto exchange that has listed xStocks, Backed's tokenized stocks, 
 > **Jurisdiction:** unknown  
 > **Chain:** unknown  
 > **Status:** live (xStocks listed 2025-06-30)  
-> **Last updated:** 2026-11-20  
+> **Last updated:** 2026-12-22  
 
 | Field | Value |
 |---|---|
@@ -6833,7 +6865,7 @@ Public originals for the facts on this page.
 - <https://blog.kraken.com/news/introducing-xpos>
 - <https://xstocks.fi/xpo>
 
-*Last checked 2026-11-20. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-22. Headline fields only; `unknown` means not yet verified from a source.*
 
 ========================================================================
 # Nasdaq tokenized securities rule
@@ -8006,6 +8038,18 @@ Public originals for the facts on this page.
 - <https://www.bullish.com/us/news-insights/issuer-sponsored-token-coalition-gains-momentum-as-qrt-vertalo-and-zerohash-join>
 
 *Last checked 2026-11-29. Headline fields only; `unknown` means not yet verified from a source.*
+
+========================================================================
+# 2026-12-22: SEO/AEO and AI-search updates across comparison, Coinbase, ERC-3643, dividends and settlement pages
+URL: https://edstokenizedsecuritiesrails.com/changelog/2026-12-22-seo-aeo-comparison-coinbase-erc3643-dividends-settlement
+last_checked: 2026-12-22
+
+- [[comparisons/tokenized-stocks-compared|Tokenized stocks compared]]: updated from six to seven products to include Coinbase Tokenized Stocks on Base, shortened the search title, and added the FAQ "Where can you trade tokenized stocks legally?"
+- [[comparisons/implementations-by-model|Implementations compared by model]]: added a keyword-rich search title, sharpened the description, and added the Q&A section "How do issuer-sponsored, custodial and note-style tokenized stocks differ?"
+- [[issuers/coinbase-tokenized-stocks|Coinbase Tokenized Stocks]]: tightened the search description and added three question headings covering who can buy, how tokens are backed and held, and redemption rules.
+- [[standards/erc-3643|ERC-3643 (T-REX)]]: added a meta description and tightened the two question headings ("What is the ERC-3643 standard?" and "Which platforms use ERC-3643?").
+- [[topics/corporate-actions-and-dividends|Corporate actions & dividends]]: added "How do dividends work on tokenized stocks?" summarizing the existing model table.
+- [[topics/settlement-and-matching|Settlement & matching]]: added "How does settlement work for tokenized securities?" with an answer-first summary of atomic onchain, intraday net, and DTC settlement.
 
 ========================================================================
 # Equiniti Digital Share Bridge SEC relief, SEC broker-dealer Fed Reg, Robinhood PGA, Canton DvP, AWS+CRE, xPO, Coinbase iShares, Bullish/Equiniti, tZERO BENJI, WTGXX on Tempo

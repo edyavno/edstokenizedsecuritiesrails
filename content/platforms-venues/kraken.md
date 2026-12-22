@@ -8,14 +8,14 @@ who_can_buy: Eligible non-US clients; EEA clients after a questionnaire, fiat-on
 num_assets: unknown
 structure_short: Venue (CEX)
 who_can_buy_short: Non-US eligible
-last_checked: '2026-11-20'
+last_checked: '2026-12-22'
 title: Kraken
 tags:
 - platforms-venues
 type: venue
 chain: unknown
 status: live (xStocks listed 2025-06-30)
-last_updated: '2026-11-20'
+last_updated: '2026-12-22'
 description: Kraken is a crypto exchange that has listed xStocks, Backed's tokenized stocks, since 30 Jun 2025, for eligible non-US customers.
 ---
 
@@ -26,7 +26,7 @@ Kraken is a crypto exchange that has listed xStocks, Backed's tokenized stocks, 
 > **Jurisdiction:** unknown  
 > **Chain:** unknown  
 > **Status:** live (xStocks listed 2025-06-30)  
-> **Last updated:** 2026-11-20  
+> **Last updated:** 2026-12-22  
 
 | Field | Value |
 |---|---|
@@ -75,4 +75,4 @@ Public originals for the facts on this page.
 - <https://blog.kraken.com/news/introducing-xpos>
 - <https://xstocks.fi/xpo>
 
-*Last checked 2026-11-20. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-22. Headline fields only; `unknown` means not yet verified from a source.*

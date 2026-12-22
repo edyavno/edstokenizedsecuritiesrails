@@ -1,6 +1,8 @@
 ---
 title: Implementations compared by model
+seo_title: 'Tokenized stock models compared: legal backing & redemption'
 type: comparison
+description: Compare tokenized stock models — issuer-sponsored, custodial, and note-style — with backing and redemption across Securitize, Ondo, xStocks, bStocks and more.
 tags:
 - comparisons
 last_checked: '2026-12-17'
@@ -63,12 +65,17 @@ sources:
 - https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826
 - https://xstocks.fi/xpo
 - https://ir.wisdomtree.com/news-events/press-releases/detail/821/wisdomtree-privy-and-tempo-bring-tokenized-money-market
-description: This comparison groups tokenized stock projects by legal model in one table, including what a holder can redeem each token into.
 ---
 
 This comparison groups tokenized stock projects by legal model in one table, including what a holder can redeem each token into.
 
 Classification follows the [[concepts/legal-taxonomy|SEC staff taxonomy]]. Details and sources are on each linked page. Jersey Stock Tokens and EU Classic Stock Tokens are different products (both are on the Robinhood page). Cells for Coinbase, Backpack, bStocks, DTC and the venues use existing vault sources; this pass did not re-open those issuer redemption docs.
+
+## How do issuer-sponsored, custodial and note-style tokenized stocks differ?
+
+- **Issuer-sponsored:** the token is the share on the company's own shareholder register maintained by an SEC-registered transfer agent, rather than a wrapper (for example [[issuers/superstate-opening-bell|Superstate Opening Bell]], [[issuers/securitize|Securitize]] issuer shares, and CNTN via [[infrastructure/fairmint|Fairmint]]).
+- **Custodial entitlement or claim:** a broker-dealer or custodian holds the underlying share and the token represents a UCC Article 8 security entitlement or a 1:1 beneficial claim (for example [[issuers/securitize|Securitize Stocks]], [[issuers/dinari|Dinari dShares]], and [[issuers/coinbase-tokenized-stocks|Coinbase B20]]).
+- **Tracker, structured note or certificate:** an issuer or SPV issues a debt security, structured note or certificate backed 1:1 by shares in custody, tracking the price without shareholder voting rights (for example [[issuers/ondo-global-markets|Ondo Stocks]], [[issuers/xstocks-backed|xStocks]], [[issuers/robinhood-stock-tokens|Robinhood Stock Tokens]], and [[issuers/bstocks|bStocks]]).
 
 | Implementation | Model | Key mechanism | What can you redeem into? |
 |---|---|---|---|
@@ -205,7 +212,6 @@ Public originals for the facts on this page.
 - <https://support.kraken.com/articles/anthropic-ipo-access>
 - <https://news.bitcoin.com/exchanges/binance-wallet-500m-anthropic-ipo-xstocks-token-sale/>
 - <https://www.coindesk.com/markets/2026/11/19/cz-says-tokenized-anthropic-is-coming-to-bnb-chain-on-ipo-day>
-- <https://docs.dinari.com/docs/anthropic-ipo-faqs>
 - <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-antc---18nov2026.pdf>
 - <https://docs.sunrise.xyz/equities/backpack-securities>
 - <https://crypto.news/tokenized-anthropic-stock-solana-backpack-securities/>
