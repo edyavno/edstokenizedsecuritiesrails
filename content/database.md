@@ -1,12 +1,12 @@
 ---
 title: Database of tokenized-securities issuers, venues and infrastructure
 description: One table of the 37 issuers, venues/exchange rules and infrastructure providers covered by this wiki, with jurisdiction, legal structure, chains and who can buy. Download as CSV or JSON.
-last_checked: '2026-12-20'
+last_checked: '2026-12-22'
 ---
 
 **What it is:** one row for every issuer, venue and infrastructure page this wiki covers: 37 records in total, made up of 14 token issuers, 14 trading venues and exchange rules, and 9 infrastructure providers (price oracles, a depository pilot, an AMM standard, a transfer agent and a tokenization engine). Each row gives the jurisdiction, legal structure, chains, who can buy and the date it was last checked.
 
-**Where the data comes from:** each row is generated from the headline fields of its source-linked wiki page. Follow the name to see the sources behind every field. `unknown` means not yet verified from a source. Generated on 2026-12-20.
+**Where the data comes from:** each row is generated from the headline fields of its source-linked wiki page. Follow the name to see the sources behind every field. `unknown` means not yet verified from a source. Generated on 2026-12-22.
 
 **Download:** [CSV](/database.csv) · [JSON](/database.json) (full field text, CC BY 4.0).
 
@@ -28,12 +28,12 @@ last_checked: '2026-12-20'
 | [xStocks (Backed)](/issuers/xstocks-backed) | Issuer | Jersey | Backed tracker tokens | Solana, Ethereum, TON +3 | Non-US eligible | 2026-12-17 |
 | [21X](/platforms-venues/21x) | Venue/rule | EU | DLT TSS, onchain order book | unknown (multi-chain; p… | Whitelisted participants | 2026-12-09 |
 | [Aave](/platforms-venues/aave) | Venue/rule | unknown | Lending protocol (Equities Hu… | Base, Ethereum | Equities Hub, eligible no… | 2026-11-25 |
-| [Bitget](/platforms-venues/bitget) | Venue/rule | unknown | Venue (CEX) | unknown | Bitget eligible users | 2026-11-21 |
+| [Bitget](/platforms-venues/bitget) | Venue/rule | unknown | Venue (CEX) | unknown | Bitget eligible users | 2026-12-22 |
 | [Bullish Exchange](/platforms-venues/bullish) | Venue/rule | Gibraltar | Venue (CEX), direct shares | unknown | unknown | 2026-12-13 |
 | [Bybit](/platforms-venues/bybit) | Venue/rule | unknown | Venue (CEX) | Solana and Mantle (xSto… | Non-restricted regions | 2026-12-09 |
 | [Formation Securities TSV](/platforms-venues/formation-securities) | Venue/rule | United States | TSV, permissioned AMM | Solana | Permissioned participants | 2026-12-14 |
 | [Equity perps (Hyperliquid HIP-3, Ostium)](/platforms-venues/hyperliquid-equity-perps) | Venue/rule | unknown | Synthetic perps | Hyperliquid, Arbitrum | unknown | 2026-12-14 |
-| [Kraken](/platforms-venues/kraken) | Venue/rule | unknown | Venue (CEX) | unknown | Non-US eligible | 2026-11-20 |
+| [Kraken](/platforms-venues/kraken) | Venue/rule | unknown | Venue (CEX) | unknown | Non-US eligible | 2026-12-22 |
 | [Nasdaq tokenized securities rule](/platforms-venues/nasdaq-tokenized-securities) | Venue/rule | United States | Same security, tokenized form | Latitude ATS (planned… | DTC pilot participants | 2026-12-10 |
 | [NYSE / ICE tokenized securities](/platforms-venues/nyse-ice-tokenized-platform) | Venue/rule | United States | Exchange rule + planned venue | Settlement ledger: Aval… | unknown | 2026-12-10 |
 | [OKXICE TSV](/platforms-venues/okxice-tsv) | Venue/rule | United States | TSV, permissioned AMM | XLayer | Eligible US OKX customers | 2026-12-13 |

@@ -1,7 +1,8 @@
 ---
-title: 'Tokenized stocks compared: xStocks vs Ondo vs Robinhood vs Dinari vs Securitize vs bStocks'
+title: 'Tokenized stocks compared: xStocks vs Ondo vs Robinhood vs Dinari vs Securitize vs bStocks vs Coinbase'
+seo_title: 'Tokenized stocks compared: 7 products side by side (2026)'
 type: comparison
-description: 'Six stock-token products side by side: what you legally hold, who can buy, what you can redeem into, chains, and the main limits, with a source on every row.'
+description: 'Seven stock-token products compared (xStocks, Ondo, Robinhood, Dinari, Securitize, bStocks, Coinbase): legal rights, who can buy, redemption, chains and limits.'
 tags:
 - comparisons
 last_checked: '2026-12-02'
@@ -35,9 +36,9 @@ sources:
 - https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base
 ---
 
-*Updated 26 Nov 2026.*
+*Updated 22 Dec 2026.*
 
-A token named after Apple or Nvidia can be six very different products. Among the six compared here, Dinari dShares and Securitize Stocks give the holder a claim on the share itself; xStocks, Ondo Stocks and Robinhood Stock Tokens are issuer debt or note-style instruments that track the price without shareholder rights; and bStocks are ADGM certificates over shares that can be redeemed into the underlying but do not carry voting rights or the same ownership rights as the share. Only Dinari is open to ordinary US investors today among the offshore and onshore products in this table (Securitize Stocks are also available to eligible US investors). Routes out into the underlying share are documented for xStocks (via xPort), Securitize (direct registration, where available) and bStocks (a Redemption Order into a sub-account in the redemption agent's omnibus account at its broker, Alpaca for US shares and Tiger Brokers (HK) for the Hong Kong bStocks). The table answers the practical questions in one place, and every row links to the issuer's own documents.
+A token named after Apple or Nvidia can be seven very different products. Among the seven compared here, Dinari dShares and Securitize Stocks give the holder a claim on the share itself; Coinbase Tokenized Stocks on Base are ADGM-licensed B20 tokens representing a 1:1 beneficial claim on shares held in custody at Alpaca under Regulation S; xStocks, Ondo Stocks and Robinhood Stock Tokens are issuer debt or note-style instruments that track the price without shareholder rights; and bStocks are ADGM certificates over shares that can be redeemed into the underlying but do not carry voting rights or the same ownership rights as the share. Only Dinari is open to ordinary US investors today among the offshore and onshore products in this table (Securitize Stocks are also available to eligible US investors). Routes out into the underlying share are documented for xStocks (via xPort), Securitize (direct registration, where available) and bStocks (a Redemption Order into a sub-account in the redemption agent's omnibus account at its broker, Alpaca for US shares and Tiger Brokers (HK) for the Hong Kong bStocks). The table answers the practical questions in one place, and every row links to the issuer's own documents.
 
 | Option | Best for | Cost / fees | Key strength | Key limitation | Source |
 |---|---|---|---|---|---|
@@ -47,6 +48,7 @@ A token named after Apple or Nvidia can be six very different products. Among th
 | [[issuers/dinari\|Dinari dShares]] (Dinari Inc. and Dinari Securities LLC, US) | Eligible US investors who want tokenized US stocks bought with USDC | unknown | Open to eligible US investors since 4 Aug 2026; cash dividends; proxy voting through Broadridge | US tokens are currently non-transferable; exit is a sale for stablecoin, with no in-kind delivery found in issuer docs | [Dinari launch](https://dinari.com/blog/dinari-launches-724-tokenized-stocks-available-to-u-s-investors-and-businesses); [US docs](https://docs.dinari.com/docs/us); [Broadridge](https://www.broadridge.com/press-release/2026/broadridge-brings-proxy-voting-to-dinaris-dshares-tokenized-us-equities) |
 | [[issuers/securitize\|Securitize Stocks]] (Securitize broker-dealer) | Eligible US and EU investors who want a legal entitlement to the share | unknown | UCC Article 8 security entitlement, 1:1 backed; conversion to direct registration where available | 25 equities (2 Nov 2026), a much smaller catalog | [Securitize launch](https://www.prnewswire.com/news-releases/securitize-launches-global-onchain-trading-of-us-stocks-with-security-entitlements-302902107.html); [Securitize, 2 Nov 2026](https://investors.securitize.io/news/news-details/2026/Securitize-Expands-Onchain-U-S--Stock-Offering-to-25-Equities/default.aspx) |
 | [[issuers/bstocks\|bStocks]] (BTECH Holdings Ltd, ADGM) | Eligible non-US holders, with the offer made only in ADGM, who want a listed certificate that can be redeemed into the share | unknown | 1:1 certificate over a US share (from 1 Dec 2026 also over Hong Kong-listed shares: Tencent, MiniMax and Z.AI), admitted to the FSRA Official List; cash dividends reinvested through a Multiplier | No direct shareholder voting rights; offer made only in ADGM and not to US persons; redemption is through the Binance platform's Redemption Agent, not a direct channel to the issuer | [NVIDIA bStocks prospectus, 11 Jun 2026](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf); [ADGM admission notice, 11 Jun 2026](https://www.adgm.com/globalassets/market-disclosure/content/anouncement/admission-of-securities-to-the-official-list--btech-holdings-limited_06_12_2026_18-11-40.pdf); [Tencent bStocks prospectus, 30 Nov 2026](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech_holdings_-_prospectus_-_30_november_-_tencent_bstocks.pdf) |
+| [[issuers/coinbase-tokenized-stocks\|Coinbase Tokenized Stocks]] (Coinbase Onchain SPV Ltd, ADGM) | Eligible non-US holders on Base who want a 1:1 beneficial claim on US shares in regulated custody | unknown | 200+ liquid stocks live on Base plus 11 iShares ETF tokens (16 Dec 2026, company-reported); 1:1 bankruptcy-remote custody at Alpaca; dividends reinvested via multiplier | Offered outside the US under Regulation S, not to US persons; redemption rights limited to Vested Holders per prospectus | [Coinbase blog, 16 Dec 2026](https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base) |
 
 "Best for" describes who each product is built and documented for. It is not a recommendation.
 
@@ -58,9 +60,9 @@ Then check four things. Who may buy, because offshore products exclude US person
 
 ## How did we compare them?
 
-Each row uses only the issuer's own documents, prospectus or official release, as already recorded on this wiki's issuer pages and their raw snapshots; "unknown" means no fee or figure was found in those documents. Facts were last checked on the dates shown on each linked issuer page; this comparison was updated 26 Nov 2026.
+Each row uses only the issuer's own documents, prospectus or official release, as already recorded on this wiki's issuer pages and their raw snapshots; "unknown" means no fee or figure was found in those documents. Facts were last checked on the dates shown on each linked issuer page; this comparison was updated 22 Dec 2026.
 
-The six were chosen because they are the products readers most often ask about by name: whether a stock token is "a real share or an IOU", whether US residents can buy one, why one stock has several tickers, and how bStocks differ from xStocks. Issuer-sponsored shares on a company's own register (for example [[issuers/superstate-opening-bell|Superstate Opening Bell]]) and venues such as [[platforms-venues/okxice-tsv|OKXICE TSV]] are covered in [[comparisons/implementations-by-model|Implementations compared by model]].
+The seven were chosen because they are the products readers most often ask about by name: whether a stock token is "a real share or an IOU", whether US residents can buy one, why one stock has several tickers, and how bStocks differ from xStocks. Issuer-sponsored shares on a company's own register (for example [[issuers/superstate-opening-bell|Superstate Opening Bell]]) and venues such as [[platforms-venues/okxice-tsv|OKXICE TSV]] are covered in [[comparisons/implementations-by-model|Implementations compared by model]].
 
 ## What do you hold with xStocks?
 
@@ -117,7 +119,7 @@ Issued by Coinbase Onchain SPV, Ltd (ADGM-licensed, eligible non-US jurisdiction
 
 ## How should you choose?
 
-Match the product to the question you care about most, then read the issuer's own terms before buying. If shareholder voting rights matter, only Dinari dShares and Securitize Stocks in this table document votes or voting entitlements passed through under the product terms; bStocks can be redeemed into the underlying share but the prospectus says holders do not have shareholder voting rights. If you are a US person, the offshore products (xStocks, Ondo Stocks, Robinhood Stock Tokens and bStocks) are not offered to you, even when an app or exchange shows them.
+Match the product to the question you care about most, then read the issuer's own terms before buying. If shareholder voting rights matter, only Dinari dShares and Securitize Stocks in this table document votes or voting entitlements passed through under the product terms; bStocks can be redeemed into the underlying share but the prospectus says holders do not have shareholder voting rights. If you are a US person, the offshore products (xStocks, Ondo Stocks, Robinhood Stock Tokens, bStocks and Coinbase Tokenized Stocks on Base) are not offered to you, even when an app or exchange shows them.
 
 If you want a way out into real shares, xStocks (xPort, into an Alpaca account), Securitize (direct registration, where available) and bStocks (a Redemption Order into a sub-account in the redemption agent's omnibus account at its broker, Alpaca for US shares and Tiger Brokers (HK) for the Hong Kong bStocks) document one for eligible holders. If you want the widest catalog or the smallest ticket, Ondo lists the most names and starts at $1. A regular brokerage share remains the simplest way to hold a US stock.
 
@@ -129,11 +131,15 @@ For a seven-question checklist across 14 issuers, including custody proof and re
 
 ### Is a tokenized stock a real share?
 
-Usually not. Of the six here, xStocks, Ondo Stocks and Robinhood Stock Tokens are issuer instruments that track the price without shareholder rights; bStocks are ADGM certificates over shares that can be redeemed into the underlying but do not carry voting rights or the same ownership rights as the share; and Dinari dShares and Securitize Stocks give a claim on a share held in custody ([[concepts/legal-taxonomy|legal taxonomy]]).
+Usually not. Of the seven here, xStocks, Ondo Stocks and Robinhood Stock Tokens are issuer instruments that track the price without shareholder rights; bStocks are ADGM certificates over shares that can be redeemed into the underlying but do not carry voting rights or the same ownership rights as the share; Coinbase Tokenized Stocks on Base represent a 1:1 beneficial claim on shares held in custody at Alpaca under ADGM rules; and Dinari dShares and Securitize Stocks give a claim on a share held in custody ([[concepts/legal-taxonomy|legal taxonomy]]).
 
 ### Can US residents buy tokenized stocks?
 
-Yes, but only through US-registered routes. Dinari has offered dShares to eligible US investors since 4 Aug 2026, and Securitize Stocks are available to eligible US investors; xStocks, Ondo Stocks, Robinhood Stock Tokens and bStocks exclude US persons ([[topics/who-can-buy|who can buy]]).
+Yes, but only through US-registered routes. Dinari has offered dShares to eligible US investors since 4 Aug 2026, and Securitize Stocks are available to eligible US investors; xStocks, Ondo Stocks, Robinhood Stock Tokens, bStocks and Coinbase Tokenized Stocks on Base exclude US persons ([[topics/who-can-buy|who can buy]]).
+
+### Where can you trade tokenized stocks legally?
+
+It depends on where you live. Among the seven products compared here, eligible US investors have Dinari dShares (via Dinari Securities) and Securitize Stocks; eligible non-US investors have xStocks, Ondo Stocks, Robinhood Stock Tokens (EU/EEA), bStocks (ADGM) and Coinbase Tokenized Stocks on Base (Regulation S). None is open everywhere; see [[topics/who-can-buy|who can buy]] and each issuer's eligibility rules.
 
 ### Can I redeem a stock token for the actual share?
 

@@ -8,14 +8,14 @@ who_can_buy: Eligible users in permitted regions; not residents of restricted ju
 num_assets: unknown
 structure_short: Venue (CEX)
 who_can_buy_short: Bitget eligible users
-last_checked: '2026-11-21'
+last_checked: '2026-12-22'
 title: Bitget
 tags:
 - platforms-venues
 type: venue
 chain: unknown
 status: rANT listing announced for 19 Nov 2026 during US regular market hours, per Bitget
-last_updated: '2026-11-21'
+last_updated: '2026-12-22'
 description: Bitget is a crypto exchange that ran an Anthropic IPO subscription through IPO Prime and said it would list rANT, a Reality token, on 19 Nov 2026.
 ---
 
@@ -26,7 +26,7 @@ Bitget is a crypto exchange that ran an Anthropic IPO subscription through IPO P
 > **Jurisdiction:** unknown  
 > **Chain:** unknown  
 > **Status:** rANT listing announced for 19 Nov 2026 during US regular market hours, per Bitget  
-> **Last updated:** 2026-11-21  
+> **Last updated:** 2026-12-22  
 
 | Field | Value |
 |---|---|
@@ -68,4 +68,4 @@ Public originals for the facts on this page.
 - <https://www.bitget.com/spotlight/ipo-prime>
 - <https://www.bitget.com/price/anthropic-tokenized-stock-reality>
 
-*Last checked 2026-11-21. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-22. Headline fields only; `unknown` means not yet verified from a source.*

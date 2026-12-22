@@ -18,7 +18,7 @@ chain:
 - Base
 status: live
 last_updated: '2026-12-09'
-description: Coinbase Tokenized Stocks are B20 tokens on Base, each a beneficial claim on a real US share held in bankruptcy-remote custody.
+description: Coinbase Tokenized Stocks are B20 tokens on Base backed 1:1 by US shares at Alpaca under ADGM FSRA rules; offered outside the US under Reg S, not to US persons.
 ---
 
 Coinbase Tokenized Stocks are B20 tokens on Base, each a beneficial claim on a real US share held in bankruptcy-remote custody. They are offered outside the US under Regulation S, not to US persons.
@@ -59,6 +59,18 @@ SPCXc, Coinbase's B20 tokenized SpaceX Class A shares per LlamaRisk, is treated 
 Open proposals as of 23 Nov 2026, not stated as executed: LlamaRisk on 18 Nov 2026 proposed adding NFLXc, ORCLc, PLTRc, AMDc, NOWc and MSTRc as collateral, and on 23 Nov 2026 proposed ANTc as well (see below) and a cut to six of the eight live collateral factors ([ARFC, expand](https://governance.aave.com/t/arfc-expand-coinbase-tokenized-equities-on-base/26441); [ARFC, collateral-factor update](https://governance.aave.com/t/arfc-collateral-factor-update-for-coinbase-tokenized-equities-on-base/26482)).
 
 John D'Agostino, head of strategy at Coinbase Institutional, said the initial offering covers about seven stocks and is planned to grow to 2,000 (a stated plan, not a launched figure) ([TheStreet via Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/tokenized-stocks-turn-share-collateral-165759306.html), news, 27 Oct 2026).
+
+## Who can buy Coinbase Tokenized Stocks?
+
+Eligible non-US investors under Regulation S; the tokens are not offered to US persons. The ADGM issuer named in the per-ticker prospectuses is Coinbase Onchain SPV Ltd, operating under an [[concepts/glossary#fsra-adgm|FSRA]] Financial Services Permission in Abu Dhabi Global Market ([ADGM](https://www.adgm.com/media/announcements/coinbase-establishes-its-tokenization-hub-in-abu-dhabi-with-financial-services-permission-from-the-financial-services-regulatory-authority); [Coinbase](https://www.coinbase.com/tokenize)).
+
+## How are Coinbase Tokenized Stocks backed and held?
+
+Each [[concepts/glossary#b20|B20]] token on Base represents a 1:1 beneficial claim on an underlying US share held in a [[concepts/glossary#bankruptcy-remote|bankruptcy-remote]] custody structure at Alpaca, a regulated broker and custodian ([Coinbase](https://www.coinbase.com/tokenize); [Base](https://www.base.org/stocks)).
+
+## Can you redeem Coinbase Tokenized Stocks for the underlying shares?
+
+Redemption rights are limited to Vested Holders under the per-ticker ADGM prospectuses, rather than all secondary-market holders. Cash dividends on the underlying shares are automatically reinvested through a token [[concepts/glossary#multiplier|multiplier]].
 
 ## Coinbase research view (Jan 2026)
 Coinbase Institutional's research team wrote that tokenized public equities were still under \$1B, versus about \$28B for tokenized Treasuries and private credit ([Coinbase Institutional, Major Trends in Tokenization](https://www.coinbase.com/institutional/research-insights/research/market-intelligence/major-trends-in-tokenization), 10 Jan 2026). It flagged three risks:

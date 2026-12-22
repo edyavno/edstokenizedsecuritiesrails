@@ -1,5 +1,6 @@
 ---
 title: Tokenized Securities Venues (TSVs)
+seo_title: 'TSV (Tokenized Securities Venue): what it is and who has filed'
 type: concept
 description: A Tokenized Securities Venue (TSV) trades tokenized stocks onchain and is exempt from the SEC definition of exchange, 17 Sep 2026 to 17 Sep 2031.
 tags:
