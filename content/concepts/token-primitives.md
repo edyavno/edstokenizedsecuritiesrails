@@ -3,7 +3,7 @@ title: Token primitives
 type: concept
 tags:
 - concepts
-last_checked: '2026-12-14'
+last_checked: '2026-12-23'
 sources:
 - https://docs.robinhood.com/chain/building-with-stock-tokens/
 - https://docs.ondo.finance/ondo-stocks/overview
@@ -21,6 +21,7 @@ sources:
 - https://aws.amazon.com/blogs/web3/verifiable-controls-for-tokenized-assets-with-aws-and-the-chainlink-runtime-environment/
 - https://ir.wisdomtree.com/news-events/press-releases/detail/821/wisdomtree-privy-and-tempo-bring-tokenized-money-market
 - https://tempo.com/blog/wisdomtree-wtgxx-on-tempo/
+- https://docs.digitalasset.com/registry/features/blocklist
 description: Token primitives are the technical building blocks tokenized stocks are made of, such as identity-gated transfers and transfer hooks.
 ---
 
@@ -38,6 +39,8 @@ The building blocks used by tokenized-stock implementations:
 - **Onchain corporate-action announcements**: a 16 Nov 2026 proposed open standard from Coinbase and [[infrastructure/broadridge|Broadridge]] (Onchain Rights) defines how a token contract can emit a structured announcement — an identifier, a short description and a URI — and link it to a JSON corporate-action document. The document format "uses corporate action vocabulary from ISO 15022 and ISO 20022, with type names from the Broadridge BRx data model." The specs "communicate the action" and "do not establish legal rights, calculate a particular holder's entitlement, determine eligibility, or submit votes and elections." As of 14 Dec 2026 the Onchain Rights EIP references page still lists both EIPs as "Coming soon" and the JSON Schema page says publication of the canonical schema is pending ([EIP references](https://www.onchainrights.org/docs/specs/eip-references); [JSON Schema](https://www.onchainrights.org/docs/specs/json-schema)). A draft ERC for Onchain Announcements was opened for discussion on Ethereum Magicians on 18 Nov 2026 ([Ethereum Magicians](https://ethereum-magicians.org/t/erc-onchain-announcements/30428)); the proposal was announced on 16 Nov 2026 ([Onchain Rights docs](https://www.onchainrights.org/docs); [Broadridge / PR Newswire](https://www.prnewswire.com/news-releases/coinbase-and-broadridge-publish-proposed-standard-for-onchain-shareholder-communications-broadridge-launches-data-oracle-302939893.html)). See [[topics/corporate-actions-and-dividends|corporate actions]].
 - **TIP-20 (Tempo native institutional token standard, 16 Dec 2026):** Tempo's native standard for institutional issuers embeds policy and permissioning controls at the token layer so issuers can enforce eligibility rules onchain alongside sub-second stablecoin settlement; WisdomTree issued its SEC-registered WTGXX money market fund natively as a TIP-20 token on Tempo ([WisdomTree](https://ir.wisdomtree.com/news-events/press-releases/detail/821/wisdomtree-privy-and-tempo-bring-tokenized-money-market); [Tempo](https://tempo.com/blog/wisdomtree-wtgxx-on-tempo/); [[issuers/wisdomtree|WisdomTree]]).
 - **Pre-action verifiable controls (AWS + Chainlink CRE, 17 Dec 2026):** Reference architecture using AWS managed services and the Chainlink Runtime Environment (CRE) to verify fresh market prices, reserve/collateral backing, and governing rules before a token contract executes issuance, transfer, or redemption ([AWS Web3 Blog](https://aws.amazon.com/blogs/web3/verifiable-controls-for-tokenized-assets-with-aws-and-the-chainlink-runtime-environment/); [[infrastructure/chainlink-equity-feeds|Chainlink]]).
+
+- **Protocol-native blocklists (DA Registry, Canton):** Digital Asset's Registry App lets issuers block specific parties from minting, receiving, transferring or burning an asset; checks run in smart contract logic before execution and respect Canton's privacy model ([DA Registry docs](https://docs.digitalasset.com/registry/features/blocklist)).
 
 ## Sources
 Public originals for the facts on this page.
@@ -58,3 +61,4 @@ Public originals for the facts on this page.
 - <https://aws.amazon.com/blogs/web3/verifiable-controls-for-tokenized-assets-with-aws-and-the-chainlink-runtime-environment/>
 - <https://ir.wisdomtree.com/news-events/press-releases/detail/821/wisdomtree-privy-and-tempo-bring-tokenized-money-market>
 - <https://tempo.com/blog/wisdomtree-wtgxx-on-tempo/>
+- <https://docs.digitalasset.com/registry/features/blocklist>

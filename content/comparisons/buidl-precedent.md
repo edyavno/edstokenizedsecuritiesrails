@@ -3,7 +3,7 @@ title: BUIDL (adjacent fund precedent)
 type: comparison
 tags:
 - comparisons
-last_checked: '2026-12-14'
+last_checked: '2026-12-23'
 sources:
 - https://www.nasdaq.com/press-release/blackrock-launches-its-first-tokenized-fund-buidl-on-the-ethereum-network-2024-03-20
 - https://investors.securitize.io/news/news-details/2026/Securitize-and-Ethena-Launch-100-Million-Liquidity-Facility-for-BlackRocks-BUIDL/default.aspx
@@ -13,6 +13,9 @@ sources:
 - https://www.franklintempleton.lu/press-releases/news-room/2026/franklin-templeton-launches-tokenised-euro-money-market-fund
 - https://en.paperjam.lu/article/franklin-templeton-launches-a-tokenised-money-market-fund-in-euros
 - https://www.tzero.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized
+- https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm
+- https://superstate.com/newsroom/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge
+- https://particula.io/blog/project-harmonia-publishes-first-independent-risk-assessments-of-11-tokenised-funds-on-solana
 description: BUIDL, BlackRock's tokenized money market fund launched on 20 Mar 2024, is an early precedent that later tokenized stock projects copied.
 ---
 
@@ -32,6 +35,10 @@ A later bank example is HSBC's 19 Nov 2026 launch of Class SD, a tokenised unit 
 
 **Third-party US distribution for BENJI (17 Dec 2026).** [[infrastructure/tzero|tZERO]] announced an agreement with Franklin Templeton making tZERO the first third-party US distributor of the SEC-registered Franklin OnChain U.S. Government Money Fund (FOBXX / BENJI), extending Benji Technology Platform access to eligible US retail and institutional investors via tZERO's B2B/B2B2C partners, RIAs, and broker-dealers ([tZERO](https://www.tzero.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized)).
 
+**A registered US government money market fund for stablecoin reserves (22 Dec 2026).** VanEck launched the VanEck Automated U.S. Government Liquidity Trust (VLTXX; onchain shares called VAULT), a Rule 2a-7 government money market fund that invests only in GENIUS Act-eligible reserve assets, with Superstate Services LLC as digital co-transfer agent, a 0.20% fee and a $1,000 minimum ([SEC summary prospectus](https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm); [Superstate](https://superstate.com/newsroom/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge)). See [[issuers/superstate-opening-bell|Superstate]].
+
+**Independent redemption-risk ratings of Solana tokenized funds (21 Dec 2026).** Project Harmonia (Allfunds Blockchain and the Solana Foundation) published Particula's assessments of 11 tokenized funds already live on Solana, focused on the risk that holders cannot redeem in full and on time, not on issuer creditworthiness. All 11 were rated BBB+ or higher; BUIDL (BlackRock, tokenized by Securitize), ULTRA and VBILL were rated AAA, and the ratings reflect information as of 30 Nov 2026 ([Particula](https://particula.io/blog/project-harmonia-publishes-first-independent-risk-assessments-of-11-tokenised-funds-on-solana)).
+
 ## Sources
 Public originals for the facts on this page.
 
@@ -42,3 +49,6 @@ Public originals for the facts on this page.
 - <https://www.franklintempleton.lu/press-releases/news-room/2026/franklin-templeton-launches-tokenised-euro-money-market-fund>
 - <https://en.paperjam.lu/article/franklin-templeton-launches-a-tokenised-money-market-fund-in-euros>
 - <https://www.tzero.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized>
+- <https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm>
+- <https://superstate.com/newsroom/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge>
+- <https://particula.io/blog/project-harmonia-publishes-first-independent-risk-assessments-of-11-tokenised-funds-on-solana>

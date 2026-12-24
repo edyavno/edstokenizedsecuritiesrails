@@ -12,7 +12,7 @@ who_can_buy: Excludes US persons and other prohibited jurisdictions (including C
 num_assets: 452 tokenized stocks and ETFs (Ondo registry, 2026-11-10); 7 Intelligent Portfolios are a separate product
 structure_short: Structured notes
 who_can_buy_short: Non-US; some professional-only
-last_checked: '2026-12-09'
+last_checked: '2026-12-23'
 title: Ondo Stocks (Ondo Global Markets)
 tags:
 - issuers
@@ -23,7 +23,7 @@ chain:
 - Solana
 - (select tokens transferable to HyperEVM and Robinhood Chain via bridge)
 status: unknown
-last_updated: '2026-12-09'
+last_updated: '2026-12-23'
 description: Ondo Stocks are tokenized US stocks and ETFs issued as BVI structured notes for eligible non-US investors.
 ---
 
@@ -34,7 +34,7 @@ Ondo Stocks (formerly Ondo Global Markets) are tokenized US stocks and ETFs issu
 > **Jurisdiction:** British Virgin Islands  
 > **Chain:** Ethereum, BNB Chain, Solana, (select tokens transferable to HyperEVM and Robinhood Chain via bridge)  
 > **Status:** unknown  
-> **Last updated:** 2026-12-09  
+> **Last updated:** 2026-12-23  
 
 | Field | Value |
 |---|---|
@@ -143,6 +143,10 @@ The release does not say any such token has been issued.
 ## DTCC ecosystem
 Ondo is named among the collaborators and partners in DTCC's Tokenization Service ecosystem at its 28 Oct 2026 launch ([[infrastructure/dtcc-tokenization-pilot|DTCC]]; [DTCC](https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live)).
 
+## Governance ruling and USDY on Solana (Dec 2026)
+- **Governance.** The Block, citing The Wall Street Journal, reported on 20 Dec 2026 that a Delaware court ruled that Kathleen Allman, mother of late founder Nathan Allman, validly appointed herself CEO and formed the board, while Ian De Bode remains acting CEO under a September status quo order ([The Block](https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249)). In a letter posted by Ondo on 21 Dec 2026 (ET), Allman, as Acting Chair of the Board, said the court's status quo order "remains in place for now", that the executive team continues to run the company day to day, and that she intends to ask the Board to search for and appoint a new CEO ([Ondo on X](https://x.com/Ondo/status/2135165430436147279)).
+- **USDY on Solana (21 Dec 2026).** Ondo said instant minting and redemption for USDY is live on Solana for eligible investors outside the U.S., subject to applicable limits ([Ondo on X](https://x.com/Ondo/status/2135022434273378789)).
+
 ## Sources
 Public originals for the facts on this page.
 
@@ -177,5 +181,6 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm>
 - <https://support.claude.com/en/articles/13704655-unauthorized-anthropic-stock-sales-and-investment-scams>
 - <https://ir.cboe.com/news/news-details/2026/Cboe-and-Ondo-Finance-to-Explore-Expanding-Global-Access-to-Tokenized-Securities/default.aspx>
+- <https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249>
 
-*Last checked 2026-12-09. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-23. Headline fields only; `unknown` means not yet verified from a source.*

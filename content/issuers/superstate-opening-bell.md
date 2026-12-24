@@ -10,7 +10,7 @@ who_can_buy: KYC-verified investors in self-custody wallets
 num_assets: 3 on RWA.xyz
 structure_short: Issuer shares, TA record
 who_can_buy_short: KYC'd investors
-last_checked: '2026-12-17'
+last_checked: '2026-12-23'
 title: Superstate Opening Bell
 tags:
 - issuers
@@ -19,7 +19,7 @@ chain:
 - Ethereum
 - Solana
 status: live
-last_updated: '2026-12-17'
+last_updated: '2026-12-23'
 description: Superstate Opening Bell puts real company shares on a blockchain, with Superstate, an SEC-registered transfer agent, keeping the official register.
 ---
 
@@ -30,7 +30,7 @@ Superstate Opening Bell puts real company shares on a blockchain, with Superstat
 > **Jurisdiction:** unknown  
 > **Chain:** Ethereum, Solana  
 > **Status:** live  
-> **Last updated:** 2026-12-17  
+> **Last updated:** 2026-12-23  
 
 | Field | Value |
 |---|---|
@@ -51,6 +51,13 @@ Superstate's FundOS platform now also runs a registered fund. Invesco's Stableco
 - Superstate, as sub-transfer agent, keeps the official record. The Ethereum token records "together with an off-chain register associating wallet addresses with shareholder personal identifying information, will constitute the official shareholder register."
 - Only wallets on an allowlist can hold shares. Superstate's smart contracts enforce transfer restrictions, can freeze shares, and can burn and re-mint them if a holder loses control of the wallet.
 - Orders must reach Superstate by 5:00 p.m. ET for that day's NAV; purchases in USDC go through a third-party intermediary, and holders pay gas for their own transactions.
+
+## VanEck VLTXX / VAULT: a registered government money market fund on FundOS (22 Dec 2026)
+On 22 Dec 2026 VanEck announced the launch of the VanEck Automated U.S. Government Liquidity Trust (VLTXX), a tokenized government money market fund whose onchain shares are called VAULT tokens, one VAULT token per VLTXX share ([Superstate](https://superstate.com/newsroom/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge)).
+- **Registered fund, stablecoin-reserve design.** Its summary prospectus (21 Dec 2026) says the fund intends to qualify as a Rule 2a-7 government money market fund and invests only in eligible reserve assets that payment stablecoin issuers may hold under the GENIUS Act: cash, U.S. Treasury securities with a remaining maturity of 93 days or less, and overnight repos collateralized by Treasuries. It seeks a stable $1.00 NAV and has a 0.20% fee and a $1,000 initial minimum ([SEC summary prospectus](https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm)).
+- **Register.** Superstate Services LLC is the fund's digital transfer agent ("Co-Transfer Agent"). The blockchain records, the off-chain register linking wallets to shareholder identity and any book-entry shares together form the official record of ownership, reconciled at least daily. Only allowlisted wallets can hold tokenized shares, and shares can also be held in book-entry form. The prospectus says it is "anticipated" that shares will be recorded on Ethereum ([SEC summary prospectus](https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm)).
+- **Gas and stablecoin settlement.** The co-transfer agent bears blockchain fees for transactions the fund or it initiates (share issuance, allowlist updates, dividend reinvestment); shareholders bear fees for transactions they initiate, including redemptions and peer-to-peer transfers. Purchases and redemptions can use U.S. dollars or a settlement stablecoin, currently USDC, with conversion by a third-party provider ([SEC summary prospectus](https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm); [VanEck](https://www.vaneck.com/us/en/investments/automated-us-government-liquidity-trust-vltxx/)).
+- **Size.** VanEck's fund page shows an inception date of 21 Dec 2026 and net assets of $10.00M as of 22 Dec 2026 ([VanEck](https://www.vaneck.com/us/en/investments/automated-us-government-liquidity-trust-vltxx/)).
 
 ## Exposure on Solana (announced 16 Nov 2026)
 Superstate, Formation (described in the release as "Formation by Orca") and Corda announced Exposure, which the release calls the official Solana RWA Launchpad. It is a design, not a live product: as of the release, no Exposure Token was live, and the first was "expected to go live in the coming weeks" ([Superstate](https://superstate.com/newsroom/superstate-formation-and-corda-join-forces-to-launch-exposure-the-official-solana-rwa-launchpad)).
@@ -97,5 +104,8 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/Archives/edgar/data/1821534/000182153426000009/digitaltransferagencyagree.htm>
 - <https://www.broadridge.com/press-release/2026/broadridge-live-with-on-chain-governance>
 - <https://www.broadridge.com/press-release/2026/broadridge-and-superstate-to-collaborate-on-tokenized-securities>
+- <https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm>
+- <https://www.vaneck.com/us/en/investments/automated-us-government-liquidity-trust-vltxx/>
+- <https://superstate.com/newsroom/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge>
 
-*Last checked 2026-12-17. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-23. Headline fields only; `unknown` means not yet verified from a source.*

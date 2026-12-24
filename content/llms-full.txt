@@ -1,6 +1,6 @@
 # Ed’s Tokenized Securities Rails (all public pages)
 Curated by [Edward Yavno](https://edstokenizedsecuritiesrails.com/about)
-> Human-curated, LLM-maintained. Generated 2026-12-22; public data is a weekly snapshot as of 2026-12-21. CC BY 4.0.
+> Human-curated, LLM-maintained. Generated 2026-12-24; public data is a weekly snapshot as of 2026-12-21. CC BY 4.0.
 Agent feedback: POST a short note to https://edstokenizedsecuritiesrails.com/feedback. Instructions: https://edstokenizedsecuritiesrails.com/agents#giving-feedback or GET https://edstokenizedsecuritiesrails.com/feedback.
 
 ========================================================================
@@ -8,7 +8,7 @@ Agent feedback: POST a short note to https://edstokenizedsecuritiesrails.com/fee
 URL: https://edstokenizedsecuritiesrails.com/index
 description: A human-curated, LLM-maintained wiki on issuers, legal structures, custody, venues, settlement and regulation.
 type: home
-last_checked: 2026-12-22
+last_checked: 2026-12-24
 
 # Ed’s Tokenized Securities Rails
 
@@ -68,11 +68,11 @@ Read https://edstokenizedsecuritiesrails.com/llms-full.txt. Cite page URLs and s
 - **Going deeper?** Concepts: [[concepts/legal-taxonomy|Legal taxonomy]] · [[concepts/token-primitives|Token primitives]] · [[concepts/post-trade-reg-nms-model|Post-trade (Reg NMS) model]] · [[concepts/international|International]]. Standards: [[comparisons/implementations-by-model|Implementations by model]] · [[standards/erc-3643|ERC-3643]] · [[standards/erc-1400|ERC-1400]] · [[standards/solana-token-2022|Token-2022]] · [[standards/b20|B20]]. Topics: [[topics/legal-structures|Legal structures]] · [[topics/custody|Custody]] · [[topics/settlement-and-matching|Settlement & matching]] · [[topics/regulation|Regulation]] · [[topics/corporate-actions-and-dividends|Corporate actions & dividends]]
 
 ## Latest changes
+- [2026-12-24: reader answers on the Rule 611 repeal, order books vs AMM pools, and the December SEC no-action conversion letters](/changelog/2026-12-24-audience-questions-rule-611-order-book-amm-conversion-letters)
+- [VanEck VLTXX / VAULT tokenized government MMF, xPO risk disclosures and Virgo/Abra, Particula Harmonia ratings, DA Registry blocklists, OKX Unified Tokenized Stocks, Formation/DigiFT fJX, Ondo governance and USDY](/changelog/2026-12-23-vaneck-vltxx-xpo-particula-da-blocklist-okx-fjx-ondo)
+- [2026-12-23: Aave Equities Hub now lists 15 Coinbase tokens, and Chainlink documents 24/7 equity feeds](/changelog/2026-12-23-reverify-chainlink-aave-24-7-feeds-equities-hub)
 - [2026-12-22: SEO/AEO and AI-search updates across comparison, Coinbase, ERC-3643, dividends and settlement pages](/changelog/2026-12-22-seo-aeo-comparison-coinbase-erc3643-dividends-settlement)
-- [Equiniti Digital Share Bridge SEC relief, SEC broker-dealer Fed Reg, Robinhood PGA, Canton DvP, AWS+CRE, xPO, Coinbase iShares, Bullish/Equiniti, tZERO BENJI, WTGXX on Tempo](/changelog/2026-12-18-equiniti-bridge-sec-fedreg-rh-canton-cre-xpo-coinbase-tzero-wtgxx)
-- [2026-12-17: SEC staff letter on tokenized ETF shares, NantX NMS ATS plan, tokenised commercial paper on Pontes, onchain proxy for Superstate issuers, USDC settlement plan, NYSE data onchain](/changelog/2026-12-17-tokenized-etf-letter-nantx-pythagore-proxy-usdc-settlement-nyse-data)
-- [2026-12-17: buyer checklist answers on token identity and trading hours; NYSE vs Nasdaq rows on tokens and issuer consent](/changelog/2026-12-17-buyer-checklist-token-identity-hours-venue-rows)
-- [2026-12-15: Question-style sections on the coalition, DTCC tokenization pilot and xStocks pages](/changelog/2026-12-15-seo-coalition-dtcc-xstocks-questions)
+- [SEC rescinds Reg NMS Rules 611/610(e), Circle USDC on Canton (CIP-0112), Fairmint/Lombard DvL pilot, Canton ML-DSA-65 PQC, DWS UCITS MMF, Franklin Templeton 1940 Act comment letter](/changelog/2026-12-22-reg-nms-611-circle-canton-fairmint-dvl-pqc-dws-ft)
 
 See [[whats-changed|What changed]] by week, or the full [[changelog/index|changelog]].
 
@@ -111,7 +111,7 @@ A free weekly email on what changed in tokenized securities.
 URL: https://edstokenizedsecuritiesrails.com/overview
 description: How tokenized securities fit together (issuance, trading, settlement, custody, regulation), why tokenize, and what is new compared with traditional rails.
 type: overview
-last_checked: 2026-12-13
+last_checked: 2026-12-22
 
 <figure class="explainer-video">
 <video controls preload="none" playsinline poster="/diagrams/explainer/edstsr-explainer-poster.jpg" width="1920" height="1080" style="width:100%;height:auto" aria-label="54-second explainer video: how tokenized securities work">
@@ -223,6 +223,8 @@ The FSB sees no material stability risk at today's small scale. It names liquidi
 
 Regulators broadly apply "same activities, same risks, same regulatory outcomes" ([IOSCO](https://www.iosco.org/library/pubdocs/pdf/IOSCOPD809.pdf)). In 2026 IOSCO found their attention converging on legal certainty of token ownership and transfer, alignment of onchain and offchain records, custody, disclosure of investor rights, operational and cyber resilience, and governance of smart contracts, bridges and oracles ([IOSCO 2026](https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf)). For the US and EU specifics, see [[topics/regulation|Regulation]] and [[concepts/international|International]].
 
+Recent late-2026 milestones span both market-structure rules and regulated fund issuance: in the US, the SEC rescinded Regulation NMS Rules 611 and 610(e) on 18 Dec 2026 (effective 21 June 2027, 180 days after Federal Register publication on 23 Dec 2026, 91 FR 85630; [Federal Register](https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms)), removing the legacy trade-through routing mandate ([SEC release](https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e); [SEC rule](https://www.sec.gov/rules-regulations/2026/12/s7-2026-20)); in Europe, Deutsche Asset Management received Luxembourg regulatory approval on 18 Dec 2026 for DWS Tokenized, a UCITS SICAV money market fund on Canton and Stellar (approved structurally, not officially launched; [Deutsche AM](https://www.deutsche-am.com/en-lu/our-profile/media/media-releases/2026/deutsche-asset-management-receives-regulatory-approval-for-its-first-tokenized-money-market-fund/)).
+
 ## Text version of the diagram
 ```mermaid
 flowchart LR
@@ -256,12 +258,15 @@ Public originals for the facts on this page.
 - <https://www.mas.gov.sg/news/speeches/2024/tokenisation-in-financial-services-pathways-to-scale>
 - <https://robinhood.com/eu/en/support/articles/stock-tokens-faq/>
 - <https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf>
+- <https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e>
+- <https://www.sec.gov/rules-regulations/2026/12/s7-2026-20>
+- <https://www.deutsche-am.com/en-lu/our-profile/media/media-releases/2026/deutsche-asset-management-receives-regulatory-approval-for-its-first-tokenized-money-market-fund/>
 
 ========================================================================
 # Guide for AI agents
 URL: https://edstokenizedsecuritiesrails.com/agents
 description: How AI agents should read, query and cite this wiki on the live site.
-last_checked: 2026-12-22
+last_checked: 2026-12-24
 
 Ed’s Tokenized Securities Rails is a human-curated, LLM-maintained, source-linked knowledge base on tokenized securities infrastructure. This page is for AI agents reading the live site. Working from a clone of the repo? Read [AGENTS.md](https://github.com/edyavno/edstokenizedsecuritiesrails/blob/main/AGENTS.md) instead.
 
@@ -1097,7 +1102,7 @@ Public originals for the facts on this page.
 # What changed
 URL: https://edstokenizedsecuritiesrails.com/whats-changed
 description: Weekly headlines on tokenized securities, with a note on what each change means for holders.
-last_checked: 2026-12-22
+last_checked: 2026-12-24
 
 Weekly changes in tokenized securities, newest first. Each headline links to its changelog entry and sources; where the sources support it, a line says what the change means for people who hold the tokens.
 
@@ -1107,7 +1112,12 @@ Grouped by week (weeks start Monday), newest first.
 A free weekly email with these headlines. [[subscribe|Subscribe]].
 
 ## Week of 21 Dec 2026
+- **[reader answers on the Rule 611 repeal, order books vs AMM pools, and the December SEC no-action conversion letters](/changelog/2026-12-24-audience-questions-rule-611-order-book-amm-conversion-letters)**
+- **[VanEck VLTXX / VAULT tokenized government MMF, xPO risk disclosures and Virgo/Abra, Particula Harmonia ratings, DA Registry blocklists, OKX Unified Tokenized Stocks, Formation/DigiFT fJX, Ondo governance and USDY](/changelog/2026-12-23-vaneck-vltxx-xpo-particula-da-blocklist-okx-fjx-ondo)**
+- **[Aave Equities Hub now lists 15 Coinbase tokens, and Chainlink documents 24/7 equity feeds](/changelog/2026-12-23-reverify-chainlink-aave-24-7-feeds-equities-hub)**
 - **[SEO/AEO and AI-search updates across comparison, Coinbase, ERC-3643, dividends and settlement pages](/changelog/2026-12-22-seo-aeo-comparison-coinbase-erc3643-dividends-settlement)**
+- **[SEC rescinds Reg NMS Rules 611/610(e), Circle USDC on Canton (CIP-0112), Fairmint/Lombard DvL pilot, Canton ML-DSA-65 PQC, DWS UCITS MMF, Franklin Templeton 1940 Act comment letter](/changelog/2026-12-22-reg-nms-611-circle-canton-fairmint-dvl-pqc-dws-ft)**
+- Database: 2 headline field updates across issuer, venue and token records.
 
 ## Week of 14 Dec 2026
 - **[Equiniti Digital Share Bridge SEC relief, SEC broker-dealer Fed Reg, Robinhood PGA, Canton DvP, AWS+CRE, xPO, Coinbase iShares, Bullish/Equiniti, tZERO BENJI, WTGXX on Tempo](/changelog/2026-12-18-equiniti-bridge-sec-fedreg-rh-canton-cre-xpo-coinbase-tzero-wtgxx)**
@@ -1356,7 +1366,7 @@ A free weekly email with these headlines. [[subscribe|Subscribe]].
 URL: https://edstokenizedsecuritiesrails.com/topics/rules-by-jurisdiction
 description: This table shows where tokenized securities stand under the rules in each jurisdiction this wiki tracks, with the main rule or regulator guidance.
 type: topic
-last_checked: 2026-12-14
+last_checked: 2026-12-23
 
 This table shows where tokenized securities stand under the rules in each jurisdiction this wiki tracks, with the main rule or regulator guidance.
 
@@ -1369,6 +1379,7 @@ Each row gives the status and the main rule or regulator guidance, linked to the
 | Canada | Regulator guidance | [CSA Project Tokenization Phase 2 call for proposals (26 Nov 2026 to 26 Mar 2027)](https://www.securities-administrators.ca/news/csa-launches-phase-2-of-project-tokenization-invites-proposals-from-market-participants/); [Phase 1 Findings Report](https://www.securities-administrators.ca/reports/tokenization-project/) (10 Nov 2026; stakeholder feedback, not CSA policy) | 2026-11-27 |
 | Brazil | Pilot or sandbox | [CVM Resolution 249, Programa Piloto DLT CVM (13 Oct 2026)](https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol249.htm): experimental tests of issuance, offering, trading, bookkeeping, custody, central depository and settlement of securities on DLT; real investors, issued or circulating securities, and real funds are not allowed. [11 proposals received](https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/grupo-de-trabalho-de-tokenizacao-da-cvm-recebe-11-propostas-de-pilotos-para-testes) (6 Nov 2026) | 2026-11-30 |
 | European Union | Pilot or sandbox | [DLT Pilot Regime (ESMA recommends making it permanent and wider)](https://www.esma.europa.eu/sites/default/files/2025-06/ESMA75-117376770-460_Report_on_the_functioning_and_review_of_the_DLTR_-_Art.14.pdf); on 7 Dec 2026 the Franco-German Taskforce on the Future of Digital Finance gave ministers a final report recommending, among other things, that the EU conclude its market integration package so the DLT Pilot Regime can scale and that it propose a tokenisation service for existing securities (recommendations, not law) ([report](https://www.tresor.economie.gouv.fr/Articles/fd7b153f-b200-496d-aced-cdea7209feaa/files/e9bc58c0-7da7-4368-9443-c7ba8776ab7d)); on 7 Dec 2026 the European Parliament's economics committee backed ESMA supervision of DLT trading and settlement systems and a EUR 300 billion DLT Pilot threshold, a committee position with Council talks still to come ([Parliament](https://www.europarl.europa.eu/news/en/press-room/20261204IPR49246/economics-committee-backs-eu-level-supervision-for-and-integration)) | 2026-12-14 |
+| Luxembourg | Rules in force | UCITS SICAV framework accommodates tokenized fund shares: on 18 Dec 2026 Deutsche Asset Management received Luxembourg regulatory approval for [DWS Tokenized](https://www.deutsche-am.com/en-lu/our-profile/media/media-releases/2026/deutsche-asset-management-receives-regulatory-approval-for-its-first-tokenized-money-market-fund/) (first sub-fund: DWS Tokenized Euro Short-Term Money Market Fund on Canton and Stellar, developed with State Street); approved structurally, not officially launched | 2026-12-22 |
 | United Kingdom | Pilot or sandbox | [Digital Securities Sandbox (Bank of England and FCA)](https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox); on 7 Dec 2026 the FCA and Bank of England published a dated [Tokenisation Roadmap](https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf) (18 initiatives, wholesale markets), the Bank published a [pathway to a permanent settlement regime](https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime) (final legislative and rule approach aimed for mid-2028; implementation expected 2029, per the Roadmap) and HM Treasury said it will extend the sandbox to 2032, subject to legislation ([press release](https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke)); on 18 Nov 2026 the Wholesale Digital Markets Champion said the government had laid an enabling amendment to the Financial Services and Markets Bill, and that settlement finality and Companies Act register rules still need greater certainty ([letter](https://www.theglobalcity.uk/PositiveWebsite/media/research-downloads/20261118_CW-Letter.pdf)); on 8 Dec 2026 Circle said the Bank and FCA approved USDC and EURC as sandbox settlement assets (Circle's claim: the Bank's dashboard page text names no stablecoin approval, and HM Treasury says stablecoins become usable for sandbox settlement from 2027) ([Circle](https://www.circle.com/blog/uk-regulators-allow-usdc-eurc-for-sandbox-settlement); [Bank dashboard](https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox/digital-securities-sandbox-dashboard)) | 2026-12-09 |
 | Switzerland | Rules in force | [DLT Act (FinMIA Chapter 4a, DLT trading facilities)](https://www.finma.ch/en/authorisation/fintech/dlt-handelssystem/) | 2026-11-02 |
 | Singapore | Regulator guidance | [MAS Guide on the Tokenisation of Capital Markets Products](https://www.mas.gov.sg/regulation/guidelines/guide-on-tokenisation-of-cmps); [MAS Guide on the Tokenisation of Bank Deposits](https://www.mas.gov.sg/regulation/guidelines/guide-on-the-tokenisation-of-bank-deposits) (18 Nov 2026) | 2026-11-27 |
@@ -1383,6 +1394,8 @@ Each row gives the status and the main rule or regulator guidance, linked to the
 | British Virgin Islands | Rules in force | [VASP Act 2022 and SIBA (issuer domicile for Ondo Global Markets)](https://www.bvifsc.vg/news/industry-updates/virtual-assets-service-providers-act-2022) | 2026-11-02 |
 | Bermuda | Proposed | [BMA intends to amend existing laws for asset tokenisation rather than create a separate regime (stakeholder letter, 6 Nov 2026)](https://www.bma.bm/viewPDF/documents/2026-11-06-14-04-05-Stakeholder-Letter---Feedback-on-the-Consultation-Paper-on-Asset-Tokenisation.pdf) | 2026-11-02 |
 | Gibraltar | Rules in force | [GFSC-regulated DLT exchange (Bullish) approved for tokenized securities trading](https://investors.bullish.com/news-releases/news-release-details/bullish-launches-tokenized-equity-trading) | 2026-11-02 |
+
+**Planned wrapper for a tokenized Japanese equity fund (22 Dec 2026).** DigiFT, regulated by Singapore's MAS and Hong Kong's SFC, and Formation plan fJX, a wrapped token designed to be backed 1:1 by JX, the tokenized SBI Japan High Dividend Equity Strategy managed by SBI Asset Management, for eligible non-U.S. users on Solana; expected Q1 2027, not live ([PR Newswire](https://www.prnewswire.com/news-releases/formation-and-digift-to-bring-jx-to-solanas-defi-ecosystem-as-fjx-expanding-trading-and-collateral-capabilities-for-tokenized-japanese-equities-302973729.html)).
 
 **Status key.** *Rules in force*: a rule, order or licence regime that applies now. *Pilot or sandbox*: a time-limited or capped regime. *Regulator guidance*: guidance on how existing securities law applies to tokens. *Proposed*: filed or proposed, not yet approved.
 
@@ -1453,16 +1466,18 @@ Public originals for the facts on this page.
 - <https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox/digital-securities-sandbox-dashboard>
 - <https://www.finra.org/rules-guidance/guidance/reports/2027-finra-annual-regulatory-oversight-report/crypto>
 - <https://www.europarl.europa.eu/news/en/press-room/20261204IPR49246/economics-committee-backs-eu-level-supervision-for-and-integration>
+- <https://www.deutsche-am.com/en-lu/our-profile/media/media-releases/2026/deutsche-asset-management-receives-regulatory-approval-for-its-first-tokenized-money-market-fund/>
+- <https://www.prnewswire.com/news-releases/formation-and-digift-to-bring-jx-to-solanas-defi-ecosystem-as-fjx-expanding-trading-and-collateral-capabilities-for-tokenized-japanese-equities-302973729.html>
 
 ========================================================================
 # Database of tokenized-securities issuers, venues and infrastructure
 URL: https://edstokenizedsecuritiesrails.com/database
 description: One table of the 37 issuers, venues/exchange rules and infrastructure providers covered by this wiki, with jurisdiction, legal structure, chains and who can buy. Download as CSV or JSON.
-last_checked: 2026-12-22
+last_checked: 2026-12-24
 
 **What it is:** one row for every issuer, venue and infrastructure page this wiki covers: 37 records in total, made up of 14 token issuers, 14 trading venues and exchange rules, and 9 infrastructure providers (price oracles, a depository pilot, an AMM standard, a transfer agent and a tokenization engine). Each row gives the jurisdiction, legal structure, chains, who can buy and the date it was last checked.
 
-**Where the data comes from:** each row is generated from the headline fields of its source-linked wiki page. Follow the name to see the sources behind every field. `unknown` means not yet verified from a source. Generated on 2026-12-22.
+**Where the data comes from:** each row is generated from the headline fields of its source-linked wiki page. Follow the name to see the sources behind every field. `unknown` means not yet verified from a source. Generated on 2026-12-24.
 
 **Download:** [CSV](/database.csv) · [JSON](/database.json) (full field text, CC BY 4.0).
 
@@ -1474,33 +1489,33 @@ last_checked: 2026-12-22
 | [Crypto.com Tokenized Stocks](/issuers/crypto-com-tokenized-stocks) | Issuer | Cyprus | Derivative | Cronos EVM | EEA and approved regions | 2026-12-12 |
 | [Dinari dShares](/issuers/dinari) | Issuer | United States | Custodial tokenized shares | Ethereum, Arbitrum One, Avalanche C-Chain +4 | US eligible + intl | 2026-12-12 |
 | [Figure OPEN](/issuers/figure-open) | Issuer | United States | Blockchain-native equity | Provenance | Venue onboarding | 2026-12-12 |
-| [Ondo Stocks (Ondo Global Markets)](/issuers/ondo-global-markets) | Issuer | BVI | Structured notes | Ethereum, BNB Chain, Solana | Non-US; some professional… | 2026-12-09 |
+| [Ondo Stocks (Ondo Global Markets)](/issuers/ondo-global-markets) | Issuer | BVI | Structured notes | Ethereum, BNB Chain, Solana | Non-US; some professional… | 2026-12-23 |
 | [Reality (rANT / rTokens)](/issuers/reality) | Issuer | El Salvador; register… | Tokenized debt instrument | Ethereum, Arbitrum One, Morph +1 | Non-US persons | 2026-12-12 |
 | [Robinhood Stock Tokens](/issuers/robinhood-stock-tokens) | Issuer | Jersey | Tokenised debt securities | Robinhood Chain | Non-US; excl. CA, UK, CH | 2026-12-14 |
-| [Securitize (issuer-sponsored shares)](/issuers/securitize) | Issuer | unknown | Security entitlements + issue… | Algorand, Ethereum, Solana +2 | Issuer-specific | 2026-12-12 |
-| [Superstate Opening Bell](/issuers/superstate-opening-bell) | Issuer | unknown | Issuer shares, TA record | Ethereum, Solana | KYC'd investors | 2026-12-17 |
+| [Securitize (issuer-sponsored shares)](/issuers/securitize) | Issuer | unknown | Security entitlements + issue… | Algorand, Ethereum, Solana +2 | Issuer-specific | 2026-12-23 |
+| [Superstate Opening Bell](/issuers/superstate-opening-bell) | Issuer | unknown | Issuer shares, TA record | Ethereum, Solana | KYC'd investors | 2026-12-23 |
 | [Twin Assets](/issuers/twin-assets) | Issuer | Bermuda | Economic-exposure tokens, 1:1… | Twin's token terms say… | Non-US eligible instituti… | 2026-12-09 |
 | [WisdomTree tokenized funds](/issuers/wisdomtree) | Issuer | United States | FUNDS: tokenized '40 Act | Solana, Tempo, others | Retail+inst. via apps | 2026-12-17 |
-| [xStocks (Backed)](/issuers/xstocks-backed) | Issuer | Jersey | Backed tracker tokens | Solana, Ethereum, TON +3 | Non-US eligible | 2026-12-17 |
+| [xStocks (Backed)](/issuers/xstocks-backed) | Issuer | Jersey | Backed tracker tokens | Solana, Ethereum, TON +3 | Non-US eligible | 2026-12-23 |
 | [21X](/platforms-venues/21x) | Venue/rule | EU | DLT TSS, onchain order book | unknown (multi-chain; p… | Whitelisted participants | 2026-12-09 |
-| [Aave](/platforms-venues/aave) | Venue/rule | unknown | Lending protocol (Equities Hu… | Base, Ethereum | Equities Hub, eligible no… | 2026-11-25 |
+| [Aave](/platforms-venues/aave) | Venue/rule | unknown | Lending protocol (Equities Hu… | Base, Ethereum | Equities Hub, eligible no… | 2026-12-23 |
 | [Bitget](/platforms-venues/bitget) | Venue/rule | unknown | Venue (CEX) | unknown | Bitget eligible users | 2026-12-22 |
 | [Bullish Exchange](/platforms-venues/bullish) | Venue/rule | Gibraltar | Venue (CEX), direct shares | unknown | unknown | 2026-12-13 |
 | [Bybit](/platforms-venues/bybit) | Venue/rule | unknown | Venue (CEX) | Solana and Mantle (xSto… | Non-restricted regions | 2026-12-09 |
-| [Formation Securities TSV](/platforms-venues/formation-securities) | Venue/rule | United States | TSV, permissioned AMM | Solana | Permissioned participants | 2026-12-14 |
+| [Formation Securities TSV](/platforms-venues/formation-securities) | Venue/rule | United States | TSV, permissioned AMM | Solana | Permissioned participants | 2026-12-23 |
 | [Equity perps (Hyperliquid HIP-3, Ostium)](/platforms-venues/hyperliquid-equity-perps) | Venue/rule | unknown | Synthetic perps | Hyperliquid, Arbitrum | unknown | 2026-12-14 |
-| [Kraken](/platforms-venues/kraken) | Venue/rule | unknown | Venue (CEX) | unknown | Non-US eligible | 2026-12-22 |
+| [Kraken](/platforms-venues/kraken) | Venue/rule | unknown | Venue (CEX) | unknown | Non-US eligible | 2026-12-23 |
 | [Nasdaq tokenized securities rule](/platforms-venues/nasdaq-tokenized-securities) | Venue/rule | United States | Same security, tokenized form | Latitude ATS (planned… | DTC pilot participants | 2026-12-10 |
 | [NYSE / ICE tokenized securities](/platforms-venues/nyse-ice-tokenized-platform) | Venue/rule | United States | Exchange rule + planned venue | Settlement ledger: Aval… | unknown | 2026-12-10 |
-| [OKXICE TSV](/platforms-venues/okxice-tsv) | Venue/rule | United States | TSV, permissioned AMM | XLayer | Eligible US OKX customers | 2026-12-13 |
+| [OKXICE TSV](/platforms-venues/okxice-tsv) | Venue/rule | United States | TSV, permissioned AMM | XLayer | Eligible US OKX customers | 2026-12-23 |
 | [Prometheum](/platforms-venues/prometheum) | Venue/rule | United States | Broker-dealer clearing + ATS | unknown | Via broker-dealers | 2026-12-09 |
 | [Seturion](/platforms-venues/seturion) | Venue/rule | EU | Settlement layer (EU) | Public and selected pri… | Venues, banks, brokers | 2026-12-09 |
-| [TSV LLC](/platforms-venues/tsv-llc) | Venue/rule | United States | TSV, permissioned AMM | Canton | Approved participants | 2026-12-13 |
+| [TSV LLC](/platforms-venues/tsv-llc) | Venue/rule | United States | TSV, permissioned AMM | Canton | Approved participants | 2026-12-22 |
 | [Alpaca](/infrastructure/alpaca) | Infra | United States | US BD custody and clearing, i… | unknown | B2B (broker partners and… | 2026-12-14 |
 | [Broadridge](/infrastructure/broadridge) | Infra | United States | Governance + transfer agent… | unknown | B2B | 2026-12-17 |
-| [Chainlink tokenized equity feeds](/infrastructure/chainlink-equity-feeds) | Infra | unknown | Oracle / price feeds | unknown | n/a | 2026-11-23 |
+| [Chainlink tokenized equity feeds](/infrastructure/chainlink-equity-feeds) | Infra | unknown | Oracle / price feeds | unknown | n/a | 2026-12-23 |
 | [DTCC Tokenization Service (DTS): the DTC tokenization pilot](/infrastructure/dtcc-tokenization-pilot) | Infra | United States | Depository pilot | At launch: Canton Netwo… | DTC participants | 2026-12-09 |
-| [Fairmint](/infrastructure/fairmint) | Infra | United States | Onchain transfer agent | Canton | B2B (issuers) | 2026-12-14 |
+| [Fairmint](/infrastructure/fairmint) | Infra | United States | Onchain transfer agent | Canton | B2B (issuers) | 2026-12-22 |
 | [tZERO](/infrastructure/tzero) | Infra | United States | Transfer agent + broker-deale… | unknown | B2B | 2026-12-17 |
 | [Uniswap v4 permissioned pools](/infrastructure/uniswap-permissioned-pools) | Infra | unknown | AMM hook standard | unknown | Allowlisted wallets | 2026-12-09 |
 | [Vertalo](/infrastructure/vertalo) | Infra | United States | Transfer agent (B2B) | unknown | B2B | 2026-12-03 |
@@ -1510,11 +1525,15 @@ last_checked: 2026-12-22
 # Changelog
 URL: https://edstokenizedsecuritiesrails.com/changelog/index
 description: Public changes, every entry in the vault as of each publish. See What changed for the week-by-week view.
-last_checked: 2026-12-22
+last_checked: 2026-12-24
 
 Public changes, every entry in the vault as of each publish. See [[whats-changed|What changed]] for the week-by-week view.
 
+- [2026-12-24: reader answers on the Rule 611 repeal, order books vs AMM pools, and the December SEC no-action conversion letters](/changelog/2026-12-24-audience-questions-rule-611-order-book-amm-conversion-letters)
+- [VanEck VLTXX / VAULT tokenized government MMF, xPO risk disclosures and Virgo/Abra, Particula Harmonia ratings, DA Registry blocklists, OKX Unified Tokenized Stocks, Formation/DigiFT fJX, Ondo governance and USDY](/changelog/2026-12-23-vaneck-vltxx-xpo-particula-da-blocklist-okx-fjx-ondo)
+- [2026-12-23: Aave Equities Hub now lists 15 Coinbase tokens, and Chainlink documents 24/7 equity feeds](/changelog/2026-12-23-reverify-chainlink-aave-24-7-feeds-equities-hub)
 - [2026-12-22: SEO/AEO and AI-search updates across comparison, Coinbase, ERC-3643, dividends and settlement pages](/changelog/2026-12-22-seo-aeo-comparison-coinbase-erc3643-dividends-settlement)
+- [SEC rescinds Reg NMS Rules 611/610(e), Circle USDC on Canton (CIP-0112), Fairmint/Lombard DvL pilot, Canton ML-DSA-65 PQC, DWS UCITS MMF, Franklin Templeton 1940 Act comment letter](/changelog/2026-12-22-reg-nms-611-circle-canton-fairmint-dvl-pqc-dws-ft)
 - [Equiniti Digital Share Bridge SEC relief, SEC broker-dealer Fed Reg, Robinhood PGA, Canton DvP, AWS+CRE, xPO, Coinbase iShares, Bullish/Equiniti, tZERO BENJI, WTGXX on Tempo](/changelog/2026-12-18-equiniti-bridge-sec-fedreg-rh-canton-cre-xpo-coinbase-tzero-wtgxx)
 - [2026-12-17: SEC staff letter on tokenized ETF shares, NantX NMS ATS plan, tokenised commercial paper on Pontes, onchain proxy for Superstate issuers, USDC settlement plan, NYSE data onchain](/changelog/2026-12-17-tokenized-etf-letter-nantx-pythagore-proxy-usdc-settlement-nyse-data)
 - [2026-12-17: buyer checklist answers on token identity and trading hours; NYSE vs Nasdaq rows on tokens and issuer consent](/changelog/2026-12-17-buyer-checklist-token-identity-hours-venue-rows)
@@ -1655,7 +1674,7 @@ Public changes, every entry in the vault as of each publish. See [[whats-changed
 # About
 URL: https://edstokenizedsecuritiesrails.com/about
 description: Who curates Ed's Tokenized Securities Rails and how pages are sourced.
-last_checked: 2026-12-22
+last_checked: 2026-12-24
 
 Curated by Edward Yavno, Software Engineer and Hands-on Technology Leader in FinTech and Capital Markets. Every page is sourced from primary documents and updated as things change.
 
@@ -1666,7 +1685,7 @@ Curated by Edward Yavno, Software Engineer and Hands-on Technology Leader in Fin
 URL: https://edstokenizedsecuritiesrails.com/build/trading-reference-architecture
 description: This reference architecture shows how a tokenized stock trading system fits together, from investor onboarding to updating the official record.
 type: build
-last_checked: 2026-12-14
+last_checked: 2026-12-22
 
 This reference architecture shows how a tokenized stock trading system fits together, from investor onboarding to updating the official record.
 
@@ -1960,6 +1979,10 @@ See [[infrastructure/broadridge|Broadridge]] (including its "first US platform" 
 | Fairmint (CNTN) | Transfer agent runs the allow list of verified holders and wallets |
 | [[platforms-venues/formation-securities\|Formation Securities]] | Solana Token-2022 transfer hooks (9 Nov 2026 notice); the hook doesn't change pricing, ticks or trade size ([Formation notice](https://www.formationsecurities.com/notice.pdf)) |
 
+**Offchain compliance registry and post-quantum key agility (Canton examples, Dec 2026):**
+- **Disclosed-contract offchain registry (Circle native USDC, CIP-0112):** Because Canton limits contract visibility to stakeholders, wallets fetch Circle's transfer factory, instrument state and blocklist from Circle's public, read-only HTTP registry (`https://canton.circle.com`) as disclosed contracts validated by the ledger; every transfer depends on registry availability ([Circle docs](https://developers.circle.com/stablecoins/canton-registry)).
+- **Staged post-quantum signing migration (Canton MainNet, 19 Dec 2026):** Canton activated NIST-standardized ML-DSA-65 signing on MainNet (Splice 0.10.6) while supporting multiple signature schemes concurrently, letting institutions opt in without altering asset ownership records; Q1 2027 targets in-place key switching and July 2027 targets full-stack post-quantum signing and hybrid/symmetric encryption ([Canton release](https://www.canton.network/canton-network-press-releases/canton-network-fast-tracks-its-first-post-quantum-upgrade); [Canton Foundation roadmap](https://canton.foundation/accelerating-canton-networks-post-quantum-roadmap-ml-dsa-activation-in-december-2026/)).
+
 **Which record counts: competing asks to the SEC (advocacy, not law).** On the September 2026 transfer agent proposal (Release 34-106246, File S7-2026-30):
 - **Nasdaq (5 Nov):** interoperable onchain and offchain master files, linked to national clearance and settlement, and fungibility at the recordkeeping layer ([Nasdaq letter](https://www.sec.gov/comments/S7-2026-30/s7202630-1122619-3995826.pdf)).
 - **Coinbase (3 Nov):** the chain can be the master file; wallet addresses can identify holders without name and mailing address; "exclusive control" needn't require reversal keys or approved-wallet limits ([Coinbase letter](https://www.sec.gov/comments/S7-2026-30/s7202630-1119719-3983946.pdf)).
@@ -2019,6 +2042,9 @@ Public originals for the facts on this page.
 - <https://alpaca.markets/blog/short-to-mint-itn-weekend-liquidity/>
 - <https://www.globenewswire.com/news-release/2026/12/11/3419925/0/en/fairmint-s-open-nft-standard-for-finance-wins-approval-from-canton-super-validators.html>
 - <https://docs.digitalasset.com/registry/features/allowlist>
+- <https://developers.circle.com/stablecoins/canton-registry>
+- <https://www.canton.network/canton-network-press-releases/canton-network-fast-tracks-its-first-post-quantum-upgrade>
+- <https://canton.foundation/accelerating-canton-networks-post-quantum-roadmap-ml-dsa-activation-in-december-2026/>
 
 ========================================================================
 # Innovation Exemption and the onchain-venue (TSV) model
@@ -2574,6 +2600,8 @@ In this model the security does not change: tokenized and traditional shares sha
 - **Exchange rules**: [[platforms-venues/nasdaq-tokenized-securities|Nasdaq]] (approved 18 Mar 2026; takes effect once DTC's services are in place, with at least 30 calendar days' notice to members) ([SEC](https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf)), and [[platforms-venues/nyse-ice-tokenized-platform|NYSE]] (rule change filed for immediate effectiveness on 9 Apr 2026, for the same DTC pilot) ([SEC notice](https://www.nyse.com/publicdocs/nyse/markets/nyse/rule-filings/sec-approvals/2026/%28SR-NYSE-2026-17%29_34-105260.pdf)).
 Contrast with the [[concepts/innovation-exemption|onchain-venue model]] ([[concepts/glossary#tsv|TSVs]]).
 
+**Update, 18 Dec 2026: Reg NMS Rules 611 and 610(e) rescinded.** The SEC adopted final amendments (Release 34-107265) rescinding Regulation NMS Rule 611, the trade-through rule, and Rule 610(e), the locked and crossed quotation restrictions. They take effect on 21 June 2027, 180 days after publication in the Federal Register on 23 Dec 2026 ([SEC press release 2026-136](https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e); [Federal Register](https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms)). What this does and does not change for tokenized stocks: [[topics/settlement-and-matching#what-does-repealing-reg-nms-rule-611-change--and-not-change--for-tokenized-stocks|What does repealing Reg NMS Rule 611 change, and not change, for tokenized stocks?]].
+
 ## Sources
 Public originals for the facts on this page.
 
@@ -2581,13 +2609,14 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/files/tm/no-action/dtc-nal-121125.pdf>
 - <https://www.nyse.com/publicdocs/nyse/markets/nyse/rule-filings/sec-approvals/2026/%28SR-NYSE-2026-17%29_34-105260.pdf>
 - <https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live>
+- <https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms>
 
 ========================================================================
 # Token primitives
 URL: https://edstokenizedsecuritiesrails.com/concepts/token-primitives
 description: Token primitives are the technical building blocks tokenized stocks are made of, such as identity-gated transfers and transfer hooks.
 type: concept
-last_checked: 2026-12-14
+last_checked: 2026-12-23
 
 Token primitives are the technical building blocks tokenized stocks are made of, such as identity-gated transfers and transfer hooks. The list below shows which projects use which.
 
@@ -2603,6 +2632,8 @@ The building blocks used by tokenized-stock implementations:
 - **Onchain corporate-action announcements**: a 16 Nov 2026 proposed open standard from Coinbase and [[infrastructure/broadridge|Broadridge]] (Onchain Rights) defines how a token contract can emit a structured announcement — an identifier, a short description and a URI — and link it to a JSON corporate-action document. The document format "uses corporate action vocabulary from ISO 15022 and ISO 20022, with type names from the Broadridge BRx data model." The specs "communicate the action" and "do not establish legal rights, calculate a particular holder's entitlement, determine eligibility, or submit votes and elections." As of 14 Dec 2026 the Onchain Rights EIP references page still lists both EIPs as "Coming soon" and the JSON Schema page says publication of the canonical schema is pending ([EIP references](https://www.onchainrights.org/docs/specs/eip-references); [JSON Schema](https://www.onchainrights.org/docs/specs/json-schema)). A draft ERC for Onchain Announcements was opened for discussion on Ethereum Magicians on 18 Nov 2026 ([Ethereum Magicians](https://ethereum-magicians.org/t/erc-onchain-announcements/30428)); the proposal was announced on 16 Nov 2026 ([Onchain Rights docs](https://www.onchainrights.org/docs); [Broadridge / PR Newswire](https://www.prnewswire.com/news-releases/coinbase-and-broadridge-publish-proposed-standard-for-onchain-shareholder-communications-broadridge-launches-data-oracle-302939893.html)). See [[topics/corporate-actions-and-dividends|corporate actions]].
 - **TIP-20 (Tempo native institutional token standard, 16 Dec 2026):** Tempo's native standard for institutional issuers embeds policy and permissioning controls at the token layer so issuers can enforce eligibility rules onchain alongside sub-second stablecoin settlement; WisdomTree issued its SEC-registered WTGXX money market fund natively as a TIP-20 token on Tempo ([WisdomTree](https://ir.wisdomtree.com/news-events/press-releases/detail/821/wisdomtree-privy-and-tempo-bring-tokenized-money-market); [Tempo](https://tempo.com/blog/wisdomtree-wtgxx-on-tempo/); [[issuers/wisdomtree|WisdomTree]]).
 - **Pre-action verifiable controls (AWS + Chainlink CRE, 17 Dec 2026):** Reference architecture using AWS managed services and the Chainlink Runtime Environment (CRE) to verify fresh market prices, reserve/collateral backing, and governing rules before a token contract executes issuance, transfer, or redemption ([AWS Web3 Blog](https://aws.amazon.com/blogs/web3/verifiable-controls-for-tokenized-assets-with-aws-and-the-chainlink-runtime-environment/); [[infrastructure/chainlink-equity-feeds|Chainlink]]).
+
+- **Protocol-native blocklists (DA Registry, Canton):** Digital Asset's Registry App lets issuers block specific parties from minting, receiving, transferring or burning an asset; checks run in smart contract logic before execution and respect Canton's privacy model ([DA Registry docs](https://docs.digitalasset.com/registry/features/blocklist)).
 
 ## Sources
 Public originals for the facts on this page.
@@ -2623,6 +2654,7 @@ Public originals for the facts on this page.
 - <https://aws.amazon.com/blogs/web3/verifiable-controls-for-tokenized-assets-with-aws-and-the-chainlink-runtime-environment/>
 - <https://ir.wisdomtree.com/news-events/press-releases/detail/821/wisdomtree-privy-and-tempo-bring-tokenized-money-market>
 - <https://tempo.com/blog/wisdomtree-wtgxx-on-tempo/>
+- <https://docs.digitalasset.com/registry/features/blocklist>
 
 ========================================================================
 # Tokenized Securities Venues (TSVs)
@@ -2689,7 +2721,7 @@ Public originals for the facts on this page.
 # Corporate actions & dividends
 URL: https://edstokenizedsecuritiesrails.com/topics/corporate-actions-and-dividends
 description: Dividends, stock splits and votes reach tokenized stock holders in different ways, depending on how the token is built (see the overview).
-last_checked: 2026-12-17
+last_checked: 2026-12-23
 
 Dividends, stock splits and votes reach tokenized stock holders in different ways, depending on how the token is built (see [[overview|the overview]]). The table compares the models; the sections below give the detail, including the multiplier (rebasing) model and voting.
 
@@ -2711,6 +2743,8 @@ Dividends, stock splits and votes reach tokenized stock holders in different way
 
 How dividends reach holders depends on the token's legal structure. Tracker certificates, ADGM certificates and debt securities (such as [[issuers/xstocks-backed|xStocks]], [[issuers/coinbase-tokenized-stocks|Coinbase]] B20 and [[issuers/robinhood-stock-tokens|Robinhood]]) typically reinvest dividends net of withholding tax by raising a token [[concepts/glossary#multiplier|multiplier]], whereas security entitlements such as [[issuers/securitize|Securitize]] CETs process corporate actions directly and pay dividends in USDC on Solana. Native issuer-sponsored shares and DTC-based tokens follow the underlying share's normal corporate actions.
 
+On OKX, the 21 Dec 2026 listing notice for Unified Tokenized Stocks says that when a company pays a dividend, "the value is reinvested at the issuer level and passed to you as a small increase in your share balance, net of applicable withholding tax", and trading is not paused for dividends. OKX also says that where several providers issue tokenized versions of the same stock, it may consolidate them on one order book "under one set of corporate-action rules" ([OKX](https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xtencent-xjd-and-more-for-spot-trading)).
+
 ## Securitize Apple dividend (16 Nov 2026)
 - **Payment:** on Apple's pay date, [[issuers/securitize|Securitize]] paid the \$0.27 cash dividend (per CET, per its payment notice) in USDC on Solana to holders of its Apple token, calling it its first onchain dividend on a tokenized public stock ([Carlos Domingo on X](https://x.com/carlosdomingo/status/2123822462194643349)).
 - **What the chain shows (Bitquery, verified 17 Nov 2026):** \$43.14 in four transfers to 20 wallets; about 93% (\$40.03) to the market maker's inventory wallet and \$3.11 across 19 outside wallets. Amounts matched Apple's rate to the cent; some were 15% or 30% short, consistent in Bitquery's reading with US withholding on foreign holders; a buyer on the ex-dividend date got nothing. Record date: 12 Nov 2026 ([Bitquery](https://bitquery.io/investigations/securitize-apple-dividend-onchain)).
@@ -2725,6 +2759,7 @@ It depends on the legal structure (see the table above and [[concepts/legal-taxo
 ## Servicing infrastructure (proposals and pilots)
 - **Chainlink Labs letter (11 Nov 2026; vendor advocacy, not a requirement):** a TSV should keep verifiable evidence of issuer-notice receipt; reconcile record dates, finality differences and transfers in progress at a cutoff under rules set by whoever holds the authoritative entitlement record; and name in its Notice who keeps that record and who makes issuer communications available ([Chainlink Labs](https://www.sec.gov/comments/4-927/4927-1133160-4036827.pdf)). See [[concepts/innovation-exemption|Innovation Exemption]].
 - **UBS structured note on Chainlink CRE (19 Nov 2026):** a production pilot running lifecycle servicing for a tokenized structured note on Ethereum (coupon entitlements, barrier proximity, product status); not a stock; settlement in UBS digital money is future automation ([Chainlink / PR Newswire](https://www.prnewswire.com/news-releases/chainlink-develops-blockchain-solution-with-ubs-for-the-2-trillion-global-structured-products-market-302944470.html)).
+- **Fairmint and Lombard Systems DvL collateral pilot (17 Dec 2026; planned early-2027 pilot under an MOU, not live):** under an MOU on Canton, pledged issuer-authorized tokenized shares would be locked in place on the official onchain shareholder register maintained by [[infrastructure/fairmint|Fairmint TA]] rather than transferred to a lender or collateral agent, so the borrower keeps full legal ownership on the authoritative register throughout the loan while transfer restrictions apply ([Fairmint release](https://www.globenewswire.com/news-release/2026/12/17/3424012/0/en/fairmint-an-sec-registered-transfer-agent-operating-onchain-partners-with-lombard-systems-to-unlock-shares-as-collateral-on-canton.html)).
 
 ## What this means for holders
 - Wrapped tokens often reflect dividends and splits through a [[concepts/glossary#multiplier|multiplier]] instead of cash; native shares and DTC-based tokens follow the normal share's corporate actions.
@@ -2763,12 +2798,13 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities>
 - <https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance>
 - <https://www.broadridge.com/press-release/2026/broadridge-and-superstate-to-collaborate-on-tokenized-securities>
+- <https://www.globenewswire.com/news-release/2026/12/17/3424012/0/en/fairmint-an-sec-registered-transfer-agent-operating-onchain-partners-with-lombard-systems-to-unlock-shares-as-collateral-on-canton.html>
 
 ========================================================================
 # Custody
 URL: https://edstokenizedsecuritiesrails.com/topics/custody
 description: Custody of a tokenized stock covers two questions: who holds the real share behind the token, and who controls the token itself.
-last_checked: 2026-12-17
+last_checked: 2026-12-23
 
 Custody of a tokenized stock covers two questions: who holds the real share behind the token, and who controls the token itself. For most backed tokens a custodian or broker-dealer named in the product's documents (such as Alpaca) holds the shares; for issuer-sponsored tokens the company's transfer agent keeps the official register instead (see [[overview|the overview]]).
 
@@ -2840,6 +2876,13 @@ The proposing release runs to 543 pages; this covers custody, capital and record
 
 ## Vendors
 - **AWS and Chainlink Runtime Environment (CRE) (17 Dec 2026 reference design):** An AWS Web3 Blog architecture contrasts off-chain custodian/CSD reserve attestations (validated across independent reporters before posting onchain, noting assurance still depends on the accuracy of the underlying sources) with direct on-chain collateral checks before minting, transfer or redemption ([AWS Web3 Blog](https://aws.amazon.com/blogs/web3/verifiable-controls-for-tokenized-assets-with-aws-and-the-chainlink-runtime-environment/)). See [[infrastructure/chainlink-equity-feeds|Chainlink]].
+- **Circle native USDC on Canton (CIP-0112, 18 Dec 2026):** Wallets hold USDC as UTXO-style holding contracts, while Circle's transfer factory, instrument state and blocklist stay private to Circle's admin party and are fetched per transfer as disclosed contracts from Circle's offchain HTTP registry (`https://canton.circle.com`), creating a direct registry liveness dependency for moving funds ([Circle docs](https://developers.circle.com/stablecoins/canton-registry)).
+- **Fairmint and Lombard Systems DvL collateral lock (17 Dec 2026; planned early-2027 pilot under an MOU, not live):** Locks pledged issuer-authorized tokenized shares in place on the official onchain shareholder register maintained by [[infrastructure/fairmint|Fairmint TA]] rather than transferring custody to a lender or collateral agent ([Fairmint release](https://www.globenewswire.com/news-release/2026/12/17/3424012/0/en/fairmint-an-sec-registered-transfer-agent-operating-onchain-partners-with-lombard-systems-to-unlock-shares-as-collateral-on-canton.html)).
+- **Canton MainNet ML-DSA-65 post-quantum signing (19 Dec 2026):** Production opt-in NIST ML-DSA-65 signing keys for validators, wallets and parties (staged migration; full-stack post-quantum signing and encryption targeted by July 2027), requiring custody and hardware provider coordination for larger signatures at peak volume ([Canton release](https://www.canton.network/canton-network-press-releases/canton-network-fast-tracks-its-first-post-quantum-upgrade); [Canton Foundation roadmap](https://canton.foundation/accelerating-canton-networks-post-quantum-roadmap-ml-dsa-activation-in-december-2026/)).
+- **VanEck VLTXX / VAULT (22 Dec 2026):** Superstate Services LLC, the digital co-transfer agent, controls the blockchain-integrated recordkeeping; on-chain records, the off-chain register linking wallets to shareholder identity and any book-entry shares form the official record, reconciled at least daily, and the reconciled records control if there is a discrepancy ([SEC summary prospectus](https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm)).
+- **xPO private-company tokens (risk disclosures, 22 Dec 2026):** the underlying private-company shares are held by Payward Assets Bermuda (SAC) Ltd. as custodian in a ring-fenced segregated cell for each issuance and are legally owned by the SAC for the benefit of PDSL, not tokenholders; the cell is meant to be out of reach of PDSL's other creditors ([xPO risk disclosures](https://xstocks.fi/xpo/risk-disclosure)).
+- **Particula / Project Harmonia ratings (21 Dec 2026):** the redemption-risk assessments of 11 Solana tokenized funds also weigh the parties responsible for issuing, administering and safeguarding the fund and the resilience of its on-chain operations ([Particula](https://particula.io/blog/project-harmonia-publishes-first-independent-risk-assessments-of-11-tokenised-funds-on-solana)).
+
 [[infrastructure/alpaca|Alpaca]] is a US broker-dealer with the FINRA approval above. [[infrastructure/zerohash|Zerohash]] markets a tokenization engine to brokerages ([Zerohash](https://zerohash.com/industries/brokerages)).
 
 ## What this means for holders
@@ -2896,12 +2939,19 @@ Public originals for the facts on this page.
 - <https://aws.amazon.com/blogs/web3/verifiable-controls-for-tokenized-assets-with-aws-and-the-chainlink-runtime-environment/>
 - <https://investors.bullish.com/news-releases/news-release-details/bullish-receives-required-regulatory-approvals-equiniti-deal>
 - <https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826>
+- <https://developers.circle.com/stablecoins/canton-registry>
+- <https://www.globenewswire.com/news-release/2026/12/17/3424012/0/en/fairmint-an-sec-registered-transfer-agent-operating-onchain-partners-with-lombard-systems-to-unlock-shares-as-collateral-on-canton.html>
+- <https://www.canton.network/canton-network-press-releases/canton-network-fast-tracks-its-first-post-quantum-upgrade>
+- <https://canton.foundation/accelerating-canton-networks-post-quantum-roadmap-ml-dsa-activation-in-december-2026/>
+- <https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm>
+- <https://xstocks.fi/xpo/risk-disclosure>
+- <https://particula.io/blog/project-harmonia-publishes-first-independent-risk-assessments-of-11-tokenised-funds-on-solana>
 
 ========================================================================
 # Legal structures
 URL: https://edstokenizedsecuritiesrails.com/topics/legal-structures
 description: Tokenized stocks come in a few legal forms: some are the real share, while others are a debt security, certificate or claim that tracks it.
-last_checked: 2026-12-17
+last_checked: 2026-12-23
 
 Tokenized stocks come in a few legal forms: some are the real share, while others are a debt security, certificate or claim that tracks it. The list below gives examples of each.
 
@@ -2914,9 +2964,19 @@ Tokenized stocks fall into distinct legal models ([Zerion](https://zerion.io/blo
 - **One fund share, two recordkeeping formats** (WisdomTree 500 Digital ETF; SEC staff no-action letter, 15 Dec 2026): tokenized and DTC-held shares are one share class with the same rights ([SEC staff letter](https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526)); see [[issuers/wisdomtree|WisdomTree]].
 - **Two-way reformatting between DTC and issuer register** (Equiniti Digital Share Bridge, planned early 2027; SEC Corp Fin staff no-action letter, 18 Dec 2026): Section 5 relief only, based on representations that the tokenized share is the same security with identical rights and the same holder before and after ([SEC staff response](https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826)); see [[concepts/issuer-sponsored-token-coalition|Issuer Sponsored Token Coalition]].
 - **Debt whose register follows the token** (Republic of the Marshall Islands tokenized bonds, Schedule B registered in Nov 2026): the transfer agent's off-chain register is the official record, "based on the holdings of" the token; the bonds "may not be held or transferred independently from the Tokens", and a wallet that has not registered is not treated as a holder ([prospectus](https://www.sec.gov/Archives/edgar/data/931488/000110465926130527/tm2611404d12_sb.htm)). Details are on the [[topics/custody#register-follows-the-token-a-registered-sovereign-bond-marshall-islands-nov-2026|custody page]].
+- **Tokenized UCITS fund shares** (DWS Tokenized Euro Short-Term Money Market Fund, Luxembourg UCITS SICAV approved 18 Dec 2026; approved structurally, not officially launched): invests in traditional short-term money market instruments while recording institutional share ownership on Canton and Stellar with State Street as digital transfer agent ([Deutsche AM](https://www.deutsche-am.com/en-lu/our-profile/media/media-releases/2026/deutsche-asset-management-receives-regulatory-approval-for-its-first-tokenized-money-market-fund/)).
+- **Registered US government money market fund shares recorded onchain** (VanEck Automated U.S. Government Liquidity Trust, VLTXX / VAULT, launched 22 Dec 2026): a tokenized share "is the Share itself, not a separate security or interest"; Superstate Services LLC, the co-transfer agent, keeps the onchain records together with its off-chain register ([SEC summary prospectus](https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm); [Superstate](https://superstate.com/newsroom/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge)).
 Rights differ: backing does not automatically confer shareholder rights. In the UK, an 18 Nov 2026 letter from the Wholesale Digital Markets Champion says "the treatment of registers in the Companies Act... could prevent the issuance of digitally native equities" ([letter](https://www.theglobalcity.uk/PositiveWebsite/media/research-downloads/20261118_CW-Letter.pdf)). On 7 Dec 2026 HM Treasury said that "from 6 December 2027, subject to Parliamentary approval and final readiness work, paper share certificates will be replaced by digital records", with existing shareholders keeping their rights ([HM Treasury](https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke)). The same day the FCA and Bank of England's [Tokenisation Roadmap](https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf) said FCA guidance on non-native tokens, meaning tokenised representations of existing securities (including "digital twins" and "exposure" tokens that give only a contractual right against a third party), is due in Q1 2027. It adds that "a tokenised security remains a security" and that consumers should understand when a token does not carry the same rights as the underlying security.
 
 In the [[concepts/glossary#issuer-sponsored-token|issuer-sponsored]] model the token is tied to the company's official shareholder register, so voting, dividend and corporate-action rights carry over; wrapped and synthetic tokens only track the share. Most US shares sit in [[concepts/glossary#street-name|street name]], registered to DTC's nominee [[concepts/glossary#cede--co|Cede & Co.]]; moving them into the holder's own name runs through the [[concepts/glossary#direct-registration-system-drs|Direct Registration System (DRS)]], which DTC has proposed to speed up "from days to minutes" ([SEC notice](https://www.federalregister.gov/documents/2026/10/05/2026-20301/self-regulatory-organizations-the-depository-trust-company-notice-of-filing-of-proposed-rule-change)). Since Sep 2026 the [[concepts/issuer-sponsored-token-coalition|Issuer Sponsored Token Coalition]] has pushed this model ([Bullish](https://www.bullish.com/us/news-insights/leading-market-infrastructure-firms-form-coalition-to-advance-issuer-sponsored-tokenized-securities)). On the US broker-dealer side, the SEC's proposed financial responsibility rules (Release 34-107081, published in the Federal Register on 17 Dec 2026 at 91 FR 83412, comments due 16 Feb 2027) would codify "tokenized security" as a security under the Exchange Act while creating a separate customer-protection rule (proposed Rule 15c3-6) for non-security crypto assets ([Federal Register](https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security)).
+
+For US registered money market funds used as a quote leg on automated market makers, legal form and pricing rules intersect: in a 17 Dec 2026 comment letter (File No. 4-927), Franklin Templeton argued that a token representing the same legal and economic interest as an existing fund share does not on its own create a separate share class under Section 18 of the Investment Company Act of 1940, but secondary trading of tokenized MMF shares in AMM liquidity pools under the Innovation Exemption still needs industry-wide pricing relief from Section 22(d) and Rule 22c-1 ([Franklin Templeton SEC letter](https://www.sec.gov/comments/4-927/4927-1194679-4248726.pdf)).
+
+**xPO rights limits, from the risk disclosures (22 Dec 2026).** Payward/xStocks' xPO risk disclosures say each xPO is a debt obligation of Payward Digital Solutions Ltd. (PDSL, BMA Class F licensed in Bermuda), collateralised by private-company shares held in a ring-fenced segregated cell of Payward Assets Bermuda (SAC) Ltd. Holders have no title, legal or beneficial, to the underlying shares, no voting rights, no dividend or other distribution entitlements and no right to redeem; a holder's claim is against PDSL only and is secured and enforceable only on an event of default, against the proportional net sale proceeds of that cell's shares ([xPO risk disclosures](https://xstocks.fi/xpo/risk-disclosure)).
+
+**Redemption risk as a rating question (21 Dec 2026).** Particula's assessments of 11 tokenized funds on Solana for Project Harmonia weigh the token's legal relationship to the fund, and where a fund uses a feeder or segregated portfolio structure, the investor's legal recourse to the underlying fund ([Particula](https://particula.io/blog/project-harmonia-publishes-first-independent-risk-assessments-of-11-tokenised-funds-on-solana)).
+
+**Wrapper over a tokenized fund (planned, Q1 2027).** Formation and DigiFT plan fJX, a wrapped token designed to be backed 1:1 by JX, the SBI Japan High Dividend Equity Strategy Token issued on Solana by DigiFT. The release says fJX is a separate token from JX, is not issued or guaranteed by DigiFT or SBI Global Asset Management, and may not carry the same rights as JX ([PR Newswire](https://www.prnewswire.com/news-releases/formation-and-digift-to-bring-jx-to-solanas-defi-ecosystem-as-fjx-expanding-trading-and-collateral-capabilities-for-tokenized-japanese-equities-302973729.html)).
 
 ## Sources
 Public originals for the facts on this page.
@@ -2930,12 +2990,19 @@ Public originals for the facts on this page.
 - <https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security>
 - <https://xstocks.fi/xpo>
 - <https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base>
+- <https://www.deutsche-am.com/en-lu/our-profile/media/media-releases/2026/deutsche-asset-management-receives-regulatory-approval-for-its-first-tokenized-money-market-fund/>
+- <https://www.sec.gov/comments/4-927/4927-1194679-4248726.pdf>
+- <https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm>
+- <https://superstate.com/newsroom/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge>
+- <https://xstocks.fi/xpo/risk-disclosure>
+- <https://particula.io/blog/project-harmonia-publishes-first-independent-risk-assessments-of-11-tokenised-funds-on-solana>
+- <https://www.prnewswire.com/news-releases/formation-and-digift-to-bring-jx-to-solanas-defi-ecosystem-as-fjx-expanding-trading-and-collateral-capabilities-for-tokenized-japanese-equities-302973729.html>
 
 ========================================================================
 # Regulation
 URL: https://edstokenizedsecuritiesrails.com/topics/regulation
 description: Key US rules for tokenized securities include DTC's 11 Dec 2025 no-action letter, Nasdaq's 18 Mar 2026 rule approval and the 17 Sep 2026 Innovation Exemption.
-last_checked: 2026-12-17
+last_checked: 2026-12-23
 
 Key US rules for tokenized securities include DTC's 11 Dec 2025 no-action letter, Nasdaq's 18 Mar 2026 rule approval and the 17 Sep 2026 Innovation Exemption. International rule changes follow, in date order.
 
@@ -2962,8 +3029,11 @@ Country-by-country status: [[topics/rules-by-jurisdiction|Rules by jurisdiction]
 | 9 Dec 2026 | Jamie Selway (speech) | Division of Trading and Markets two-year agenda | Not a proposal | [SEC speech](https://www.sec.gov/newsroom/speeches-statements/selway-remarks-blockchain-association-120926) |
 | 15 Dec 2026 | SEC staff (Investment Management) | [[concepts/glossary#no-action-letter\|No-action letter]] for tokenized shares of the WisdomTree 500 Digital ETF: one share class in two recordkeeping formats (tokenized and DTC); dealers may trade the tokenized shares, including on TSVs ([[issuers/wisdomtree\|WisdomTree]]) | Staff position, not a rule | [SEC](https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526) |
 | 15 Dec 2026 | CFTC | Roundtable on 24/7 trading; agenda asks how tokenization and stablecoins could address roadblocks to 24/7 clearing; Chairman Selig said "everyone should be preparing for the possibility" of 24/7 markets while weighing costs for FCMs and end users | Held | [CFTC](https://www.cftc.gov/PressRoom/PressReleases/9327-26); [agenda](https://www.cftc.gov/media/14941/RoundtablePublicFacing_Agenda121526/download); [Selig remarks](https://www.cftc.gov/PressRoom/SpeechesTestimony/opaselig17) |
+| 17 Dec 2026 | Franklin Templeton | Comment letter (File No. 4-927) urging prompt, industry-wide 1940 Act Section 22(d) and Rule 22c-1 pricing relief so tokenized money market funds can trade against tokenized NMS stocks in AMM liquidity pools under the Innovation Exemption (also notes Section 18 share-class relief is not necessarily required where a token represents the same legal and economic interest) | Comment letter, not a rule | [SEC PDF](https://www.sec.gov/comments/4-927/4927-1194679-4248726.pdf) |
 | 17 Dec 2026 | SEC (Federal Register) | Broker-dealer financial responsibility proposal (Release 34-107081, File S7-2026-41, 91 FR 83412, Doc. 2026-25711) published in the Federal Register, opening the 60-day comment period through 16 Feb 2027 (amends Rules 15c3-1, 15c3-3, 17a-3, 17a-4, 17a-5; proposes Rule 15c3-6 for non-security crypto) | Proposed rule; comments due 16 Feb 2027 | [Federal Register](https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security) |
 | 18 Dec 2026 | SEC staff (Corporation Finance) | [[concepts/glossary#no-action-letter\|No-action letter]] for Equiniti's Tokenization Program (Digital Share Bridge, planned early 2027): no Section 5 enforcement on two-way reformatting between traditional DTC-held shares (via an issuer treasury sub-account capped at 20% of DTC-held shares) and tokenized shares; Exchange Act not addressed ([[concepts/issuer-sponsored-token-coalition\|Coalition]]) | Staff position, not a rule | [SEC](https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826); [request](https://www.sec.gov/files/corpfin/no-action/equiniti-no-action-letter-request-121526.pdf) |
+| 18 Dec 2026 | SEC | Final rule (Release 34-107265, File S7-2026-20) rescinding Regulation NMS Rule 611 (trade-through / order protection rule) and Rule 610(e) (locked and crossed quotation restrictions), repealing related Rule 600 terms, and amending NBBO and "order size benchmark" definitions; effective 21 June 2027 (180 days after Federal Register publication on 23 Dec 2026, 91 FR 85630; [Federal Register](https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms)) | Final rule; effective 180 days after FR publication | [SEC release](https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e); [SEC rule](https://www.sec.gov/rules-regulations/2026/12/s7-2026-20) |
+| 21 Dec 2026 | VanEck (fund filing) | Summary prospectus for the VanEck Automated U.S. Government Liquidity Trust (VLTXX, tokenized shares called VAULT): a Rule 2a-7 government money market fund investing only in GENIUS Act-eligible reserve assets, with Superstate Services LLC as digital co-transfer agent; launch announced 22 Dec 2026 | Fund launch, not a rule | [SEC summary prospectus](https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm); [Superstate](https://superstate.com/newsroom/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge) |
 
 **Innovation Exemption comment letters** (detail on [[concepts/innovation-exemption|the Innovation Exemption page]]): Better Markets (22 Oct) urges withdrawal in favor of notice-and-comment rulemaking ([Better Markets](https://bettermarkets.org/wp-content/uploads/2026/10/Better-Markets-Comment-Letter-SEC-Innovation-Exemption.pdf)); SIFMA (19 Oct) asks for amendments such as issuer opt-in consent and a 90-day objection period ([SIFMA](https://www.sifma.org/wp-content/uploads/2026/10/SIFMA-Innovation-Exemption-Initial-Letter-10-19-2026.pdf)); Solana Policy Institute (22 Oct) backs the order and asks for a control-based definition of "public, permissionless" ledgers ([Solana Policy Institute](https://www.sec.gov/comments/4-927/4927-1106380-3893468.pdf)); Malinova and Park (23 Oct) argue the volume caps block arbitrage and raise costs ([Malinova and Park](https://www.sec.gov/comments/4-927/4927-1107499-3908312.pdf)); Shadow SEC Statement No. 17 (filed 10 Nov 2026, dated 19 Oct; five scholars including former SEC General Counsel John C. Coates) calls the order a legislative rule that should have gone through APA notice and comment, and says it will fragment liquidity without TSV connectivity or quote and last-sale aggregation ([Shadow SEC Statement No. 17](https://www.sec.gov/comments/4-927/4927-1131060-4029687.pdf)).
 
@@ -2998,6 +3068,7 @@ Country-by-country status: [[topics/rules-by-jurisdiction|Rules by jurisdiction]
 | 18 Nov 2026 | UK | Wholesale Digital Markets Champion welcomes an enabling amendment to the Financial Services and Markets Bill; settlement finality and Companies Act register rules still need certainty before digitally native equities | Bill amendment | [letter](https://www.theglobalcity.uk/PositiveWebsite/media/research-downloads/20261118_CW-Letter.pdf) |
 | 7 Dec 2026 | France / Germany | Franco-German Taskforce final report: finish the market integration package so the DLT Pilot Regime can scale, a "tokenisation service" without reissuance, one legal omnibus in 2028 | Recommendations, not law | [report](https://www.tresor.economie.gouv.fr/Articles/fd7b153f-b200-496d-aced-cdea7209feaa/files/e9bc58c0-7da7-4368-9443-c7ba8776ab7d); [French Treasury](https://www.tresor.economie.gouv.fr/Articles/2026/12/07/publication-du-rapport-franco-allemand-sur-l-avenir-de-la-finance-numerique) |
 | 7 Dec 2026 | EU Parliament (ECON committee) | Committee position on the market integration package: ESMA supervision of DLT trading and settlement systems; DLT Pilot threshold raised to EUR 300 billion; Council talks still to come | Committee position, not law | [Parliament](https://www.europarl.europa.eu/news/en/press-room/20261204IPR49246/economics-committee-backs-eu-level-supervision-for-and-integration) |
+| 18 Dec 2026 | Luxembourg | Regulatory approval for **DWS Tokenized** (Deutsche Asset Management), a Luxembourg-domiciled UCITS SICAV issuing tokenized fund shares on Canton and Stellar (first sub-fund: DWS Tokenized Euro Short-Term Money Market Fund, developed with State Street); approved structurally, not officially launched | Approved; not yet launched | [Deutsche AM](https://www.deutsche-am.com/en-lu/our-profile/media/media-releases/2026/deutsche-asset-management-receives-regulatory-approval-for-its-first-tokenized-money-market-fund/) |
 
 See [[concepts/international|International regimes]].
 
@@ -3021,12 +3092,18 @@ Public originals for the facts on this page.
 - <https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security>
 - <https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826>
 - <https://www.sec.gov/files/corpfin/no-action/equiniti-no-action-letter-request-121526.pdf>
+- <https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e>
+- <https://www.sec.gov/rules-regulations/2026/12/s7-2026-20>
+- <https://www.deutsche-am.com/en-lu/our-profile/media/media-releases/2026/deutsche-asset-management-receives-regulatory-approval-for-its-first-tokenized-money-market-fund/>
+- <https://www.sec.gov/comments/4-927/4927-1194679-4248726.pdf>
+- <https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm>
+- <https://superstate.com/newsroom/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge>
 
 ========================================================================
 # Settlement & matching
 URL: https://edstokenizedsecuritiesrails.com/topics/settlement-and-matching
 description: Tokenized stock trades are matched on order books or AMM pools and can settle onchain at the time of the trade, unlike today's next-day settlement.
-last_checked: 2026-12-17
+last_checked: 2026-12-23
 
 Tokenized stock trades are matched on order books or AMM pools and can settle onchain at the time of the trade, unlike today's next-day settlement. The sections below cover where tokenized stocks trade, post-trade settlement, 23-hour exchange trading and off-hours pricing (see also [[overview|the overview]]).
 
@@ -3102,6 +3179,28 @@ This section is the canonical copy of the off-hours exchange-session detail; oth
 - 24% of perpetual and 38% of spot volume traded while every US exchange was closed; the 23/5 session covers about half of that, and the rest falls mostly at weekends: "23/5 closes most of the weeknight gap, but not the weekend."
 - Its test after 6 Dec: whether overnight onchain volume (12% of perpetual, 16% of spot) holds up. The exchanges' new session comes with a consolidated tape; onchain markets have no equivalent.
 
+## What does repealing Reg NMS Rule 611 change — and not change — for tokenized stocks?
+
+It removes two trading rules for US exchange-listed (NMS) stocks, but not until 21 June 2027, and it does not by itself authorize tokenized-stock trading or change how tokenized shares are held, settled or recorded. On 18 Dec 2026 the SEC adopted final amendments (Release 34-107265, File S7-2026-20) that rescind Rule 611 of Regulation NMS, the trade-through rule, and Rule 610(e), which restricts locking and crossing quotations; they also rescind related Rule 600 definitions and amend the definitions of the NBBO and "order size benchmark" ([SEC press release 2026-136](https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e); [SEC rulemaking page](https://www.sec.gov/rules-regulations/2026/12/s7-2026-20)).
+
+- **When it takes effect.** The SEC said the amendments "will become effective 180 days after the date of publication in the Federal Register". The final rule was published in the Federal Register on 23 Dec 2026 (91 FR 85630), which states: "The final rules are effective June 21, 2027" ([Federal Register](https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms)). Until then, Rules 611 and 610(e) stay in place.
+- **What changes.** Once effective, Rule 611 no longer stops a trade from executing at a price worse than a protected quote on another venue, and Rule 610(e) no longer restricts locked or crossed quotes. The SEC said rescinding Rule 611 gives "greater flexibility to broker-dealers to handle customer orders and fulfill their duty of best execution" ([SEC press release 2026-136](https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e)). The final rule says a firm "could more readily combine conventional order books with AMMs, competitive requests for quotation, or other execution arrangements, and evaluate settlement and custody characteristics alongside price", but that this flexibility "may still be limited by other parts of Regulation NMS", such as trade reporting (Rule 601), quote dissemination (Rule 602) and minimum pricing increments (Rule 612) ([Federal Register](https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms)).
+- **Best execution stays.** The Commission said the amendments "do not diminish broker-dealers' duty of best execution to their customers", and that FINRA expects to issue revised best-execution guidance at least 90 days before the compliance date ([Federal Register](https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms)).
+- **Liquidity can still be spread across venues.** Some commenters worried that rescinding Rule 611 could bring "divergent prices, fragmented liquidity" across conventional and tokenized markets. The Commission replied that "Liquidity may fragment as tokenized markets develop irrespective of the rescissions", and that "the net effects on fragmentation are uncertain" ([Federal Register](https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms)).
+- **Custody, settlement, ownership records and eligibility are not settled by it.** The Commission said possible moves such as bringing offshore trading onshore "remain conditional because securities offering requirements, instrument rights, custody arrangements, market access, investor eligibility, and settlement infrastructure remain relevant", and that "The amendments remove two potential obstacles, not every reason for using a separate security or offshore platform" ([Federal Register](https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms)). The Innovation Exemption for tokenized NMS stock venues is a separate measure, "effective since September 17, 2026" (see [[concepts/innovation-exemption|Innovation Exemption]]).
+
+See also [[concepts/post-trade-reg-nms-model|Post-trade / Reg NMS-inside model]] and [[comparisons/trading-venue-architectures|Trading venue architectures]].
+
+## Order book vs AMM pool: how does where I trade a tokenized stock affect spreads and price tracking?
+
+It changes who sets your price and how far a bigger order moves it, but the size and depth of the market, and whether anyone can mint or redeem with the issuer at that moment, matter as much as the design. This is a plain-English guide; the venue-by-venue table is in [[comparisons/trading-venue-architectures|Trading venue architectures]].
+
+- **Order book.** Buyers' and sellers' orders are listed by price, and a trade happens when they match. Your price is the best order on the other side; a larger order can use up that order and fill the rest at worse prices, which is [[concepts/glossary#slippage|slippage]]. Examples: [[platforms-venues/21x|21X]]'s onchain order book, Dinari's order book, and national exchanges that put tokenized and traditional shares on one order book (see [[#where-do-tokenized-stocks-trade|Where do tokenized stocks trade?]]).
+- **AMM pool.** You trade against a pool of tokens held by a smart contract instead of against another trader's order. The SEC's Innovation Exemption order describes an AMM as setting prices "based on the ratio of the quantities of the assets committed to a liquidity pool" ([SEC order 34-106402](https://www.sec.gov/files/rules/exorders/2026/34-106402.pdf)). So each trade changes the pool's ratio, and the price moves with the size of the trade relative to the pool. Examples: the permissioned Uniswap v4 pools of [[platforms-venues/okxice-tsv|OKXICE TSV]], and Formation Securities' permissioned concentrated-liquidity pools.
+- **Pools that reprice from outside.** A "PropAMM" (proprietary AMM) is, in the words quoted by Securitize, "an onchain program that provides executable bids and offers for a given trading pair"; unlike a passive AMM, it "continuously reprices its onchain liquidity using an offchain pricing model", while every swap still settles onchain. Securitize asked the SEC to permit PropAMMs on tokenized-stock venues "given their ability to keep pricing of Tokenized NMS Stock closer to the price of the underlying stock". That is Securitize's advocacy, not an SEC finding, and the order itself says the AMM structure "creates the potential for price dislocations" between tokenized and traditional shares ([Securitize letter, 12 Nov 2026](https://www.sec.gov/comments/S7-2026-32/4927-1134705-4042498.pdf)). Securitize's own broker-dealer venue trades on a Solana PropAMM with Jump as market maker ([[issuers/securitize|Securitize]]).
+- **Mint and redeem can keep secondary prices in line, but not for everyone.** Minting or redeeming directly with an issuer usually needs onboarding: xStocks redemption is "After KYC" ([[issuers/xstocks-backed|xStocks]]), Ondo's direct mint and redeem is for eligible investors with KYC/KYB ([[issuers/ondo-global-markets|Ondo]]), and xStocks limits mint and redeem to "business days when the US market is open, normally 24/5" while tokens "can be traded on secondary markets 24/7" ([xStocks FAQ](https://docs.xstocks.fi/docs/frequently-asked-questions)). Ondo has written that a Stock Token mint/redeem window can close while onchain trading continues, opening a price gap ([Ondo](https://ondo.finance/blog/ondo-stocks-live-on-robinhood-chain-and-uniswap)). A holder who cannot mint or redeem relies on the secondary market, whether it is an order book or a pool.
+- **Off-hours.** There is no single official off-hours price (see [[#what-prices-a-stock-token-when-the-market-is-closed|What prices a stock token when the market is closed?]]). Ondo says that in its Off-Hours session "bid-ask spreads can be wider" and a token's price "may diverge more significantly from the value the underlying security will have when its primary market next reopens" ([Ondo Off-Hours](https://docs.ondo.finance/ondo-stocks/off-hours-trading)). Coinbase Institutional's research team noted that tokenized-stock order books remain thin, with slippage and volatility significantly higher than in the underlying equity, especially post-market or under stress ([Coinbase Institutional](https://www.coinbase.com/institutional/research-insights/research/market-intelligence/major-trends-in-tokenization)). The sources checked do not compare spreads on order books and pools side by side, so check the live quote, depth and fees on the venue you use before trading.
+
 ## Post-trade
 
 - **Robinhood Chain sequencer ordering (17 Dec 2026):** Mainnet moved from FCFS to a Priority Gas Auction (EIP-1559 `maxPriorityFeePerGas` tips on L2 execution gas; ties break by arrival time) and launched a WETH-ticketed **Fast Feed** (1-hour rounds, target 25 / cap 200 tickets, ~10 ms faster than waiting on a local node) alongside free public feeds ([PGA docs](https://docs.robinhood.com/chain/priority-gas-auction); [Sequencer Feed docs](https://docs.robinhood.com/chain/sequencer-feed); [[issuers/robinhood-stock-tokens|Robinhood Stock Tokens]]).
@@ -3153,6 +3252,18 @@ On 23 Nov 2026 the ECB's Governing Council approved accepting marketable assets 
 **Out-of-hours collateral pilot (Euroclear and LCH, 8 Dec 2026).** An "out-of-hours production pilot using tokenised non-cash collateral": clearing members J.P. Morgan, NatWest and Standard Chartered moved government bonds onto Euroclear's Digital Financial Market Infrastructure platform and posted them to LCH wallets; a pilot, not a live service ([Euroclear](https://www.euroclear.com/newsandinsights/en/press/2026/mr-35-euroclear-and-lch-pilot-out-of-hours-collateral-mobility-through-tokenisation.html)). Detail on [[concepts/international|International regimes]].
 
 **Securities lending with both legs settled together (HQLAx on Canton, 10 Dec 2026).** HQLAx said it settled its first securities lending transaction on the Canton Network, involving HSBC: a US Treasury loan leg and a triparty basket of equities were tokenized on its platform and exchanged onchain delivery-versus-delivery (securities against securities, at the same moment). The size and HSBC's exact role are not stated ([HQLAx](https://www.hqla-x.com/post/hqla-settles-its-first-securities-lending-transaction-on-the-canton-network)).
+
+**Rescission of Regulation NMS Rules 611 and 610(e) (SEC, 18 Dec 2026).** The SEC adopted final amendments (Release 34-107265, File S7-2026-20) rescinding Rule 611 (the trade-through / order protection rule) and Rule 610(e) (locked and crossed quotation restrictions), repealing related Rule 600 terms, and amending NBBO and "order size benchmark" definitions, effective 21 June 2027 (180 days after Federal Register publication on 23 Dec 2026, 91 FR 85630; [Federal Register](https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms)). Removing the trade-through routing mandate gives broker-dealers and new venues (including tokenized NMS stock venues and ATSs) more room to compete on execution and settlement architecture while best-execution duties stay in place ([SEC release](https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e); [SEC rule](https://www.sec.gov/rules-regulations/2026/12/s7-2026-20)).
+
+**Native USDC on Canton and offchain registry liveness (Circle, 18 Dec 2026).** Circle's native USDC on Canton follows Canton Token Standard V2 (CIP-0112, backwards-compatible with V1 / CIP-0056). Because Canton keeps contract data private to stakeholders, participant nodes cannot read Circle's transfer factory, instrument state or blocklist directly; Circle instead runs a public, unauthenticated, read-only offchain HTTP registry (`https://canton.circle.com`) that serves those contracts as disclosed contracts validated by the Canton ledger. Circle's docs note a direct liveness dependency: every USDC transfer requires the registry, so if it is unavailable, wallets cannot build transfers and parties cannot move USDC until it returns ([Circle docs](https://developers.circle.com/stablecoins/canton-registry)).
+
+**Delivery-versus-Lock (DvL) collateral pilot on Canton (Fairmint and Lombard Systems, 17 Dec 2026; planned early-2027 pilot under an MOU, not live).** Instead of delivering pledged shares to a lender or collateral agent, the planned integration locks issuer-authorized tokenized shares in place on the official onchain shareholder register maintained by [[infrastructure/fairmint|Fairmint TA]] in favor of participating lenders, leaving ownership with the borrower while enforcing transfer restrictions ([Fairmint release](https://www.globenewswire.com/news-release/2026/12/17/3424012/0/en/fairmint-an-sec-registered-transfer-agent-operating-onchain-partners-with-lombard-systems-to-unlock-shares-as-collateral-on-canton.html)).
+
+**Post-quantum transaction signing on Canton MainNet (19 Dec 2026).** Canton activated NIST-standardized ML-DSA-65 post-quantum signatures on MainNet via an extraordinary Logical Synchronizer Upgrade (Splice 0.10.6) for node, wallet and party signing keys without changing how asset ownership is recorded; full-stack post-quantum signing and hybrid/symmetric encryption is targeted on MainNet by July 2027 ([Canton release](https://www.canton.network/canton-network-press-releases/canton-network-fast-tracks-its-first-post-quantum-upgrade); [Canton Foundation roadmap](https://canton.foundation/accelerating-canton-networks-post-quantum-roadmap-ml-dsa-activation-in-december-2026/)).
+
+**Protocol-native blocklists on the DA Registry (Digital Asset docs).** Digital Asset's Registry documentation says its blocklists are enforced by smart contract logic before execution, across minting, transfers and burning, so a restricted party cannot complete a transaction; it contrasts this with retrospective off-chain monitoring and manual intervention ([DA Registry docs](https://docs.digitalasset.com/registry/features/blocklist)).
+
+**OKX Unified Tokenized Stocks (22 Dec 2026).** OKX opened 24/7 USDT-quoted spot trading in four xStocks-powered tokenized stocks (xTENCENT, xJD, xMELI, xOXY), with xStocks deposits and withdrawals on Solana and X Layer. Where several providers issue tokenized versions of the same stock, OKX "may consolidate them into a single on-exchange asset, traded on one order book"; the announcement does not say any tokens have been consolidated ([OKX](https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xtencent-xjd-and-more-for-spot-trading)).
 
 ## ZelleUSD stablecoin (cash leg)
 ZelleUSD (ZLUSD) is a dollar [[concepts/glossary#stablecoin|stablecoin]] issued for Zelle; so far it has been demonstrated on a test network, not launched to consumers. It is a cash-leg example, not a tokenized deposit or a tokenized security.
@@ -3275,12 +3386,21 @@ Public originals for the facts on this page.
 - <https://docs.robinhood.com/chain/priority-gas-auction>
 - <https://docs.robinhood.com/chain/sequencer-feed>
 - <https://docs.canton.network/overview/reference/cross-sync-dvp-example>
+- <https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e>
+- <https://www.sec.gov/rules-regulations/2026/12/s7-2026-20>
+- <https://developers.circle.com/stablecoins/canton-registry>
+- <https://www.globenewswire.com/news-release/2026/12/17/3424012/0/en/fairmint-an-sec-registered-transfer-agent-operating-onchain-partners-with-lombard-systems-to-unlock-shares-as-collateral-on-canton.html>
+- <https://www.canton.network/canton-network-press-releases/canton-network-fast-tracks-its-first-post-quantum-upgrade>
+- <https://canton.foundation/accelerating-canton-networks-post-quantum-roadmap-ml-dsa-activation-in-december-2026/>
+- <https://docs.digitalasset.com/registry/features/blocklist>
+- <https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms>
+- <https://www.sec.gov/comments/S7-2026-32/4927-1134705-4042498.pdf>
 
 ========================================================================
 # Who can buy
 URL: https://edstokenizedsecuritiesrails.com/topics/who-can-buy
 description: Who can buy a tokenized stock depends on where you live and how the token is built, and most offshore tokens exclude US persons.
-last_checked: 2026-12-03
+last_checked: 2026-12-23
 
 Who can buy a tokenized stock depends on where you live and how the token is built, and most offshore tokens exclude US persons. In the US, issuer-sponsored shares can admit eligible US investors, usually behind KYC and a transfer-agent whitelist.
 
@@ -3311,11 +3431,15 @@ This is reference information about those published terms, not legal advice, and
 
 Offshore pre-IPO token platforms carry similar or broader exclusions: Payward/Kraken's planned **xPO** private-market tokens (announced 17 Dec 2026, targeted Jan 2027) exclude the United States and US Persons as well as the EU, UK, Australia, Japan, Canada, UAE, and sanctioned countries, and are wholesale-only in New Zealand ([xStocks xPO](https://xstocks.fi/xpo)).
 
+The xPO risk disclosures (22 Dec 2026) say xPOs are offered only to eligible clients in Rest-of-World jurisdictions onboarded by PDSL, and not to U.S. persons or anyone in the United States, EU/EEA, UK, Canada, Australia, Japan or sanctioned territories ([xPO risk disclosures](https://xstocks.fi/xpo/risk-disclosure)).
+
 ## How can US investors buy tokenized stocks?
 Through a US broker-dealer, through issuer-sponsored shares behind KYC and a transfer-agent whitelist, or as an approved participant on a permissioned Tokenized Securities Venue.
 - [[concepts/glossary#broker-dealer|Broker-dealer]] model: [[issuers/dinari|Dinari]] documents a US broker-dealer route. For tokenized money market funds, on 17 Dec 2026 [[infrastructure/tzero|tZERO]] became the first third-party US distributor of Franklin Templeton's SEC-registered OnChain U.S. Government Money Fund (FOBXX / BENJI) for eligible US retail and institutional investors introduced via tZERO's B2B/B2B2C partners, RIAs, and broker-dealers ([tZERO](https://www.tzero.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized)).
 - Issuer-sponsored shares can admit eligible US investors, usually behind KYC and a transfer-agent whitelist. Exodus token holders can only trade with holders who passed the [[concepts/glossary#transfer-agent|transfer agent]]'s AML/KYC and were whitelisted ([Exodus offering circular](https://www.sec.gov/Archives/edgar/data/1821534/000114036121012255/nt10013846x18_253g2.htm)). WisdomTree's WTGXX allows transfers only between verified, whitelisted [[concepts/glossary#wallet|wallets]] ([WisdomTree FAQ](https://dataspanapi.wisdomtree.com/pdr/documents/WEBSITE_FUND_DETAILS/WDT/US/EN-US/WTGXX_3/)).
 - Tokenized Securities Venues under the [[concepts/innovation-exemption|Innovation Exemption]] are permissioned: access is limited to approved participants ([SEC order 34-106402](https://www.sec.gov/files/rules/exorders/2026/34-106402.pdf)). Securitize's 12 Nov 2026 comment letter argues that a pool allowlist only screens at the point of trade, so a verified buyer can withdraw to a self-hosted wallet and send the token to a sanctioned person; it asks the SEC to require permissioning in the token itself, with freeze, burn and reissue as the fallback ([Securitize](https://www.sec.gov/comments/S7-2026-32/4927-1134705-4042498.pdf)). That is advocacy, not a change to the order.
+
+Eligibility can also be enforced at the ledger level. Digital Asset's Registry documentation describes protocol-native blocklists that let issuers restrict specific parties from minting, receiving, transferring or burning an asset, with transactions that break the policy failing before execution ([DA Registry docs](https://docs.digitalasset.com/registry/features/blocklist)). Allowlists work the other way: only approved wallets can hold the token, as with the VanEck VLTXX fund's co-transfer agent allowlist ([SEC summary prospectus](https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm)).
 
 ## What this means for holders
 - Most offshore tokens ([[issuers/xstocks-backed|xStocks]], [[issuers/ondo-global-markets|Ondo]], Robinhood, Coinbase, bStocks) exclude US persons; check the issuer page for the exact country list.
@@ -3347,6 +3471,9 @@ Public originals for the facts on this page.
 - <https://docs.ondo.finance/ondo-stocks/onboarding-and-kyc>
 - <https://xstocks.fi/xpo>
 - <https://www.tzero.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized>
+- <https://xstocks.fi/xpo/risk-disclosure>
+- <https://docs.digitalasset.com/registry/features/blocklist>
+- <https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm>
 
 ========================================================================
 # Coinbase B20
@@ -3493,7 +3620,7 @@ Public originals for the facts on this page.
 URL: https://edstokenizedsecuritiesrails.com/comparisons/buidl-precedent
 description: BUIDL, BlackRock's tokenized money market fund launched on 20 Mar 2024, is an early precedent that later tokenized stock projects copied.
 type: comparison
-last_checked: 2026-12-14
+last_checked: 2026-12-23
 
 BUIDL, BlackRock's tokenized money market fund launched on 20 Mar 2024, is an early precedent that later tokenized stock projects copied.
 
@@ -3511,6 +3638,10 @@ A later bank example is HSBC's 19 Nov 2026 launch of Class SD, a tokenised unit 
 
 **Third-party US distribution for BENJI (17 Dec 2026).** [[infrastructure/tzero|tZERO]] announced an agreement with Franklin Templeton making tZERO the first third-party US distributor of the SEC-registered Franklin OnChain U.S. Government Money Fund (FOBXX / BENJI), extending Benji Technology Platform access to eligible US retail and institutional investors via tZERO's B2B/B2B2C partners, RIAs, and broker-dealers ([tZERO](https://www.tzero.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized)).
 
+**A registered US government money market fund for stablecoin reserves (22 Dec 2026).** VanEck launched the VanEck Automated U.S. Government Liquidity Trust (VLTXX; onchain shares called VAULT), a Rule 2a-7 government money market fund that invests only in GENIUS Act-eligible reserve assets, with Superstate Services LLC as digital co-transfer agent, a 0.20% fee and a $1,000 minimum ([SEC summary prospectus](https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm); [Superstate](https://superstate.com/newsroom/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge)). See [[issuers/superstate-opening-bell|Superstate]].
+
+**Independent redemption-risk ratings of Solana tokenized funds (21 Dec 2026).** Project Harmonia (Allfunds Blockchain and the Solana Foundation) published Particula's assessments of 11 tokenized funds already live on Solana, focused on the risk that holders cannot redeem in full and on time, not on issuer creditworthiness. All 11 were rated BBB+ or higher; BUIDL (BlackRock, tokenized by Securitize), ULTRA and VBILL were rated AAA, and the ratings reflect information as of 30 Nov 2026 ([Particula](https://particula.io/blog/project-harmonia-publishes-first-independent-risk-assessments-of-11-tokenised-funds-on-solana)).
+
 ## Sources
 Public originals for the facts on this page.
 
@@ -3521,6 +3652,9 @@ Public originals for the facts on this page.
 - <https://www.franklintempleton.lu/press-releases/news-room/2026/franklin-templeton-launches-tokenised-euro-money-market-fund>
 - <https://en.paperjam.lu/article/franklin-templeton-launches-a-tokenised-money-market-fund-in-euros>
 - <https://www.tzero.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized>
+- <https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm>
+- <https://superstate.com/newsroom/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge>
+- <https://particula.io/blog/project-harmonia-publishes-first-independent-risk-assessments-of-11-tokenised-funds-on-solana>
 
 ========================================================================
 # Implementations compared by model
@@ -4005,6 +4139,10 @@ There is no single official off-hours price. Secondary-market prices are whateve
 
 Sometimes, and it depends on the issuer and on who you are. xStocks documents in-kind delivery into an Alpaca brokerage account through [xPort](https://docs.xstocks.fi/docs/issuance-and-redemption/in-kind-flow-xport) after KYC, Securitize offers [conversion to direct registration where available](https://www.prnewswire.com/news-releases/securitize-launches-global-onchain-trading-of-us-stocks-with-security-entitlements-302902107.html), but only if the stock's issuer permits it ([Securitize Markets Form CRS](https://files.brokercheck.finra.org/crs_283256.pdf)), bStocks lets eligible investors submit a [Redemption Order](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus----11-june---nvidia-bstocks_06_11_2026_16-44-54.pdf), and Backpack redeems its token [1:1 into the underlying entitlement](https://learn.backpack.exchange/articles/what-is-backpack-securities). Ondo and Dinari pay ordinary holders in stablecoin and Robinhood pays them in cash ([Ondo](https://docs.ondo.finance/ondo-stocks/investing-and-redeeming); [Dinari](https://docs.dinari.com/docs/placing-orders); [Robinhood supplement](https://cdn.robinhood.com/assets/robinhood/legal/rhj_base_prospectus_supplement_09_november_2026.pdf)). Robinhood and Ondo describe in-kind routes for market makers and institutions, not retail ([Robinhood Crypto](https://x.com/RobinhoodCrypto/status/2127817905492443285); [Ondo](https://ondo.finance/blog/ondo-stocks-as-collateral-on-spout)). Coinbase certificates redeem only for Vested Holders ([prospectus](https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-arqtc---1dec2026.pdf)), and Twin redeems only with Qualified Users ([Twin terms](https://cdn.twin.finance/docs/Twin_Tokens_Terms_September_2026.pdf)).
 
+**Do the December 2026 SEC no-action letters let me turn regular brokerage shares into tokens today?** No. Both are staff positions for specific programs, not a general route for retail holders to convert any brokerage share or ETF.
+- **Equiniti Digital Share Bridge (SEC Division of Corporation Finance staff, 18 Dec 2026).** Staff said they would not recommend enforcement action "if Issuers engage in the reformatting of Eligible Securities into tokenized form, or vice versa, in connection with the Program" without Securities Act registration ([SEC staff response](https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826)). The request was made for Equiniti's issuer clients, covers only the Securities Act registration question, and does not ask for a view on the Exchange Act ([request letter, 15 Dec 2026](https://www.sec.gov/files/corpfin/no-action/equiniti-no-action-letter-request-121526.pdf)). Equiniti and Bullish said the bridge "is expected to become operational in early 2027" ([Equiniti & Bullish](https://equiniti.com/us/insights/news-releases/equiniti-and-bullish-announce-first-ever-facility-for-real-time-conversion-of-traditional-shares-to-digital-shares/)). The request also says broker-to-broker transfers through DTC are processed "on the same day, typically within hours—at least on business days and during business hours", while near-real-time, 24/7 reformatting is described for customers who keep their securities at the same DTC participant that holds the Equiniti custody account ([request letter](https://www.sec.gov/files/corpfin/no-action/equiniti-no-action-letter-request-121526.pdf)). See [[concepts/issuer-sponsored-token-coalition|Issuer Sponsored Token Coalition]].
+- **WisdomTree tokenized ETF shares (SEC Division of Investment Management staff, 15 Dec 2026).** Staff said they would not recommend enforcement action if one planned fund, the WisdomTree 500 Digital ETF, issues some of its own shares as "Tokenized Shares" alongside shares held through DTC ([SEC staff letter](https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526)). It is a staff position, "not a rule, regulation, or statement of the Commission". It is about that fund's shares, not a way to convert other ETFs or shares held at a broker, and no launch date is given in these sources. The fund's preliminary filing says switching Tokenized Shares back to DTC form "could take multiple days" ([485APOS](https://www.sec.gov/Archives/edgar/data/1859001/000121465926005986/wtd51126485apos.htm)). See [[issuers/wisdomtree|WisdomTree]].
+
 ### Do tokenized stocks trade when the stock market is closed?
 
 Often the token does, but the issuer's mint and redeem window may not. xStocks tokens [can be traded on secondary markets 24/7](https://docs.xstocks.fi/docs/frequently-asked-questions) while issuer mint and redeem is normally 24/5. Ondo's platform is generally open from 8:05 pm ET Sunday to 7:59 pm ET Friday, with a separate [Off-Hours session](https://docs.ondo.finance/ondo-stocks/off-hours-trading) for weekends and holidays on a limited set of assets. [Backpack](https://learn.backpack.exchange/articles/what-is-backpack-securities) and [Crypto.com](https://crypto.com/us/company-news/tokenized-stocks-eea-launch) say selected or all of their stocks trade 24/7, and Robinhood's own chart put 15.63% of November 2026 Stock Token trading on weekends and holidays ([Robinhood Crypto on X](https://x.com/RobinhoodCrypto/status/2130744726248935849)). Off-hours prices can diverge from the underlying's next open, and Ondo says so in its own pricing docs ([Ondo pricing](https://docs.ondo.finance/ondo-stocks/token-and-quote-pricing)).
@@ -4015,7 +4153,7 @@ It depends on the platform, not the stock, and on 16 Dec 2026 two platforms show
 
 OKX's Unified Tokenized Stocks, powered by xStocks, trade 24/7 including weekends. Outside US market hours, "pricing is based on the last close plus a market estimate", with wider spreads and price-protection limits ([OKX announcement](https://www.okx.com/en-us/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading); [OKX help page](https://www.okx.com/en-us/help/unified-tokenized-stocks)). The pages checked do not say how OKX makes the estimate.
 
-So the same kind of xStocks token can be closed on one platform and open on another. Kraken stops when the home exchange does; OKX stays open and prices off an estimate. In both cases the secondary price is set by buyers and sellers on that platform, not by the issuer ([xStocks FAQ](https://docs.xstocks.fi/docs/frequently-asked-questions)). Check the platform's own hours page for the exact asset you hold. For other issuers see the question above and [[topics/settlement-and-matching#what-prices-a-stock-token-when-the-market-is-closed|What prices a stock token when the market is closed?]].
+So the same kind of xStocks token can be closed on one platform and open on another. Kraken stops when the home exchange does; OKX stays open and prices off an estimate. In both cases the secondary price is set by buyers and sellers on that platform, not by the issuer ([xStocks FAQ](https://docs.xstocks.fi/docs/frequently-asked-questions)). Check the platform's own hours page for the exact asset you hold. For other issuers see the question above and [[topics/settlement-and-matching#what-prices-a-stock-token-when-the-market-is-closed|What prices a stock token when the market is closed?]]. For how an order book and an AMM pool differ on spreads, slippage and price tracking, see [[topics/settlement-and-matching#order-book-vs-amm-pool-how-does-where-i-trade-a-tokenized-stock-affect-spreads-and-price-tracking|Order book vs AMM pool]].
 
 ### Do tokenized stock holders get dividends and votes?
 
@@ -4342,7 +4480,7 @@ Public originals for the facts on this page.
 URL: https://edstokenizedsecuritiesrails.com/comparisons/trading-venue-architectures
 description: Tokenized stock venues work in very different ways, and this table compares what you hold, who holds the share and how orders meet.
 type: comparison
-last_checked: 2026-12-17
+last_checked: 2026-12-23
 
 Tokenized stock venues work in very different ways, and this table compares what you hold, who holds the share and how orders meet. It also shows, venue by venue, what pays for each trade.
 
@@ -4412,6 +4550,10 @@ Details and sources are on the [[platforms-venues/nasdaq-tokenized-securities|Na
 
 - **Sequencer ordering on L2 venues (Robinhood Chain, 17 Dec 2026):** Robinhood Chain replaced FCFS sequencer ordering with a Priority Gas Auction (EIP-1559 tips, arrival-order tie-break) and a paid WETH-ticketed Fast Feed for market makers alongside free public feeds ([PGA docs](https://docs.robinhood.com/chain/priority-gas-auction); [Sequencer Feed docs](https://docs.robinhood.com/chain/sequencer-feed)).
 - **Multi-synchronizer atomic DvP (Canton Network):** Canton's worked cross-synchronizer DvP example shows how cash on a Payments Sync and securities on a Securities Sync are each reassigned (two-phase unassign/assign) to a shared Settlement Sync so one Daml transaction settles both legs atomically or neither ([Canton docs](https://docs.canton.network/overview/reference/cross-sync-dvp-example)).
+- **Regulation NMS Rules 611 and 610(e) rescinded (SEC, 18 Dec 2026):** Final rule Release 34-107265 (File S7-2026-20) rescinds the NMS trade-through rule and locked/crossed quote restrictions effective 21 June 2027 (180 days after Federal Register publication on 23 Dec 2026, 91 FR 85630; [Federal Register](https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms)), removing a legacy order-routing constraint on venue competition while preserving best-execution duties ([SEC release](https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e); [SEC rule](https://www.sec.gov/rules-regulations/2026/12/s7-2026-20)).
+- **Offchain compliance registry liveness on privacy-preserving settlement rails (Circle native USDC on Canton, CIP-0112):** Because Canton hides Circle's transfer factory, instrument state and blocklist from participant nodes, every USDC transfer fetches disclosed contracts from Circle's public, read-only offchain HTTP registry (`https://canton.circle.com`); the ledger validates those contracts, but if the registry is unavailable, parties cannot move USDC until it returns ([Circle docs](https://developers.circle.com/stablecoins/canton-registry)).
+- **Protocol-native blocklists (DA Registry):** Digital Asset's Registry documentation describes blocklists enforced on-ledger before execution across minting, transfers and burning, a compliance control that sits ahead of settlement ([DA Registry docs](https://docs.digitalasset.com/registry/features/blocklist)).
+- **Multi-issuer tokenized stocks on one exchange book (OKX Unified Tokenized Stocks, 22 Dec 2026):** OKX lists xStocks-powered tokenized stocks for 24/7 USDT spot trading and says that where several providers issue tokenized versions of the same stock, it "may consolidate them into a single on-exchange asset, traded on one order book under one set of corporate-action rules". This is a stated capability, not a reported consolidation ([OKX](https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xtencent-xjd-and-more-for-spot-trading)).
 - The **Nasdaq Latitude ATS** row is a planned venue, not a live one. Nasdaq announced it on 10 Dec 2026, expects a Q2 2027 launch subject to regulatory approval, and ran only a proof of concept "in a test environment" on Canton ([Nasdaq release](https://www.nasdaq.com/press-release/nasdaq-launch-issuer-centric-venue-tokenized-equities-2026-12-10)). The release and page name no clearing broker; "Not stated" means the Nasdaq sources do not say.
 - **Which tokens and who consents:** claims online say Nasdaq's venue takes only issuer-sponsored tokens while NYSE's would also take third-party ones. Nasdaq's own description is issuer-sponsored equities, but no Nasdaq, NYSE, ICE or Clear Street source checked says third-party tokens are excluded or admitted on either planned venue, so the two new rows say "not stated" instead of filling the gap.
 - **The "67 companies opted out" figure** traces to OKXICE TSV's own public notices, which list 67 objecting issuers on [5 Nov 2026](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf) and [20 Nov 2026](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.20.pdf) and 68 on [10 Dec 2026](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf) (counted from each notice's list; Alphabet counted once). Each is an objection to one venue's trading of third-party tokens under the Innovation Exemption. It is not an opt-out from NYSE's or Nasdaq's platforms or from tokenization in general; see [[platforms-venues/okxice-tsv#which-issuers-have-objected-to-okxice-trading-their-stock|Which issuers have objected to OKXICE?]]
@@ -4465,6 +4607,10 @@ Public originals for the facts on this page.
 - <https://docs.robinhood.com/chain/priority-gas-auction>
 - <https://docs.robinhood.com/chain/sequencer-feed>
 - <https://docs.canton.network/overview/reference/cross-sync-dvp-example>
+- <https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e>
+- <https://www.sec.gov/rules-regulations/2026/12/s7-2026-20>
+- <https://developers.circle.com/stablecoins/canton-registry>
+- <https://docs.digitalasset.com/registry/features/blocklist>
 
 ========================================================================
 # Anthropic's IPO as a tokenized-stock use case: one share, many legal wrappers
@@ -4621,7 +4767,7 @@ Only through products open to US persons, such as Securitize's ANT and Dinari's 
 
 ### Has Coinbase's ANTc been listed as Aave collateral?
 
-Not as of 23 Nov 2026. On that day, at 3:26 AM ET, LlamaRisk posted an addendum to an 18 Nov Aave ARFC proposing to add ANTc as collateral-only on the Aave V4 Equities Hub on Base, at a 45% collateral factor, a 6.5% maximum liquidation bonus, 10% collateral risk and a $5.00 million add cap. LlamaRisk says ANT had one session of its own trading history when that factor was set, and it lists further early share releases starting 15 Dec 2026. A lender reply the same day asked to delay or stage the listing until after those releases and first earnings. The proposal is not stated as executed ([ARFC, expand Coinbase tokenized equities](https://governance.aave.com/t/arfc-expand-coinbase-tokenized-equities-on-base/26441)). See [[platforms-venues/aave|Aave]] and [[issuers/coinbase-tokenized-stocks#anthropic-antc|Coinbase ANTc]].
+Yes, by 23 Dec 2026. On 23 Nov 2026, at 3:26 AM ET, LlamaRisk posted an addendum to an 18 Nov Aave ARFC proposing to add ANTc as collateral-only on the Aave V4 Equities Hub on Base, at a 45% collateral factor, a 6.5% maximum liquidation bonus, 10% collateral risk and a $5.00 million add cap. LlamaRisk says ANT had one session of its own trading history when that factor was set, and it lists further early share releases starting 15 Dec 2026. A lender reply the same day asked to delay or stage the listing until after those releases and first earnings. By 23 Dec 2026 ANTc was a live reserve on the Equities Hub at a 45% collateral factor, per Aave's public V4 API ([ARFC, expand Coinbase tokenized equities](https://governance.aave.com/t/arfc-expand-coinbase-tokenized-equities-on-base/26441); [Aave V4 API](https://api.v4.aave.com/graphql)). See [[platforms-venues/aave|Aave]] and [[issuers/coinbase-tokenized-stocks#anthropic-antc|Coinbase ANTc]].
 
 ### Did the tokens trade at a premium to Nasdaq?
 
@@ -4629,7 +4775,7 @@ No. In the last minute before the 4:00 PM ET close, the largest pools for Backpa
 
 ## What are the limits of this analysis?
 
-Built from the wiki pages in `pages_used` and the raw captures they cite, retrieved 19-21 Nov 2026 (Bitget rANT sources retrieved 21 Nov; the Aave ANTc collateral proposal was retrieved 23 Nov 2026 and is not executed as of that date). Volume and holdings figures are reported by third parties and were not verified onchain. Not covered: Securitize and Dinari supply, Robinhood, ANTx and ANTon close-time prices, an ANTB-specific prospectus, which was not found, and Reality's product documents, legal entity, chain and contract.
+Built from the wiki pages in `pages_used` and the raw captures they cite, retrieved 19-21 Nov 2026 (Bitget rANT sources retrieved 21 Nov; the Aave ANTc collateral proposal was retrieved 23 Nov 2026 and was not executed as of that date; by 23 Dec 2026 ANTc was a live Equities Hub reserve, per Aave's public V4 API). Volume and holdings figures are reported by third parties and were not verified onchain. Not covered: Securitize and Dinari supply, Robinhood, ANTx and ANTon close-time prices, an ANTB-specific prospectus, which was not found, and Reality's product documents, legal entity, chain and contract.
 
 *Reference information only, not legal or investment advice.*
 
@@ -5094,7 +5240,7 @@ LlamaRisk's assessment of those seven tokens says a liquidator that seizes them 
 
 SPCXc, Coinbase's B20 tokenized SpaceX Class A shares per LlamaRisk, is treated as a live Equities Hub reserve in LlamaRisk's 23 Nov 2026 collateral-factor ARFC (current factor 55%). Aave Labs posted a Direct-to-AIP listing on 15 Oct 2026 and said AIP #537 voting would start on 27 Oct 2026; the exact execution date is not stated ([Direct-to-AIP, SPCXc](https://governance.aave.com/t/direct-to-aip-asset-listing-spcxc-to-the-aave-v4-equities-hub-on-base/25850); [ARFC, collateral-factor update](https://governance.aave.com/t/arfc-collateral-factor-update-for-coinbase-tokenized-equities-on-base/26482)). See [[platforms-venues/aave|Aave]].
 
-Open proposals as of 23 Nov 2026, not stated as executed: LlamaRisk on 18 Nov 2026 proposed adding NFLXc, ORCLc, PLTRc, AMDc, NOWc and MSTRc as collateral, and on 23 Nov 2026 proposed ANTc as well (see below) and a cut to six of the eight live collateral factors ([ARFC, expand](https://governance.aave.com/t/arfc-expand-coinbase-tokenized-equities-on-base/26441); [ARFC, collateral-factor update](https://governance.aave.com/t/arfc-collateral-factor-update-for-coinbase-tokenized-equities-on-base/26482)).
+November 2026 proposals, live by 23 Dec 2026: LlamaRisk on 18 Nov 2026 proposed adding NFLXc, ORCLc, PLTRc, AMDc, NOWc and MSTRc as collateral, and on 23 Nov 2026 proposed ANTc as well (see below) and a cut to six of the eight live collateral factors. On 23 Dec 2026 Aave's public V4 API listed 15 active Coinbase equity reserves on the Base spoke, all collateral-only: the original seven, SPCXc, and NFLXc, ORCLc, PLTRc, AMDc, NOWc, MSTRc and ANTc ([Aave V4 API](https://api.v4.aave.com/graphql)). The price oracles of those seven added reserves were created on 16 Dec 2026 at 11:33 AM ET, and no official Aave post reviewed on 23 Dec 2026 gives an execution date. The live collateral factors match the proposed cuts ([ARFC, expand](https://governance.aave.com/t/arfc-expand-coinbase-tokenized-equities-on-base/26441); [ARFC, collateral-factor update](https://governance.aave.com/t/arfc-collateral-factor-update-for-coinbase-tokenized-equities-on-base/26482)).
 
 John D'Agostino, head of strategy at Coinbase Institutional, said the initial offering covers about seven stocks and is planned to grow to 2,000 (a stated plan, not a launched figure) ([TheStreet via Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/tokenized-stocks-turn-share-collateral-165759306.html), news, 27 Oct 2026).
 
@@ -5133,7 +5279,7 @@ Coinbase Onchain SPV Ltd, an ADGM company incorporated 17 June 2026, published a
 - **Fees:** creation fee 0.01%, redemption fee 0.05%.
 The prospectus text does not name the blockchain network. Anthropic's 424B4 does not mention tokenized shares ([Anthropic 424B4](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)). See [[comparisons/implementations-by-model|Implementations by model]].
 
-On 23 Nov 2026, 3:26 AM ET, LlamaRisk posted an addendum to an 18 Nov Aave ARFC proposing to list ANTc as collateral-only on the Equities Hub, at a 45% collateral factor, a 6.5% maximum liquidation bonus, 10% collateral risk, and a $5.00 million add cap. LlamaRisk says ANT had one session of its own history when that factor was set, and it lists further early share releases starting 15 Dec 2026. A lender reply the same day, at 2:38 PM ET, asked to delay or stage the listing until after those releases and first earnings. The proposal is not stated as executed ([ARFC, expand Coinbase tokenized equities](https://governance.aave.com/t/arfc-expand-coinbase-tokenized-equities-on-base/26441)). See [[platforms-venues/aave|Aave]] and [[analyses/anthropic-ipo-tokenized-stock-use-case|the Anthropic use case]].
+On 23 Nov 2026, 3:26 AM ET, LlamaRisk posted an addendum to an 18 Nov Aave ARFC proposing to list ANTc as collateral-only on the Equities Hub, at a 45% collateral factor, a 6.5% maximum liquidation bonus, 10% collateral risk, and a $5.00 million add cap. LlamaRisk says ANT had one session of its own history when that factor was set, and it lists further early share releases starting 15 Dec 2026. A lender reply the same day, at 2:38 PM ET, asked to delay or stage the listing until after those releases and first earnings. By 23 Dec 2026 ANTc was a live Equities Hub reserve on Base at a 45% collateral factor, per Aave's public V4 API ([ARFC, expand Coinbase tokenized equities](https://governance.aave.com/t/arfc-expand-coinbase-tokenized-equities-on-base/26441); [Aave V4 API](https://api.v4.aave.com/graphql)). See [[platforms-venues/aave|Aave]] and [[analyses/anthropic-ipo-tokenized-stock-use-case|the Anthropic use case]].
 
 
 ## Further Coinbase Onchain SPV certificates (prospectuses dated 1 Dec 2026)
@@ -5452,8 +5598,8 @@ type: issuer
 jurisdiction: British Virgin Islands
 chain: Ethereum, BNB Chain, Solana, (select tokens transferable to HyperEVM and Robinhood Chain via bridge)
 status: unknown
-last_updated: 2026-12-09
-last_checked: 2026-12-09
+last_updated: 2026-12-23
+last_checked: 2026-12-23
 
 Ondo Stocks (formerly Ondo Global Markets) are tokenized US stocks and ETFs issued as BVI structured notes for eligible non-US investors. They are not offered to US persons; each token tracks a stock or ETF held through US custodial broker-dealers, and you hold a note, not the share.
 
@@ -5462,7 +5608,7 @@ Ondo Stocks (formerly Ondo Global Markets) are tokenized US stocks and ETFs issu
 > **Jurisdiction:** British Virgin Islands  
 > **Chain:** Ethereum, BNB Chain, Solana, (select tokens transferable to HyperEVM and Robinhood Chain via bridge)  
 > **Status:** unknown  
-> **Last updated:** 2026-12-09  
+> **Last updated:** 2026-12-23  
 
 | Field | Value |
 |---|---|
@@ -5571,6 +5717,10 @@ The release does not say any such token has been issued.
 ## DTCC ecosystem
 Ondo is named among the collaborators and partners in DTCC's Tokenization Service ecosystem at its 28 Oct 2026 launch ([[infrastructure/dtcc-tokenization-pilot|DTCC]]; [DTCC](https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live)).
 
+## Governance ruling and USDY on Solana (Dec 2026)
+- **Governance.** The Block, citing The Wall Street Journal, reported on 20 Dec 2026 that a Delaware court ruled that Kathleen Allman, mother of late founder Nathan Allman, validly appointed herself CEO and formed the board, while Ian De Bode remains acting CEO under a September status quo order ([The Block](https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249)). In a letter posted by Ondo on 21 Dec 2026 (ET), Allman, as Acting Chair of the Board, said the court's status quo order "remains in place for now", that the executive team continues to run the company day to day, and that she intends to ask the Board to search for and appoint a new CEO ([Ondo on X](https://x.com/Ondo/status/2135165430436147279)).
+- **USDY on Solana (21 Dec 2026).** Ondo said instant minting and redemption for USDY is live on Solana for eligible investors outside the U.S., subject to applicable limits ([Ondo on X](https://x.com/Ondo/status/2135022434273378789)).
+
 ## Sources
 Public originals for the facts on this page.
 
@@ -5605,8 +5755,9 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm>
 - <https://support.claude.com/en/articles/13704655-unauthorized-anthropic-stock-sales-and-investment-scams>
 - <https://ir.cboe.com/news/news-details/2026/Cboe-and-Ondo-Finance-to-Explore-Expanding-Global-Access-to-Tokenized-Securities/default.aspx>
+- <https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249>
 
-*Last checked 2026-12-09. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-23. Headline fields only; `unknown` means not yet verified from a source.*
 
 ========================================================================
 # Reality (rANT / rTokens)
@@ -5811,8 +5962,8 @@ type: issuer
 jurisdiction: unknown
 chain: Algorand (Exodus), Ethereum (per Zerion, secondary), Solana (per Zerion, secondary), Avalanche (per Zerion, secondary), XLayer (OKXICE TSV tokenizer role)
 status: live (Securitize Stocks launched 2026-10-08)
-last_updated: 2026-12-12
-last_checked: 2026-12-12
+last_updated: 2026-12-23
+last_checked: 2026-12-23
 
 Securitize is a tokenization company and transfer agent that puts company shares and funds onchain. Its Securitize Stocks, launched on 8 Oct 2026 on Solana, are 1:1-backed tokenized US stocks held as security entitlements through Securitize's broker-dealer, convertible to direct registration where available.
 
@@ -5821,7 +5972,7 @@ Securitize is a tokenization company and transfer agent that puts company shares
 > **Jurisdiction:** unknown  
 > **Chain:** Algorand (Exodus), Ethereum (per Zerion, secondary), Solana (per Zerion, secondary), Avalanche (per Zerion, secondary), XLayer (OKXICE TSV tokenizer role)  
 > **Status:** live (Securitize Stocks launched 2026-10-08)  
-> **Last updated:** 2026-12-12  
+> **Last updated:** 2026-12-23  
 
 | Field | Value |
 |---|---|
@@ -5912,6 +6063,9 @@ Securitize's issuer-sponsored tokens (ISTs) record the investor, not [[concepts/
 
 See [[infrastructure/dtcc-tokenization-pilot|DTCC / DTC tokenization pilot]]. Context: Brett Redfearn's [LinkedIn post](https://www.linkedin.com/pulse/time-dtc-modernization-now-brett-w-redfearn-a3tse) (28 Oct 2026, opinion).
 
+## Project Harmonia redemption-risk ratings (21 Dec 2026)
+Project Harmonia (Allfunds Blockchain and the Solana Foundation) published Particula's independent risk assessments of 11 tokenized funds live on Solana. Three Securitize-tokenized funds are in the table: BlackRock's BUIDL and VanEck's VBILL rated AAA, and STAC (AAA CLO strategy) rated AA+. The ratings focus on whether holders can redeem in full and on time and are not issuer credit ratings; they reflect information as of 30 Nov 2026 ([Particula](https://particula.io/blog/project-harmonia-publishes-first-independent-risk-assessments-of-11-tokenised-funds-on-solana)).
+
 ## Sources
 Public originals for the facts on this page.
 
@@ -5937,8 +6091,9 @@ Public originals for the facts on this page.
 - <https://investors.securitize.io/news/news-details/2026/Securitize-and-Finstreet-Announce-Strategic-Partnership-to-Expand-Access-to-Tokenized-Capital-Markets/default.aspx>
 - <https://www.sec.gov/Archives/edgar/data/97098/000119312526493369/d143094d40app.htm>
 - <https://files.brokercheck.finra.org/crs_283256.pdf>
+- <https://particula.io/blog/project-harmonia-publishes-first-independent-risk-assessments-of-11-tokenised-funds-on-solana>
 
-*Last checked 2026-12-12. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-23. Headline fields only; `unknown` means not yet verified from a source.*
 
 ========================================================================
 # Superstate Opening Bell
@@ -5948,8 +6103,8 @@ type: issuer
 jurisdiction: unknown
 chain: Ethereum, Solana
 status: live
-last_updated: 2026-12-17
-last_checked: 2026-12-17
+last_updated: 2026-12-23
+last_checked: 2026-12-23
 
 Superstate Opening Bell puts real company shares on a blockchain, with Superstate, an SEC-registered transfer agent, keeping the official register. Galaxy (GLXY) Class A stock is tokenized on Solana this way, for KYC-checked investors.
 
@@ -5958,7 +6113,7 @@ Superstate Opening Bell puts real company shares on a blockchain, with Superstat
 > **Jurisdiction:** unknown  
 > **Chain:** Ethereum, Solana  
 > **Status:** live  
-> **Last updated:** 2026-12-17  
+> **Last updated:** 2026-12-23  
 
 | Field | Value |
 |---|---|
@@ -5979,6 +6134,13 @@ Superstate's FundOS platform now also runs a registered fund. Invesco's Stableco
 - Superstate, as sub-transfer agent, keeps the official record. The Ethereum token records "together with an off-chain register associating wallet addresses with shareholder personal identifying information, will constitute the official shareholder register."
 - Only wallets on an allowlist can hold shares. Superstate's smart contracts enforce transfer restrictions, can freeze shares, and can burn and re-mint them if a holder loses control of the wallet.
 - Orders must reach Superstate by 5:00 p.m. ET for that day's NAV; purchases in USDC go through a third-party intermediary, and holders pay gas for their own transactions.
+
+## VanEck VLTXX / VAULT: a registered government money market fund on FundOS (22 Dec 2026)
+On 22 Dec 2026 VanEck announced the launch of the VanEck Automated U.S. Government Liquidity Trust (VLTXX), a tokenized government money market fund whose onchain shares are called VAULT tokens, one VAULT token per VLTXX share ([Superstate](https://superstate.com/newsroom/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge)).
+- **Registered fund, stablecoin-reserve design.** Its summary prospectus (21 Dec 2026) says the fund intends to qualify as a Rule 2a-7 government money market fund and invests only in eligible reserve assets that payment stablecoin issuers may hold under the GENIUS Act: cash, U.S. Treasury securities with a remaining maturity of 93 days or less, and overnight repos collateralized by Treasuries. It seeks a stable $1.00 NAV and has a 0.20% fee and a $1,000 initial minimum ([SEC summary prospectus](https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm)).
+- **Register.** Superstate Services LLC is the fund's digital transfer agent ("Co-Transfer Agent"). The blockchain records, the off-chain register linking wallets to shareholder identity and any book-entry shares together form the official record of ownership, reconciled at least daily. Only allowlisted wallets can hold tokenized shares, and shares can also be held in book-entry form. The prospectus says it is "anticipated" that shares will be recorded on Ethereum ([SEC summary prospectus](https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm)).
+- **Gas and stablecoin settlement.** The co-transfer agent bears blockchain fees for transactions the fund or it initiates (share issuance, allowlist updates, dividend reinvestment); shareholders bear fees for transactions they initiate, including redemptions and peer-to-peer transfers. Purchases and redemptions can use U.S. dollars or a settlement stablecoin, currently USDC, with conversion by a third-party provider ([SEC summary prospectus](https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm); [VanEck](https://www.vaneck.com/us/en/investments/automated-us-government-liquidity-trust-vltxx/)).
+- **Size.** VanEck's fund page shows an inception date of 21 Dec 2026 and net assets of $10.00M as of 22 Dec 2026 ([VanEck](https://www.vaneck.com/us/en/investments/automated-us-government-liquidity-trust-vltxx/)).
 
 ## Exposure on Solana (announced 16 Nov 2026)
 Superstate, Formation (described in the release as "Formation by Orca") and Corda announced Exposure, which the release calls the official Solana RWA Launchpad. It is a design, not a live product: as of the release, no Exposure Token was live, and the first was "expected to go live in the coming weeks" ([Superstate](https://superstate.com/newsroom/superstate-formation-and-corda-join-forces-to-launch-exposure-the-official-solana-rwa-launchpad)).
@@ -6025,8 +6187,11 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/Archives/edgar/data/1821534/000182153426000009/digitaltransferagencyagree.htm>
 - <https://www.broadridge.com/press-release/2026/broadridge-live-with-on-chain-governance>
 - <https://www.broadridge.com/press-release/2026/broadridge-and-superstate-to-collaborate-on-tokenized-securities>
+- <https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm>
+- <https://www.vaneck.com/us/en/investments/automated-us-government-liquidity-trust-vltxx/>
+- <https://superstate.com/newsroom/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge>
 
-*Last checked 2026-12-17. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-23. Headline fields only; `unknown` means not yet verified from a source.*
 
 ========================================================================
 # Twin Assets
@@ -6186,8 +6351,8 @@ type: issuer
 jurisdiction: Jersey
 chain: Solana, Ethereum, TON, Ink, X Layer, OP Mainnet (native mint and redeem, Optimism Foundation blog, 12 Nov 2026), (Tron, Mantle, BNB Chain announced as coming, Dec 2025)
 status: live (since 2025-06-30)
-last_updated: 2026-12-17
-last_checked: 2026-12-17
+last_updated: 2026-12-23
+last_checked: 2026-12-23
 
 xStocks are tokenized stocks and ETFs issued by Backed in Jersey, each backed 1:1 by the listed security. They are for eligible non-US investors, not US persons, and now include a first batch of UK and EU names.
 
@@ -6196,7 +6361,7 @@ xStocks are tokenized stocks and ETFs issued by Backed in Jersey, each backed 1:
 > **Jurisdiction:** Jersey  
 > **Chain:** Solana, Ethereum, TON, Ink, X Layer, OP Mainnet (native mint and redeem, Optimism Foundation blog, 12 Nov 2026), (Tron, Mantle, BNB Chain announced as coming, Dec 2025)  
 > **Status:** live (since 2025-06-30)  
-> **Last updated:** 2026-12-17  
+> **Last updated:** 2026-12-23  
 
 | Field | Value |
 |---|---|
@@ -6251,6 +6416,10 @@ A figure of 1,100 assets advertised earlier ([Zerion](https://zerion.io/blog/bes
 **Corporate actions** use a [[concepts/glossary#multiplier|multiplier]] ([xStocks docs](https://docs.xstocks.fi/developers/multipliers)): dividends are reinvested net of withholding and raise it ([xStocks docs](https://docs.xstocks.fi/docs/dividends-and-stock-splits)); no voting rights ([Kraken FAQ](https://support.kraken.com/articles/xstocks-faq)). See [[topics/corporate-actions-and-dividends|corporate actions]]; integration: [integration](https://docs.xstocks.fi/docs/exchange-integration), [OpenAPI](https://docs.xstocks.fi/apis/openapi.md).
 
 **17 Dec 2026, xPO private-market tokenization platform (pre-launch).** Payward and Kraken introduced **xPO**, a pre-IPO tokenization offering built on the xStocks framework, with the first three offerings expected in January 2027 targeting over \$1 billion combined ([Kraken blog](https://blog.kraken.com/news/introducing-xpos); [xStocks xPO](https://xstocks.fi/xpo)). Each xPO is a debt obligation of Payward Digital Solutions Ltd. (PDSL, licensed by the Bermuda Monetary Authority), backed 1:1 by private-company shares held in a segregated cell of a Bermuda segregated accounts company (ring-fenced SPV). Tokens give economic exposure only — no share ownership, no voting or governance rights (the SPV votes in line with management for the time being), and no redemption while the company stays private. Planned at launch on Solana, Ink, and X Layer via Kraken Launch and xStocks Alliance partners (allocation fee up to 5% may apply; post-sale liquidity not guaranteed; not registered with local securities regulators; excluded in the US / to US Persons, EU, UK, Australia, Japan, Canada, UAE, and sanctioned countries; wholesale only in New Zealand).
+
+**22 Dec 2026, xPO risk disclosures and first private issuers (still pre-launch).** xStocks' xPO risk disclosures set out the model: each xPO is a debt obligation of Payward Digital Solutions Ltd. (PDSL, BMA Class F licensed in Bermuda), collateralised by shares in one privately held company held in a ring-fenced segregated cell of Payward Assets Bermuda (SAC) Ltd. Holders have no title, legal or beneficial, to the underlying shares, no voting rights, no dividend or other distribution entitlements and no right to redeem; the claim is against PDSL only, secured and enforceable only on an event of default against the proportional net sale proceeds of that cell's shares. xPOs are offered on Solana, Ink, Ethereum and X Layer ([xPO risk disclosures](https://xstocks.fi/xpo/risk-disclosure)). The same day xStocks named Virgo (VRGOxpo; sale expected to open 4 Jan 2027, token issuance expected 12 Jan 2027) and Abra (ABRXxpo; sale expected to open in January 2027) as the first two private companies set to raise through xPO, the first two of three offerings planned for January 2027 ([xStocks](https://xstocks.fi/us/news/meet-virgo-and-abra-opening-a-new-chapter-for-private-capital-markets)).
+
+**22 Dec 2026, OKX Unified Tokenized Stocks.** OKX opened 24/7 USDT spot trading in xTENCENT, xJD, xMELI and xOXY, powered by xStocks, with xStocks deposits and withdrawals on Solana and X Layer. OKX says that where several providers issue tokenized versions of the same stock, it "may consolidate them into a single on-exchange asset" on one order book; the announcement does not say this has happened ([OKX](https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xtencent-xjd-and-more-for-spot-trading)).
 
 ## Primary market and trading routes
 - **ITN issuer value:** "xstocks" is one of the issuer values in Alpaca's Instant Tokenization Network mint API ([Alpaca mint API](https://docs.alpaca.markets/us/reference/posttokenizationmintbroker); [[build/trading-reference-architecture#primary-market-mint-and-redeem-broker-custodied-model|mint and redeem, step by step]]); that shows xStocks is set up as an ITN issuer, not which custodian holds all backing shares.
@@ -6315,8 +6484,10 @@ Public originals for the facts on this page.
 - <https://www.payward.com/press-release/xstocks-hong-kong-equities>
 - <https://blog.kraken.com/news/introducing-xpos>
 - <https://xstocks.fi/xpo>
+- <https://xstocks.fi/xpo/risk-disclosure>
+- <https://xstocks.fi/us/news/meet-virgo-and-abra-opening-a-new-chapter-for-private-capital-markets>
 
-*Last checked 2026-12-17. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-23. Headline fields only; `unknown` means not yet verified from a source.*
 
 ========================================================================
 # 21X
@@ -6388,18 +6559,18 @@ description: Aave is a lending protocol whose Equities Hub on Base accepts some 
 type: venue
 jurisdiction: unknown
 chain: Base (Equities Hub), Ethereum (Horizon)
-status: Equities Hub live on Base from 25 Sep 2026, per Aave Labs; Horizon live on Ethereum from 26 Aug 2025, per Aave Labs. Several 2026 listing and parameter items below are open proposals, not executed changes.
-last_updated: 2026-11-25
-last_checked: 2026-11-25
+status: Equities Hub live on Base from 25 Sep 2026, per Aave Labs; Horizon live on Ethereum from 26 Aug 2025, per Aave Labs. By 23 Dec 2026 the November 2026 proposals to add seven Coinbase tokens and to lower collateral factors were reflected in the live reserves, per Aave's public V4 API.
+last_updated: 2026-12-23
+last_checked: 2026-12-23
 
-Aave is a lending protocol whose Equities Hub on Base accepts some Coinbase tokenized stocks as collateral to borrow USDC. Its separate Horizon market on Ethereum lets allowlisted holders of tokenized funds and other RWAs borrow stablecoins. Official Aave sources reviewed on 23 Nov 2026 do not list Securitize stock tokens, xStocks, Backpack or Ondo equities as Aave collateral.
+Aave is a lending protocol whose Equities Hub on Base accepts some Coinbase tokenized stocks as collateral to borrow USDC. Its separate Horizon market on Ethereum lets allowlisted holders of tokenized funds and other RWAs borrow stablecoins. Aave sources and Aave's public APIs checked on 23 Dec 2026 do not list Securitize stock tokens, xStocks, Backpack or Ondo equities as Aave collateral.
 
 > [!info] At a glance
 > **Type:** venue  
 > **Jurisdiction:** unknown  
 > **Chain:** Base (Equities Hub), Ethereum (Horizon)  
-> **Status:** Equities Hub live on Base from 25 Sep 2026, per Aave Labs; Horizon live on Ethereum from 26 Aug 2025, per Aave Labs. Several 2026 listing and parameter items below are open proposals, not executed changes.  
-> **Last updated:** 2026-11-25  
+> **Status:** Equities Hub live on Base from 25 Sep 2026, per Aave Labs; Horizon live on Ethereum from 26 Aug 2025, per Aave Labs. By 23 Dec 2026 the November 2026 proposals to add seven Coinbase tokens and to lower collateral factors were reflected in the live reserves, per Aave's public V4 API.  
+> **Last updated:** 2026-12-23  
 
 | Field | Value |
 |---|---|
@@ -6409,7 +6580,7 @@ Aave is a lending protocol whose Equities Hub on Base accepts some Coinbase toke
 | structure | Non-custodial lending protocol; Equities Hub is an isolated V4 liquidity hub for tokenized-equity collateral; Horizon is a separate, licensed Aave Labs instance forked from V3.3 for permissioned RWA collateral |
 | chains | Base (Equities Hub), Ethereum (Horizon) |
 | who_can_buy | Equities Hub access is limited to users in eligible jurisdictions outside the U.S., per Aave Labs; Horizon RWA collateral is limited to issuer-allowlisted qualified users, while stablecoin supply is permissionless |
-| num_assets | Eight Coinbase B20 tokens treated as live Equities Hub reserves in LlamaRisk's 23 Nov 2026 collateral-factor ARFC (the original seven plus SPCXc); Horizon's live collateral set is not fully inventoried from the sources in this ingest |
+| num_assets | Fifteen Coinbase B20 tokens live as Equities Hub reserves on Base per Aave's public V4 API on 23 Dec 2026 (the original seven, SPCXc, and NFLXc, ORCLc, PLTRc, AMDc, NOWc, MSTRc and ANTc); Horizon's reserves on 23 Dec 2026 per Aave's public V3 API were ACRED, HINC, JAAA, JTRSY, USCC, USTB, USYC, VBILL, mGLOBAL and mWIN, plus the stablecoins GHO, RLUSD and USDC |
 
 Aave is a non-custodial lending protocol. This page covers two markets that touch tokenized securities: the V4 Equities Hub on Base, which lists [[issuers/coinbase-tokenized-stocks|Coinbase tokenized stocks]], and [[#aave-horizon|Aave Horizon]] on Ethereum, a permissioned RWA market. It is not a complete guide to Aave.
 
@@ -6417,36 +6588,38 @@ Aave is a non-custodial lending protocol. This page covers two markets that touc
 Aave Labs said the official Aave V4 deployment on Base, including the Equities Hub, was approved and activated on 25 Sep 2026 ([Aave Labs 180-day report](https://governance.aave.com/t/aave-labs-180-day-report/26342); [Aave](https://aave.com/blog/coinbase-tokenized-stocks)). "Access is limited to users in eligible jurisdictions outside the U.S." The 25 Sep launch post names seven collateral tokens (AAPLc, AMZNc, GOOGLc, METAc, MSFTc, NVDAc, TSLAc) used to borrow USDC, offered under Regulation S only to eligible non-U.S. persons in permitted jurisdictions.
 
 - **Structure:** a dedicated hub isolated from other Aave markets on Base; USDC suppliers explicitly opt into lending against tokenized-equity collateral. One USDC reserve, two spokes: the Mag-7 Spoke (any mix of the equity tokens as collateral, each with its own collateral factor, borrow USDC) and a supply-only Tokenized USDC Spoke. Equities are collateral-only at launch: not borrowable, no equity-against-equity positions ([ARFC, Deploy Aave V4 on Base](https://governance.aave.com/t/arfc-deploy-aave-v4-on-base/25427); [Aave](https://aave.com/blog/coinbase-tokenized-stocks)).
-- **Pricing:** Chainlink 24/5 tokenized-equity feeds, published Sunday 20:00 ET to Friday 20:00 ET, holding the last price over weekends and U.S. market holidays; collateral values then do not change and health factor falls only through interest accrual. The market stays open 24/7, except a reserve is paused during corporate actions such as splits until the token multiplier is updated ([Aave](https://aave.com/blog/coinbase-tokenized-stocks)). The 3 Aug 2026 deployment ARFC, updated 21 Sep 2026, called 24/5 an intermediate step, expected Chainlink 24/7 feeds, and said parameters might then be revisited so liquidations could run through the weekend; whether 24/7 feeds are in production is not stated in sources reviewed on 23 Nov 2026 ([ARFC](https://governance.aave.com/t/arfc-deploy-aave-v4-on-base/25427)).
+- **Pricing:** Chainlink 24/5 tokenized-equity feeds, published Sunday 20:00 ET to Friday 20:00 ET, holding the last price over weekends and U.S. market holidays; collateral values then do not change and health factor falls only through interest accrual. The market stays open 24/7, except a reserve is paused during corporate actions such as splits until the token multiplier is updated ([Aave](https://aave.com/blog/coinbase-tokenized-stocks)). The 3 Aug 2026 deployment ARFC, updated 21 Sep 2026, called 24/5 an intermediate step, expected Chainlink 24/7 feeds, and said parameters might then be revisited so liquidations could run through the weekend ([ARFC](https://governance.aave.com/t/arfc-deploy-aave-v4-on-base/25427)). Chainlink now documents 24/7 Smoothed Tokenized Equity Feeds for a select set of assets, which keep updating on weekends and US market holidays from an off-hours price derived from perpetual futures markets ([Chainlink](https://docs.chain.link/data-feeds/tokenized-equity-feeds/24-7)). LlamaRisk's 2 Dec 2026 mid-term update said GOOGL, NVDA and TSLA "already run on Chainlink's 24/7 feeds" and the other stock markets stay on 24/5 ([LlamaRisk](https://governance.aave.com/t/llamarisk-mid-term-update-epoch-4/26630)). On 23 Dec 2026, though, Aave's public V4 API showed the GOOGLc, NVDAc and TSLAc reserves priced by the separate feeds named "Coinbase GOOGL", "Coinbase NVDA" and "Coinbase TSLA", and on Base those feeds had no updates between Friday 18 Dec 2026 20:00 ET and Sunday 20 Dec 2026 20:00 ET, while the separate Coinbase GOOGL, NVDA and TSLA 24/7 feeds did update over that weekend ([Aave V4 API](https://api.v4.aave.com/graphql)).
 - **Liquidator redemption:** LlamaRisk's pre-listing assessment of the seven launch tokens says secondary-market buyers, including a liquidator that seizes tokens, hold them as unvested holders: economic exposure and transferable, but no redemption right until they complete the issuer's vesting process; no separate onboarding path for a liquidator or lending contract ([Coinbase B20 Equities on Base Assessments](https://governance.aave.com/t/coinbase-b20-equities-on-base-assessments/25690)).
-- **Size (2 Nov 2026, Aave Labs October update):** on Base "the market for loans backed by tokenized stocks crossed $9M in deposits and approached $4M in loans"; Aave Labs' figures, not independently verified ([update](https://governance.aave.com/t/al-development-update-october-2026/25979)).
+- **Size (2 Nov 2026, Aave Labs October update):** on Base "the market for loans backed by tokenized stocks crossed $9M in deposits and approached $4M in loans"; Aave Labs' figures, not independently verified ([update](https://governance.aave.com/t/al-development-update-october-2026/25979)). Aave Labs' 1 Dec 2026 November update said that on Base "the market for loans backed by tokenized stocks grew to $25M in deposits and a new high of $7.7M in loans" ([November update](https://governance.aave.com/t/al-development-update-november-2026/26595)).
 
 ### SPCXc
 Coinbase's B20 tokenized form of SpaceX Class A shares, on the same Base stack as the original seven, per LlamaRisk ([Direct-to-AIP, SPCXc](https://governance.aave.com/t/direct-to-aip-asset-listing-spcxc-to-the-aave-v4-equities-hub-on-base/25850)). The opening Aave Labs motivation in that thread calls it "issued by Base" and says SpaceX trades on Nasdaq under the same ticker; that conflicts with LlamaRisk and is not used.
 - **15 Oct 2026, 9:36 AM ET:** Aave Labs posted the Direct-to-AIP listing. LlamaRisk supported onboarding with a 55% collateral factor, 6.5% maximum liquidation bonus, 1,000 bps of collateral risk and an add cap of 37,000 SPCXc.
 - **27 Oct 2026, 10:41 AM ET:** Aave Labs said AIP #537 had been re-created and voting would start in under an hour. The onchain execution date is not stated.
-- **23 Nov 2026, 10:00 AM ET:** LlamaRisk's collateral-factor ARFC lists SPCXc as a live Equities Hub reserve at 55%, the official-forum evidence that it is live ([ARFC](https://governance.aave.com/t/arfc-collateral-factor-update-for-coinbase-tokenized-equities-on-base/26482), an open proposal, below).
+- **23 Nov 2026, 10:00 AM ET:** LlamaRisk's collateral-factor ARFC lists SPCXc as a live Equities Hub reserve at 55%, the official-forum evidence that it is live ([ARFC](https://governance.aave.com/t/arfc-collateral-factor-update-for-coinbase-tokenized-equities-on-base/26482); on 23 Dec 2026 SPCXc was still a live reserve, at 53%).
 - **Technical assessment (23 Oct 2026, posted 29 Oct, 10:00 AM ET):** technically eligible. A Base-native B20 precompile, not a conventional verified Solidity contract; issuer blocklist; no onchain timelock on admin actions; an operator can change the share-per-token multiplier immediately. The dedicated Chainlink feed is 24/5, with weekend gaps of 49.14 hours and a longest gap of 52.47 hours in the prior month; Chainlink classified its pricing risk as high; 24/7 work in progress. Redemption is restricted to six authorized addresses, so a liquidator would exit through onchain liquidity. No onchain proof of reserves ([assessment](https://governance.aave.com/t/tokenized-space-exploration-technologies-corp-shares-spcxc-on-aave-base-assessments/25943)).
 
-### Open proposals as of 23 Nov 2026
-Proposals on the official Aave forum, not stated as executed.
+### November 2026 proposals, live by 23 Dec 2026
+Two LlamaRisk proposals from November 2026 are reflected in the live reserves. On 23 Dec 2026 Aave's public V4 API listed 15 active Coinbase equity reserves on the Base spoke, all collateral-only: the original seven, SPCXc, and NFLXc, ORCLc, PLTRc, AMDc, NOWc, MSTRc and ANTc ([Aave V4 API](https://api.v4.aave.com/graphql)). The price oracles of those seven added reserves were created on 16 Dec 2026 at 11:33 AM ET. No official Aave post reviewed on 23 Dec 2026 gives an execution date.
 
-| Date (ET) | Asset(s) | Proposal | Collateral factor | Status |
-|---|---|---|---|---|
-| 18 Nov 2026, 3:58 PM | NFLXc, ORCLc, PLTRc, AMDc, NOWc, MSTRc | LlamaRisk: add as collateral-only on the Mag-7 Spoke, on the same Chainlink 24/5 total-return template, $5 million add caps each ([ARFC, expand Coinbase tokenized equities](https://governance.aave.com/t/arfc-expand-coinbase-tokenized-equities-on-base/26441)) | 65% (NFLXc) down to 47% (MSTRc) | Proposed |
-| 23 Nov 2026, 3:26 AM | ANTc (Anthropic) | Addendum to the same ARFC: collateral-only, 6.5% maximum liquidation bonus, 10% collateral risk, $5.00 million add cap (51,456 tokens) | 45% | Proposed; a lender reply (23 Nov 2026, 2:38 PM) asked to hold it |
-| 23 Nov 2026, 10:00 AM | MSFTc, AAPLc, GOOGLc, AMZNc, NVDAc, SPCXc (METAc, TSLAc unchanged) | LlamaRisk: lower six of eight live factors ([ARFC, collateral-factor update](https://governance.aave.com/t/arfc-collateral-factor-update-for-coinbase-tokenized-equities-on-base/26482)) | Current → proposed: MSFTc 79%, AAPLc 78%, GOOGLc 76%, AMZNc 73%, NVDAc 70% → 65%; SPCXc 55% → 53%; METAc and TSLAc stay 65% | Proposed; would not liquidate existing positions |
+| Date (ET) | Asset(s) | Proposal | Status on 23 Dec 2026 |
+|---|---|---|---|
+| 18 Nov 2026, 3:58 PM | NFLXc, ORCLc, PLTRc, AMDc, NOWc, MSTRc | LlamaRisk: add as collateral-only on the Mag-7 Spoke, on the same Chainlink 24/5 total-return template ([ARFC, expand Coinbase tokenized equities](https://governance.aave.com/t/arfc-expand-coinbase-tokenized-equities-on-base/26441)) | Live reserves |
+| 23 Nov 2026, 3:26 AM | ANTc (Anthropic) | Addendum to the same ARFC: collateral-only, 45% collateral factor; a lender reply (23 Nov 2026, 2:38 PM) asked to hold it | Live reserve at 45% |
+| 23 Nov 2026, 10:00 AM | MSFTc, AAPLc, GOOGLc, AMZNc, NVDAc, SPCXc (METAc, TSLAc unchanged) | LlamaRisk: lower six of eight live collateral factors ([ARFC, collateral-factor update](https://governance.aave.com/t/arfc-collateral-factor-update-for-coinbase-tokenized-equities-on-base/26482)) | Live factors match the proposal. Before → after: MSFTc 79% → 65%, AAPLc 78% → 65%, GOOGLc 76% → 65%, AMZNc 73% → 65%, NVDAc 70% → 65%, SPCXc 55% → 53%; METAc and TSLAc stay 65% |
+| 26 Nov 2026, 9:04 AM | NFLXc, MSTRc, ANTc | LlamaRisk, after community feedback: NFLXc collateral factor to 60%, MSTRc to 40% with an 8% maximum liquidation bonus and a halved add cap, ANTc add cap lowered to $1 million | Live: NFLXc 60%, MSTRc 40% with 8% bonus, ANTc add cap 10,291 tokens |
 
-- **ANTc:** ANT had one session of its own trading history, so the factor sits below stand-in estimates; further early share releases start 15 Dec 2026. The lender reply asked to hold ANTc until after the 15 Dec release and first earnings, or stage a smaller cap and earlier review. The addendum says the ANTc and MSTRc feeds are live and the other five were not yet deployed ([ARFC](https://governance.aave.com/t/arfc-expand-coinbase-tokenized-equities-on-base/26441)). See [[issuers/coinbase-tokenized-stocks#anthropic-antc|Coinbase ANTc]] and [[analyses/anthropic-ipo-tokenized-stock-use-case|the Anthropic use case]].
-- **Factor sizing:** in V4 the collateral factor is both borrowing limit and liquidation threshold, sized for a 24/5 off-hours fall into the next regular open, plus a 0.5% feed-deviation allowance, the maximum liquidation bonus, and interest over the longest closure (92 hours 35 minutes). Figures are LlamaRisk's as of that post, not confirmed onchain here.
+- **Votes:** the Snapshot vote on the expansion, covering all seven tokens, ran from 24 to 27 Nov 2026 and closed with 387,176 AAVE for and none against. The Snapshot vote on the collateral-factor update, with the 26 Nov addendum, ran from 29 Nov to 2 Dec 2026 and closed with 397,201 AAVE for and none against ([Snapshot, expand](https://snapshot.box/#/s:aavedao.eth/proposal/0xf17a31524dcdba99714f7e7283f2c05c22050257168f5f18f2fb4eb09e4fe8fd); [Snapshot, collateral factors](https://snapshot.box/#/s:aavedao.eth/proposal/0xc477e52b43154d7cd9fa799e2af87d3fce389172a3da1a21126e8dd926587b66)). Aave Labs' 1 Dec 2026 update still described the six tokens other than ANTc as "set to join" ([November update](https://governance.aave.com/t/al-development-update-november-2026/26595)).
+- **As first proposed:** NFLXc 65%, ORCLc 58%, PLTRc 58%, AMDc 49%, NOWc 50%, MSTRc 47%, each with a $5 million add cap; ANTc 45% with a $5.00 million add cap (51,456 tokens). LlamaRisk said ANT had one session of its own trading history, and further early share releases start 15 Dec 2026. See [[issuers/coinbase-tokenized-stocks#anthropic-antc|Coinbase ANTc]] and [[analyses/anthropic-ipo-tokenized-stock-use-case|the Anthropic use case]].
+- **Factor sizing:** in V4 the collateral factor is both borrowing limit and liquidation threshold, sized for a 24/5 off-hours fall into the next regular open, plus a 0.5% feed-deviation allowance, the maximum liquidation bonus, and interest over the longest closure (92 hours 35 minutes). Figures are LlamaRisk's as of those posts.
 
 ## Aave Horizon
 - **Launch (26 Aug 2025):** a lending market on Ethereum, built on Aave Protocol version 3.3, where qualified users borrow stablecoins against issuer-permissioned real-world assets. Launch collateral from Superstate (USTB, USCC) and Centrifuge (JRTSY, JAAA); partners named included Securitize, VanEck, Chainlink and LlamaRisk. Anyone may supply USDC, RLUSD or GHO; RWA aTokens are non-transferable; issuers control whitelisting, KYC and asset management ([Aave](https://aave.com/blog/horizon-launch)).
 - **Design:** a licensed, separate Aave Labs instance: only issuer-allowlisted holders can supply RWA collateral, it cannot be borrowed, and only those suppliers can borrow the stablecoins. Chainlink DON bounds, configured with LlamaRisk, reject NAV updates outside set ranges and keep the last valid price; an emergency multisig can then freeze new exposure. Issuers can migrate a position to a new wallet (for example if keys are lost) and can prevent a user from increasing a borrow ([Aave Horizon docs](https://aave.com/docs/aave-v3/horizon)).
 - **24 Feb 2026:** Aave Labs said Horizon lets qualified investors borrow against "tokenized securities or tokenized real-world assets," and partners can allow RWAs "including tokenized stocks and ETFs as they are added." A stated design, not a statement that those are listed ([Aave](https://aave.com/blog/horizon-built-for-institutions)).
 - **From 14 Aug 2026:** new Horizon assets go through standard DAO governance, not the earlier delegated listing ([Horizon onboarding process](https://governance.aave.com/t/update-on-aave-horizon-asset-onboarding-process/25481)).
-- **HINC:** on 18 Aug 2026 Securitize proposed onboarding HINC, the tokenized share class of the Neuberger Securitize High Income Tokenized Fund, as supply-only Horizon collateral; a permissioned Securitize DS Protocol fund token, not a Securitize Stocks entitlement token. LlamaRisk's 15 Sep 2026 assessment supported listing (proposed 55% LTV, 67% liquidation threshold, 8% liquidation bonus) with two pre-activation conditions: a timelock on the token's `MASTER` upgrade role, and formal liquidator SLAs ([HINC ARFC](https://governance.aave.com/t/arfc-onboard-hinc-neuberger-securitize-high-income-tokenized-fund-to-aave-horizon/25500)). Aave Labs' 2 Nov 2026 update said the community approved HINC and mWIN through Snapshot votes ([update](https://governance.aave.com/t/al-development-update-october-2026/25979)). On 24 Nov 2026 Securitize said HINC "is live on @aave Horizon" and eligible investors can use it as collateral to borrow USDC, GHO and RLUSD ([Securitize on X](https://x.com/Securitize/status/2125228557848723756)); that post does not repeat the ARFC's supply-only wording.
-- **Not listed:** official Aave sources reviewed on 23 Nov 2026 do not list [[issuers/securitize|Securitize]] stock entitlement tokens, [[issuers/xstocks-backed|xStocks]], [[issuers/backpack|Backpack]] or [[issuers/ondo-global-markets|Ondo]] equities as collateral; Securitize's own launch materials still describe Aave lending as planned.
+- **HINC:** on 18 Aug 2026 Securitize proposed onboarding HINC, the tokenized share class of the Neuberger Securitize High Income Tokenized Fund, as supply-only Horizon collateral; a permissioned Securitize DS Protocol fund token, not a Securitize Stocks entitlement token. LlamaRisk's 15 Sep 2026 assessment supported listing (proposed 55% LTV, 67% liquidation threshold, 8% liquidation bonus) with two pre-activation conditions: a timelock on the token's `MASTER` upgrade role, and formal liquidator SLAs ([HINC ARFC](https://governance.aave.com/t/arfc-onboard-hinc-neuberger-securitize-high-income-tokenized-fund-to-aave-horizon/25500)). Aave Labs' 2 Nov 2026 update said the community approved HINC and mWIN through Snapshot votes ([update](https://governance.aave.com/t/al-development-update-october-2026/25979)). On 24 Nov 2026 Securitize said HINC "is live on @aave Horizon" and eligible investors can use it as collateral to borrow USDC, GHO and RLUSD ([Securitize on X](https://x.com/Securitize/status/2125228557848723756)); that post does not repeat the ARFC's supply-only wording. Aave Labs' 1 Dec 2026 update said mWIN and HINC "went live as collateral on Aave Horizon" ([November update](https://governance.aave.com/t/al-development-update-november-2026/26595)).
+- **Not listed:** Aave sources checked on 23 Dec 2026 do not list [[issuers/securitize|Securitize]] stock entitlement tokens, [[issuers/xstocks-backed|xStocks]], [[issuers/backpack|Backpack]] or [[issuers/ondo-global-markets|Ondo]] equities as collateral; Securitize's own launch materials still describe Aave lending as planned. On 23 Dec 2026 Aave's public V3 API listed Horizon's reserves as ACRED, HINC, JAAA, JTRSY, USCC, USTB, USYC, VBILL, mGLOBAL and mWIN, plus GHO, RLUSD and USDC, with no stock tokens ([Aave V3 API](https://api.v3.aave.com/graphql)); the Base V4 spoke listed only Coinbase tokens and USDC.
 
 ## Securities-finance blueprint (June 2026)
 On 29 Jun 2026, before the Equities Hub launched, Aave Labs published research on how V4 hubs and spokes could host securities-backed lending, repo and securities lending, including a possible higher-risk equities hub and permissioned or jurisdiction-scoped venues enforcing KYC and eligible-asset rules while drawing on shared liquidity. A proposed market structure, not a live product ([Aave](https://aave.com/blog/rebuilding-securities-finance-v4)).
@@ -6455,7 +6628,7 @@ On 29 Jun 2026, before the Equities Hub launched, Aave Labs published research o
 - Some Coinbase B20 tokens can be posted as collateral to borrow USDC on the Equities Hub if the holder is in an eligible non-U.S. jurisdiction; the tokens themselves are not borrowable ([Aave](https://aave.com/blog/coinbase-tokenized-stocks); [Aave Labs 180-day report](https://governance.aave.com/t/aave-labs-180-day-report/26342)).
 - Weekend and holiday prices are held at the last Chainlink 24/5 print, so a gap at the reopen can move a position's health in one step ([Aave](https://aave.com/blog/coinbase-tokenized-stocks)).
 - A liquidator that seizes B20 tokens is, per LlamaRisk, an unvested holder and may not be able to redeem until vesting is completed ([B20 assessments](https://governance.aave.com/t/coinbase-b20-equities-on-base-assessments/25690)).
-- Proposed additions, including ANTc, and proposed collateral-factor cuts were not stated as executed as of 23 Nov 2026.
+- By 23 Dec 2026 the November 2026 additions, including ANTc, and the collateral-factor cuts were reflected in the live reserves on Base, per Aave's public V4 API.
 - HINC, a tokenized high-yield fund, is live as Horizon collateral per Securitize's 24 Nov 2026 post.
 
 *Reference information only, not investment advice.*
@@ -6478,8 +6651,12 @@ Public originals for the facts on this page.
 - <https://governance.aave.com/t/arfc-onboard-hinc-neuberger-securitize-high-income-tokenized-fund-to-aave-horizon/25500>
 - <https://governance.aave.com/t/al-development-update-october-2026/25979>
 - <https://governance.aave.com/t/aave-labs-180-day-report/26342>
+- <https://governance.aave.com/t/al-development-update-november-2026/26595>
+- <https://governance.aave.com/t/llamarisk-mid-term-update-epoch-4/26630>
+- <https://docs.chain.link/data-feeds/tokenized-equity-feeds/24-7>
+- <https://snapshot.box/#/s:aavedao.eth>
 
-*Last checked 2026-11-25. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-23. Headline fields only; `unknown` means not yet verified from a source.*
 
 ========================================================================
 # Bitget
@@ -6672,8 +6849,8 @@ type: venue
 jurisdiction: United States (TSV Exemption)
 chain: Solana
 status: TSV notice dated 2026-11-09; company expects trading in early 2027; no launch reported as of 2026-12-14
-last_updated: 2026-12-14
-last_checked: 2026-12-14
+last_updated: 2026-12-23
+last_checked: 2026-12-23
 
 Formation Securities TSV is a planned Tokenized Securities Venue (TSV) on Solana whose notice under the SEC's Innovation Exemption is dated 9 Nov 2026. Trading had not started as of that notice, which describes permissioned Orca liquidity pools.
 
@@ -6682,7 +6859,7 @@ Formation Securities TSV is a planned Tokenized Securities Venue (TSV) on Solana
 > **Jurisdiction:** United States (TSV Exemption)  
 > **Chain:** Solana  
 > **Status:** TSV notice dated 2026-11-09; company expects trading in early 2027; no launch reported as of 2026-12-14  
-> **Last updated:** 2026-12-14  
+> **Last updated:** 2026-12-23  
 
 | Field | Value |
 |---|---|
@@ -6713,6 +6890,8 @@ A company press release the same day, not the official notice, says trading is e
 
 A 13 Nov 2026 Securitize article says Securitize is leveraging the same CET infrastructure in its work supporting Formation's TSV, "enabling both stocks and ETFs to trade through the same CET infrastructure" ([Securitize](https://medium.com/securitize/the-tsv-stack-you-bring-execution-and-liquidity-we-bring-the-stock-b2cb64c744ed)). That is Securitize's description. Formation's official 9 Nov 2026 notice names only three Tokenized NMS Stocks for launch (FWDI, GLXY and EXOD) and does not mention ETFs ([Formation notice](https://www.formationsecurities.com/notice.pdf)).
 
+**Planned fJX wrapper for Solana DeFi (announced 22 Dec 2026; pre-launch).** Separately from the TSV, DigiFT and Formation announced plans for fJX, a wrapped token designed to be backed 1:1 by JX, the SBI Japan High Dividend Equity Strategy Token issued on Solana by DigiFT and managed by SBI Asset Management. fJX is designed to let eligible users trade it, provide liquidity with it and use it as collateral on Formation's liquidity and credit protocols, and is expected to be among the first markets on the Formation app, expected to go live in Q1 2027. The release says fJX is a separate token from JX, not issued or guaranteed by DigiFT or SBI Global Asset Management, and may not carry the same rights as JX; it is not available to U.S. persons ([PR Newswire](https://www.prnewswire.com/news-releases/formation-and-digift-to-bring-jx-to-solanas-defi-ecosystem-as-fjx-expanding-trading-and-collateral-capabilities-for-tokenized-japanese-equities-302973729.html)).
+
 How other TSV designs compare: [[comparisons/trading-venue-architectures|Trading venue architectures]]. The exemption itself: [[concepts/innovation-exemption|Innovation Exemption]].
 
 ## What this means for holders
@@ -6728,8 +6907,9 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/about/divisions-offices/division-trading-markets/innovation-exemption>
 - <https://www.prnewswire.com/news-releases/formation-securities-notifies-sec-of-intent-to-operate-first-tokenized-securities-venue-on-solana-302932902.html>
 - <https://medium.com/securitize/the-tsv-stack-you-bring-execution-and-liquidity-we-bring-the-stock-b2cb64c744ed>
+- <https://www.prnewswire.com/news-releases/formation-and-digift-to-bring-jx-to-solanas-defi-ecosystem-as-fjx-expanding-trading-and-collateral-capabilities-for-tokenized-japanese-equities-302973729.html>
 
-*Last checked 2026-12-14. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-23. Headline fields only; `unknown` means not yet verified from a source.*
 
 ========================================================================
 # Equity perps (Hyperliquid HIP-3, Ostium)
@@ -6806,8 +6986,8 @@ type: venue
 jurisdiction: unknown
 chain: unknown
 status: live (xStocks listed 2025-06-30)
-last_updated: 2026-12-22
-last_checked: 2026-12-22
+last_updated: 2026-12-23
+last_checked: 2026-12-23
 
 Kraken is a crypto exchange that has listed xStocks, Backed's tokenized stocks, since 30 Jun 2025, for eligible non-US customers.
 
@@ -6816,7 +6996,7 @@ Kraken is a crypto exchange that has listed xStocks, Backed's tokenized stocks, 
 > **Jurisdiction:** unknown  
 > **Chain:** unknown  
 > **Status:** live (xStocks listed 2025-06-30)  
-> **Last updated:** 2026-12-22  
+> **Last updated:** 2026-12-23  
 
 | Field | Value |
 |---|---|
@@ -6844,6 +7024,8 @@ On 16 Dec 2026 Payward said an initial 88 Hong Kong-listed xStocks are available
 
 On 17 Dec 2026 Payward and Kraken introduced **xPO** (pre-launch; first three offerings targeted for January 2027 aiming to raise over \$1 billion combined), offering eligible non-US clients tokenized economic exposure to private companies through Kraken Launch and xStocks Alliance partners ([Kraken blog](https://blog.kraken.com/news/introducing-xpos); [xStocks xPO](https://xstocks.fi/xpo)). Each xPO is a debt obligation of Payward Digital Solutions Ltd. (Bermuda) backed 1:1 by shares in a Bermuda SPV cell, with no share ownership, voting rights, or pre-IPO redemption; excluded in the US (and to US Persons), EU, UK, Australia, Japan, Canada, and UAE. See [[issuers/xstocks-backed|xStocks]].
 
+On 22 Dec 2026 xStocks published xPO risk disclosures: each xPO is a debt obligation of Payward Digital Solutions Ltd. (PDSL), collateralised by private-company shares in a ring-fenced segregated cell of Payward Assets Bermuda (SAC) Ltd.; holders have no title to the underlying shares, no voting rights, no dividend entitlements and no right to redeem, and a secured claim against PDSL only on an event of default ([xPO risk disclosures](https://xstocks.fi/xpo/risk-disclosure)). xStocks also named the first two private issuers: Virgo (VRGOxpo), with its sale expected to open 4 Jan 2027 and issuance expected 12 Jan 2027, and Abra (ABRXxpo), expected later in January 2027 ([xStocks](https://xstocks.fi/us/news/meet-virgo-and-abra-opening-a-new-chapter-for-private-capital-markets)).
+
 ## What this means for holders
 - Kraken lists xStocks, so what you hold is an xStock with Backed's terms: see [[issuers/xstocks-backed|xStocks]].
 - Trading is 24/5 and tokens can be withdrawn to a self-custody [[concepts/glossary#wallet|wallet]] ([PR Newswire](https://www.prnewswire.com/news-releases/backeds-xstocks-go-live-today-on-bybit-kraken-and-solana-defi-302494374.html)).
@@ -6864,8 +7046,10 @@ Public originals for the facts on this page.
 - <https://www.payward.com/press-release/xstocks-hong-kong-equities>
 - <https://blog.kraken.com/news/introducing-xpos>
 - <https://xstocks.fi/xpo>
+- <https://xstocks.fi/xpo/risk-disclosure>
+- <https://xstocks.fi/us/news/meet-virgo-and-abra-opening-a-new-chapter-for-private-capital-markets>
 
-*Last checked 2026-12-22. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-23. Headline fields only; `unknown` means not yet verified from a source.*
 
 ========================================================================
 # Nasdaq tokenized securities rule
@@ -7057,8 +7241,8 @@ type: venue
 jurisdiction: United States (TSV Exemption)
 chain: XLayer
 status: Live; launched 2026-11-23 at noon ET, per OKX
-last_updated: 2026-12-13
-last_checked: 2026-12-13
+last_updated: 2026-12-23
+last_checked: 2026-12-23
 
 OKXICE TSV is a Tokenized Securities Venue (TSV) for tokenized US stocks, built on Uniswap pools on X Layer and live since 23 Nov 2026. OKX said trading for eligible US customers opened at noon ET that day ([OKX](https://www.okx.com/en-us/learn/okxice-tsv-launch-going-live)); as of its 10 Dec 2026 notice, 68 issuers had objected to their stock trading there.
 
@@ -7067,7 +7251,7 @@ OKXICE TSV is a Tokenized Securities Venue (TSV) for tokenized US stocks, built 
 > **Jurisdiction:** United States (TSV Exemption)  
 > **Chain:** XLayer  
 > **Status:** Live; launched 2026-11-23 at noon ET, per OKX  
-> **Last updated:** 2026-12-13  
+> **Last updated:** 2026-12-23  
 
 | Field | Value |
 |---|---|
@@ -7160,6 +7344,12 @@ On 5 Mar 2026, before the TSV notices, Intercontinental Exchange announced a str
 
 *Reference information only, not investment advice.*
 
+## OKX Unified Tokenized Stocks spot listing (22 Dec 2026)
+Separate from the OKXICE TSV, OKX announced on 21 Dec 2026 a spot listing of "Unified Tokenized Stocks", with 24/7 USDT-quoted trading opening on 22 Dec 2026 for xTENCENT, xJD, xMELI and xOXY ([OKX](https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xtencent-xjd-and-more-for-spot-trading)):
+- Powered by xStocks, Payward's tokenized equity framework, with xStocks deposits and withdrawals on Solana and X Layer.
+- OKX describes it as price exposure in units of shares. Where tokenized versions of the same stock are issued by multiple providers, OKX "may consolidate them into a single on-exchange asset, traded on one order book under one set of corporate-action rules"; the announcement does not say this has happened.
+- It does not represent ownership of the underlying company or give voting rights, and it is not a token issued by OKX. Outside US market hours, pricing is based on the last close plus a market estimate. Not available to U.S. persons.
+
 ## Sources
 Public originals for the facts on this page.
 
@@ -7175,7 +7365,7 @@ Public originals for the facts on this page.
 - <https://medium.com/securitize/the-tsv-stack-you-bring-execution-and-liquidity-we-bring-the-stock-b2cb64c744ed>
 - <https://www.cnbc.com/2026/11/23/tokenized-stocks-face-pushback-as-nyse-nasdaq-pivot-for-a-new-market-.html>
 
-*Last checked 2026-12-13. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-23. Headline fields only; `unknown` means not yet verified from a source.*
 
 ========================================================================
 # Prometheum
@@ -7294,8 +7484,8 @@ type: venue
 jurisdiction: United States (TSV Exemption)
 chain: Canton
 status: Operating; first trades (CNTN) executed 2026-11-04
-last_updated: 2026-12-13
-last_checked: 2026-12-13
+last_updated: 2026-12-22
+last_checked: 2026-12-22
 
 TSV LLC is a Tokenized Securities Venue (TSV) on Canton where Canton Strategic Holdings (CNTN) stock first traded on 4 Nov 2026. CNTN's release calls these the first trades of a tokenized US stock under the SEC's Innovation Exemption; the token is recorded by the company's own transfer agent.
 
@@ -7304,7 +7494,7 @@ TSV LLC is a Tokenized Securities Venue (TSV) on Canton where Canton Strategic H
 > **Jurisdiction:** United States (TSV Exemption)  
 > **Chain:** Canton  
 > **Status:** Operating; first trades (CNTN) executed 2026-11-04  
-> **Last updated:** 2026-12-13  
+> **Last updated:** 2026-12-22  
 
 | Field | Value |
 |---|---|
@@ -7342,6 +7532,8 @@ TSV LLC's own notice, version 1.4 dated 4 Nov 2026, was "Published under Section
 
 How the register side works, step by step: [[build/trading-reference-architecture#issuer-sponsored-register-permissions-and-recovery|Issuer-sponsored register]].
 
+- **Tokenized MMF quote-leg gap (17 Dec 2026 comment letter):** While the September 2026 Innovation Exemption lets TSV AMM pools pair tokenized NMS stocks against tokenized money market funds, it did not grant Investment Company Act of 1940 relief. In a 17 Dec 2026 comment letter (File No. 4-927), Franklin Templeton urged prompt, industry-wide Section 22(d) and Rule 22c-1 pricing relief so yield-bearing Rule 2a-7 government MMFs can trade at pool-driven prices alongside non-interest-bearing payment stablecoins barred from paying yield under GENIUS Act § 4(a)(11) ([Franklin Templeton SEC letter](https://www.sec.gov/comments/4-927/4927-1194679-4248726.pdf)).
+
 ## Notice versions
 - v1.0, 23 Sep 2026: initial notice. v1.1, 19 Oct: affiliate, liquidity, verification, paired assets and other changes. v1.2, 23 Oct: ledger disclosures. v1.3, 29 Oct: names CNTN and Fairmint TA LLC ([TSV LLC notice v1.3](https://www.tokenizedstockvenue.com/notice.html)). v1.4, 4 Nov: TSV LLC discloses that it has commenced making CNTN available for trading. v1.5, 4 Nov: adds a pool identifiers link. v1.6, 2 Dec: register treatment of pooled shares, including for tokenized CNTN ([TSV LLC notice, revision history](https://www.tokenizedstockvenue.com/notice.html)).
 
@@ -7359,8 +7551,9 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/about/divisions-offices/division-trading-markets/innovation-exemption>
 - <https://www.prnewswire.com/news-releases/first-trades-of-tokenized-us-equity-under-sec-innovation-exemption-executed-on-the-canton-network-302929795.html>
 - <https://www.globenewswire.com/news-release/2026/11/20/3407521/0/en/fairmint-announces-plans-for-fairmint-tsv-a-venue-connecting-amms-to-issuer-sponsored-tokenized-shares-with-tradecraft-as-first-amm.html>
+- <https://www.sec.gov/comments/4-927/4927-1194679-4248726.pdf>
 
-*Last checked 2026-12-13. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-22. Headline fields only; `unknown` means not yet verified from a source.*
 
 ========================================================================
 # Alpaca
@@ -7544,8 +7737,8 @@ type: infrastructure
 jurisdiction: unknown
 chain: unknown
 status: live
-last_updated: 2026-11-23
-last_checked: 2026-11-23
+last_updated: 2026-12-23
+last_checked: 2026-12-23
 
 Chainlink tokenized equity feeds supply stock prices to blockchains so apps can value tokenized stocks, including outside market hours.
 
@@ -7554,7 +7747,7 @@ Chainlink tokenized equity feeds supply stock prices to blockchains so apps can 
 > **Jurisdiction:** unknown  
 > **Chain:** unknown  
 > **Status:** live  
-> **Last updated:** 2026-11-23  
+> **Last updated:** 2026-12-23  
 
 | Field | Value |
 |---|---|
@@ -7568,7 +7761,7 @@ Chainlink tokenized equity feeds supply stock prices to blockchains so apps can 
 
 Feeds combine the underlying 24/5 equity price with the issuer's [[concepts/glossary#multiplier|multiplier]] and respect issuer-controlled oracle pauses; issuer-specific pages exist for Coinbase [[concepts/glossary#b20|B20]] and Robinhood ([Chainlink](https://docs.chain.link/data-feeds/tokenized-equity-feeds)).
 
-Data Streams price regular, extended and overnight sessions with market-status flags and staleness checks ([Chainlink](https://docs.chain.link/data-streams/rwa-streams/24-5-us-equities-user-guide)). [[platforms-venues/aave|Aave]] says the Equities Hub on Base uses Chainlink 24/5 tokenized-equity feeds that publish from Sunday 20:00 ET to Friday 20:00 ET and hold the last price over weekends and U.S. holidays ([Aave](https://aave.com/blog/coinbase-tokenized-stocks)). Aave Labs' SPCXc technical assessment recorded weekend publication gaps of 49.14 hours and a longest gap of 52.47 hours in the prior month, and said work toward 24/7 availability was in progress ([SPCXc assessment](https://governance.aave.com/t/tokenized-space-exploration-technologies-corp-shares-spcxc-on-aave-base-assessments/25943)). The 21 Sep 2026 update to the V4 Base deployment ARFC also described 24/7 feeds as expected later; whether they are in production is not stated in the sources reviewed on 23 Nov 2026 ([ARFC, Deploy Aave V4 on Base](https://governance.aave.com/t/arfc-deploy-aave-v4-on-base/25427)). For splits: pause the feed, stage the new multiplier, unpause; the issuer coordinates timing and Chainlink provides no corporate-action calendar ([Chainlink](https://docs.chain.link/data-streams/tokenized-asset-streams/handling-stock-splits)).
+Data Streams price regular, extended and overnight sessions with market-status flags and staleness checks ([Chainlink](https://docs.chain.link/data-streams/rwa-streams/24-5-us-equities-user-guide)). [[platforms-venues/aave|Aave]] says the Equities Hub on Base uses Chainlink 24/5 tokenized-equity feeds that publish from Sunday 20:00 ET to Friday 20:00 ET and hold the last price over weekends and U.S. holidays ([Aave](https://aave.com/blog/coinbase-tokenized-stocks)). Aave Labs' SPCXc technical assessment recorded weekend publication gaps of 49.14 hours and a longest gap of 52.47 hours in the prior month, and said work toward 24/7 availability was in progress ([SPCXc assessment](https://governance.aave.com/t/tokenized-space-exploration-technologies-corp-shares-spcxc-on-aave-base-assessments/25943)). The 21 Sep 2026 update to the V4 Base deployment ARFC described 24/7 feeds as expected later ([ARFC, Deploy Aave V4 on Base](https://governance.aave.com/t/arfc-deploy-aave-v4-on-base/25427)). Chainlink now documents 24/7 Smoothed Tokenized Equity Feeds for a select set of assets: on weekends and US market holidays, instead of holding the last Friday price, they keep updating from an off-hours price derived from perpetual futures markets; other tokenized equities remain on 24/5 feeds ([Chainlink](https://docs.chain.link/data-feeds/tokenized-equity-feeds/24-7)). Chainlink's Base feed directory lists three of them, Coinbase GOOGL (24/7), Coinbase NVDA (24/7) and Coinbase TSLA (24/7) ([Chainlink feed directory](https://docs.chain.link/data-feeds/price-feeds/addresses)). LlamaRisk's 2 Dec 2026 mid-term update said GOOGL, NVDA and TSLA "already run on Chainlink's 24/7 feeds" and the other stock markets stay on 24/5 ([LlamaRisk](https://governance.aave.com/t/llamarisk-mid-term-update-epoch-4/26630)). On 23 Dec 2026, though, Aave's public V4 API showed the GOOGLc, NVDAc and TSLAc reserves on Base priced by the separate feeds named "Coinbase GOOGL", "Coinbase NVDA" and "Coinbase TSLA", and on Base those three feeds had no updates between Friday 18 Dec 2026 20:00 ET and Sunday 20 Dec 2026 20:00 ET, while the three 24/7 feeds did update over that weekend ([Aave V4 API](https://api.v4.aave.com/graphql)). For splits: pause the feed, stage the new multiplier, unpause; the issuer coordinates timing and Chainlink provides no corporate-action calendar ([Chainlink](https://docs.chain.link/data-streams/tokenized-asset-streams/handling-stock-splits)).
 
 On 15 Dec 2026 Chainlink said three NYSE real-time feeds are live onchain through Chainlink DataLink, its data publishing service, for 70+ public and private blockchains: NYSE Best Quote & Trades (BQT), NYSE Arca Trades and NYSE Arca Best Bid & Offer (BBO). NYSE says its licensing and entitlement controls stay in place; the named uses are pricing tokenized stocks and ETFs, valuing tokenized shares posted as collateral, and managing risk. The release calls NYSE Arca "the leading exchange in overnight trading" ([Chainlink](https://www.prnewswire.com/news-releases/chainlink-brings-nyses-real-time-data-onchain-for-30-trillion-in-us-stocks-and-etfs-302967174.html)).
 
@@ -7591,8 +7784,10 @@ Public originals for the facts on this page.
 - <https://governance.aave.com/t/tokenized-space-exploration-technologies-corp-shares-spcxc-on-aave-base-assessments/25943>
 - <https://www.prnewswire.com/news-releases/chainlink-brings-nyses-real-time-data-onchain-for-30-trillion-in-us-stocks-and-etfs-302967174.html>
 - <https://aws.amazon.com/blogs/web3/verifiable-controls-for-tokenized-assets-with-aws-and-the-chainlink-runtime-environment/>
+- <https://docs.chain.link/data-feeds/tokenized-equity-feeds/24-7>
+- <https://governance.aave.com/t/llamarisk-mid-term-update-epoch-4/26630>
 
-*Last checked 2026-11-23. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-23. Headline fields only; `unknown` means not yet verified from a source.*
 
 ========================================================================
 # DTCC Tokenization Service (DTS): the DTC tokenization pilot
@@ -7751,8 +7946,8 @@ type: infrastructure
 jurisdiction: United States
 chain: Canton
 status: Transfer agent for tokenized CNTN; first trades 4 Nov 2026. Fairmint TSV LLC notice filed 23 Nov 2026; not yet operating. CIP-0133 (Fairmint-authored Canton NFT standard for shareholder proof) approved 8 Dec 2026
-last_updated: 2026-12-14
-last_checked: 2026-12-14
+last_updated: 2026-12-22
+last_checked: 2026-12-22
 
 Fairmint is an SEC-registered transfer agent that keeps the official shareholder list for Canton Strategic Holdings (CNTN) onchain. A transfer agent keeps a company's official list of shareholders; here the token is recorded on the company's own register.
 
@@ -7761,7 +7956,7 @@ Fairmint is an SEC-registered transfer agent that keeps the official shareholder
 > **Jurisdiction:** United States  
 > **Chain:** Canton  
 > **Status:** Transfer agent for tokenized CNTN; first trades 4 Nov 2026. Fairmint TSV LLC notice filed 23 Nov 2026; not yet operating. CIP-0133 (Fairmint-authored Canton NFT standard for shareholder proof) approved 8 Dec 2026  
-> **Last updated:** 2026-12-14  
+> **Last updated:** 2026-12-22  
 
 | Field | Value |
 |---|---|
@@ -7802,6 +7997,9 @@ Canton's Super Validators approved CIP-0133 on 8 Dec 2026. Fairmint wrote it, so
 - Fairmint says it uses Canton because selective disclosure lets each authorized party see only the relevant records ([Fairmint on X](https://x.com/fairmint/status/2119475051497918475), attributed).
 - Worked example with the permissions and recovery path: [[build/trading-reference-architecture#issuer-sponsored-register-permissions-and-recovery|Reference architecture]].
 
+## Collateral pilot: Delivery-versus-Lock (DvL) on Canton (planned early 2027)
+On 17 Dec 2026 Fairmint announced a memorandum of understanding (MOU) with Lombard Systems to pilot pledging issuer-authorized tokenized shares on Canton as collateral for loans from participating lenders using Lombard Systems' Delivery-versus-Lock (DvL) protocol ([Fairmint release](https://www.globenewswire.com/news-release/2026/12/17/3424012/0/en/fairmint-an-sec-registered-transfer-agent-operating-onchain-partners-with-lombard-systems-to-unlock-shares-as-collateral-on-canton.html)). Rather than transferring shares to a lender or third-party collateral agent, the collateral lock sits onchain on the issuer's official shareholder record maintained by Fairmint TA (SEC file no. 084-06901), so the borrower keeps full ownership throughout the loan while transfer restrictions apply. This is a planned early-2027 pilot under an MOU, not a live lending product; the parties are finalizing responsibilities for recording collateral restrictions and processing authorized transfers.
+
 ## Proposal to the SEC (not law)
 On 3 Nov 2026 Fairmint asked the SEC, in its transfer agent rules comment letter, to define "exclusive control" by function, to let co-transfer agents keep the record for tokenized positions across several venues under one recordkeeping agent, and to allow transfers to be registered once payment settles ([Fairmint letter](https://www.sec.gov/comments/S7-2026-30/s7202630-1120639-3987647.pdf)). **Proposed by Fairmint, not current law or production.** Summary: [[build/trading-reference-architecture#proposed-by-fairmint-not-current-law-or-production|Reference architecture]].
 
@@ -7833,8 +8031,9 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/about/divisions-offices/division-trading-markets/innovation-exemption>
 - <https://www.fairmint.com/tokenized-securities-venue/notice/>
 - <https://www.globenewswire.com/news-release/2026/12/11/3419925/0/en/fairmint-s-open-nft-standard-for-finance-wins-approval-from-canton-super-validators.html>
+- <https://www.globenewswire.com/news-release/2026/12/17/3424012/0/en/fairmint-an-sec-registered-transfer-agent-operating-onchain-partners-with-lombard-systems-to-unlock-shares-as-collateral-on-canton.html>
 
-*Last checked 2026-12-14. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-22. Headline fields only; `unknown` means not yet verified from a source.*
 
 ========================================================================
 # tZERO
@@ -8040,6 +8239,41 @@ Public originals for the facts on this page.
 *Last checked 2026-11-29. Headline fields only; `unknown` means not yet verified from a source.*
 
 ========================================================================
+# 2026-12-24: reader answers on the Rule 611 repeal, order books vs AMM pools, and the December SEC no-action conversion letters
+URL: https://edstokenizedsecuritiesrails.com/changelog/2026-12-24-audience-questions-rule-611-order-book-amm-conversion-letters
+last_checked: 2026-12-24
+
+- [[topics/settlement-and-matching|Settlement & matching]]: new question "What does repealing Reg NMS Rule 611 change — and not change — for tokenized stocks?". The SEC's final rule (Release 34-107265) rescinds Rules 611 and 610(e) effective 21 June 2027, 180 days after Federal Register publication on 23 Dec 2026. Best-execution duties stay, the SEC calls the net effect on fragmented liquidity uncertain, and custody, settlement, ownership records and investor eligibility remain relevant. New question "Order book vs AMM pool: how does where I trade a tokenized stock affect spreads and price tracking?", a plain-English comparison covering order books, AMM pools, PropAMMs, KYC-only mint and redeem, and off-hours spreads, linked to [[comparisons/trading-venue-architectures|Trading venue architectures]].
+- [[concepts/post-trade-reg-nms-model|Post-trade / Reg NMS-inside model]]: short update noting the rescission of Rules 611 and 610(e), effective 21 June 2027, with a link to the new question.
+- [[comparisons/tokenized-stock-buyer-checklist|What to check before you buy a tokenized stock]]: under "Can I redeem tokenized stocks for real shares?", a clarification that the 18 Dec 2026 Equiniti Digital Share Bridge letter (for Equiniti's issuer clients, Securities Act registration only, bridge expected early 2027) and the 15 Dec 2026 WisdomTree letter (one planned fund's own shares) are staff positions for specific programs, not a general way for retail holders to convert brokerage shares today. The off-hours answer now links to the order book vs AMM pool question.
+
+========================================================================
+# VanEck VLTXX / VAULT tokenized government MMF, xPO risk disclosures and Virgo/Abra, Particula Harmonia ratings, DA Registry blocklists, OKX Unified Tokenized Stocks, Formation/DigiFT fJX, Ondo governance and USDY
+URL: https://edstokenizedsecuritiesrails.com/changelog/2026-12-23-vaneck-vltxx-xpo-particula-da-blocklist-okx-fjx-ondo
+description: Ingested 7 approved Wednesday 23 Dec 2026 items into the vault for the Sunday 27 Dec 2026 publish.
+type: changelog
+last_checked: 2026-12-23
+
+Ingested 7 approved Wednesday 23 Dec 2026 items into the vault for the Sunday 27 Dec 2026 publish:
+
+1. **VanEck Automated U.S. Government Liquidity Trust (VLTXX / VAULT, prospectus 21 Dec 2026, launch 22 Dec 2026):** Registered Rule 2a-7 government money market fund investing only in GENIUS Act-eligible reserve assets, with Superstate Services LLC as digital co-transfer agent and a documented split of blockchain fees. Updated [[issuers/superstate-opening-bell|Superstate]], [[comparisons/buidl-precedent|BUIDL precedent]], [[topics/legal-structures|Legal structures]], [[topics/regulation|Regulation]], [[topics/custody|Custody]] and [[topics/who-can-buy|Who can buy]].
+2. **xStocks xPO risk disclosures and first private issuers Virgo and Abra (22 Dec 2026):** xPOs are debt obligations of Payward Digital Solutions Ltd. collateralised by private-company shares in a ring-fenced Bermuda SAC cell; holders have no title, voting rights, dividend entitlements or right to redeem. Virgo sale expected to open 4 Jan 2027 (issuance 12 Jan), Abra later in January. Updated [[issuers/xstocks-backed|xStocks]], [[platforms-venues/kraken|Kraken]], [[topics/legal-structures|Legal structures]], [[topics/custody|Custody]] and [[topics/who-can-buy|Who can buy]].
+3. **Particula / Project Harmonia redemption-risk ratings of 11 tokenized funds on Solana (21 Dec 2026):** All 11 rated BBB+ or higher, with BUIDL, ULTRA and VBILL at AAA. Updated [[issuers/securitize|Securitize]], [[comparisons/buidl-precedent|BUIDL precedent]], [[topics/legal-structures|Legal structures]] and [[topics/custody|Custody]].
+4. **Digital Asset Registry blocklist documentation:** Protocol-native blocklists checked before execution across minting, transfers and burning. Updated [[topics/who-can-buy|Who can buy]], [[topics/settlement-and-matching|Settlement and matching]], [[concepts/token-primitives|Token primitives]] and [[comparisons/trading-venue-architectures|Trading venue architectures]].
+5. **OKX Unified Tokenized Stocks (announced 21 Dec 2026, spot trading 22 Dec 2026):** 24/7 USDT spot trading in xTENCENT, xJD, xMELI and xOXY powered by xStocks; OKX says tokens from multiple providers "may" be consolidated on one order book. Updated [[platforms-venues/okxice-tsv|OKXICE TSV]], [[issuers/xstocks-backed|xStocks]], [[comparisons/trading-venue-architectures|Trading venue architectures]], [[topics/settlement-and-matching|Settlement and matching]] and [[topics/corporate-actions-and-dividends|Corporate actions and dividends]].
+6. **Formation and DigiFT fJX (22 Dec 2026; pre-launch, expected Q1 2027):** Planned wrapped token designed to be backed 1:1 by the SBI Japan High Dividend Equity Strategy Token (JX) for Solana DeFi. Updated [[platforms-venues/formation-securities|Formation Securities]], [[topics/legal-structures|Legal structures]] and [[topics/rules-by-jurisdiction|Rules by jurisdiction]].
+7. **Ondo governance letter and USDY instant mint/redeem on Solana (21 Dec 2026):** Acting Chair letter says the court's status quo order remains in place and she intends to ask the Board to search for a new CEO; USDY instant mint and redeem live on Solana for eligible non-U.S. investors. Updated [[issuers/ondo-global-markets|Ondo Global Markets]].
+
+========================================================================
+# 2026-12-23: Aave Equities Hub now lists 15 Coinbase tokens, and Chainlink documents 24/7 equity feeds
+URL: https://edstokenizedsecuritiesrails.com/changelog/2026-12-23-reverify-chainlink-aave-24-7-feeds-equities-hub
+last_checked: 2026-12-23
+
+- [[platforms-venues/aave|Aave]]: the November 2026 proposals to add seven Coinbase tokens (NFLXc, ORCLc, PLTRc, AMDc, NOWc, MSTRc and ANTc) and to lower collateral factors are reflected in the live reserves. On 23 Dec 2026 Aave's public V4 API listed 15 active Coinbase equity reserves on Base; the added reserves' price oracles were created on 16 Dec 2026. Live collateral factors match the proposals as revised on 26 Nov 2026, including NFLXc 60%, MSTRc 40% and ANTc 45%. The page previously listed these as open proposals not stated as executed. Aave Labs' 1 Dec 2026 update gives $25M in deposits and $7.7M in loans for the Base tokenized-stock market, and says mWIN and HINC went live as Horizon collateral.
+- [[infrastructure/chainlink-equity-feeds|Chainlink tokenized equity feeds]] and [[platforms-venues/aave|Aave]]: Chainlink now documents 24/7 Smoothed Tokenized Equity Feeds for a select set of assets, and its Base feed directory lists Coinbase GOOGL, NVDA and TSLA 24/7 feeds. LlamaRisk said on 2 Dec 2026 that GOOGL, NVDA and TSLA already run on Chainlink's 24/7 feeds. On 23 Dec 2026, Aave's API showed those three Aave reserves priced by the separate non-24/7 feeds, which had no updates over the 19-20 Dec weekend while the 24/7 feeds did. The pages previously said it was not stated whether 24/7 feeds were in production.
+- Both pages were re-verified on 23 Dec 2026; other statements on them still matched their sources.
+
+========================================================================
 # 2026-12-22: SEO/AEO and AI-search updates across comparison, Coinbase, ERC-3643, dividends and settlement pages
 URL: https://edstokenizedsecuritiesrails.com/changelog/2026-12-22-seo-aeo-comparison-coinbase-erc3643-dividends-settlement
 last_checked: 2026-12-22
@@ -8050,6 +8284,22 @@ last_checked: 2026-12-22
 - [[standards/erc-3643|ERC-3643 (T-REX)]]: added a meta description and tightened the two question headings ("What is the ERC-3643 standard?" and "Which platforms use ERC-3643?").
 - [[topics/corporate-actions-and-dividends|Corporate actions & dividends]]: added "How do dividends work on tokenized stocks?" summarizing the existing model table.
 - [[topics/settlement-and-matching|Settlement & matching]]: added "How does settlement work for tokenized securities?" with an answer-first summary of atomic onchain, intraday net, and DTC settlement.
+
+========================================================================
+# SEC rescinds Reg NMS Rules 611/610(e), Circle USDC on Canton (CIP-0112), Fairmint/Lombard DvL pilot, Canton ML-DSA-65 PQC, DWS UCITS MMF, Franklin Templeton 1940 Act comment letter
+URL: https://edstokenizedsecuritiesrails.com/changelog/2026-12-22-reg-nms-611-circle-canton-fairmint-dvl-pqc-dws-ft
+description: Ingested 6 approved Monday 21 Dec 2026 items into the vault for the Sunday 27 Dec 2026 publish.
+type: changelog
+last_checked: 2026-12-22
+
+Ingested 6 approved Monday 21 Dec 2026 items into the vault for the Sunday 27 Dec 2026 publish:
+
+1. **SEC rescinds Regulation NMS Rules 611 and 610(e) (18 Dec 2026):** Final rule Release 34-107265 (File S7-2026-20) rescinding the NMS trade-through rule and locked/crossed quotation restrictions, effective 180 days after Federal Register publication (~mid-2027). Updated [[topics/regulation|Regulation]], [[topics/settlement-and-matching|Settlement and matching]], [[comparisons/trading-venue-architectures|Trading venue architectures]], and [[overview|Overview]].
+2. **Circle native USDC on Canton and Circle Registry (CIP-0112, 18 Dec 2026):** Added the disclosed-contract offchain HTTP registry architecture and transfer liveness dependency to [[topics/settlement-and-matching|Settlement and matching]], [[topics/custody|Custody]], [[comparisons/trading-venue-architectures|Trading venue architectures]], and [[build/trading-reference-architecture|Trading reference architecture]].
+3. **Fairmint and Lombard Systems Delivery-versus-Lock (DvL) pilot on Canton (17 Dec 2026):** Added planned early-2027 pilot under an MOU (not live) for locking pledged issuer-authorized shares in place on Fairmint TA's official onchain shareholder register to [[infrastructure/fairmint|Fairmint]], [[topics/custody|Custody]], [[topics/settlement-and-matching|Settlement and matching]], and [[topics/corporate-actions-and-dividends|Corporate actions and dividends]].
+4. **Canton Network activates ML-DSA-65 post-quantum signing on MainNet (19 Dec 2026):** Added production NIST ML-DSA-65 opt-in signing (Splice 0.10.6 LSU) and July 2027 full-stack PQC target to [[topics/custody|Custody]], [[topics/settlement-and-matching|Settlement and matching]], and [[build/trading-reference-architecture|Trading reference architecture]].
+5. **Luxembourg regulatory approval for DWS Tokenized UCITS Money Market Fund (18 Dec 2026):** Added DWS Tokenized (Luxembourg UCITS SICAV on Canton and Stellar with State Street; approved structurally, not officially launched) to [[topics/rules-by-jurisdiction|Rules by jurisdiction]], [[topics/legal-structures|Legal structures]], [[topics/regulation|Regulation]], and [[overview|Overview]].
+6. **Franklin Templeton SEC comment letter on 1940 Act pricing relief (17 Dec 2026, File No. 4-927):** Ingested directly from the primary SEC.gov PDF urging prompt, industry-wide Section 22(d) and Rule 22c-1 relief so tokenized MMFs can trade in TSV AMM liquidity pools under the Innovation Exemption. Updated [[topics/regulation|Regulation]], [[topics/legal-structures|Legal structures]], and [[platforms-venues/tsv-llc|TSV LLC]].
 
 ========================================================================
 # Equiniti Digital Share Bridge SEC relief, SEC broker-dealer Fed Reg, Robinhood PGA, Canton DvP, AWS+CRE, xPO, Coinbase iShares, Bullish/Equiniti, tZERO BENJI, WTGXX on Tempo

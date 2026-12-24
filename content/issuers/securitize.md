@@ -13,7 +13,7 @@ who_can_buy: Eligible investors in the United States, the European Union and oth
 num_assets: More than 50 U.S. equities (Securitize, 19 Nov 2026); 25 on 2 Nov 2026
 structure_short: Security entitlements + issuer shares
 who_can_buy_short: Issuer-specific
-last_checked: '2026-12-12'
+last_checked: '2026-12-23'
 title: Securitize (issuer-sponsored shares)
 tags:
 - issuers
@@ -25,7 +25,7 @@ chain:
 - Avalanche (per Zerion, secondary)
 - XLayer (OKXICE TSV tokenizer role)
 status: live (Securitize Stocks launched 2026-10-08)
-last_updated: '2026-12-12'
+last_updated: '2026-12-23'
 description: Securitize is a tokenization company and transfer agent that puts company shares and funds onchain.
 ---
 
@@ -36,7 +36,7 @@ Securitize is a tokenization company and transfer agent that puts company shares
 > **Jurisdiction:** unknown  
 > **Chain:** Algorand (Exodus), Ethereum (per Zerion, secondary), Solana (per Zerion, secondary), Avalanche (per Zerion, secondary), XLayer (OKXICE TSV tokenizer role)  
 > **Status:** live (Securitize Stocks launched 2026-10-08)  
-> **Last updated:** 2026-12-12  
+> **Last updated:** 2026-12-23  
 
 | Field | Value |
 |---|---|
@@ -127,6 +127,9 @@ Securitize's issuer-sponsored tokens (ISTs) record the investor, not [[concepts/
 
 See [[infrastructure/dtcc-tokenization-pilot|DTCC / DTC tokenization pilot]]. Context: Brett Redfearn's [LinkedIn post](https://www.linkedin.com/pulse/time-dtc-modernization-now-brett-w-redfearn-a3tse) (28 Oct 2026, opinion).
 
+## Project Harmonia redemption-risk ratings (21 Dec 2026)
+Project Harmonia (Allfunds Blockchain and the Solana Foundation) published Particula's independent risk assessments of 11 tokenized funds live on Solana. Three Securitize-tokenized funds are in the table: BlackRock's BUIDL and VanEck's VBILL rated AAA, and STAC (AAA CLO strategy) rated AA+. The ratings focus on whether holders can redeem in full and on time and are not issuer credit ratings; they reflect information as of 30 Nov 2026 ([Particula](https://particula.io/blog/project-harmonia-publishes-first-independent-risk-assessments-of-11-tokenised-funds-on-solana)).
+
 ## Sources
 Public originals for the facts on this page.
 
@@ -152,5 +155,6 @@ Public originals for the facts on this page.
 - <https://investors.securitize.io/news/news-details/2026/Securitize-and-Finstreet-Announce-Strategic-Partnership-to-Expand-Access-to-Tokenized-Capital-Markets/default.aspx>
 - <https://www.sec.gov/Archives/edgar/data/97098/000119312526493369/d143094d40app.htm>
 - <https://files.brokercheck.finra.org/crs_283256.pdf>
+- <https://particula.io/blog/project-harmonia-publishes-first-independent-risk-assessments-of-11-tokenised-funds-on-solana>
 
-*Last checked 2026-12-12. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-23. Headline fields only; `unknown` means not yet verified from a source.*
