@@ -2,7 +2,7 @@
 title: Custody
 tags:
 - topics
-last_checked: 2026-12-17
+last_checked: '2026-12-23'
 sources:
 - https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live
 - https://zerion.io/blog/best-tokenized-stock-platforms/
@@ -37,6 +37,13 @@ sources:
 - https://aws.amazon.com/blogs/web3/verifiable-controls-for-tokenized-assets-with-aws-and-the-chainlink-runtime-environment/
 - https://investors.bullish.com/news-releases/news-release-details/bullish-receives-required-regulatory-approvals-equiniti-deal
 - https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826
+- https://developers.circle.com/stablecoins/canton-registry
+- https://www.globenewswire.com/news-release/2026/12/17/3424012/0/en/fairmint-an-sec-registered-transfer-agent-operating-onchain-partners-with-lombard-systems-to-unlock-shares-as-collateral-on-canton.html
+- https://www.canton.network/canton-network-press-releases/canton-network-fast-tracks-its-first-post-quantum-upgrade
+- https://canton.foundation/accelerating-canton-networks-post-quantum-roadmap-ml-dsa-activation-in-december-2026/
+- https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm
+- https://xstocks.fi/xpo/risk-disclosure
+- https://particula.io/blog/project-harmonia-publishes-first-independent-risk-assessments-of-11-tokenised-funds-on-solana
 description: 'Custody of a tokenized stock covers two questions: who holds the real share behind the token, and who controls the token itself.'
 ---
 
@@ -110,6 +117,13 @@ The proposing release runs to 543 pages; this covers custody, capital and record
 
 ## Vendors
 - **AWS and Chainlink Runtime Environment (CRE) (17 Dec 2026 reference design):** An AWS Web3 Blog architecture contrasts off-chain custodian/CSD reserve attestations (validated across independent reporters before posting onchain, noting assurance still depends on the accuracy of the underlying sources) with direct on-chain collateral checks before minting, transfer or redemption ([AWS Web3 Blog](https://aws.amazon.com/blogs/web3/verifiable-controls-for-tokenized-assets-with-aws-and-the-chainlink-runtime-environment/)). See [[infrastructure/chainlink-equity-feeds|Chainlink]].
+- **Circle native USDC on Canton (CIP-0112, 18 Dec 2026):** Wallets hold USDC as UTXO-style holding contracts, while Circle's transfer factory, instrument state and blocklist stay private to Circle's admin party and are fetched per transfer as disclosed contracts from Circle's offchain HTTP registry (`https://canton.circle.com`), creating a direct registry liveness dependency for moving funds ([Circle docs](https://developers.circle.com/stablecoins/canton-registry)).
+- **Fairmint and Lombard Systems DvL collateral lock (17 Dec 2026; planned early-2027 pilot under an MOU, not live):** Locks pledged issuer-authorized tokenized shares in place on the official onchain shareholder register maintained by [[infrastructure/fairmint|Fairmint TA]] rather than transferring custody to a lender or collateral agent ([Fairmint release](https://www.globenewswire.com/news-release/2026/12/17/3424012/0/en/fairmint-an-sec-registered-transfer-agent-operating-onchain-partners-with-lombard-systems-to-unlock-shares-as-collateral-on-canton.html)).
+- **Canton MainNet ML-DSA-65 post-quantum signing (19 Dec 2026):** Production opt-in NIST ML-DSA-65 signing keys for validators, wallets and parties (staged migration; full-stack post-quantum signing and encryption targeted by July 2027), requiring custody and hardware provider coordination for larger signatures at peak volume ([Canton release](https://www.canton.network/canton-network-press-releases/canton-network-fast-tracks-its-first-post-quantum-upgrade); [Canton Foundation roadmap](https://canton.foundation/accelerating-canton-networks-post-quantum-roadmap-ml-dsa-activation-in-december-2026/)).
+- **VanEck VLTXX / VAULT (22 Dec 2026):** Superstate Services LLC, the digital co-transfer agent, controls the blockchain-integrated recordkeeping; on-chain records, the off-chain register linking wallets to shareholder identity and any book-entry shares form the official record, reconciled at least daily, and the reconciled records control if there is a discrepancy ([SEC summary prospectus](https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm)).
+- **xPO private-company tokens (risk disclosures, 22 Dec 2026):** the underlying private-company shares are held by Payward Assets Bermuda (SAC) Ltd. as custodian in a ring-fenced segregated cell for each issuance and are legally owned by the SAC for the benefit of PDSL, not tokenholders; the cell is meant to be out of reach of PDSL's other creditors ([xPO risk disclosures](https://xstocks.fi/xpo/risk-disclosure)).
+- **Particula / Project Harmonia ratings (21 Dec 2026):** the redemption-risk assessments of 11 Solana tokenized funds also weigh the parties responsible for issuing, administering and safeguarding the fund and the resilience of its on-chain operations ([Particula](https://particula.io/blog/project-harmonia-publishes-first-independent-risk-assessments-of-11-tokenised-funds-on-solana)).
+
 [[infrastructure/alpaca|Alpaca]] is a US broker-dealer with the FINRA approval above. [[infrastructure/zerohash|Zerohash]] markets a tokenization engine to brokerages ([Zerohash](https://zerohash.com/industries/brokerages)).
 
 ## What this means for holders
@@ -166,3 +180,10 @@ Public originals for the facts on this page.
 - <https://aws.amazon.com/blogs/web3/verifiable-controls-for-tokenized-assets-with-aws-and-the-chainlink-runtime-environment/>
 - <https://investors.bullish.com/news-releases/news-release-details/bullish-receives-required-regulatory-approvals-equiniti-deal>
 - <https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826>
+- <https://developers.circle.com/stablecoins/canton-registry>
+- <https://www.globenewswire.com/news-release/2026/12/17/3424012/0/en/fairmint-an-sec-registered-transfer-agent-operating-onchain-partners-with-lombard-systems-to-unlock-shares-as-collateral-on-canton.html>
+- <https://www.canton.network/canton-network-press-releases/canton-network-fast-tracks-its-first-post-quantum-upgrade>
+- <https://canton.foundation/accelerating-canton-networks-post-quantum-roadmap-ml-dsa-activation-in-december-2026/>
+- <https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm>
+- <https://xstocks.fi/xpo/risk-disclosure>
+- <https://particula.io/blog/project-harmonia-publishes-first-independent-risk-assessments-of-11-tokenised-funds-on-solana>

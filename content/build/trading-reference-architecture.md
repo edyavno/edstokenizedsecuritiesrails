@@ -4,7 +4,7 @@ type: build
 description: This reference architecture shows how a tokenized stock trading system fits together, from investor onboarding to updating the official record.
 tags:
 - build
-last_checked: '2026-12-14'
+last_checked: '2026-12-22'
 sources:
 - https://www.sec.gov/files/rules/exorders/2026/34-106402.pdf
 - https://eips.ethereum.org/EIPS/eip-3643
@@ -59,6 +59,9 @@ sources:
 - https://alpaca.markets/blog/short-to-mint-itn-weekend-liquidity/
 - https://www.globenewswire.com/news-release/2026/12/11/3419925/0/en/fairmint-s-open-nft-standard-for-finance-wins-approval-from-canton-super-validators.html
 - https://docs.digitalasset.com/registry/features/allowlist
+- https://developers.circle.com/stablecoins/canton-registry
+- https://www.canton.network/canton-network-press-releases/canton-network-fast-tracks-its-first-post-quantum-upgrade
+- https://canton.foundation/accelerating-canton-networks-post-quantum-roadmap-ml-dsa-activation-in-december-2026/
 ---
 
 This reference architecture shows how a tokenized stock trading system fits together, from investor onboarding to updating the official record.
@@ -353,6 +356,10 @@ See [[infrastructure/broadridge|Broadridge]] (including its "first US platform" 
 | Fairmint (CNTN) | Transfer agent runs the allow list of verified holders and wallets |
 | [[platforms-venues/formation-securities\|Formation Securities]] | Solana Token-2022 transfer hooks (9 Nov 2026 notice); the hook doesn't change pricing, ticks or trade size ([Formation notice](https://www.formationsecurities.com/notice.pdf)) |
 
+**Offchain compliance registry and post-quantum key agility (Canton examples, Dec 2026):**
+- **Disclosed-contract offchain registry (Circle native USDC, CIP-0112):** Because Canton limits contract visibility to stakeholders, wallets fetch Circle's transfer factory, instrument state and blocklist from Circle's public, read-only HTTP registry (`https://canton.circle.com`) as disclosed contracts validated by the ledger; every transfer depends on registry availability ([Circle docs](https://developers.circle.com/stablecoins/canton-registry)).
+- **Staged post-quantum signing migration (Canton MainNet, 19 Dec 2026):** Canton activated NIST-standardized ML-DSA-65 signing on MainNet (Splice 0.10.6) while supporting multiple signature schemes concurrently, letting institutions opt in without altering asset ownership records; Q1 2027 targets in-place key switching and July 2027 targets full-stack post-quantum signing and hybrid/symmetric encryption ([Canton release](https://www.canton.network/canton-network-press-releases/canton-network-fast-tracks-its-first-post-quantum-upgrade); [Canton Foundation roadmap](https://canton.foundation/accelerating-canton-networks-post-quantum-roadmap-ml-dsa-activation-in-december-2026/)).
+
 **Which record counts: competing asks to the SEC (advocacy, not law).** On the September 2026 transfer agent proposal (Release 34-106246, File S7-2026-30):
 - **Nasdaq (5 Nov):** interoperable onchain and offchain master files, linked to national clearance and settlement, and fungibility at the recordkeeping layer ([Nasdaq letter](https://www.sec.gov/comments/S7-2026-30/s7202630-1122619-3995826.pdf)).
 - **Coinbase (3 Nov):** the chain can be the master file; wallet addresses can identify holders without name and mailing address; "exclusive control" needn't require reversal keys or approved-wallet limits ([Coinbase letter](https://www.sec.gov/comments/S7-2026-30/s7202630-1119719-3983946.pdf)).
@@ -412,3 +419,6 @@ Public originals for the facts on this page.
 - <https://alpaca.markets/blog/short-to-mint-itn-weekend-liquidity/>
 - <https://www.globenewswire.com/news-release/2026/12/11/3419925/0/en/fairmint-s-open-nft-standard-for-finance-wins-approval-from-canton-super-validators.html>
 - <https://docs.digitalasset.com/registry/features/allowlist>
+- <https://developers.circle.com/stablecoins/canton-registry>
+- <https://www.canton.network/canton-network-press-releases/canton-network-fast-tracks-its-first-post-quantum-upgrade>
+- <https://canton.foundation/accelerating-canton-networks-post-quantum-roadmap-ml-dsa-activation-in-december-2026/>

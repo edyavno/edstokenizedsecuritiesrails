@@ -4,7 +4,7 @@ type: overview
 description: How tokenized securities fit together (issuance, trading, settlement, custody, regulation), why tokenize, and what is new compared with traditional rails.
 tags:
 - overview
-last_checked: '2026-12-13'
+last_checked: '2026-12-22'
 sources:
 - https://www.iosco.org/library/pubdocs/pdf/IOSCOPD809.pdf
 - https://www.fsb.org/uploads/P221024-2.pdf
@@ -24,6 +24,9 @@ sources:
 - https://www.mas.gov.sg/news/speeches/2024/tokenisation-in-financial-services-pathways-to-scale
 - https://robinhood.com/eu/en/support/articles/stock-tokens-faq/
 - https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf
+- https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e
+- https://www.sec.gov/rules-regulations/2026/12/s7-2026-20
+- https://www.deutsche-am.com/en-lu/our-profile/media/media-releases/2026/deutsche-asset-management-receives-regulatory-approval-for-its-first-tokenized-money-market-fund/
 ---
 
 <figure class="explainer-video">
@@ -136,6 +139,8 @@ The FSB sees no material stability risk at today's small scale. It names liquidi
 
 Regulators broadly apply "same activities, same risks, same regulatory outcomes" ([IOSCO](https://www.iosco.org/library/pubdocs/pdf/IOSCOPD809.pdf)). In 2026 IOSCO found their attention converging on legal certainty of token ownership and transfer, alignment of onchain and offchain records, custody, disclosure of investor rights, operational and cyber resilience, and governance of smart contracts, bridges and oracles ([IOSCO 2026](https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf)). For the US and EU specifics, see [[topics/regulation|Regulation]] and [[concepts/international|International]].
 
+Recent late-2026 milestones span both market-structure rules and regulated fund issuance: in the US, the SEC rescinded Regulation NMS Rules 611 and 610(e) on 18 Dec 2026 (effective 21 June 2027, 180 days after Federal Register publication on 23 Dec 2026, 91 FR 85630; [Federal Register](https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms)), removing the legacy trade-through routing mandate ([SEC release](https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e); [SEC rule](https://www.sec.gov/rules-regulations/2026/12/s7-2026-20)); in Europe, Deutsche Asset Management received Luxembourg regulatory approval on 18 Dec 2026 for DWS Tokenized, a UCITS SICAV money market fund on Canton and Stellar (approved structurally, not officially launched; [Deutsche AM](https://www.deutsche-am.com/en-lu/our-profile/media/media-releases/2026/deutsche-asset-management-receives-regulatory-approval-for-its-first-tokenized-money-market-fund/)).
+
 ## Text version of the diagram
 ```mermaid
 flowchart LR
@@ -169,3 +174,6 @@ Public originals for the facts on this page.
 - <https://www.mas.gov.sg/news/speeches/2024/tokenisation-in-financial-services-pathways-to-scale>
 - <https://robinhood.com/eu/en/support/articles/stock-tokens-faq/>
 - <https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf>
+- <https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e>
+- <https://www.sec.gov/rules-regulations/2026/12/s7-2026-20>
+- <https://www.deutsche-am.com/en-lu/our-profile/media/media-releases/2026/deutsche-asset-management-receives-regulatory-approval-for-its-first-tokenized-money-market-fund/>

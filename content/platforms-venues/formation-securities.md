@@ -8,14 +8,14 @@ who_can_buy: Permissioned retail and institutional participants after KYC/KYB, s
 num_assets: 3 named for launch (EXOD, FWDI, GLXY); not yet trading
 structure_short: TSV, permissioned AMM
 who_can_buy_short: Permissioned participants
-last_checked: '2026-12-14'
+last_checked: '2026-12-23'
 title: Formation Securities TSV
 tags:
 - platforms-venues
 type: venue
 chain: Solana
 status: TSV notice dated 2026-11-09; company expects trading in early 2027; no launch reported as of 2026-12-14
-last_updated: '2026-12-14'
+last_updated: '2026-12-23'
 description: Formation Securities TSV is a planned Tokenized Securities Venue (TSV) on Solana whose notice under the SEC's Innovation Exemption is dated 9 Nov 2026.
 ---
 
@@ -26,7 +26,7 @@ Formation Securities TSV is a planned Tokenized Securities Venue (TSV) on Solana
 > **Jurisdiction:** United States (TSV Exemption)  
 > **Chain:** Solana  
 > **Status:** TSV notice dated 2026-11-09; company expects trading in early 2027; no launch reported as of 2026-12-14  
-> **Last updated:** 2026-12-14  
+> **Last updated:** 2026-12-23  
 
 | Field | Value |
 |---|---|
@@ -57,6 +57,8 @@ A company press release the same day, not the official notice, says trading is e
 
 A 13 Nov 2026 Securitize article says Securitize is leveraging the same CET infrastructure in its work supporting Formation's TSV, "enabling both stocks and ETFs to trade through the same CET infrastructure" ([Securitize](https://medium.com/securitize/the-tsv-stack-you-bring-execution-and-liquidity-we-bring-the-stock-b2cb64c744ed)). That is Securitize's description. Formation's official 9 Nov 2026 notice names only three Tokenized NMS Stocks for launch (FWDI, GLXY and EXOD) and does not mention ETFs ([Formation notice](https://www.formationsecurities.com/notice.pdf)).
 
+**Planned fJX wrapper for Solana DeFi (announced 22 Dec 2026; pre-launch).** Separately from the TSV, DigiFT and Formation announced plans for fJX, a wrapped token designed to be backed 1:1 by JX, the SBI Japan High Dividend Equity Strategy Token issued on Solana by DigiFT and managed by SBI Asset Management. fJX is designed to let eligible users trade it, provide liquidity with it and use it as collateral on Formation's liquidity and credit protocols, and is expected to be among the first markets on the Formation app, expected to go live in Q1 2027. The release says fJX is a separate token from JX, not issued or guaranteed by DigiFT or SBI Global Asset Management, and may not carry the same rights as JX; it is not available to U.S. persons ([PR Newswire](https://www.prnewswire.com/news-releases/formation-and-digift-to-bring-jx-to-solanas-defi-ecosystem-as-fjx-expanding-trading-and-collateral-capabilities-for-tokenized-japanese-equities-302973729.html)).
+
 How other TSV designs compare: [[comparisons/trading-venue-architectures|Trading venue architectures]]. The exemption itself: [[concepts/innovation-exemption|Innovation Exemption]].
 
 ## What this means for holders
@@ -72,5 +74,6 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/about/divisions-offices/division-trading-markets/innovation-exemption>
 - <https://www.prnewswire.com/news-releases/formation-securities-notifies-sec-of-intent-to-operate-first-tokenized-securities-venue-on-solana-302932902.html>
 - <https://medium.com/securitize/the-tsv-stack-you-bring-execution-and-liquidity-we-bring-the-stock-b2cb64c744ed>
+- <https://www.prnewswire.com/news-releases/formation-and-digift-to-bring-jx-to-solanas-defi-ecosystem-as-fjx-expanding-trading-and-collateral-capabilities-for-tokenized-japanese-equities-302973729.html>
 
-*Last checked 2026-12-14. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-23. Headline fields only; `unknown` means not yet verified from a source.*

@@ -5,7 +5,7 @@ description: Tokenized stock venues work in very different ways, and this table 
 tags:
 - comparisons
 - build
-last_checked: '2026-12-17'
+last_checked: '2026-12-23'
 sources:
 - https://www.clearstreet.io/news/press-releases/clear-street-selected-as-the-clearing-broker-for-nyse-digital-ats
 - https://21x.eu/smart-contracts-and-the-role-of-regulated-market-infrastructures/
@@ -53,6 +53,11 @@ sources:
 - https://docs.robinhood.com/chain/priority-gas-auction
 - https://docs.robinhood.com/chain/sequencer-feed
 - https://docs.canton.network/overview/reference/cross-sync-dvp-example
+- https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e
+- https://www.sec.gov/rules-regulations/2026/12/s7-2026-20
+- https://developers.circle.com/stablecoins/canton-registry
+- https://docs.digitalasset.com/registry/features/blocklist
+- https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xtencent-xjd-and-more-for-spot-trading
 ---
 
 Tokenized stock venues work in very different ways, and this table compares what you hold, who holds the share and how orders meet. It also shows, venue by venue, what pays for each trade.
@@ -123,6 +128,10 @@ Details and sources are on the [[platforms-venues/nasdaq-tokenized-securities|Na
 
 - **Sequencer ordering on L2 venues (Robinhood Chain, 17 Dec 2026):** Robinhood Chain replaced FCFS sequencer ordering with a Priority Gas Auction (EIP-1559 tips, arrival-order tie-break) and a paid WETH-ticketed Fast Feed for market makers alongside free public feeds ([PGA docs](https://docs.robinhood.com/chain/priority-gas-auction); [Sequencer Feed docs](https://docs.robinhood.com/chain/sequencer-feed)).
 - **Multi-synchronizer atomic DvP (Canton Network):** Canton's worked cross-synchronizer DvP example shows how cash on a Payments Sync and securities on a Securities Sync are each reassigned (two-phase unassign/assign) to a shared Settlement Sync so one Daml transaction settles both legs atomically or neither ([Canton docs](https://docs.canton.network/overview/reference/cross-sync-dvp-example)).
+- **Regulation NMS Rules 611 and 610(e) rescinded (SEC, 18 Dec 2026):** Final rule Release 34-107265 (File S7-2026-20) rescinds the NMS trade-through rule and locked/crossed quote restrictions effective 21 June 2027 (180 days after Federal Register publication on 23 Dec 2026, 91 FR 85630; [Federal Register](https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms)), removing a legacy order-routing constraint on venue competition while preserving best-execution duties ([SEC release](https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e); [SEC rule](https://www.sec.gov/rules-regulations/2026/12/s7-2026-20)).
+- **Offchain compliance registry liveness on privacy-preserving settlement rails (Circle native USDC on Canton, CIP-0112):** Because Canton hides Circle's transfer factory, instrument state and blocklist from participant nodes, every USDC transfer fetches disclosed contracts from Circle's public, read-only offchain HTTP registry (`https://canton.circle.com`); the ledger validates those contracts, but if the registry is unavailable, parties cannot move USDC until it returns ([Circle docs](https://developers.circle.com/stablecoins/canton-registry)).
+- **Protocol-native blocklists (DA Registry):** Digital Asset's Registry documentation describes blocklists enforced on-ledger before execution across minting, transfers and burning, a compliance control that sits ahead of settlement ([DA Registry docs](https://docs.digitalasset.com/registry/features/blocklist)).
+- **Multi-issuer tokenized stocks on one exchange book (OKX Unified Tokenized Stocks, 22 Dec 2026):** OKX lists xStocks-powered tokenized stocks for 24/7 USDT spot trading and says that where several providers issue tokenized versions of the same stock, it "may consolidate them into a single on-exchange asset, traded on one order book under one set of corporate-action rules". This is a stated capability, not a reported consolidation ([OKX](https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xtencent-xjd-and-more-for-spot-trading)).
 - The **Nasdaq Latitude ATS** row is a planned venue, not a live one. Nasdaq announced it on 10 Dec 2026, expects a Q2 2027 launch subject to regulatory approval, and ran only a proof of concept "in a test environment" on Canton ([Nasdaq release](https://www.nasdaq.com/press-release/nasdaq-launch-issuer-centric-venue-tokenized-equities-2026-12-10)). The release and page name no clearing broker; "Not stated" means the Nasdaq sources do not say.
 - **Which tokens and who consents:** claims online say Nasdaq's venue takes only issuer-sponsored tokens while NYSE's would also take third-party ones. Nasdaq's own description is issuer-sponsored equities, but no Nasdaq, NYSE, ICE or Clear Street source checked says third-party tokens are excluded or admitted on either planned venue, so the two new rows say "not stated" instead of filling the gap.
 - **The "67 companies opted out" figure** traces to OKXICE TSV's own public notices, which list 67 objecting issuers on [5 Nov 2026](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf) and [20 Nov 2026](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.20.pdf) and 68 on [10 Dec 2026](https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf) (counted from each notice's list; Alphabet counted once). Each is an objection to one venue's trading of third-party tokens under the Innovation Exemption. It is not an opt-out from NYSE's or Nasdaq's platforms or from tokenization in general; see [[platforms-venues/okxice-tsv#which-issuers-have-objected-to-okxice-trading-their-stock|Which issuers have objected to OKXICE?]]
@@ -176,3 +185,7 @@ Public originals for the facts on this page.
 - <https://docs.robinhood.com/chain/priority-gas-auction>
 - <https://docs.robinhood.com/chain/sequencer-feed>
 - <https://docs.canton.network/overview/reference/cross-sync-dvp-example>
+- <https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e>
+- <https://www.sec.gov/rules-regulations/2026/12/s7-2026-20>
+- <https://developers.circle.com/stablecoins/canton-registry>
+- <https://docs.digitalasset.com/registry/features/blocklist>

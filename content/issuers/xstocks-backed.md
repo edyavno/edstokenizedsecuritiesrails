@@ -15,7 +15,7 @@ who_can_buy: Eligible non-US persons; excluded in US, UK, Canada, Australia and 
 num_assets: 'Company counts differ by source and date: Kraken FAQ listed 131 as of 25 Oct 2026; Payward''s 11 Nov 2026 UK/EU release claims more than 1,500 tokenized assets; Payward''s 11 Nov 2026 DAX 40 release claims more than 1,300 xStocks; the 12 Nov 2026 Optimism blog claims 1,500+ (attributed there to Dune)'
 structure_short: Backed tracker tokens
 who_can_buy_short: Non-US eligible
-last_checked: '2026-12-17'
+last_checked: '2026-12-23'
 title: xStocks (Backed)
 tags:
 - issuers
@@ -29,7 +29,7 @@ chain:
 - OP Mainnet (native mint and redeem, Optimism Foundation blog, 12 Nov 2026)
 - (Tron, Mantle, BNB Chain announced as coming, Dec 2025)
 status: live (since 2025-06-30)
-last_updated: '2026-12-17'
+last_updated: '2026-12-23'
 seo_title: 'xStocks (Backed): tokenized stocks and ETFs explained'
 description: xStocks are tokenized stocks and ETFs issued by Backed in Jersey, each backed 1:1 by the listed security.
 ---
@@ -41,7 +41,7 @@ xStocks are tokenized stocks and ETFs issued by Backed in Jersey, each backed 1:
 > **Jurisdiction:** Jersey  
 > **Chain:** Solana, Ethereum, TON, Ink, X Layer, OP Mainnet (native mint and redeem, Optimism Foundation blog, 12 Nov 2026), (Tron, Mantle, BNB Chain announced as coming, Dec 2025)  
 > **Status:** live (since 2025-06-30)  
-> **Last updated:** 2026-12-17  
+> **Last updated:** 2026-12-23  
 
 | Field | Value |
 |---|---|
@@ -96,6 +96,10 @@ A figure of 1,100 assets advertised earlier ([Zerion](https://zerion.io/blog/bes
 **Corporate actions** use a [[concepts/glossary#multiplier|multiplier]] ([xStocks docs](https://docs.xstocks.fi/developers/multipliers)): dividends are reinvested net of withholding and raise it ([xStocks docs](https://docs.xstocks.fi/docs/dividends-and-stock-splits)); no voting rights ([Kraken FAQ](https://support.kraken.com/articles/xstocks-faq)). See [[topics/corporate-actions-and-dividends|corporate actions]]; integration: [integration](https://docs.xstocks.fi/docs/exchange-integration), [OpenAPI](https://docs.xstocks.fi/apis/openapi.md).
 
 **17 Dec 2026, xPO private-market tokenization platform (pre-launch).** Payward and Kraken introduced **xPO**, a pre-IPO tokenization offering built on the xStocks framework, with the first three offerings expected in January 2027 targeting over \$1 billion combined ([Kraken blog](https://blog.kraken.com/news/introducing-xpos); [xStocks xPO](https://xstocks.fi/xpo)). Each xPO is a debt obligation of Payward Digital Solutions Ltd. (PDSL, licensed by the Bermuda Monetary Authority), backed 1:1 by private-company shares held in a segregated cell of a Bermuda segregated accounts company (ring-fenced SPV). Tokens give economic exposure only — no share ownership, no voting or governance rights (the SPV votes in line with management for the time being), and no redemption while the company stays private. Planned at launch on Solana, Ink, and X Layer via Kraken Launch and xStocks Alliance partners (allocation fee up to 5% may apply; post-sale liquidity not guaranteed; not registered with local securities regulators; excluded in the US / to US Persons, EU, UK, Australia, Japan, Canada, UAE, and sanctioned countries; wholesale only in New Zealand).
+
+**22 Dec 2026, xPO risk disclosures and first private issuers (still pre-launch).** xStocks' xPO risk disclosures set out the model: each xPO is a debt obligation of Payward Digital Solutions Ltd. (PDSL, BMA Class F licensed in Bermuda), collateralised by shares in one privately held company held in a ring-fenced segregated cell of Payward Assets Bermuda (SAC) Ltd. Holders have no title, legal or beneficial, to the underlying shares, no voting rights, no dividend or other distribution entitlements and no right to redeem; the claim is against PDSL only, secured and enforceable only on an event of default against the proportional net sale proceeds of that cell's shares. xPOs are offered on Solana, Ink, Ethereum and X Layer ([xPO risk disclosures](https://xstocks.fi/xpo/risk-disclosure)). The same day xStocks named Virgo (VRGOxpo; sale expected to open 4 Jan 2027, token issuance expected 12 Jan 2027) and Abra (ABRXxpo; sale expected to open in January 2027) as the first two private companies set to raise through xPO, the first two of three offerings planned for January 2027 ([xStocks](https://xstocks.fi/us/news/meet-virgo-and-abra-opening-a-new-chapter-for-private-capital-markets)).
+
+**22 Dec 2026, OKX Unified Tokenized Stocks.** OKX opened 24/7 USDT spot trading in xTENCENT, xJD, xMELI and xOXY, powered by xStocks, with xStocks deposits and withdrawals on Solana and X Layer. OKX says that where several providers issue tokenized versions of the same stock, it "may consolidate them into a single on-exchange asset" on one order book; the announcement does not say this has happened ([OKX](https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xtencent-xjd-and-more-for-spot-trading)).
 
 ## Primary market and trading routes
 - **ITN issuer value:** "xstocks" is one of the issuer values in Alpaca's Instant Tokenization Network mint API ([Alpaca mint API](https://docs.alpaca.markets/us/reference/posttokenizationmintbroker); [[build/trading-reference-architecture#primary-market-mint-and-redeem-broker-custodied-model|mint and redeem, step by step]]); that shows xStocks is set up as an ITN issuer, not which custodian holds all backing shares.
@@ -160,5 +164,7 @@ Public originals for the facts on this page.
 - <https://www.payward.com/press-release/xstocks-hong-kong-equities>
 - <https://blog.kraken.com/news/introducing-xpos>
 - <https://xstocks.fi/xpo>
+- <https://xstocks.fi/xpo/risk-disclosure>
+- <https://xstocks.fi/us/news/meet-virgo-and-abra-opening-a-new-chapter-for-private-capital-markets>
 
-*Last checked 2026-12-17. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-23. Headline fields only; `unknown` means not yet verified from a source.*

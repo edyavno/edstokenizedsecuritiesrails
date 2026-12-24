@@ -8,14 +8,14 @@ who_can_buy: Eligible U.S.-based OKX Inc. customers who complete identity verifi
 num_assets: 6 Tokenized NMS Stocks at launch (COIN, SECZ, MSTR, BTGO, HOOD, CRCL), each paired with USDC; 113 assets confirmed for a rolling rollout (OKX, 23 Nov 2026)
 structure_short: TSV, permissioned AMM
 who_can_buy_short: Eligible US OKX customers
-last_checked: '2026-12-13'
+last_checked: '2026-12-23'
 title: OKXICE TSV
 tags:
 - platforms-venues
 type: venue
 chain: XLayer
 status: Live; launched 2026-11-23 at noon ET, per OKX
-last_updated: '2026-12-13'
+last_updated: '2026-12-23'
 seo_title: 'OKXICE TSV: tokenized US stock trading on X Layer'
 description: OKXICE TSV is a Tokenized Securities Venue (TSV) for tokenized US stocks, built on Uniswap pools on X Layer and live since 23 Nov 2026.
 ---
@@ -27,7 +27,7 @@ OKXICE TSV is a Tokenized Securities Venue (TSV) for tokenized US stocks, built 
 > **Jurisdiction:** United States (TSV Exemption)  
 > **Chain:** XLayer  
 > **Status:** Live; launched 2026-11-23 at noon ET, per OKX  
-> **Last updated:** 2026-12-13  
+> **Last updated:** 2026-12-23  
 
 | Field | Value |
 |---|---|
@@ -120,6 +120,12 @@ On 5 Mar 2026, before the TSV notices, Intercontinental Exchange announced a str
 
 *Reference information only, not investment advice.*
 
+## OKX Unified Tokenized Stocks spot listing (22 Dec 2026)
+Separate from the OKXICE TSV, OKX announced on 21 Dec 2026 a spot listing of "Unified Tokenized Stocks", with 24/7 USDT-quoted trading opening on 22 Dec 2026 for xTENCENT, xJD, xMELI and xOXY ([OKX](https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xtencent-xjd-and-more-for-spot-trading)):
+- Powered by xStocks, Payward's tokenized equity framework, with xStocks deposits and withdrawals on Solana and X Layer.
+- OKX describes it as price exposure in units of shares. Where tokenized versions of the same stock are issued by multiple providers, OKX "may consolidate them into a single on-exchange asset, traded on one order book under one set of corporate-action rules"; the announcement does not say this has happened.
+- It does not represent ownership of the underlying company or give voting rights, and it is not a token issued by OKX. Outside US market hours, pricing is based on the last close plus a market estimate. Not available to U.S. persons.
+
 ## Sources
 Public originals for the facts on this page.
 
@@ -135,4 +141,4 @@ Public originals for the facts on this page.
 - <https://medium.com/securitize/the-tsv-stack-you-bring-execution-and-liquidity-we-bring-the-stock-b2cb64c744ed>
 - <https://www.cnbc.com/2026/11/23/tokenized-stocks-face-pushback-as-nyse-nasdaq-pivot-for-a-new-market-.html>
 
-*Last checked 2026-12-13. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-23. Headline fields only; `unknown` means not yet verified from a source.*

@@ -201,7 +201,7 @@ Only through products open to US persons, such as Securitize's ANT and Dinari's 
 
 ### Has Coinbase's ANTc been listed as Aave collateral?
 
-Not as of 23 Nov 2026. On that day, at 3:26 AM ET, LlamaRisk posted an addendum to an 18 Nov Aave ARFC proposing to add ANTc as collateral-only on the Aave V4 Equities Hub on Base, at a 45% collateral factor, a 6.5% maximum liquidation bonus, 10% collateral risk and a $5.00 million add cap. LlamaRisk says ANT had one session of its own trading history when that factor was set, and it lists further early share releases starting 15 Dec 2026. A lender reply the same day asked to delay or stage the listing until after those releases and first earnings. The proposal is not stated as executed ([ARFC, expand Coinbase tokenized equities](https://governance.aave.com/t/arfc-expand-coinbase-tokenized-equities-on-base/26441)). See [[platforms-venues/aave|Aave]] and [[issuers/coinbase-tokenized-stocks#anthropic-antc|Coinbase ANTc]].
+Yes, by 23 Dec 2026. On 23 Nov 2026, at 3:26 AM ET, LlamaRisk posted an addendum to an 18 Nov Aave ARFC proposing to add ANTc as collateral-only on the Aave V4 Equities Hub on Base, at a 45% collateral factor, a 6.5% maximum liquidation bonus, 10% collateral risk and a $5.00 million add cap. LlamaRisk says ANT had one session of its own trading history when that factor was set, and it lists further early share releases starting 15 Dec 2026. A lender reply the same day asked to delay or stage the listing until after those releases and first earnings. By 23 Dec 2026 ANTc was a live reserve on the Equities Hub at a 45% collateral factor, per Aave's public V4 API ([ARFC, expand Coinbase tokenized equities](https://governance.aave.com/t/arfc-expand-coinbase-tokenized-equities-on-base/26441); [Aave V4 API](https://api.v4.aave.com/graphql)). See [[platforms-venues/aave|Aave]] and [[issuers/coinbase-tokenized-stocks#anthropic-antc|Coinbase ANTc]].
 
 ### Did the tokens trade at a premium to Nasdaq?
 
@@ -209,7 +209,7 @@ No. In the last minute before the 4:00 PM ET close, the largest pools for Backpa
 
 ## What are the limits of this analysis?
 
-Built from the wiki pages in `pages_used` and the raw captures they cite, retrieved 19-21 Nov 2026 (Bitget rANT sources retrieved 21 Nov; the Aave ANTc collateral proposal was retrieved 23 Nov 2026 and is not executed as of that date). Volume and holdings figures are reported by third parties and were not verified onchain. Not covered: Securitize and Dinari supply, Robinhood, ANTx and ANTon close-time prices, an ANTB-specific prospectus, which was not found, and Reality's product documents, legal entity, chain and contract.
+Built from the wiki pages in `pages_used` and the raw captures they cite, retrieved 19-21 Nov 2026 (Bitget rANT sources retrieved 21 Nov; the Aave ANTc collateral proposal was retrieved 23 Nov 2026 and was not executed as of that date; by 23 Dec 2026 ANTc was a live Equities Hub reserve, per Aave's public V4 API). Volume and holdings figures are reported by third parties and were not verified onchain. Not covered: Securitize and Dinari supply, Robinhood, ANTx and ANTon close-time prices, an ANTB-specific prospectus, which was not found, and Reality's product documents, legal entity, chain and contract.
 
 *Reference information only, not legal or investment advice.*
 

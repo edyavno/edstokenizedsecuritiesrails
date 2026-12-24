@@ -2,7 +2,7 @@
 title: Corporate actions & dividends
 tags:
 - topics
-last_checked: '2026-12-17'
+last_checked: '2026-12-23'
 sources:
 - https://docs.base.org/build-on-base/integrate-defi/list-tokenized-stocks
 - https://docs.xstocks.fi/docs/dividends-and-stock-splits
@@ -33,6 +33,8 @@ sources:
 - https://x.com/Securitize/status/2128211688222757138
 - https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance
 - https://www.broadridge.com/press-release/2026/broadridge-and-superstate-to-collaborate-on-tokenized-securities
+- https://www.globenewswire.com/news-release/2026/12/17/3424012/0/en/fairmint-an-sec-registered-transfer-agent-operating-onchain-partners-with-lombard-systems-to-unlock-shares-as-collateral-on-canton.html
+- https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xtencent-xjd-and-more-for-spot-trading
 description: Dividends, stock splits and votes reach tokenized stock holders in different ways, depending on how the token is built (see the overview).
 ---
 
@@ -56,6 +58,8 @@ Dividends, stock splits and votes reach tokenized stock holders in different way
 
 How dividends reach holders depends on the token's legal structure. Tracker certificates, ADGM certificates and debt securities (such as [[issuers/xstocks-backed|xStocks]], [[issuers/coinbase-tokenized-stocks|Coinbase]] B20 and [[issuers/robinhood-stock-tokens|Robinhood]]) typically reinvest dividends net of withholding tax by raising a token [[concepts/glossary#multiplier|multiplier]], whereas security entitlements such as [[issuers/securitize|Securitize]] CETs process corporate actions directly and pay dividends in USDC on Solana. Native issuer-sponsored shares and DTC-based tokens follow the underlying share's normal corporate actions.
 
+On OKX, the 21 Dec 2026 listing notice for Unified Tokenized Stocks says that when a company pays a dividend, "the value is reinvested at the issuer level and passed to you as a small increase in your share balance, net of applicable withholding tax", and trading is not paused for dividends. OKX also says that where several providers issue tokenized versions of the same stock, it may consolidate them on one order book "under one set of corporate-action rules" ([OKX](https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xtencent-xjd-and-more-for-spot-trading)).
+
 ## Securitize Apple dividend (16 Nov 2026)
 - **Payment:** on Apple's pay date, [[issuers/securitize|Securitize]] paid the \$0.27 cash dividend (per CET, per its payment notice) in USDC on Solana to holders of its Apple token, calling it its first onchain dividend on a tokenized public stock ([Carlos Domingo on X](https://x.com/carlosdomingo/status/2123822462194643349)).
 - **What the chain shows (Bitquery, verified 17 Nov 2026):** \$43.14 in four transfers to 20 wallets; about 93% (\$40.03) to the market maker's inventory wallet and \$3.11 across 19 outside wallets. Amounts matched Apple's rate to the cent; some were 15% or 30% short, consistent in Bitquery's reading with US withholding on foreign holders; a buyer on the ex-dividend date got nothing. Record date: 12 Nov 2026 ([Bitquery](https://bitquery.io/investigations/securitize-apple-dividend-onchain)).
@@ -70,6 +74,7 @@ It depends on the legal structure (see the table above and [[concepts/legal-taxo
 ## Servicing infrastructure (proposals and pilots)
 - **Chainlink Labs letter (11 Nov 2026; vendor advocacy, not a requirement):** a TSV should keep verifiable evidence of issuer-notice receipt; reconcile record dates, finality differences and transfers in progress at a cutoff under rules set by whoever holds the authoritative entitlement record; and name in its Notice who keeps that record and who makes issuer communications available ([Chainlink Labs](https://www.sec.gov/comments/4-927/4927-1133160-4036827.pdf)). See [[concepts/innovation-exemption|Innovation Exemption]].
 - **UBS structured note on Chainlink CRE (19 Nov 2026):** a production pilot running lifecycle servicing for a tokenized structured note on Ethereum (coupon entitlements, barrier proximity, product status); not a stock; settlement in UBS digital money is future automation ([Chainlink / PR Newswire](https://www.prnewswire.com/news-releases/chainlink-develops-blockchain-solution-with-ubs-for-the-2-trillion-global-structured-products-market-302944470.html)).
+- **Fairmint and Lombard Systems DvL collateral pilot (17 Dec 2026; planned early-2027 pilot under an MOU, not live):** under an MOU on Canton, pledged issuer-authorized tokenized shares would be locked in place on the official onchain shareholder register maintained by [[infrastructure/fairmint|Fairmint TA]] rather than transferred to a lender or collateral agent, so the borrower keeps full legal ownership on the authoritative register throughout the loan while transfer restrictions apply ([Fairmint release](https://www.globenewswire.com/news-release/2026/12/17/3424012/0/en/fairmint-an-sec-registered-transfer-agent-operating-onchain-partners-with-lombard-systems-to-unlock-shares-as-collateral-on-canton.html)).
 
 ## What this means for holders
 - Wrapped tokens often reflect dividends and splits through a [[concepts/glossary#multiplier|multiplier]] instead of cash; native shares and DTC-based tokens follow the normal share's corporate actions.
@@ -108,3 +113,4 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities>
 - <https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance>
 - <https://www.broadridge.com/press-release/2026/broadridge-and-superstate-to-collaborate-on-tokenized-securities>
+- <https://www.globenewswire.com/news-release/2026/12/17/3424012/0/en/fairmint-an-sec-registered-transfer-agent-operating-onchain-partners-with-lombard-systems-to-unlock-shares-as-collateral-on-canton.html>

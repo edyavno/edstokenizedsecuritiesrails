@@ -8,14 +8,14 @@ who_can_buy: Approved Canton parties verified by the issuer's transfer agent plu
 num_assets: 1 named (CNTN) in notice v1.3
 structure_short: TSV, permissioned AMM
 who_can_buy_short: Approved participants
-last_checked: '2026-12-13'
+last_checked: '2026-12-22'
 title: TSV LLC
 tags:
 - platforms-venues
 type: venue
 chain: Canton
 status: Operating; first trades (CNTN) executed 2026-11-04
-last_updated: '2026-12-13'
+last_updated: '2026-12-22'
 description: TSV LLC is a Tokenized Securities Venue (TSV) on Canton where Canton Strategic Holdings (CNTN) stock first traded on 4 Nov 2026.
 ---
 
@@ -26,7 +26,7 @@ TSV LLC is a Tokenized Securities Venue (TSV) on Canton where Canton Strategic H
 > **Jurisdiction:** United States (TSV Exemption)  
 > **Chain:** Canton  
 > **Status:** Operating; first trades (CNTN) executed 2026-11-04  
-> **Last updated:** 2026-12-13  
+> **Last updated:** 2026-12-22  
 
 | Field | Value |
 |---|---|
@@ -64,6 +64,8 @@ TSV LLC's own notice, version 1.4 dated 4 Nov 2026, was "Published under Section
 
 How the register side works, step by step: [[build/trading-reference-architecture#issuer-sponsored-register-permissions-and-recovery|Issuer-sponsored register]].
 
+- **Tokenized MMF quote-leg gap (17 Dec 2026 comment letter):** While the September 2026 Innovation Exemption lets TSV AMM pools pair tokenized NMS stocks against tokenized money market funds, it did not grant Investment Company Act of 1940 relief. In a 17 Dec 2026 comment letter (File No. 4-927), Franklin Templeton urged prompt, industry-wide Section 22(d) and Rule 22c-1 pricing relief so yield-bearing Rule 2a-7 government MMFs can trade at pool-driven prices alongside non-interest-bearing payment stablecoins barred from paying yield under GENIUS Act § 4(a)(11) ([Franklin Templeton SEC letter](https://www.sec.gov/comments/4-927/4927-1194679-4248726.pdf)).
+
 ## Notice versions
 - v1.0, 23 Sep 2026: initial notice. v1.1, 19 Oct: affiliate, liquidity, verification, paired assets and other changes. v1.2, 23 Oct: ledger disclosures. v1.3, 29 Oct: names CNTN and Fairmint TA LLC ([TSV LLC notice v1.3](https://www.tokenizedstockvenue.com/notice.html)). v1.4, 4 Nov: TSV LLC discloses that it has commenced making CNTN available for trading. v1.5, 4 Nov: adds a pool identifiers link. v1.6, 2 Dec: register treatment of pooled shares, including for tokenized CNTN ([TSV LLC notice, revision history](https://www.tokenizedstockvenue.com/notice.html)).
 
@@ -81,5 +83,6 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/about/divisions-offices/division-trading-markets/innovation-exemption>
 - <https://www.prnewswire.com/news-releases/first-trades-of-tokenized-us-equity-under-sec-innovation-exemption-executed-on-the-canton-network-302929795.html>
 - <https://www.globenewswire.com/news-release/2026/11/20/3407521/0/en/fairmint-announces-plans-for-fairmint-tsv-a-venue-connecting-amms-to-issuer-sponsored-tokenized-shares-with-tradecraft-as-first-amm.html>
+- <https://www.sec.gov/comments/4-927/4927-1194679-4248726.pdf>
 
-*Last checked 2026-12-13. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-22. Headline fields only; `unknown` means not yet verified from a source.*

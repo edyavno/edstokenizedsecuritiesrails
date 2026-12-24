@@ -8,14 +8,14 @@ who_can_buy: unknown
 num_assets: unknown
 structure_short: Onchain transfer agent
 who_can_buy_short: B2B (issuers)
-last_checked: '2026-12-14'
+last_checked: '2026-12-22'
 title: Fairmint
 tags:
 - infrastructure
 type: infrastructure
 chain: Canton
 status: Transfer agent for tokenized CNTN; first trades 4 Nov 2026. Fairmint TSV LLC notice filed 23 Nov 2026; not yet operating. CIP-0133 (Fairmint-authored Canton NFT standard for shareholder proof) approved 8 Dec 2026
-last_updated: '2026-12-14'
+last_updated: '2026-12-22'
 description: Fairmint is an SEC-registered transfer agent that keeps the official shareholder list for Canton Strategic Holdings (CNTN) onchain.
 ---
 
@@ -26,7 +26,7 @@ Fairmint is an SEC-registered transfer agent that keeps the official shareholder
 > **Jurisdiction:** United States  
 > **Chain:** Canton  
 > **Status:** Transfer agent for tokenized CNTN; first trades 4 Nov 2026. Fairmint TSV LLC notice filed 23 Nov 2026; not yet operating. CIP-0133 (Fairmint-authored Canton NFT standard for shareholder proof) approved 8 Dec 2026  
-> **Last updated:** 2026-12-14  
+> **Last updated:** 2026-12-22  
 
 | Field | Value |
 |---|---|
@@ -67,6 +67,9 @@ Canton's Super Validators approved CIP-0133 on 8 Dec 2026. Fairmint wrote it, so
 - Fairmint says it uses Canton because selective disclosure lets each authorized party see only the relevant records ([Fairmint on X](https://x.com/fairmint/status/2119475051497918475), attributed).
 - Worked example with the permissions and recovery path: [[build/trading-reference-architecture#issuer-sponsored-register-permissions-and-recovery|Reference architecture]].
 
+## Collateral pilot: Delivery-versus-Lock (DvL) on Canton (planned early 2027)
+On 17 Dec 2026 Fairmint announced a memorandum of understanding (MOU) with Lombard Systems to pilot pledging issuer-authorized tokenized shares on Canton as collateral for loans from participating lenders using Lombard Systems' Delivery-versus-Lock (DvL) protocol ([Fairmint release](https://www.globenewswire.com/news-release/2026/12/17/3424012/0/en/fairmint-an-sec-registered-transfer-agent-operating-onchain-partners-with-lombard-systems-to-unlock-shares-as-collateral-on-canton.html)). Rather than transferring shares to a lender or third-party collateral agent, the collateral lock sits onchain on the issuer's official shareholder record maintained by Fairmint TA (SEC file no. 084-06901), so the borrower keeps full ownership throughout the loan while transfer restrictions apply. This is a planned early-2027 pilot under an MOU, not a live lending product; the parties are finalizing responsibilities for recording collateral restrictions and processing authorized transfers.
+
 ## Proposal to the SEC (not law)
 On 3 Nov 2026 Fairmint asked the SEC, in its transfer agent rules comment letter, to define "exclusive control" by function, to let co-transfer agents keep the record for tokenized positions across several venues under one recordkeeping agent, and to allow transfers to be registered once payment settles ([Fairmint letter](https://www.sec.gov/comments/S7-2026-30/s7202630-1120639-3987647.pdf)). **Proposed by Fairmint, not current law or production.** Summary: [[build/trading-reference-architecture#proposed-by-fairmint-not-current-law-or-production|Reference architecture]].
 
@@ -98,5 +101,6 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/about/divisions-offices/division-trading-markets/innovation-exemption>
 - <https://www.fairmint.com/tokenized-securities-venue/notice/>
 - <https://www.globenewswire.com/news-release/2026/12/11/3419925/0/en/fairmint-s-open-nft-standard-for-finance-wins-approval-from-canton-super-validators.html>
+- <https://www.globenewswire.com/news-release/2026/12/17/3424012/0/en/fairmint-an-sec-registered-transfer-agent-operating-onchain-partners-with-lombard-systems-to-unlock-shares-as-collateral-on-canton.html>
 
-*Last checked 2026-12-14. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-22. Headline fields only; `unknown` means not yet verified from a source.*
