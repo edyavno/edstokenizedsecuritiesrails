@@ -9,7 +9,7 @@ who_can_buy: Offer made only in ADGM; not to US persons (Reg S)
 num_assets: 104 on RWA.xyz (third-party tracker, Nov 2026)
 structure_short: Certificates over shares
 who_can_buy_short: ADGM only; not US
-last_checked: '2026-12-12'
+last_checked: '2026-12-25'
 title: bStocks
 tags:
 - issuers
@@ -17,7 +17,7 @@ type: issuer
 chain:
 - BNB Smart Chain
 status: live (admitted to FSRA Official List)
-last_updated: '2026-12-12'
+last_updated: '2026-12-25'
 description: bStocks are certificates issued by BTECH Holdings, each backed 1:1 by a real US share at a custodian and admitted to the ADGM FSRA Official List.
 ---
 
@@ -28,7 +28,7 @@ bStocks are certificates issued by BTECH Holdings, each backed 1:1 by a real US 
 > **Jurisdiction:** Abu Dhabi Global Market  
 > **Chain:** BNB Smart Chain  
 > **Status:** live (admitted to FSRA Official List)  
-> **Last updated:** 2026-12-12  
+> **Last updated:** 2026-12-25  
 
 | Field | Value |
 |---|---|
@@ -108,6 +108,9 @@ Binance listed the bStocks Anthropic token, ANTB, on Binance Spot (ANTB/USDT) fr
 
 Binance Wallet also delivered ANTB to participants in its Anthropic IPO campaign: "roughly 2,957 Anthropic tokenized stocks (ANTB)" pro rata at no cost, plus a \$1,000,000 ANTB airdrop, after returning all committed USDC ([Binance](https://www.binance.com/en/support/announcement/detail/f37d1230c2e542fbb1872fcde3ebf140); [Binance Wallet](https://t.me/binance_wallet_announcements/1955)). ADGM's Official List shows "Anthropic bStocks" from BTech Holdings Limited as Listed: Certificates over Shares, ISIN AE000A4AXWN5, on Nest Exchange Limited ([ADGM Official List](https://www.adgm.com/financial-services-regulatory-authority/listing-authority/official-list-of-securities), retrieved 21 Nov 2026). An ANTB-specific prospectus was still not found; the list does not link one, and Binance's announcements link only to its general prospectus page ([Binance](https://www.binance.com/en/support/announcement/detail/830c320848af4257812d5b6e99e031f9)). See [[comparisons/implementations-by-model|Implementations by model]].
 
+## VIP Loan collateral (24 Dec 2026)
+Binance said VIP Loan now supports 105 bStocks tokens as eligible collateral. Eligible VIP 3 and above users can use them as collateral, in permitted jurisdictions only; the feature is not available to VIP 2 and below, or in restricted regions. Binance describes VIP Loan as an over-collateralized loan service, and says the index price methodology for bStocks under VIP Loan is aligned with the one used in Margin. The announcement repeats that bStocks are certificates, not stocks or shares, and do not let holders directly own the underlying listed company. It does not state a minimum loan amount or loan-to-value ratios ([Binance](https://www.binance.com/en/support/announcement/detail/c4ee8833abe84e1dafa783a758da9f3d)).
+
 *Reference information only, not investment advice.*
 
 ## Sources
@@ -133,5 +136,6 @@ Public originals for the facts on this page.
 - <https://www.binance.com/en/proof-of-collateral/bStocks>
 - <https://www.binance.com/en/blog/markets/7938718877635190290>
 - <https://www.binance.com/en/support/faq/detail/f0c03cd6509a4085b4cce1636f16be38>
+- <https://www.binance.com/en/support/announcement/detail/c4ee8833abe84e1dafa783a758da9f3d>
 
-*Last checked 2026-12-12. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-25. Headline fields only; `unknown` means not yet verified from a source.*

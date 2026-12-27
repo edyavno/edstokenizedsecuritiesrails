@@ -4,7 +4,7 @@ type: topic
 tags:
 - regulation
 - international
-last_checked: '2026-12-23'
+last_checked: '2026-12-25'
 sources:
 - https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=23EC52
 - https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC22
@@ -68,6 +68,7 @@ sources:
 - https://www.europarl.europa.eu/news/en/press-room/20261204IPR49246/economics-committee-backs-eu-level-supervision-for-and-integration
 - https://www.deutsche-am.com/en-lu/our-profile/media/media-releases/2026/deutsche-asset-management-receives-regulatory-approval-for-its-first-tokenized-money-market-fund/
 - https://www.prnewswire.com/news-releases/formation-and-digift-to-bring-jx-to-solanas-defi-ecosystem-as-fjx-expanding-trading-and-collateral-capabilities-for-tokenized-japanese-equities-302973729.html
+- https://ondo.finance/blog/ondo-finance-and-asset-management-one
 description: This table shows where tokenized securities stand under the rules in each jurisdiction this wiki tracks, with the main rule or regulator guidance.
 ---
 
@@ -99,6 +100,9 @@ Each row gives the status and the main rule or regulator guidance, linked to the
 | Gibraltar | Rules in force | [GFSC-regulated DLT exchange (Bullish) approved for tokenized securities trading](https://investors.bullish.com/news-releases/news-release-details/bullish-launches-tokenized-equity-trading) | 2026-11-02 |
 
 **Planned wrapper for a tokenized Japanese equity fund (22 Dec 2026).** DigiFT, regulated by Singapore's MAS and Hong Kong's SFC, and Formation plan fJX, a wrapped token designed to be backed 1:1 by JX, the tokenized SBI Japan High Dividend Equity Strategy managed by SBI Asset Management, for eligible non-U.S. users on Solana; expected Q1 2027, not live ([PR Newswire](https://www.prnewswire.com/news-releases/formation-and-digift-to-bring-jx-to-solanas-defi-ecosystem-as-fjx-expanding-trading-and-collateral-capabilities-for-tokenized-japanese-equities-302973729.html)).
+
+
+**Ondo and Asset Management One explore tokenizing Japanese ETFs (23 Dec 2026).** Ondo Finance said Asset Management One, a Japanese asset manager owned by the Mizuho Financial Group and the Daiichi Life Group, is partnering with it to explore tokenizing its ETFs and other investment products for eligible investors outside the U.S., on a public blockchain. Exploratory only: no live product, launch timeline or legal wrapper is disclosed ([Ondo](https://ondo.finance/blog/ondo-finance-and-asset-management-one)).
 
 **Status key.** *Rules in force*: a rule, order or licence regime that applies now. *Pilot or sandbox*: a time-limited or capped regime. *Regulator guidance*: guidance on how existing securities law applies to tokens. *Proposed*: filed or proposed, not yet approved.
 
@@ -171,3 +175,4 @@ Public originals for the facts on this page.
 - <https://www.europarl.europa.eu/news/en/press-room/20261204IPR49246/economics-committee-backs-eu-level-supervision-for-and-integration>
 - <https://www.deutsche-am.com/en-lu/our-profile/media/media-releases/2026/deutsche-asset-management-receives-regulatory-approval-for-its-first-tokenized-money-market-fund/>
 - <https://www.prnewswire.com/news-releases/formation-and-digift-to-bring-jx-to-solanas-defi-ecosystem-as-fjx-expanding-trading-and-collateral-capabilities-for-tokenized-japanese-equities-302973729.html>
+- <https://ondo.finance/blog/ondo-finance-and-asset-management-one>

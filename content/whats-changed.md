@@ -1,7 +1,7 @@
 ---
 title: What changed
 description: Weekly headlines on tokenized securities, with a note on what each change means for holders.
-last_checked: '2026-12-24'
+last_checked: '2026-12-27'
 ---
 
 Weekly changes in tokenized securities, newest first. Each headline links to its changelog entry and sources; where the sources support it, a line says what the change means for people who hold the tokens.
@@ -12,6 +12,7 @@ Grouped by week (weeks start Monday), newest first.
 A free weekly email with these headlines. [[subscribe|Subscribe]].
 
 ## Week of 21 Dec 2026
+- **[Canton Token Standard V2 (CIP-112), Dinari 23/5 routing, DA Registry force transfer, DTCC eligible securities past 100, Binance VIP Loan bStocks collateral, Ondo and Asset Management One](/changelog/2026-12-25-cip-112-dinari-force-transfer-dtcc-bstocks-ondo-japan)**
 - **[reader answers on the Rule 611 repeal, order books vs AMM pools, and the December SEC no-action conversion letters](/changelog/2026-12-24-audience-questions-rule-611-order-book-amm-conversion-letters)**
 - **[VanEck VLTXX / VAULT tokenized government MMF, xPO risk disclosures and Virgo/Abra, Particula Harmonia ratings, DA Registry blocklists, OKX Unified Tokenized Stocks, Formation/DigiFT fJX, Ondo governance and USDY](/changelog/2026-12-23-vaneck-vltxx-xpo-particula-da-blocklist-okx-fjx-ondo)**
 - **[Aave Equities Hub now lists 15 Coinbase tokens, and Chainlink documents 24/7 equity feeds](/changelog/2026-12-23-reverify-chainlink-aave-24-7-feeds-equities-hub)**

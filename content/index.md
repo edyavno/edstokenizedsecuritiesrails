@@ -2,7 +2,7 @@
 title: Ed’s Tokenized Securities Rails
 description: A human-curated, LLM-maintained wiki on issuers, legal structures, custody, venues, settlement and regulation.
 type: home
-last_checked: '2026-12-24'
+last_checked: '2026-12-27'
 ---
 
 # Ed’s Tokenized Securities Rails
@@ -63,11 +63,11 @@ Read https://edstokenizedsecuritiesrails.com/llms-full.txt. Cite page URLs and s
 - **Going deeper?** Concepts: [[concepts/legal-taxonomy|Legal taxonomy]] · [[concepts/token-primitives|Token primitives]] · [[concepts/post-trade-reg-nms-model|Post-trade (Reg NMS) model]] · [[concepts/international|International]]. Standards: [[comparisons/implementations-by-model|Implementations by model]] · [[standards/erc-3643|ERC-3643]] · [[standards/erc-1400|ERC-1400]] · [[standards/solana-token-2022|Token-2022]] · [[standards/b20|B20]]. Topics: [[topics/legal-structures|Legal structures]] · [[topics/custody|Custody]] · [[topics/settlement-and-matching|Settlement & matching]] · [[topics/regulation|Regulation]] · [[topics/corporate-actions-and-dividends|Corporate actions & dividends]]
 
 ## Latest changes
+- [Canton Token Standard V2 (CIP-112), Dinari 23/5 routing, DA Registry force transfer, DTCC eligible securities past 100, Binance VIP Loan bStocks collateral, Ondo and Asset Management One](/changelog/2026-12-25-cip-112-dinari-force-transfer-dtcc-bstocks-ondo-japan)
 - [2026-12-24: reader answers on the Rule 611 repeal, order books vs AMM pools, and the December SEC no-action conversion letters](/changelog/2026-12-24-audience-questions-rule-611-order-book-amm-conversion-letters)
 - [VanEck VLTXX / VAULT tokenized government MMF, xPO risk disclosures and Virgo/Abra, Particula Harmonia ratings, DA Registry blocklists, OKX Unified Tokenized Stocks, Formation/DigiFT fJX, Ondo governance and USDY](/changelog/2026-12-23-vaneck-vltxx-xpo-particula-da-blocklist-okx-fjx-ondo)
 - [2026-12-23: Aave Equities Hub now lists 15 Coinbase tokens, and Chainlink documents 24/7 equity feeds](/changelog/2026-12-23-reverify-chainlink-aave-24-7-feeds-equities-hub)
 - [2026-12-22: SEO/AEO and AI-search updates across comparison, Coinbase, ERC-3643, dividends and settlement pages](/changelog/2026-12-22-seo-aeo-comparison-coinbase-erc3643-dividends-settlement)
-- [SEC rescinds Reg NMS Rules 611/610(e), Circle USDC on Canton (CIP-0112), Fairmint/Lombard DvL pilot, Canton ML-DSA-65 PQC, DWS UCITS MMF, Franklin Templeton 1940 Act comment letter](/changelog/2026-12-22-reg-nms-611-circle-canton-fairmint-dvl-pqc-dws-ft)
 
 See [[whats-changed|What changed]] by week, or the full [[changelog/index|changelog]].
 

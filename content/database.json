@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-27",
  "source": "https://edstokenizedsecuritiesrails.com/database",
  "license": "CC BY 4.0",
  "records": [
@@ -21,7 +21,7 @@
    "structure": "Certificates over Shares (FSMR Sch.1 para 92), or Certificates over Units for the iShares Bitcoin Trust and iShares Future AI & Tech ETF bStocks; beneficial interest, not direct ownership of the underlying",
    "chains": "BNB Smart Chain",
    "who_can_buy": "Offer made only in ADGM; not to US persons (Reg S)",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-25"
   },
   {
    "name": "Coinbase Tokenized Stocks",
@@ -51,7 +51,7 @@
    "structure": "Tokens backed by custodied securities; jurisdiction-specific rights",
    "chains": "Ethereum, Arbitrum One, Avalanche C-Chain, Base, HyperEVM, HyperCore, Plume",
    "who_can_buy": "Eligible US investors (since 2026-08-04); international per Fensory (secondary)",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-25"
   },
   {
    "name": "Figure OPEN",
@@ -71,7 +71,7 @@
    "structure": "Structured notes giving economic exposure; no shareholder voting/information rights",
    "chains": "Ethereum, BNB Chain, Solana, (select tokens transferable to HyperEVM and Robinhood Chain via bridge)",
    "who_can_buy": "Excludes US persons and other prohibited jurisdictions (including Canada and the sanctioned jurisdictions listed in Ondo docs); Brazil, the EEA, Hong Kong, Malaysia, Singapore, Switzerland (entities only) and the UK require professional or qualified status",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-25"
   },
   {
    "name": "Reality (rANT / rTokens)",
@@ -321,7 +321,7 @@
    "structure": "Security entitlements recorded on DLT",
    "chains": "At launch: Canton Network, Besu (DTCC private network); 2027: Stellar, Arc (Circle); Solana planned for the second half of 2027 (DTCC, 12 Nov 2026)",
    "who_can_buy": "DTC participants (20 signed at launch, 28 Oct 2026); clients of Participants cannot submit conversion orders or independently register wallets (DTCC FAQs, retrieved 14 Nov 2026)",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-25"
   },
   {
    "name": "Fairmint",

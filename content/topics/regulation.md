@@ -2,7 +2,7 @@
 title: Regulation
 tags:
 - topics
-last_checked: '2026-12-23'
+last_checked: '2026-12-25'
 sources:
 - https://www.theglobalcity.uk/PositiveWebsite/media/research-downloads/20261118_CW-Letter.pdf
 - https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/
@@ -27,6 +27,7 @@ sources:
 - https://www.sec.gov/comments/4-927/4927-1194679-4248726.pdf
 - https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm
 - https://superstate.com/newsroom/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge
+- https://docs.digitalasset.com/registry/features/force-transfer
 description: Key US rules for tokenized securities include DTC's 11 Dec 2025 no-action letter, Nasdaq's 18 Mar 2026 rule approval and the 17 Sep 2026 Innovation Exemption.
 ---
 
@@ -60,6 +61,9 @@ Country-by-country status: [[topics/rules-by-jurisdiction|Rules by jurisdiction]
 | 18 Dec 2026 | SEC staff (Corporation Finance) | [[concepts/glossary#no-action-letter\|No-action letter]] for Equiniti's Tokenization Program (Digital Share Bridge, planned early 2027): no Section 5 enforcement on two-way reformatting between traditional DTC-held shares (via an issuer treasury sub-account capped at 20% of DTC-held shares) and tokenized shares; Exchange Act not addressed ([[concepts/issuer-sponsored-token-coalition\|Coalition]]) | Staff position, not a rule | [SEC](https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826); [request](https://www.sec.gov/files/corpfin/no-action/equiniti-no-action-letter-request-121526.pdf) |
 | 18 Dec 2026 | SEC | Final rule (Release 34-107265, File S7-2026-20) rescinding Regulation NMS Rule 611 (trade-through / order protection rule) and Rule 610(e) (locked and crossed quotation restrictions), repealing related Rule 600 terms, and amending NBBO and "order size benchmark" definitions; effective 21 June 2027 (180 days after Federal Register publication on 23 Dec 2026, 91 FR 85630; [Federal Register](https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms)) | Final rule; effective 180 days after FR publication | [SEC release](https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e); [SEC rule](https://www.sec.gov/rules-regulations/2026/12/s7-2026-20) |
 | 21 Dec 2026 | VanEck (fund filing) | Summary prospectus for the VanEck Automated U.S. Government Liquidity Trust (VLTXX, tokenized shares called VAULT): a Rule 2a-7 government money market fund investing only in GENIUS Act-eligible reserve assets, with Superstate Services LLC as digital co-transfer agent; launch announced 22 Dec 2026 | Fund launch, not a rule | [SEC summary prospectus](https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm); [Superstate](https://superstate.com/newsroom/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge) |
+
+
+**DA Registry force transfer (Digital Asset docs; not a regulatory action).** Digital Asset's Registry documentation says court orders and regulatory requirements can require an issuer to take back assets from a holder who does not cooperate. A registrar can enable or disable force transfer only when creating an instrument, and cannot change it later. If enabled, the registrar can force transfer holdings from any holder to itself without the holder's approval, and each such transfer is recorded on the ledger and in the holder's transaction history. The page is product documentation, not a statute, rule or enforcement action ([DA Registry docs](https://docs.digitalasset.com/registry/features/force-transfer)).
 
 **Innovation Exemption comment letters** (detail on [[concepts/innovation-exemption|the Innovation Exemption page]]): Better Markets (22 Oct) urges withdrawal in favor of notice-and-comment rulemaking ([Better Markets](https://bettermarkets.org/wp-content/uploads/2026/10/Better-Markets-Comment-Letter-SEC-Innovation-Exemption.pdf)); SIFMA (19 Oct) asks for amendments such as issuer opt-in consent and a 90-day objection period ([SIFMA](https://www.sifma.org/wp-content/uploads/2026/10/SIFMA-Innovation-Exemption-Initial-Letter-10-19-2026.pdf)); Solana Policy Institute (22 Oct) backs the order and asks for a control-based definition of "public, permissionless" ledgers ([Solana Policy Institute](https://www.sec.gov/comments/4-927/4927-1106380-3893468.pdf)); Malinova and Park (23 Oct) argue the volume caps block arbitrage and raise costs ([Malinova and Park](https://www.sec.gov/comments/4-927/4927-1107499-3908312.pdf)); Shadow SEC Statement No. 17 (filed 10 Nov 2026, dated 19 Oct; five scholars including former SEC General Counsel John C. Coates) calls the order a legislative rule that should have gone through APA notice and comment, and says it will fragment liquidity without TSV connectivity or quote and last-sale aggregation ([Shadow SEC Statement No. 17](https://www.sec.gov/comments/4-927/4927-1131060-4029687.pdf)).
 
@@ -124,3 +128,4 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/comments/4-927/4927-1194679-4248726.pdf>
 - <https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm>
 - <https://superstate.com/newsroom/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge>
+- <https://docs.digitalasset.com/registry/features/force-transfer>

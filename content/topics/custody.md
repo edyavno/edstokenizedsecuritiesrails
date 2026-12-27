@@ -2,7 +2,7 @@
 title: Custody
 tags:
 - topics
-last_checked: '2026-12-23'
+last_checked: '2026-12-25'
 sources:
 - https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live
 - https://zerion.io/blog/best-tokenized-stock-platforms/
@@ -44,6 +44,7 @@ sources:
 - https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm
 - https://xstocks.fi/xpo/risk-disclosure
 - https://particula.io/blog/project-harmonia-publishes-first-independent-risk-assessments-of-11-tokenised-funds-on-solana
+- https://docs.digitalasset.com/registry/features/force-transfer
 description: 'Custody of a tokenized stock covers two questions: who holds the real share behind the token, and who controls the token itself.'
 ---
 
@@ -124,6 +125,8 @@ The proposing release runs to 543 pages; this covers custody, capital and record
 - **xPO private-company tokens (risk disclosures, 22 Dec 2026):** the underlying private-company shares are held by Payward Assets Bermuda (SAC) Ltd. as custodian in a ring-fenced segregated cell for each issuance and are legally owned by the SAC for the benefit of PDSL, not tokenholders; the cell is meant to be out of reach of PDSL's other creditors ([xPO risk disclosures](https://xstocks.fi/xpo/risk-disclosure)).
 - **Particula / Project Harmonia ratings (21 Dec 2026):** the redemption-risk assessments of 11 Solana tokenized funds also weigh the parties responsible for issuing, administering and safeguarding the fund and the resilience of its on-chain operations ([Particula](https://particula.io/blog/project-harmonia-publishes-first-independent-risk-assessments-of-11-tokenised-funds-on-solana)).
 
+- **DA Registry force transfer (Digital Asset docs):** Registrars can enable force transfer when creating an instrument, and cannot change that setting later. Force transfer is disabled for instruments created before the feature was available. When it is enabled, the registrar can force transfer holdings from any holder to itself, without the holder's approval, for example to comply with a court order. Every force transfer is recorded on the ledger and appears in the holder's transaction history ([DA Registry docs](https://docs.digitalasset.com/registry/features/force-transfer)).
+
 [[infrastructure/alpaca|Alpaca]] is a US broker-dealer with the FINRA approval above. [[infrastructure/zerohash|Zerohash]] markets a tokenization engine to brokerages ([Zerohash](https://zerohash.com/industries/brokerages)).
 
 ## What this means for holders
@@ -187,3 +190,4 @@ Public originals for the facts on this page.
 - <https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm>
 - <https://xstocks.fi/xpo/risk-disclosure>
 - <https://particula.io/blog/project-harmonia-publishes-first-independent-risk-assessments-of-11-tokenised-funds-on-solana>
+- <https://docs.digitalasset.com/registry/features/force-transfer>

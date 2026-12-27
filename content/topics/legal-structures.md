@@ -2,7 +2,7 @@
 title: Legal structures
 tags:
 - topics
-last_checked: '2026-12-23'
+last_checked: '2026-12-25'
 sources:
 - https://www.theglobalcity.uk/PositiveWebsite/media/research-downloads/20261118_CW-Letter.pdf
 - https://www.sec.gov/Archives/edgar/data/931488/000110465926130527/tm2611404d12_sb.htm
@@ -20,6 +20,7 @@ sources:
 - https://xstocks.fi/xpo/risk-disclosure
 - https://particula.io/blog/project-harmonia-publishes-first-independent-risk-assessments-of-11-tokenised-funds-on-solana
 - https://www.prnewswire.com/news-releases/formation-and-digift-to-bring-jx-to-solanas-defi-ecosystem-as-fjx-expanding-trading-and-collateral-capabilities-for-tokenized-japanese-equities-302973729.html
+- https://docs.digitalasset.com/registry/features/force-transfer
 description: 'Tokenized stocks come in a few legal forms: some are the real share, while others are a debt security, certificate or claim that tracks it.'
 ---
 
@@ -48,6 +49,8 @@ For US registered money market funds used as a quote leg on automated market mak
 
 **Wrapper over a tokenized fund (planned, Q1 2027).** Formation and DigiFT plan fJX, a wrapped token designed to be backed 1:1 by JX, the SBI Japan High Dividend Equity Strategy Token issued on Solana by DigiFT. The release says fJX is a separate token from JX, is not issued or guaranteed by DigiFT or SBI Global Asset Management, and may not carry the same rights as JX ([PR Newswire](https://www.prnewswire.com/news-releases/formation-and-digift-to-bring-jx-to-solanas-defi-ecosystem-as-fjx-expanding-trading-and-collateral-capabilities-for-tokenized-japanese-equities-302973729.html)).
 
+**Registrar force transfer on the DA Registry (Digital Asset docs).** Digital Asset's Registry documentation describes force transfer as a way for a registrar to take back holdings of an instrument, for example to comply with a court order, even when the holder does not cooperate. The setting is chosen when the instrument is created and cannot be changed later; it is disabled for instruments created before the feature was available. When enabled, the registrar can move holdings from any holder to itself without the holder's approval, and the transfer is recorded on the ledger and in the holder's transaction history. This is registry documentation, not a court order or a change in securities law ([DA Registry docs](https://docs.digitalasset.com/registry/features/force-transfer)).
+
 ## Sources
 Public originals for the facts on this page.
 
@@ -67,3 +70,4 @@ Public originals for the facts on this page.
 - <https://xstocks.fi/xpo/risk-disclosure>
 - <https://particula.io/blog/project-harmonia-publishes-first-independent-risk-assessments-of-11-tokenised-funds-on-solana>
 - <https://www.prnewswire.com/news-releases/formation-and-digift-to-bring-jx-to-solanas-defi-ecosystem-as-fjx-expanding-trading-and-collateral-capabilities-for-tokenized-japanese-equities-302973729.html>
+- <https://docs.digitalasset.com/registry/features/force-transfer>
