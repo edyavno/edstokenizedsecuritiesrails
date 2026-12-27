@@ -2,7 +2,7 @@
 title: Settlement & matching
 tags:
 - topics
-last_checked: '2026-12-23'
+last_checked: '2026-12-25'
 sources:
 - https://www.bankofengland.co.uk/paper/2026/cp/supervisory-expectations-for-ccps-seeking-to-accept-tokenised-collateral
 - https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live
@@ -99,6 +99,9 @@ sources:
 - https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xtencent-xjd-and-more-for-spot-trading
 - https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms
 - https://www.sec.gov/comments/S7-2026-32/4927-1134705-4042498.pdf
+- https://hacken.io/discover/cip-112-vs-cip-56/
+- https://github.com/canton-foundation/cips/blob/main/cip-0112/cip-0112.md
+- https://dinari.com/blog/23-5-is-here-dinari-already-built-for-it
 description: Tokenized stock trades are matched on order books or AMM pools and can settle onchain at the time of the trade, unlike today's next-day settlement.
 ---
 
@@ -175,6 +178,9 @@ This section is the canonical copy of the off-hours exchange-session detail; oth
 - \$209 billion of US-listed stocks traded onchain: \$172 billion in Hyperliquid HIP-3 perpetual futures (cash-settled contracts, not tokens) and \$37 billion in tokenized shares on decentralized spot venues.
 - 24% of perpetual and 38% of spot volume traded while every US exchange was closed; the 23/5 session covers about half of that, and the rest falls mostly at weekends: "23/5 closes most of the weeknight gap, but not the weekend."
 - Its test after 6 Dec: whether overnight onchain volume (12% of perpetual, 16% of spot) holds up. The exchanges' new session comes with a consolidated tape; onchain markets have no equivalent.
+
+
+**Dinari adds the 23/5 exchanges to smart order routing (23 Dec 2026).** Dinari says that since 6 Dec 2026, Nasdaq, NYSE Arca, Cboe EDGX, MEMX and 24X National Exchange have offered 23/5 stock trading, Sunday evening to Friday evening, with a one-hour pause from 8 to 9 p.m. ET Monday through Thursday. It has added those exchanges to its real-time smart order routing, with no change required to its API integration. It says overnight liquidity before 6 Dec sat primarily in ATSs such as Blue Ocean ATS, and that those venues remain sources of liquidity while the new exchange sessions are likely thin at first. It also says the consolidated tape (the SIPs that publish the national best bid and offer) now runs 23/5, so fills can be measured against a live consolidated quote, including for off-hours marking, oracle pricing and collateral margining ([Dinari](https://dinari.com/blog/23-5-is-here-dinari-already-built-for-it)).
 
 ## What does repealing Reg NMS Rule 611 change — and not change — for tokenized stocks?
 
@@ -261,6 +267,9 @@ On 23 Nov 2026 the ECB's Governing Council approved accepting marketable assets 
 **Protocol-native blocklists on the DA Registry (Digital Asset docs).** Digital Asset's Registry documentation says its blocklists are enforced by smart contract logic before execution, across minting, transfers and burning, so a restricted party cannot complete a transaction; it contrasts this with retrospective off-chain monitoring and manual intervention ([DA Registry docs](https://docs.digitalasset.com/registry/features/blocklist)).
 
 **OKX Unified Tokenized Stocks (22 Dec 2026).** OKX opened 24/7 USDT-quoted spot trading in four xStocks-powered tokenized stocks (xTENCENT, xJD, xMELI, xOXY), with xStocks deposits and withdrawals on Solana and X Layer. Where several providers issue tokenized versions of the same stock, OKX "may consolidate them into a single on-exchange asset, traded on one order book"; the announcement does not say any tokens have been consolidated ([OKX](https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xtencent-xjd-and-more-for-spot-trading)).
+
+
+**Canton Token Standard V2 (CIP-112 / CIP-0112; approved 12 June 2026, not yet Final).** CIP-0112 is a backward-compatible extension of CIP-0056, not a replacement. It adds accounts in place of party-only holdings, atomic batch settlement, and committed and iterated allocations. A trading account SHOULD create one allocation per settlement and per instrument admin, and the spec says the admin can then apply only the net debits and credits for each account across the transfers being settled. Committed allocations address the CIP-56 rule that a sender could always withdraw an allocation before settlement. The CIP header lists status Approved (approved 12 June 2026); it becomes Final only after a two-thirds majority of Super Validator node operators implement it. Published V2 APIs are not a statement that a given network or asset has adopted them ([CIP-0112](https://github.com/canton-foundation/cips/blob/main/cip-0112/cip-0112.md); [Hacken](https://hacken.io/discover/cip-112-vs-cip-56/)).
 
 ## ZelleUSD stablecoin (cash leg)
 ZelleUSD (ZLUSD) is a dollar [[concepts/glossary#stablecoin|stablecoin]] issued for Zelle; so far it has been demonstrated on a test network, not launched to consumers. It is a cash-leg example, not a tokenized deposit or a tokenized security.
@@ -392,3 +401,6 @@ Public originals for the facts on this page.
 - <https://docs.digitalasset.com/registry/features/blocklist>
 - <https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms>
 - <https://www.sec.gov/comments/S7-2026-32/4927-1134705-4042498.pdf>
+- <https://hacken.io/discover/cip-112-vs-cip-56/>
+- <https://github.com/canton-foundation/cips/blob/main/cip-0112/cip-0112.md>
+- <https://dinari.com/blog/23-5-is-here-dinari-already-built-for-it>

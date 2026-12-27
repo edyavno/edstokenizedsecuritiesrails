@@ -15,7 +15,7 @@ who_can_buy: Eligible US investors (since 2026-08-04); international per Fensory
 num_assets: 724 at US launch
 structure_short: Custodial tokenized shares
 who_can_buy_short: US eligible + intl
-last_checked: '2026-12-12'
+last_checked: '2026-12-25'
 title: Dinari dShares
 tags:
 - issuers
@@ -29,7 +29,7 @@ chain:
 - HyperCore
 - Plume
 status: live (US launch 2026-08-04)
-last_updated: '2026-12-12'
+last_updated: '2026-12-25'
 description: Dinari dShares are custodial tokenized US stocks offered to eligible US investors since 4 Aug 2026.
 ---
 
@@ -40,7 +40,7 @@ Dinari dShares are custodial tokenized US stocks offered to eligible US investor
 > **Jurisdiction:** United States (+85 jurisdictions per Fensory)  
 > **Chain:** Ethereum, Arbitrum One, Avalanche C-Chain, Base, HyperEVM, HyperCore, Plume  
 > **Status:** live (US launch 2026-08-04)  
-> **Last updated:** 2026-12-12  
+> **Last updated:** 2026-12-25  
 
 | Field | Value |
 |---|---|
@@ -77,6 +77,9 @@ The SEC's 8 Dec 2026 proposal (Release 34-107081) would state in rule text how a
 - **Fees.** Dinari Securities "charges a commission on each transaction that varies based on the notional value of the transaction" ([Dinari disclosures](https://dinari.com/us/disclosures)). Minimums for ordinary orders are not stated; Dinari's partner fee page lists a \$25,000 minimum only for partner OTC orders ([Dinari partner fees](https://docs.dinari.com/docs/fees)).
 - **Hours.** Dinari runs four sessions: regular, extended (pre-market 4:00 to 9:30 am ET and after-hours 4:00 to 8:00 pm ET), overnight (8:00 pm to 4:00 am ET) and an open weekend session from Friday 8:00 pm to Sunday 8:00 pm ET. Outside regular hours only limit orders are accepted, and the weekend session covers a subset of dShares ([Dinari trading hours](https://docs.dinari.com/docs/trading-hours); [Dinari 24/7](https://docs.dinari.com/docs/24-7-trading)). Dinari says it "operates entirely on regulated US exchanges and ATS's" in the regular, pre-market, post-market and overnight sessions, and that it "only draws and distributes official US exchange data and does not collect or use data from any purely on-chain trading of dShares" ([Dinari pricing and quotes](https://docs.dinari.com/docs/pricing-quotes)). A weekend order may be "resting on the Dinari order book or waiting to re-route to the broker when the weekend session ends" ([Dinari order types](https://docs.dinari.com/docs/order-type)).
 
+## 23/5 exchange sessions and smart order routing (23 Dec 2026)
+On 23 Dec 2026 Dinari said it has added the five U.S. equity exchanges that began 23/5 trading on 6 Dec 2026 — Nasdaq, NYSE Arca, Cboe EDGX, MEMX and 24X National Exchange — to its real-time smart order routing. The trading week it describes runs from Sunday evening to Friday evening, with a one-hour pause from 8 to 9 p.m. ET Monday through Thursday. It says the change needs no update to the Dinari API integration or user experience. Before 6 Dec, overnight liquidity sat primarily in ATSs such as Blue Ocean ATS; Dinari says those venues remain established sources of liquidity, and that liquidity in the new exchange sessions will likely be thin at first. It also says the consolidated tape now runs 23/5, so a fill can be measured against a live consolidated quote rather than a quote from a single off-exchange venue ([Dinari](https://dinari.com/blog/23-5-is-here-dinari-already-built-for-it)).
+
 ## What this means for holders
 - You can sell or burn dShares for payment tokens (stablecoin proceeds); the custodian sells the share. No in-kind delivery of the share was found in issuer docs ([placing orders](https://docs.dinari.com/docs/placing-orders); [dShares](https://dinari.com/dshares)).
 - Eligible holders can vote the underlying shares through Broadridge's proxy process ([Broadridge](https://www.broadridge.com/press-release/2026/broadridge-brings-proxy-voting-to-dinaris-dshares-tokenized-us-equities)).
@@ -112,5 +115,6 @@ Public originals for the facts on this page.
 - <https://docs.dinari.com/docs/pricing-quotes>
 - <https://docs.dinari.com/docs/order-type>
 - <https://docs.dinari.com/docs/fees>
+- <https://dinari.com/blog/23-5-is-here-dinari-already-built-for-it>
 
-*Last checked 2026-12-12. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-25. Headline fields only; `unknown` means not yet verified from a source.*

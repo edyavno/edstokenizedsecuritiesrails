@@ -8,14 +8,14 @@ who_can_buy: DTC participants (20 signed at launch, 28 Oct 2026); clients of Par
 num_assets: '34 securities at launch (~$30T eligible): select Russell 1000 equities, ETFs, Treasuries'
 structure_short: Depository pilot
 who_can_buy_short: DTC participants
-last_checked: '2026-12-09'
+last_checked: '2026-12-25'
 title: 'DTCC Tokenization Service (DTS): the DTC tokenization pilot'
 tags:
 - infrastructure
 type: infrastructure
 chain: 'At launch: Canton Network, Besu (DTCC private network); 2027: Stellar, Arc (Circle); Solana planned for the second half of 2027 (DTCC, 12 Nov 2026)'
 status: pilot (SEC no-action letter 2025-12-11)
-last_updated: '2026-12-09'
+last_updated: '2026-12-25'
 description: The DTCC Tokenization Service (DTS) is DTC's pilot, launched on 28 Oct 2026, that turns eligible DTC-held securities into tokenized entitlements.
 ---
 
@@ -26,7 +26,7 @@ The DTCC Tokenization Service (DTS) is DTC's pilot, launched on 28 Oct 2026, tha
 > **Jurisdiction:** United States  
 > **Chain:** At launch: Canton Network, Besu (DTCC private network); 2027: Stellar, Arc (Circle); Solana planned for the second half of 2027 (DTCC, 12 Nov 2026)  
 > **Status:** pilot (SEC no-action letter 2025-12-11)  
-> **Last updated:** 2026-12-09  
+> **Last updated:** 2026-12-25  
 
 | Field | Value |
 |---|---|
@@ -47,7 +47,7 @@ Only DTC Participants use it directly, and 20 had signed agreements at the 28 Oc
 
 ## Which securities are eligible?
 
-The SEC staff no-action letter of 11 Dec 2025 lets DTC tokenize Russell 1000 stocks, exchange-traded funds tracking major indices, and U.S. Treasury securities ([SEC NAL](https://www.sec.gov/files/tm/no-action/dtc-nal-121125.pdf); [DTCC](https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live)). At launch, 34 of those securities were available to tokenize.
+The SEC staff no-action letter of 11 Dec 2025 lets DTC tokenize Russell 1000 stocks, exchange-traded funds tracking major indices, and U.S. Treasury securities ([SEC NAL](https://www.sec.gov/files/tm/no-action/dtc-nal-121125.pdf); [DTCC](https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live)). At launch, 34 of those securities were available to tokenize. On 24 Dec 2026 DTCC said that, since launching with 34 securities available for tokenization, the service has expanded to more than 100 ([DTCC on X](https://x.com/The_DTCC/status/2136100326109282694)). That count is securities available for tokenization, not a reported minted volume, and DTCC did not publish the ticker list. Its product page, checked 25 Dec 2026, still says "34 securities available to tokenize at launch" ([DTCC](https://www.dtcc.com/products-and-services/digital-assets/tokenization)).
 
 ## DTC no-action letter (11 Dec 2025)
 Staff relief lets DTC participants record security entitlements on [[concepts/glossary#dlt|DLT]] ("Tokenized Entitlements") for Russell 1000 stocks, major-index [[concepts/glossary#etf|ETFs]] and Treasuries; tokens have no collateral or settlement value for Net Debit Cap / Collateral Monitor ([SEC NAL](https://www.sec.gov/files/tm/no-action/dtc-nal-121125.pdf); [Mayer Brown](https://www.mayerbrown.com/-/media/files/perspectives-events/publications/2025/12/sec-staff-no-action-relief-for-dtc-pilot-provides-a-pathway-for-tokenized-securities.pdf)). The letter is withdrawn three years from the date DTC launches the service ([SEC NAL](https://www.sec.gov/files/tm/no-action/dtc-nal-121125.pdf)).
@@ -154,5 +154,6 @@ Public originals for the facts on this page.
 - <https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance>
 - <https://www.federalregister.gov/documents/2026/11/23/2026-23743/self-regulatory-organizations-the-depository-trust-company-notice-of-filing-of-partial-amendment-no>
 - <https://docs.canton.network/overview/reference/cross-sync-dvp-example>
+- <https://www.dtcc.com/products-and-services/digital-assets/tokenization>
 
-*Last checked 2026-12-09. Headline fields only; `unknown` means not yet verified from a source.*
+*Last checked 2026-12-25. Headline fields only; `unknown` means not yet verified from a source.*
