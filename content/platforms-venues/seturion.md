@@ -47,7 +47,7 @@ On 20 Oct 2026 Boerse Stuttgart Group, which started Seturion, obtained a DLT Tr
 - Strategic partners named: flatexDEGIRO, Nasdaq, Société Générale and SG-FORGE ([Boerse Stuttgart](https://group.boerse-stuttgart.com/en/seturion-blog/boerse-stuttgart-group-obtains-dlt-tss-license-and-lays-regulatory-basis-for-seturion/)).
 - On 7 Dec 2026 Seturion said it had closed an investment round led by Nasdaq, with BNP Paribas, BNY, DekaBank, flatexDEGIRO, Lang & Schwarz, Morgan Stanley, SBI Group and Societe Generale, and that it will use the funds to scale the platform across Europe ([Seturion](https://group.boerse-stuttgart.com/en/seturion-blog/nine-leading-global-financial-institutions-invest-in-seturion-to-build-a-pan-european-industry-solution-for-digital-settlement/)).
 
-See [[build/trading-reference-architecture#how-venues-match-and-settle|How venues match and settle]] and [[concepts/international|International]].
+See [[build/trading-reference-architecture#how-do-tokenized-stock-venues-match-and-settle-trades|How venues match and settle]] and [[concepts/international|International]].
 
 ## What this means for holders
 - Holders would reach Seturion through a connected venue or broker, not directly ([Boerse Stuttgart](https://group.boerse-stuttgart.com/en/seturion-blog/boerse-stuttgart-group-obtains-dlt-tss-license-and-lays-regulatory-basis-for-seturion/)).

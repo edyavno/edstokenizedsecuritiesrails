@@ -1,7 +1,7 @@
 ---
 title: What changed
 description: Weekly headlines on tokenized securities, with a note on what each change means for holders.
-last_checked: '2026-12-27'
+last_checked: '2026-12-29'
 ---
 
 Weekly changes in tokenized securities, newest first. Each headline links to its changelog entry and sources; where the sources support it, a line says what the change means for people who hold the tokens.
@@ -10,6 +10,9 @@ Grouped by week (weeks start Monday), newest first.
 
 ## Get it by email
 A free weekly email with these headlines. [[subscribe|Subscribe]].
+
+## Week of 28 Dec 2026
+- **[SEO/AEO updates to the reference architecture, international regimes and trading venue pages](/changelog/2026-12-29-seo-aeo-reference-architecture-international-trading-venues)**
 
 ## Week of 21 Dec 2026
 - **[Canton Token Standard V2 (CIP-112), Dinari 23/5 routing, DA Registry force transfer, DTCC eligible securities past 100, Binance VIP Loan bStocks collateral, Ondo and Asset Management One](/changelog/2026-12-25-cip-112-dinari-force-transfer-dtcc-bstocks-ondo-japan)**

@@ -17,7 +17,7 @@ Build with this wiki is a section for software engineers, architects and their A
 ## Start here
 [[build/trading-reference-architecture|Reference architecture for trading tokenized securities]]: how one trade flows on tokenized rails, from [[concepts/glossary#allowlist|allowlisting]] through [[concepts/glossary#atomic-settlement|atomic settlement]] to the register. Built from public documents; a design reference, not legal advice.
 
-Inside it: [[build/trading-reference-architecture#primary-market-mint-and-redeem-broker-custodied-model|mint and redeem]] (Alpaca ITN sequence), the [[build/trading-reference-architecture#issuer-sponsored-register-permissions-and-recovery|issuer-sponsored register]] (CNTN worked example), [[build/trading-reference-architecture#how-venues-match-and-settle|six matching designs]] and [[build/trading-reference-architecture#holder-rights-and-compliance-controls|holder rights and compliance controls]].
+Inside it: [[build/trading-reference-architecture#primary-market-mint-and-redeem-broker-custodied-model|mint and redeem]] (Alpaca ITN sequence), the [[build/trading-reference-architecture#issuer-sponsored-register-permissions-and-recovery|issuer-sponsored register]] (CNTN worked example), [[build/trading-reference-architecture#how-do-tokenized-stock-venues-match-and-settle-trades|six matching designs]] and [[build/trading-reference-architecture#how-do-holder-rights-and-compliance-controls-work-onchain|holder rights and compliance controls]].
 
 Compare venues side by side: [[comparisons/trading-venue-architectures|Trading venue architectures]].
 

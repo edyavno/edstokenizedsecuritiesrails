@@ -1,6 +1,8 @@
 ---
 title: International regimes
+seo_title: Tokenized securities rules outside the US (EU, UK, Japan)
 type: concept
+description: 'How tokenized securities are regulated outside the US: EU DLT Pilot Regime, UK Tokenisation Roadmap, Japan DLT Sandbox, Hong Kong, Singapore, ADGM and Canada.'
 tags:
 - concepts
 last_checked: '2026-12-17'
@@ -61,7 +63,6 @@ sources:
 - https://www.franklintempleton.lu/press-releases/news-room/2026/franklin-templeton-launches-tokenised-euro-money-market-fund
 - https://en.paperjam.lu/article/franklin-templeton-launches-a-tokenised-money-market-fund-in-euros
 - https://www.euroclear.com/newsandinsights/en/press/2026/mr-37-bdf-and-euroclear-bring-tokenised-commercial-paper-into-live-market-use.html
-description: Outside the US, tokenized securities rules range from the EU's DLT Pilot Regime to the UK's dated tokenisation plans and Japan's DLT sandbox.
 ---
 
 Outside the US, tokenized securities rules range from the EU's DLT Pilot Regime to the UK's dated tokenisation plans and Japan's DLT sandbox. Each entry below gives the authority, date and status; for one table by country, see [[topics/rules-by-jurisdiction|Rules by jurisdiction]].
@@ -81,6 +82,18 @@ Outside the US, tokenized securities rules range from the EU's DLT Pilot Regime 
 | [Americas and Bermuda](#americas-and-bermuda) | Brazil CVM pilot; Bermuda BMA | 6 Nov 2026 |
 
 The US ZelleUSD stablecoin item (a cash leg, not a non-US regime) is on [[topics/settlement-and-matching#zelleusd-stablecoin-cash-leg|Settlement & matching]].
+
+## How are tokenized securities regulated outside the US?
+
+IOSCO's 2026 monitoring report says regulators are converging on legal certainty of token ownership, alignment of onchain and offchain records, custody and disclosure of investor rights. It also notes that authorities distinguish tokenized shares that confer shareholder rights from products that only give price exposure ([IOSCO 2026](https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf)). This page covers the EU DLT Pilot Regime ([ESMA](https://www.esma.europa.eu/sites/default/files/2025-06/ESMA75-117376770-460_Report_on_the_functioning_and_review_of_the_DLTR_-_Art.14.pdf)), the UK Tokenisation Roadmap ([FCA](https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf)), the Bank of Japan DLT Sandbox ([BoJ](https://www.boj.or.jp/en/about/press/koen_2026/data/ko261127a.pdf)), Hong Kong's Project Ensemble ([HKMA](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261116-4/)), developments in the UAE under the DFSA and in ADGM ([DFSA](https://www.dfsa.ae/news/dfsa-launches-scaling-tokenisation-road-ahead); [Securitize](https://investors.securitize.io/news/news-details/2026/Securitize-and-Finstreet-Announce-Strategic-Partnership-to-Expand-Access-to-Tokenized-Capital-Markets/default.aspx)), South Korea's revised laws in force from 4 Feb 2027 ([FSC](https://fsc.go.kr/eng/pr010101/87653)), and Canada's CSA Project Tokenization ([CSA](https://www.securities-administrators.ca/news/csa-launches-phase-2-of-project-tokenization-invites-proposals-from-market-participants/)).
+
+## Where are non-US tokenized stock issuers domiciled?
+
+Among issuers tracked in this wiki, xStocks and Robinhood Stock Tokens are domiciled in Jersey, Ondo Global Markets in the British Virgin Islands (BVI), and bStocks and Coinbase Tokenized Stocks in Abu Dhabi Global Market (ADGM) ([offshore issuer domiciles](#global)). See [[topics/regulation|regulation]] and [[topics/rules-by-jurisdiction|rules by jurisdiction]].
+
+## Which countries run tokenization sandboxes for securities?
+
+Regulatory sandboxes and pilot regimes covered here include the [EU DLT Pilot Regime](https://www.esma.europa.eu/sites/default/files/2025-06/ESMA75-117376770-460_Report_on_the_functioning_and_review_of_the_DLTR_-_Art.14.pdf) (CSD Prague, 21X and 360X authorised, according to ESMA's 2025 review), the [UK's tokenisation and future-settlement pathway](https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime), the [Bank of Japan DLT Sandbox](https://www.boj.or.jp/en/about/press/koen_2026/data/ko261127a.pdf), [Brazil's CVM pilot](https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol249.htm), and [Canada's CSA Project Tokenization Phase 2](https://www.securities-administrators.ca/news/csa-launches-phase-2-of-project-tokenization-invites-proposals-from-market-participants/).
 
 ## Global
 - **IOSCO (Nov 2026):** its 2026 monitoring report says regulators are converging on legal certainty of token ownership, alignment of onchain and offchain records, custody, disclosure of investor rights, resilience, and governance of smart contracts, bridges and oracles. On stock tokens, authorities stress telling apart tokenized shares that confer shareholder rights from products that only give price exposure, which may fall under derivatives, structured-product or other frameworks ([IOSCO 2026](https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf)).
