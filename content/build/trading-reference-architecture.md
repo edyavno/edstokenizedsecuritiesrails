@@ -1,7 +1,7 @@
 ---
 title: Reference architecture for trading tokenized securities
 type: build
-description: This reference architecture shows how a tokenized stock trading system fits together, from investor onboarding to updating the official record.
+description: 'How a tokenized securities trading system works end to end: KYC allowlists, order matching (CLOB, RFQ, AMM), token compliance hooks, settlement and custody.'
 tags:
 - build
 last_checked: '2026-12-22'
@@ -65,6 +65,10 @@ sources:
 ---
 
 This reference architecture shows how a tokenized stock trading system fits together, from investor onboarding to updating the official record.
+
+## What are the core layers of a tokenized securities trading system?
+
+A tokenized securities trading stack has four layers: Access (KYC/onboarding, identity registry or allowlist, wallets and keys), Trading (onchain permissioned pool or hybrid offchain matching, plus oracle and halt controller), Asset (token contract with compliance hook and cash token such as a stablecoin or tokenized deposit), and Records (mint/redeem and reconciliation, transfer agent/register or custodian, and corporate-actions multiplier).
 
 <a href="/diagrams/explainer/ledger-and-trade-wide.png" title="Open full size"><img src="/diagrams/explainer/ledger-and-trade-wide.png" alt="The shared ledger and one trade, end to end. One shared ledger: issuer / TA, KYC provider, identity registry, token contract, venue, oracle, wallet holder and cash issuer (stablecoin or tokenized deposit) all connect to the same ledger; everyone works from the same record. One trade in five steps: Order: order book, RFQ or onchain pool. Match: oracle: open? price fresh? Halted: rejected. Check: both wallets eligible; both legs usually prefunded. Atomic swap: token and cash swap at once: both legs or neither. Record: balances update at once; native: the register; wrapped: reconcile. Reference information only. Not investment advice." width="1920" height="1080" loading="lazy" style="width:100%;height:auto"></a>
 
@@ -169,7 +173,7 @@ Phases: **blue** = onboard, **amber** = order and checks, **green** = atomic set
 |---|---|
 | Token contract + [[concepts/glossary#compliance-hook|compliance hook]] | Only eligible wallets can hold or receive (for example ERC-3643, or a Solana Token-2022 transfer hook) |
 | [[concepts/glossary#mint|Mint]] / [[concepts/glossary#redeem|redeem]] + [[concepts/glossary#reconciliation|reconciliation]] | Supply matches real shares ([[#primary-market-mint-and-redeem-broker-custodied-model|how mint and redeem work]]) |
-| Venue ([[concepts/glossary#permissioned-pool|permissioned pool]] or [[concepts/glossary#hybrid-matching|hybrid]]) | Matches and settles trades ([[#how-venues-match-and-settle|six designs]]) |
+| Venue ([[concepts/glossary#permissioned-pool|permissioned pool]] or [[concepts/glossary#hybrid-matching|hybrid]]) | Matches and settles trades ([[#how-do-tokenized-stock-venues-match-and-settle-trades|six designs]]) |
 | [[concepts/glossary#oracle|Oracle]] + [[concepts/glossary#halt|halt]] control | Fresh prices; stop when the stock is halted. A permissioned AMM can instead price from the pool formula and use offchain market data only to pause trading |
 | [[concepts/glossary#transfer-agent|Transfer agent]] / register | The official record stays in sync with the chain ([[#issuer-sponsored-register-permissions-and-recovery|issuer-sponsored register]]) |
 
@@ -272,7 +276,7 @@ Fairmint's own proposals in that letter (one recordkeeping agent per issue with 
 
 None of the columns rules out a DTC or broker role elsewhere in the chain. The OKXICE column is OKX's description, not a legal conclusion, and is distinct from [[issuers/securitize|Securitize Stocks]] on Solana. All legal models: [[comparisons/implementations-by-model|Implementations by model]].
 
-## How venues match and settle
+## How do tokenized stock venues match and settle trades?
 "Trading onchain" can mean six different machines. Side-by-side table with 18 venues: [[comparisons/trading-venue-architectures|Trading venue architectures]].
 
 | Design | Examples | How it works | Latency | Who holds the share | Allowlist | Off-hours price | Settlement asset |
@@ -336,7 +340,7 @@ When the cash market is closed, a token can still trade, but the official price 
 
 Fees and throughput in Figure 9 mix simple transfers with contract calls, as the paper notes. It links Avalanche's customizable layer-1s ("select validators, restrict participation and tailor fees") and Stellar's eligibility and transfer controls to tokenized securities.
 
-## Holder rights and compliance controls
+## How do holder rights and compliance controls work onchain?
 Who can vote, who can hold, and which record counts, by model. Working mechanisms and clearly labelled proposals only.
 
 | Model | Voting path | Status |

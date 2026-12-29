@@ -1,7 +1,8 @@
 ---
 title: Trading venue architectures compared
+seo_title: 'Tokenized stock venues compared: matching & settlement'
 type: comparison
-description: Tokenized stock venues work in very different ways, and this table compares what you hold, who holds the share and how orders meet.
+description: 'Compare tokenized stock trading venues: onchain CLOB, hybrid, permissioned AMM, RFQ and ATS models, plus custody, settlement asset, chains and trading hours.'
 tags:
 - comparisons
 - build
@@ -66,9 +67,12 @@ sources:
 
 Tokenized stock venues work in very different ways, and this table compares what you hold, who holds the share and how orders meet. It also shows, venue by venue, what pays for each trade.
 
-Details and sources are on each linked page; the design patterns are explained with diagrams in [[build/trading-reference-architecture#how-venues-match-and-settle|How venues match and settle]]. `unknown` means no source checked yet. For the legal models behind each row, see [[comparisons/implementations-by-model|Implementations by model]].
+Details and sources are on each linked page; the design patterns are explained with diagrams in [[build/trading-reference-architecture#how-do-tokenized-stock-venues-match-and-settle-trades|How venues match and settle]]. `unknown` means no source checked yet. For the legal models behind each row, see [[comparisons/implementations-by-model|Implementations by model]].
 
-## Matching designs at a glance
+## How do tokenized stock trading venues match and settle trades?
+
+Tokenized stock venues use several matching designs: onchain order books such as 21X, hybrid offchain matching with onchain settlement such as Seturion and Dinari, permissioned AMM pools such as OKXICE TSV and TSV LLC, RFQs such as JTX and Backpack, and broker-dealer ATSs such as Prometheum and Securitize. Settlement ranges from an atomic swap in a single onchain transaction to broker-dealer books and custody.
+
 | Design | Examples | Where orders meet | Settlement |
 |---|---|---|---|
 | Onchain order book | [[platforms-venues/21x\|21X]] | Smart-contract order book | Same transaction, against a stablecoin |
@@ -112,7 +116,7 @@ Securitize's 12 Nov 2026 comment letter on the [[concepts/innovation-exemption|I
 
 **NantX (pre-launch).** Nant Global Finance said on 15 Dec 2026 that FINRA approved its subsidiary NantX Global Capital, LLC's application to run an [[concepts/glossary#ats|ATS]] for NMS securities, and that operations are planned for Q1 2027, "subject to its Form ATS-N ... becoming effective" ([Nant Global Finance](https://www.nantglobalfinance.com/news/nant-global-finance-announces-nantx-first-nms-ats-for-exchange-listed-digital-asset-securities/)). A holder's broker moves shares out of DTC into direct registration at the issuer's transfer agent, BlockAgent records them on the issuer's register in the holder's name, and they trade on NantX; leaving runs the same path back to the broker ([NantX](https://www.nantx.com/)). Unlike DTC-tokenized entitlements or TSV pools, the holder sits on the issuer's register. Neither source names a chain or token standard.
 
-## NYSE vs Nasdaq: two tokenization models
+## How do NYSE and Nasdaq's tokenization models differ?
 
 Both exchanges have a rule to trade a tokenized form of the same listed security on the existing order book, settled through the [[concepts/glossary#dtc|DTC]] tokenization pilot. The contrast that is usually meant by "two models" is Nasdaq's approved same-book rule versus NYSE/ICE's separate planned 24/7 tokenized platform, which would use approved digital transfer agents and an Avalanche-based settlement ledger. NYSE also filed a DTC-pilot rule along Nasdaq's lines, so the two houses are not a clean either/or.
 

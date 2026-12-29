@@ -1,6 +1,6 @@
 # Ed’s Tokenized Securities Rails (all public pages)
 Curated by [Edward Yavno](https://edstokenizedsecuritiesrails.com/about)
-> Human-curated, LLM-maintained. Generated 2026-12-27; public data is a weekly snapshot as of 2026-12-21. CC BY 4.0.
+> Human-curated, LLM-maintained. Generated 2026-12-29; public data is a weekly snapshot as of 2026-12-28. CC BY 4.0.
 Agent feedback: POST a short note to https://edstokenizedsecuritiesrails.com/feedback. Instructions: https://edstokenizedsecuritiesrails.com/agents#giving-feedback or GET https://edstokenizedsecuritiesrails.com/feedback.
 
 ========================================================================
@@ -8,7 +8,7 @@ Agent feedback: POST a short note to https://edstokenizedsecuritiesrails.com/fee
 URL: https://edstokenizedsecuritiesrails.com/index
 description: A human-curated, LLM-maintained wiki on issuers, legal structures, custody, venues, settlement and regulation.
 type: home
-last_checked: 2026-12-27
+last_checked: 2026-12-29
 
 # Ed’s Tokenized Securities Rails
 
@@ -68,11 +68,11 @@ Read https://edstokenizedsecuritiesrails.com/llms-full.txt. Cite page URLs and s
 - **Going deeper?** Concepts: [[concepts/legal-taxonomy|Legal taxonomy]] · [[concepts/token-primitives|Token primitives]] · [[concepts/post-trade-reg-nms-model|Post-trade (Reg NMS) model]] · [[concepts/international|International]]. Standards: [[comparisons/implementations-by-model|Implementations by model]] · [[standards/erc-3643|ERC-3643]] · [[standards/erc-1400|ERC-1400]] · [[standards/solana-token-2022|Token-2022]] · [[standards/b20|B20]]. Topics: [[topics/legal-structures|Legal structures]] · [[topics/custody|Custody]] · [[topics/settlement-and-matching|Settlement & matching]] · [[topics/regulation|Regulation]] · [[topics/corporate-actions-and-dividends|Corporate actions & dividends]]
 
 ## Latest changes
+- [2026-12-29: SEO/AEO updates to the reference architecture, international regimes and trading venue pages](/changelog/2026-12-29-seo-aeo-reference-architecture-international-trading-venues)
 - [Canton Token Standard V2 (CIP-112), Dinari 23/5 routing, DA Registry force transfer, DTCC eligible securities past 100, Binance VIP Loan bStocks collateral, Ondo and Asset Management One](/changelog/2026-12-25-cip-112-dinari-force-transfer-dtcc-bstocks-ondo-japan)
 - [2026-12-24: reader answers on the Rule 611 repeal, order books vs AMM pools, and the December SEC no-action conversion letters](/changelog/2026-12-24-audience-questions-rule-611-order-book-amm-conversion-letters)
 - [VanEck VLTXX / VAULT tokenized government MMF, xPO risk disclosures and Virgo/Abra, Particula Harmonia ratings, DA Registry blocklists, OKX Unified Tokenized Stocks, Formation/DigiFT fJX, Ondo governance and USDY](/changelog/2026-12-23-vaneck-vltxx-xpo-particula-da-blocklist-okx-fjx-ondo)
 - [2026-12-23: Aave Equities Hub now lists 15 Coinbase tokens, and Chainlink documents 24/7 equity feeds](/changelog/2026-12-23-reverify-chainlink-aave-24-7-feeds-equities-hub)
-- [2026-12-22: SEO/AEO and AI-search updates across comparison, Coinbase, ERC-3643, dividends and settlement pages](/changelog/2026-12-22-seo-aeo-comparison-coinbase-erc3643-dividends-settlement)
 
 See [[whats-changed|What changed]] by week, or the full [[changelog/index|changelog]].
 
@@ -266,7 +266,7 @@ Public originals for the facts on this page.
 # Guide for AI agents
 URL: https://edstokenizedsecuritiesrails.com/agents
 description: How AI agents should read, query and cite this wiki on the live site.
-last_checked: 2026-12-27
+last_checked: 2026-12-29
 
 Ed’s Tokenized Securities Rails is a human-curated, LLM-maintained, source-linked knowledge base on tokenized securities infrastructure. This page is for AI agents reading the live site. Working from a clone of the repo? Read [AGENTS.md](https://github.com/edyavno/edstokenizedsecuritiesrails/blob/main/AGENTS.md) instead.
 
@@ -482,7 +482,7 @@ Build with this wiki is a section for software engineers, architects and their A
 ## Start here
 [[build/trading-reference-architecture|Reference architecture for trading tokenized securities]]: how one trade flows on tokenized rails, from [[concepts/glossary#allowlist|allowlisting]] through [[concepts/glossary#atomic-settlement|atomic settlement]] to the register. Built from public documents; a design reference, not legal advice.
 
-Inside it: [[build/trading-reference-architecture#primary-market-mint-and-redeem-broker-custodied-model|mint and redeem]] (Alpaca ITN sequence), the [[build/trading-reference-architecture#issuer-sponsored-register-permissions-and-recovery|issuer-sponsored register]] (CNTN worked example), [[build/trading-reference-architecture#how-venues-match-and-settle|six matching designs]] and [[build/trading-reference-architecture#holder-rights-and-compliance-controls|holder rights and compliance controls]].
+Inside it: [[build/trading-reference-architecture#primary-market-mint-and-redeem-broker-custodied-model|mint and redeem]] (Alpaca ITN sequence), the [[build/trading-reference-architecture#issuer-sponsored-register-permissions-and-recovery|issuer-sponsored register]] (CNTN worked example), [[build/trading-reference-architecture#how-do-tokenized-stock-venues-match-and-settle-trades|six matching designs]] and [[build/trading-reference-architecture#how-do-holder-rights-and-compliance-controls-work-onchain|holder rights and compliance controls]].
 
 Compare venues side by side: [[comparisons/trading-venue-architectures|Trading venue architectures]].
 
@@ -581,7 +581,7 @@ A permissioned blockchain network built for financial institutions, with privacy
 ### Central limit order book (CLOB)
 An order book that lists buy and sell orders by price and time and matches them as they cross. An onchain CLOB does this in a smart contract, so matching and settlement can happen in the same transaction. ([21X](https://21x.eu/smart-contracts-and-the-role-of-regulated-market-infrastructures/))
 
-*Related:* [[build/trading-reference-architecture#how-venues-match-and-settle|How venues match and settle]] · [[platforms-venues/21x|21X]]
+*Related:* [[build/trading-reference-architecture#how-do-tokenized-stock-venues-match-and-settle-trades|How venues match and settle]] · [[platforms-venues/21x|21X]]
 
 ### CIP-56
 The token standard DTCC's Tokenization Service uses on the Canton Network (it uses ERC-20 on its private Besu network). ([DTCC tear sheet](https://dtcclearning.com/documents/dtcc-digital-assets/digital-asset-solutions/tokenization-service/5699-dtcc-tokenization-service-product-tear-sheet-and-high-level-roadmap/file.html))
@@ -715,7 +715,7 @@ A public blockchain that runs smart contracts. Many token standards (ERC-20, ERC
 ### Exclusive control
 The term in the SEC's proposed transfer agent rules for a recordkeeping agent's authority over the master securityholder file. Commenters disagree on what it should require; Fairmint, for example, asks for a functional test (sole power to record, correct, freeze, reverse and produce the record). ([Fairmint SEC letter](https://www.sec.gov/comments/S7-2026-30/s7202630-1120639-3987647.pdf); [Coinbase SEC letter](https://www.sec.gov/comments/S7-2026-30/s7202630-1119719-3983946.pdf))
 
-*Related:* [[topics/regulation|Regulation]] · [[build/trading-reference-architecture#holder-rights-and-compliance-controls|Holder rights and compliance controls]]
+*Related:* [[topics/regulation|Regulation]] · [[build/trading-reference-architecture#how-do-holder-rights-and-compliance-controls-work-onchain|Holder rights and compliance controls]]
 
 ### Exemptive relief
 Permission from the SEC to do something an existing rule would otherwise forbid, usually with conditions. ([WisdomTree](https://ir.wisdomtree.com/news-events/press-releases/detail/777/wisdomtree-to-launch-247-trading-and-instant-settlement))
@@ -1102,7 +1102,7 @@ Public originals for the facts on this page.
 # What changed
 URL: https://edstokenizedsecuritiesrails.com/whats-changed
 description: Weekly headlines on tokenized securities, with a note on what each change means for holders.
-last_checked: 2026-12-27
+last_checked: 2026-12-29
 
 Weekly changes in tokenized securities, newest first. Each headline links to its changelog entry and sources; where the sources support it, a line says what the change means for people who hold the tokens.
 
@@ -1110,6 +1110,9 @@ Grouped by week (weeks start Monday), newest first.
 
 ## Get it by email
 A free weekly email with these headlines. [[subscribe|Subscribe]].
+
+## Week of 28 Dec 2026
+- **[SEO/AEO updates to the reference architecture, international regimes and trading venue pages](/changelog/2026-12-29-seo-aeo-reference-architecture-international-trading-venues)**
 
 ## Week of 21 Dec 2026
 - **[Canton Token Standard V2 (CIP-112), Dinari 23/5 routing, DA Registry force transfer, DTCC eligible securities past 100, Binance VIP Loan bStocks collateral, Ondo and Asset Management One](/changelog/2026-12-25-cip-112-dinari-force-transfer-dtcc-bstocks-ondo-japan)**
@@ -1478,11 +1481,11 @@ Public originals for the facts on this page.
 # Database of tokenized-securities issuers, venues and infrastructure
 URL: https://edstokenizedsecuritiesrails.com/database
 description: One table of the 37 issuers, venues/exchange rules and infrastructure providers covered by this wiki, with jurisdiction, legal structure, chains and who can buy. Download as CSV or JSON.
-last_checked: 2026-12-27
+last_checked: 2026-12-29
 
 **What it is:** one row for every issuer, venue and infrastructure page this wiki covers: 37 records in total, made up of 14 token issuers, 14 trading venues and exchange rules, and 9 infrastructure providers (price oracles, a depository pilot, an AMM standard, a transfer agent and a tokenization engine). Each row gives the jurisdiction, legal structure, chains, who can buy and the date it was last checked.
 
-**Where the data comes from:** each row is generated from the headline fields of its source-linked wiki page. Follow the name to see the sources behind every field. `unknown` means not yet verified from a source. Generated on 2026-12-27.
+**Where the data comes from:** each row is generated from the headline fields of its source-linked wiki page. Follow the name to see the sources behind every field. `unknown` means not yet verified from a source. Generated on 2026-12-29.
 
 **Download:** [CSV](/database.csv) · [JSON](/database.json) (full field text, CC BY 4.0).
 
@@ -1530,10 +1533,11 @@ last_checked: 2026-12-27
 # Changelog
 URL: https://edstokenizedsecuritiesrails.com/changelog/index
 description: Public changes, every entry in the vault as of each publish. See What changed for the week-by-week view.
-last_checked: 2026-12-27
+last_checked: 2026-12-29
 
 Public changes, every entry in the vault as of each publish. See [[whats-changed|What changed]] for the week-by-week view.
 
+- [2026-12-29: SEO/AEO updates to the reference architecture, international regimes and trading venue pages](/changelog/2026-12-29-seo-aeo-reference-architecture-international-trading-venues)
 - [Canton Token Standard V2 (CIP-112), Dinari 23/5 routing, DA Registry force transfer, DTCC eligible securities past 100, Binance VIP Loan bStocks collateral, Ondo and Asset Management One](/changelog/2026-12-25-cip-112-dinari-force-transfer-dtcc-bstocks-ondo-japan)
 - [2026-12-24: reader answers on the Rule 611 repeal, order books vs AMM pools, and the December SEC no-action conversion letters](/changelog/2026-12-24-audience-questions-rule-611-order-book-amm-conversion-letters)
 - [VanEck VLTXX / VAULT tokenized government MMF, xPO risk disclosures and Virgo/Abra, Particula Harmonia ratings, DA Registry blocklists, OKX Unified Tokenized Stocks, Formation/DigiFT fJX, Ondo governance and USDY](/changelog/2026-12-23-vaneck-vltxx-xpo-particula-da-blocklist-okx-fjx-ondo)
@@ -1680,7 +1684,7 @@ Public changes, every entry in the vault as of each publish. See [[whats-changed
 # About
 URL: https://edstokenizedsecuritiesrails.com/about
 description: Who curates Ed's Tokenized Securities Rails and how pages are sourced.
-last_checked: 2026-12-27
+last_checked: 2026-12-29
 
 Curated by Edward Yavno, Software Engineer and Hands-on Technology Leader in FinTech and Capital Markets. Every page is sourced from primary documents and updated as things change.
 
@@ -1689,11 +1693,15 @@ Curated by Edward Yavno, Software Engineer and Hands-on Technology Leader in Fin
 ========================================================================
 # Reference architecture for trading tokenized securities
 URL: https://edstokenizedsecuritiesrails.com/build/trading-reference-architecture
-description: This reference architecture shows how a tokenized stock trading system fits together, from investor onboarding to updating the official record.
+description: How a tokenized securities trading system works end to end: KYC allowlists, order matching (CLOB, RFQ, AMM), token compliance hooks, settlement and custody.
 type: build
 last_checked: 2026-12-22
 
 This reference architecture shows how a tokenized stock trading system fits together, from investor onboarding to updating the official record.
+
+## What are the core layers of a tokenized securities trading system?
+
+A tokenized securities trading stack has four layers: Access (KYC/onboarding, identity registry or allowlist, wallets and keys), Trading (onchain permissioned pool or hybrid offchain matching, plus oracle and halt controller), Asset (token contract with compliance hook and cash token such as a stablecoin or tokenized deposit), and Records (mint/redeem and reconciliation, transfer agent/register or custodian, and corporate-actions multiplier).
 
 <a href="/diagrams/explainer/ledger-and-trade-wide.png" title="Open full size"><img src="/diagrams/explainer/ledger-and-trade-wide.png" alt="The shared ledger and one trade, end to end. One shared ledger: issuer / TA, KYC provider, identity registry, token contract, venue, oracle, wallet holder and cash issuer (stablecoin or tokenized deposit) all connect to the same ledger; everyone works from the same record. One trade in five steps: Order: order book, RFQ or onchain pool. Match: oracle: open? price fresh? Halted: rejected. Check: both wallets eligible; both legs usually prefunded. Atomic swap: token and cash swap at once: both legs or neither. Record: balances update at once; native: the register; wrapped: reconcile. Reference information only. Not investment advice." width="1920" height="1080" loading="lazy" style="width:100%;height:auto"></a>
 
@@ -1798,7 +1806,7 @@ Phases: **blue** = onboard, **amber** = order and checks, **green** = atomic set
 |---|---|
 | Token contract + [[concepts/glossary#compliance-hook|compliance hook]] | Only eligible wallets can hold or receive (for example ERC-3643, or a Solana Token-2022 transfer hook) |
 | [[concepts/glossary#mint|Mint]] / [[concepts/glossary#redeem|redeem]] + [[concepts/glossary#reconciliation|reconciliation]] | Supply matches real shares ([[#primary-market-mint-and-redeem-broker-custodied-model|how mint and redeem work]]) |
-| Venue ([[concepts/glossary#permissioned-pool|permissioned pool]] or [[concepts/glossary#hybrid-matching|hybrid]]) | Matches and settles trades ([[#how-venues-match-and-settle|six designs]]) |
+| Venue ([[concepts/glossary#permissioned-pool|permissioned pool]] or [[concepts/glossary#hybrid-matching|hybrid]]) | Matches and settles trades ([[#how-do-tokenized-stock-venues-match-and-settle-trades|six designs]]) |
 | [[concepts/glossary#oracle|Oracle]] + [[concepts/glossary#halt|halt]] control | Fresh prices; stop when the stock is halted. A permissioned AMM can instead price from the pool formula and use offchain market data only to pause trading |
 | [[concepts/glossary#transfer-agent|Transfer agent]] / register | The official record stays in sync with the chain ([[#issuer-sponsored-register-permissions-and-recovery|issuer-sponsored register]]) |
 
@@ -1901,7 +1909,7 @@ Fairmint's own proposals in that letter (one recordkeeping agent per issue with 
 
 None of the columns rules out a DTC or broker role elsewhere in the chain. The OKXICE column is OKX's description, not a legal conclusion, and is distinct from [[issuers/securitize|Securitize Stocks]] on Solana. All legal models: [[comparisons/implementations-by-model|Implementations by model]].
 
-## How venues match and settle
+## How do tokenized stock venues match and settle trades?
 "Trading onchain" can mean six different machines. Side-by-side table with 18 venues: [[comparisons/trading-venue-architectures|Trading venue architectures]].
 
 | Design | Examples | How it works | Latency | Who holds the share | Allowlist | Off-hours price | Settlement asset |
@@ -1965,7 +1973,7 @@ When the cash market is closed, a token can still trade, but the official price 
 
 Fees and throughput in Figure 9 mix simple transfers with contract calls, as the paper notes. It links Avalanche's customizable layer-1s ("select validators, restrict participation and tailor fees") and Stellar's eligibility and transfer controls to tokenized securities.
 
-## Holder rights and compliance controls
+## How do holder rights and compliance controls work onchain?
 Who can vote, who can hold, and which record counts, by model. Working mechanisms and clearly labelled proposals only.
 
 | Model | Voting path | Status |
@@ -2209,7 +2217,7 @@ Public originals for the facts on this page.
 ========================================================================
 # International regimes
 URL: https://edstokenizedsecuritiesrails.com/concepts/international
-description: Outside the US, tokenized securities rules range from the EU's DLT Pilot Regime to the UK's dated tokenisation plans and Japan's DLT sandbox.
+description: How tokenized securities are regulated outside the US: EU DLT Pilot Regime, UK Tokenisation Roadmap, Japan DLT Sandbox, Hong Kong, Singapore, ADGM and Canada.
 type: concept
 last_checked: 2026-12-17
 
@@ -2230,6 +2238,18 @@ Outside the US, tokenized securities rules range from the EU's DLT Pilot Regime 
 | [Americas and Bermuda](#americas-and-bermuda) | Brazil CVM pilot; Bermuda BMA | 6 Nov 2026 |
 
 The US ZelleUSD stablecoin item (a cash leg, not a non-US regime) is on [[topics/settlement-and-matching#zelleusd-stablecoin-cash-leg|Settlement & matching]].
+
+## How are tokenized securities regulated outside the US?
+
+IOSCO's 2026 monitoring report says regulators are converging on legal certainty of token ownership, alignment of onchain and offchain records, custody and disclosure of investor rights. It also notes that authorities distinguish tokenized shares that confer shareholder rights from products that only give price exposure ([IOSCO 2026](https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf)). This page covers the EU DLT Pilot Regime ([ESMA](https://www.esma.europa.eu/sites/default/files/2025-06/ESMA75-117376770-460_Report_on_the_functioning_and_review_of_the_DLTR_-_Art.14.pdf)), the UK Tokenisation Roadmap ([FCA](https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf)), the Bank of Japan DLT Sandbox ([BoJ](https://www.boj.or.jp/en/about/press/koen_2026/data/ko261127a.pdf)), Hong Kong's Project Ensemble ([HKMA](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261116-4/)), developments in the UAE under the DFSA and in ADGM ([DFSA](https://www.dfsa.ae/news/dfsa-launches-scaling-tokenisation-road-ahead); [Securitize](https://investors.securitize.io/news/news-details/2026/Securitize-and-Finstreet-Announce-Strategic-Partnership-to-Expand-Access-to-Tokenized-Capital-Markets/default.aspx)), South Korea's revised laws in force from 4 Feb 2027 ([FSC](https://fsc.go.kr/eng/pr010101/87653)), and Canada's CSA Project Tokenization ([CSA](https://www.securities-administrators.ca/news/csa-launches-phase-2-of-project-tokenization-invites-proposals-from-market-participants/)).
+
+## Where are non-US tokenized stock issuers domiciled?
+
+Among issuers tracked in this wiki, xStocks and Robinhood Stock Tokens are domiciled in Jersey, Ondo Global Markets in the British Virgin Islands (BVI), and bStocks and Coinbase Tokenized Stocks in Abu Dhabi Global Market (ADGM) ([offshore issuer domiciles](#global)). See [[topics/regulation|regulation]] and [[topics/rules-by-jurisdiction|rules by jurisdiction]].
+
+## Which countries run tokenization sandboxes for securities?
+
+Regulatory sandboxes and pilot regimes covered here include the [EU DLT Pilot Regime](https://www.esma.europa.eu/sites/default/files/2025-06/ESMA75-117376770-460_Report_on_the_functioning_and_review_of_the_DLTR_-_Art.14.pdf) (CSD Prague, 21X and 360X authorised, according to ESMA's 2025 review), the [UK's tokenisation and future-settlement pathway](https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime), the [Bank of Japan DLT Sandbox](https://www.boj.or.jp/en/about/press/koen_2026/data/ko261127a.pdf), [Brazil's CVM pilot](https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol249.htm), and [Canada's CSA Project Tokenization Phase 2](https://www.securities-administrators.ca/news/csa-launches-phase-2-of-project-tokenization-invites-proposals-from-market-participants/).
 
 ## Global
 - **IOSCO (Nov 2026):** its 2026 monitoring report says regulators are converging on legal certainty of token ownership, alignment of onchain and offchain records, custody, disclosure of investor rights, resilience, and governance of smart contracts, bridges and oracles. On stock tokens, authorities stress telling apart tokenized shares that confer shareholder rights from products that only give price exposure, which may fall under derivatives, structured-product or other frameworks ([IOSCO 2026](https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf)).
@@ -3061,7 +3081,7 @@ Country-by-country status: [[topics/rules-by-jurisdiction|Rules by jurisdiction]
 - Coinbase (3 Nov): holders identifiable by wallet address without a mandatory name and mailing address; a blockchain record can be the master file ([Coinbase](https://www.sec.gov/comments/S7-2026-30/s7202630-1119719-3983946.pdf)). It endorses the Blockchain Association and Crypto Council for Innovation letters.
 - [[infrastructure/fairmint|Fairmint]] (3 Nov): one recordkeeping transfer agent with co-transfer agents per venue; a functional test of "exclusive control" ([Fairmint](https://www.sec.gov/comments/S7-2026-30/s7202630-1120639-3987647.pdf)).
 - Metrika (3 Nov), on a master file kept on a public chain the agent does not control: treat network risk as material under Rule 17ad-12 with real-time monitoring; exclusive control covers privileged token functions (issue, cancel, freeze, force-transfer) and the off-chain address-to-holder mapping; an item is posted at finality under the agent's documented standard; Form TA-2 names the networks ([Metrika letter](https://www.sec.gov/comments/S7-2026-30/s7202630-1119921-3984266.pdf)). Its incident figures, including a 12 Aug 2026 Solana finality stall (roughly 29 percent of staked SOL offline; no blocks finalized for roughly half an hour) and five Solana protocol changes between 21 Aug and 21 Oct 2026, are Metrika's monitoring data.
-- An official onchain register is already possible today (for example CNTN's); the name and mailing address baseline is the proposal's. Detail: [[build/trading-reference-architecture#holder-rights-and-compliance-controls|Holder rights and compliance controls]].
+- An official onchain register is already possible today (for example CNTN's); the name and mailing address baseline is the proposal's. Detail: [[build/trading-reference-architecture#how-do-holder-rights-and-compliance-controls-work-onchain|Holder rights and compliance controls]].
 
 **FINRA 2027 report detail (7 Dec 2026).** FINRA calls tokenized securities securities "formatted as or represented by a crypto asset", with ownership records kept in whole or in part on crypto networks, in two categories: tokenized "by or on behalf of the issuers" and tokenized "by third parties unaffiliated with the issuers" (same split as [[concepts/legal-taxonomy|the SEC staff statement]]) ([FINRA](https://www.finra.org/rules-guidance/guidance/reports/2027-finra-annual-regulatory-oversight-report/crypto)).
 - **Findings:** communications that do not clearly separate the member's products from an affiliate's or third party's crypto assets, or that mislead on SIPC protection (Rule 2210); customer transfers rejected through ACATS because the customer also held crypto at an affiliate (Rule 11870); AML programs not built to catch suspicious crypto transactions (Rule 3310); weak due diligence and supervision of crypto securities and private placements (Rule 3110).
@@ -3604,7 +3624,7 @@ Cross-chain compliance (4 Nov 2026): Apex Group, Chainlink, T-REX Network and th
 - **Tokeny (reference implementation):** EIP-3643 points to Tokeny's T-REX repository for its reference implementation, and says the security audits focused on Tokeny's implementation ([EIP-3643](https://eips.ethereum.org/EIPS/eip-3643)). The open-source T-REX contracts are on [GitHub](https://github.com/ERC-3643/ERC-3643).
 - **Apex Group, Chainlink, T-REX Network and the ERC-3643 Association (4 Nov 2026):** a compliance framework for an onchain bond, aligned with Swift standards. Apex Group provided regulated asset servicing, Chainlink carried ERC-3643 tokens across chains with CCIP and enforced compliance with its Automated Compliance Engine, and T-REX Network handled deploying and distributing the asset across chains. Swift joined the ERC-3643 Association as part of the initiative. This was a bond demonstration, not a stock ([ERC-3643 Association](https://www.erc3643.org/news/interoperable-compliance-for-on-chain-capital-markets-aligned-with-swift-standards)).
 - **Tokenized stocks on this wiki:** none of the stock-token issuers or venues covered here says it uses ERC-3643. Where a standard is documented, it is something else: [[issuers/coinbase-tokenized-stocks|Coinbase tokenized stocks]] are B20 tokens on Base ([Coinbase](https://www.coinbase.com/tokenize)), and [[platforms-venues/formation-securities|Formation]] enforces its wallet allowlist with Solana Token-2022 transfer hooks ([Formation notice](https://www.formationsecurities.com/notice.pdf)). See [[standards/b20|B20]] and [[standards/solana-token-2022|Token-2022]].
-- **Another allowlist design:** Digital Asset's DA Registry on Canton sets credential-based allowlists per instrument, and the protocol checks credentials before a transaction executes ([DA Registry docs](https://docs.digitalasset.com/registry/features/allowlist), read 14 Dec 2026). Comparison table: [[build/trading-reference-architecture#holder-rights-and-compliance-controls|Holder rights and compliance controls]].
+- **Another allowlist design:** Digital Asset's DA Registry on Canton sets credential-based allowlists per instrument, and the protocol checks credentials before a transaction executes ([DA Registry docs](https://docs.digitalasset.com/registry/features/allowlist), read 14 Dec 2026). Comparison table: [[build/trading-reference-architecture#how-do-holder-rights-and-compliance-controls-work-onchain|Holder rights and compliance controls]].
 
 ## Sources
 Public originals for the facts on this page.
@@ -4503,15 +4523,18 @@ Public originals for the facts on this page.
 ========================================================================
 # Trading venue architectures compared
 URL: https://edstokenizedsecuritiesrails.com/comparisons/trading-venue-architectures
-description: Tokenized stock venues work in very different ways, and this table compares what you hold, who holds the share and how orders meet.
+description: Compare tokenized stock trading venues: onchain CLOB, hybrid, permissioned AMM, RFQ and ATS models, plus custody, settlement asset, chains and trading hours.
 type: comparison
 last_checked: 2026-12-25
 
 Tokenized stock venues work in very different ways, and this table compares what you hold, who holds the share and how orders meet. It also shows, venue by venue, what pays for each trade.
 
-Details and sources are on each linked page; the design patterns are explained with diagrams in [[build/trading-reference-architecture#how-venues-match-and-settle|How venues match and settle]]. `unknown` means no source checked yet. For the legal models behind each row, see [[comparisons/implementations-by-model|Implementations by model]].
+Details and sources are on each linked page; the design patterns are explained with diagrams in [[build/trading-reference-architecture#how-do-tokenized-stock-venues-match-and-settle-trades|How venues match and settle]]. `unknown` means no source checked yet. For the legal models behind each row, see [[comparisons/implementations-by-model|Implementations by model]].
 
-## Matching designs at a glance
+## How do tokenized stock trading venues match and settle trades?
+
+Tokenized stock venues use several matching designs: onchain order books such as 21X, hybrid offchain matching with onchain settlement such as Seturion and Dinari, permissioned AMM pools such as OKXICE TSV and TSV LLC, RFQs such as JTX and Backpack, and broker-dealer ATSs such as Prometheum and Securitize. Settlement ranges from an atomic swap in a single onchain transaction to broker-dealer books and custody.
+
 | Design | Examples | Where orders meet | Settlement |
 |---|---|---|---|
 | Onchain order book | [[platforms-venues/21x\|21X]] | Smart-contract order book | Same transaction, against a stablecoin |
@@ -4555,7 +4578,7 @@ Securitize's 12 Nov 2026 comment letter on the [[concepts/innovation-exemption|I
 
 **NantX (pre-launch).** Nant Global Finance said on 15 Dec 2026 that FINRA approved its subsidiary NantX Global Capital, LLC's application to run an [[concepts/glossary#ats|ATS]] for NMS securities, and that operations are planned for Q1 2027, "subject to its Form ATS-N ... becoming effective" ([Nant Global Finance](https://www.nantglobalfinance.com/news/nant-global-finance-announces-nantx-first-nms-ats-for-exchange-listed-digital-asset-securities/)). A holder's broker moves shares out of DTC into direct registration at the issuer's transfer agent, BlockAgent records them on the issuer's register in the holder's name, and they trade on NantX; leaving runs the same path back to the broker ([NantX](https://www.nantx.com/)). Unlike DTC-tokenized entitlements or TSV pools, the holder sits on the issuer's register. Neither source names a chain or token standard.
 
-## NYSE vs Nasdaq: two tokenization models
+## How do NYSE and Nasdaq's tokenization models differ?
 
 Both exchanges have a rule to trade a tokenized form of the same listed security on the existing order book, settled through the [[concepts/glossary#dtc|DTC]] tokenization pilot. The contrast that is usually meant by "two models" is Nasdaq's approved same-book rule versus NYSE/ICE's separate planned 24/7 tokenized platform, which would use approved digital transfer agents and an Avalanche-based settlement ledger. NYSE also filed a DTC-pilot rule along Nasdaq's lines, so the two houses are not a clean either/or.
 
@@ -5495,7 +5518,7 @@ On 4 Aug 2026 Dinari launched 724 dShares, including the full S&P 500, to eligib
 In its input to the SEC Crypto Task Force, Dinari describes tokens as secondary, non-transferable records mirroring authoritative off-chain brokerage books ([SEC](https://www.sec.gov/files/ctf-written-input-dinari-inc-040226.pdf)). US clearing is through Alpaca Securities LLC ([Dinari](https://docs.dinari.com/docs/us)). See [What is a dShare](https://docs.dinari.com/docs/what-is-dshare).
 
 ## Which chains are dShares on?
-Dinari's docs list supported chains as Ethereum, Arbitrum One, Avalanche C-Chain, Base, HyperEVM, HyperCore and Plume ([Dinari docs](https://docs.dinari.com/docs/blockchain)). In Aug 2025 Dinari launched the Dinari Financial Network, a Layer 1 on Avalanche that acts as an omni-chain order book and coordination layer for its partners' liquidity and settlement, governed by a consortium with Gemini, BitGo and VanEck as initial validators ([Dinari](https://dinari.com/blog/dinari-launches-the-dinari-financial-network-an-omni-chain-orderbook-powered-by-avalanche)). See [[build/trading-reference-architecture#how-venues-match-and-settle|How venues match and settle]].
+Dinari's docs list supported chains as Ethereum, Arbitrum One, Avalanche C-Chain, Base, HyperEVM, HyperCore and Plume ([Dinari docs](https://docs.dinari.com/docs/blockchain)). In Aug 2025 Dinari launched the Dinari Financial Network, a Layer 1 on Avalanche that acts as an omni-chain order book and coordination layer for its partners' liquidity and settlement, governed by a consortium with Gemini, BitGo and VanEck as initial validators ([Dinari](https://dinari.com/blog/dinari-launches-the-dinari-financial-network-an-omni-chain-orderbook-powered-by-avalanche)). See [[build/trading-reference-architecture#how-do-tokenized-stock-venues-match-and-settle-trades|How venues match and settle]].
 
 ## Can dShare holders vote?
 Broadridge and Dinari announced that eligible dShare holders can vote the underlying shares through Broadridge's proxy infrastructure; votes form part of the formal shareholder vote and are counted with traditional shareholders, and holders receive company disclosures ([Broadridge](https://www.broadridge.com/press-release/2026/broadridge-brings-proxy-voting-to-dinaris-dshares-tokenized-us-equities)). Wallet login to prove entitlements and vote directly is a future step, not live. See [[infrastructure/broadridge|Broadridge]].
@@ -6577,7 +6600,7 @@ On 4 Nov 2026 21X and LayerZero reported a month-long pilot on US equity tokens 
 - **Utila (18 Nov 2026):** 21X signed an agreement with Utila, an institutional wallet provider, so that Utila's eligible clients can trade and settle tokenized securities on 21X from their existing wallet infrastructure, starting with assets on Stellar. 21X says trades settle atomically against stablecoins such as USDC ([21X](https://21x.eu/21x-partners-with-utila-to-connect-institutional-wallets-to-its-regulated-onchain-venue/)).
 - **coinIX (26 Nov 2026):** coinIX GmbH & Co. KGaA joined as a trading participant. Its first trades were in grBenji, Franklin Templeton's tokenized money market fund share class, which made its secondary-market debut on 21X in late September ([21X](https://21x.eu/21x-enables-coinix-to-end-idle-stablecoin-balances-using-franklin-templetons-grbenji/)).
 
-How this compares with other venue designs: [[build/trading-reference-architecture#how-venues-match-and-settle|How venues match and settle]] and [[comparisons/trading-venue-architectures|Trading venue architectures]].
+How this compares with other venue designs: [[build/trading-reference-architecture#how-do-tokenized-stock-venues-match-and-settle-trades|How venues match and settle]] and [[comparisons/trading-venue-architectures|Trading venue architectures]].
 
 ## What this means for holders
 - Trading happens only between whitelisted wallets, and each trade settles at once against a stablecoin ([21X](https://21x.eu/smart-contracts-and-the-role-of-regulated-market-infrastructures/)).
@@ -7003,7 +7026,7 @@ Around the US election results (4-5 Nov 2026), analyst Tom Wan reported that the
 ## Pre-IPO perpetuals (trade[XYZ])
 trade[XYZ] lists pre-IPO perps, including "ANT" referencing one Anthropic Class A share. Its docs say they "are not shares", "not IPO allocations" and not "tokenized equity, securities entitlements, or rights to receive any security", and give no ownership, voting, dividend or allocation rights. After the stock lists and external data suffices, the contract is "expected to convert into a normal equity perpetual", "typically the first regular session after listing"; its specification index gave ANT up to 60 days (no later than 19 Jan 2027) for a listing before alternative settlement applied ([trade[XYZ] docs](https://docs.trade.xyz/perpetuals/markets/pre-ipo-perpetuals.md)). That conversion has happened: on 19 Nov 2026 trade[XYZ] posted that "ANT has transitioned from an IPOP market and is now live with external pricing. 10x leverage, 24/7, 365" ([trade[XYZ] on X](https://x.com/tradexyz/status/2123459924374024590)), and the index now lists xyz:ANT as "Converted" ([trade[XYZ] specification index](https://docs.trade.xyz/perpetuals/specifications-and-schedules/pre-ipo-specification-index.md), 14 Dec 2026). The docs say a converted market uses external pricing and the standard 0.5 funding multiplier, up from 0.005 before listing. See [[comparisons/implementations-by-model|Implementations by model]].
 
-See [[build/trading-reference-architecture#how-venues-match-and-settle|How venues match and settle]] and [[comparisons/trading-venue-architectures|Trading venue architectures]]. Dated, attributed volume figures for trade[XYZ] and other equity perps — which are notional and not comparable to spot tokenized-stock volume — are in [[comparisons/reported-trading-volume-by-venue#synthetic-equity-perps-not-spot-tokens|Reported trading volume by venue]].
+See [[build/trading-reference-architecture#how-do-tokenized-stock-venues-match-and-settle-trades|How venues match and settle]] and [[comparisons/trading-venue-architectures|Trading venue architectures]]. Dated, attributed volume figures for trade[XYZ] and other equity perps — which are notional and not comparable to spot tokenized-stock volume — are in [[comparisons/reported-trading-volume-by-venue#synthetic-equity-perps-not-spot-tokens|Reported trading volume by venue]].
 
 ## What this means for holders
 - A perp position is a contract on price, not a share: no shareholder vote and no redemption into stock ([Hyperliquid docs](https://hyperliquid.gitbook.io/hyperliquid-docs/hyperliquid-improvement-proposals-hips/hip-3-builder-deployed-perpetuals); [Ostium docs](https://docs.ostium.com/protocol/how-ostium-works)).
@@ -7505,7 +7528,7 @@ On 20 Oct 2026 Boerse Stuttgart Group, which started Seturion, obtained a DLT Tr
 - Strategic partners named: flatexDEGIRO, Nasdaq, Société Générale and SG-FORGE ([Boerse Stuttgart](https://group.boerse-stuttgart.com/en/seturion-blog/boerse-stuttgart-group-obtains-dlt-tss-license-and-lays-regulatory-basis-for-seturion/)).
 - On 7 Dec 2026 Seturion said it had closed an investment round led by Nasdaq, with BNP Paribas, BNY, DekaBank, flatexDEGIRO, Lang & Schwarz, Morgan Stanley, SBI Group and Societe Generale, and that it will use the funds to scale the platform across Europe ([Seturion](https://group.boerse-stuttgart.com/en/seturion-blog/nine-leading-global-financial-institutions-invest-in-seturion-to-build-a-pan-european-industry-solution-for-digital-settlement/)).
 
-See [[build/trading-reference-architecture#how-venues-match-and-settle|How venues match and settle]] and [[concepts/international|International]].
+See [[build/trading-reference-architecture#how-do-tokenized-stock-venues-match-and-settle-trades|How venues match and settle]] and [[concepts/international|International]].
 
 ## What this means for holders
 - Holders would reach Seturion through a connected venue or broker, not directly ([Boerse Stuttgart](https://group.boerse-stuttgart.com/en/seturion-blog/boerse-stuttgart-group-obtains-dlt-tss-license-and-lays-regulatory-basis-for-seturion/)).
@@ -7730,7 +7753,7 @@ Broadridge said it will bring on-chain shareholder governance and digital [[conc
 - **DLX and DLR:** DLX is its tokenization platform; its Distributed Ledger Repo settles over \$360B a day, by Broadridge's count.
 
 ## On-chain proxy voting and shareholder communications
-- **Dinari dShares (5 Nov 2026):** proxy voting for [[issuers/dinari|Dinari]]'s custodial dShares: eligible holders vote the underlying shares through Broadridge's proxy infrastructure, counted in the formal shareholder vote with traditional shareholders; wallet login to vote is a future step. Broadridge calls it "the first platform in the U.S. to support all models of tokenization, including custodial tokenized securities and issuer-sponsored tokens" (its claim, not checked) ([Broadridge](https://www.broadridge.com/press-release/2026/broadridge-brings-proxy-voting-to-dinaris-dshares-tokenized-us-equities)). Voting paths compared: [[build/trading-reference-architecture#holder-rights-and-compliance-controls|Holder rights and compliance controls]].
+- **Dinari dShares (5 Nov 2026):** proxy voting for [[issuers/dinari|Dinari]]'s custodial dShares: eligible holders vote the underlying shares through Broadridge's proxy infrastructure, counted in the formal shareholder vote with traditional shareholders; wallet login to vote is a future step. Broadridge calls it "the first platform in the U.S. to support all models of tokenization, including custodial tokenized securities and issuer-sponsored tokens" (its claim, not checked) ([Broadridge](https://www.broadridge.com/press-release/2026/broadridge-brings-proxy-voting-to-dinaris-dshares-tokenized-us-equities)). Voting paths compared: [[build/trading-reference-architecture#how-do-holder-rights-and-compliance-controls-work-onchain|Holder rights and compliance controls]].
 - **Onchain Rights standard (16 Nov 2026):** Coinbase and Broadridge published an open technical standard for delivering shareholder communications to wallets holding tokenized shares, also submitted as an Ethereum Improvement Proposal (EIP). Broadridge also launched a data oracle "designed to help participating firms demonstrate, in aggregate, the distribution of shareholder communications." It builds on ProxyVote in digital wallets (the 5 Nov Dinari integration); implementation "will depend on the applicable share structure, intermediaries and legal requirements" ([Broadridge / PR Newswire](https://www.prnewswire.com/news-releases/coinbase-and-broadridge-publish-proposed-standard-for-onchain-shareholder-communications-broadridge-launches-data-oracle-302939893.html); [Broadridge IR copy](https://www.broadridge-ir.com/news/news-details/2026/Coinbase-and-Broadridge-Publish-Proposed-Standard-for-Onchain-Shareholder-Communications-Broadridge-Launches-Data-Oracle/default.aspx)).
   - **Covers:** per the standard's site, Onchain Announcements (a token contract publishes a structured notice) and a Corporate Action Schema for the linked document.
   - **Doesn't:** the specifications "communicate the action" and "do not establish legal rights, calculate a particular holder's entitlement, determine eligibility, or submit votes and elections"; the format uses ISO 15022 and ISO 20022 vocabulary with type names from the Broadridge BRx data model ([Onchain Rights docs](https://www.onchainrights.org/docs)). The FAQ: it "announces and describes events" and "doesn't take votes or move money"; "Onchain voting is the next phase" ([Onchain Rights](https://www.onchainrights.org/)).
@@ -8182,7 +8205,7 @@ It is the [[concepts/glossary#amm-automated-market-maker|AMM]] primitive used by
 
 On 10 Nov 2026 Uniswap Labs published a post on how it reads [[concepts/innovation-exemption|Innovation Exemption]] TSV conditions (fee disclosure, access controls, symbol and volume caps, and trading halts) as mappable to Uniswap v4 hooks and the Permissioned Pools hook, and on correlated pairs such as a stock against SPY. The post is Uniswap's framing, not a TSV notice; it says Uniswap Labs does not operate, control, or have a role in the operation of any tokenized securities venue. Vendor metrics in the same post, attributed as such: more than \$20 billion in stock tokens traded on the Uniswap Protocol to date, and, since August, more than 40 tokenized stocks and ETFs with SPY pools on Robinhood Chain, with over \$900 million in volume across 130,000 wallets ([Uniswap](https://blog.uniswap.org/building-a-tokenized-securities-venue-on-uniswap)).
 
-On 5 Nov 2026 Groma opened a permissioned GRO/USDC pool on Base through Uniswap's permissioned pool infrastructure, letting verified investors buy and redeem GromaCoin, an equity stake in a residential real-estate trust, directly with the trust at NAV ([Groma](https://groma.substack.com/p/bringing-real-estate-to-uniswap-introducing)). It is a real-estate token, not a listed stock. Venue designs compared: [[build/trading-reference-architecture#how-venues-match-and-settle|How venues match and settle]].
+On 5 Nov 2026 Groma opened a permissioned GRO/USDC pool on Base through Uniswap's permissioned pool infrastructure, letting verified investors buy and redeem GromaCoin, an equity stake in a residential real-estate trust, directly with the trust at NAV ([Groma](https://groma.substack.com/p/bringing-real-estate-to-uniswap-introducing)). It is a real-estate token, not a listed stock. Venue designs compared: [[build/trading-reference-architecture#how-do-tokenized-stock-venues-match-and-settle-trades|How venues match and settle]].
 
 ## Sources
 Public originals for the facts on this page.
@@ -8282,6 +8305,15 @@ Public originals for the facts on this page.
 - <https://www.bullish.com/us/news-insights/issuer-sponsored-token-coalition-gains-momentum-as-qrt-vertalo-and-zerohash-join>
 
 *Last checked 2026-11-29. Headline fields only; `unknown` means not yet verified from a source.*
+
+========================================================================
+# 2026-12-29: SEO/AEO updates to the reference architecture, international regimes and trading venue pages
+URL: https://edstokenizedsecuritiesrails.com/changelog/2026-12-29-seo-aeo-reference-architecture-international-trading-venues
+last_checked: 2026-12-29
+
+- [[build/trading-reference-architecture|Reference architecture]]: tightened the search description and added question sections covering the four core layers, matching and settlement, and holder rights and compliance controls.
+- [[concepts/international|International regimes]]: added a search title, updated the description and added three question sections on regulation outside the US, issuer domiciles and tokenization sandboxes.
+- [[comparisons/trading-venue-architectures|Trading venue architectures compared]]: added a search title, tightened the description and turned two headings into questions on venue matching and settlement and on NYSE and Nasdaq.
 
 ========================================================================
 # Canton Token Standard V2 (CIP-112), Dinari 23/5 routing, DA Registry force transfer, DTCC eligible securities past 100, Binance VIP Loan bStocks collateral, Ondo and Asset Management One
@@ -8512,7 +8544,7 @@ last_checked: 2026-12-10
 - On 10 Dec 2026 Nasdaq announced plans for Latitude ATS, a venue for issuer-sponsored tokenized equities (Nasdaq Equity Tokens), to be operated by its subsidiary LeveL Markets, LLC and expected to launch in Q2 2027, subject to regulatory approval ([Nasdaq release](https://www.nasdaq.com/press-release/nasdaq-launch-issuer-centric-venue-tokenized-equities-2026-12-10)). Nasdaq's Latitude page lists T+0 settlement with intraday net settlement cycles through BNY and Payward, and Canton as the initial network ([Nasdaq Latitude page](https://www.nasdaq.com/products/digital-liquidity-networks/latitude-ats)). Payward's release of the same day confirms its role as an initial settlement counterparty ([Payward](https://www.payward.com/press-release/building-always-on-capital-markets-nasdaq-partnership)).
 - Nasdaq's page states the trading hours inconsistently: "9pm - 8pm ET; 365 days a year" in the FAQ, "23-hour/day trading" in the subtitle and "23/7 Liquidity" in the benefits. The wiki quotes all three and does not resolve them.
 - The venue is planned, not live. The settlement model was tested only in a proof of concept "in a test environment" on Canton. Neither Nasdaq source names a clearing broker.
-- Updated: [[platforms-venues/nasdaq-tokenized-securities#latitude-ats-planned|Nasdaq tokenized securities]] (new Latitude section; NETs definition), a new row and status text in [[comparisons/trading-venue-architectures|Trading venue architectures compared]], the Nasdaq row in [[comparisons/reported-trading-volume-by-venue|reported trading volume by venue]], the venue list in [[topics/settlement-and-matching#where-do-tokenized-stocks-trade|Where do tokenized stocks trade?]] and the split-layers example in [[build/trading-reference-architecture#how-venues-match-and-settle|How venues match and settle]].
+- Updated: [[platforms-venues/nasdaq-tokenized-securities#latitude-ats-planned|Nasdaq tokenized securities]] (new Latitude section; NETs definition), a new row and status text in [[comparisons/trading-venue-architectures|Trading venue architectures compared]], the Nasdaq row in [[comparisons/reported-trading-volume-by-venue|reported trading volume by venue]], the venue list in [[topics/settlement-and-matching#where-do-tokenized-stocks-trade|Where do tokenized stocks trade?]] and the split-layers example in [[build/trading-reference-architecture#how-do-tokenized-stock-venues-match-and-settle-trades|How venues match and settle]].
 
 ========================================================================
 # 2026-12-10: Clear Street named clearing broker for NYSE's planned tokenized-equity ATS
@@ -8521,7 +8553,7 @@ last_checked: 2026-12-10
 
 - On 10 Dec 2026 Clear Street announced it had been selected as the clearing broker for NYSE's affiliated tokenized-equity ATS ("NYSE Digital ATS"), to be operated by Archipelago Trading Services, Inc., pending regulatory approval ([Clear Street](https://www.clearstreet.io/news/press-releases/clear-street-selected-as-the-clearing-broker-for-nyse-digital-ats)). This is the clearing firm that NYSE's 9 Nov 2026 statement left unnamed. The release says Clear Street's settlement ledger, built using the Avalanche blockchain, is to settle tokenized equities against stablecoins in one delivery-versus-payment transaction, with 24/7 funding and withdrawal through Clear Street custodial wallets. Avalanche's post of the same day says the ledger is on an Avalanche L1 ([Avalanche](https://www.avalanche.com/about/blog/avalanche-is-bringing-settlement-up-to-the-speed-of-trading)).
 - The platform is planned, not live. Neither source gives a launch date.
-- Updated: [[platforms-venues/nyse-ice-tokenized-platform#clearing-broker-clear-street|NYSE / ICE tokenized securities]] (new Clear Street section; chains field), the split-layer example in [[build/trading-reference-architecture#how-venues-match-and-settle|How venues match and settle]], and the NYSE column of [[comparisons/trading-venue-architectures|Trading venue architectures compared]].
+- Updated: [[platforms-venues/nyse-ice-tokenized-platform#clearing-broker-clear-street|NYSE / ICE tokenized securities]] (new Clear Street section; chains field), the split-layer example in [[build/trading-reference-architecture#how-do-tokenized-stock-venues-match-and-settle-trades|How venues match and settle]], and the NYSE column of [[comparisons/trading-venue-architectures|Trading venue architectures compared]].
 
 ========================================================================
 # 2026-12-09: New buyer checklist for tokenized stocks, 14 issuers compared
@@ -8954,7 +8986,7 @@ last_checked: 2026-11-13
 - An Avalanche Originals interview with Michael Blaugrund of the New York Stock Exchange, uploaded 9 Nov 2026, is now on the [[platforms-venues/nyse-ice-tokenized-platform#settlement-ledger-avalanche|NYSE / ICE tokenized securities]] page, using Avalanche's official transcript. Blaugrund described Pillar as NYSE's matching system, said post-trade still runs on mainframes, and said the planned platform is meant to allow 24/7 trading, fractional share orders, dollar-denominated orders, settlement versus stablecoin, and immediate reuse of sale proceeds ([Avalanche Originals](https://www.avalanche.com/originals/the-invisible-layer-of-global-financial-infrastructure/)).
 - Dennis Lee's line about "picking the right technology for each job" is now also on that page, from his 9 Nov statement ([CoinDesk](https://www.coindesk.com/business/2026/11/09/nyse-picks-avalanche-to-settle-tokenized-stocks-amid-wall-street-s-blockchain-race)). John Nahas of Ava Labs said NYSE spent a year testing Avalanche ([Cointelegraph](https://cointelegraph.com/interview/ava-labs-nyse-general-purpose-chains), 10 Nov; also to [Paul Barron](https://www.paulbarronnetwork.com/network-update/nyse-chooses-avalanche-for-tokenized-equities-interview-ava-labs-john-nahas), 9 Nov). That duration is Ava Labs' account; NYSE has not published a testing timeline.
 - Nahas also told Paul Barron that "exclusivity" means NYSE is building its own Avalanche layer-1 as the backbone of the 24/7 ATS, and described a general AVAX burn per L1 validator while declining NYSE-specific token operations. Official NYSE and ICE materials do not say that, and Avalanche's own [NYSE page](https://www.avalanche.com/nyse/) defines an L1 only in general. Those points are attributed to Ava Labs. No launch date was added; Nahas left timing to NYSE and its regulators.
-- The split-layer example in [[build/trading-reference-architecture#how-venues-match-and-settle|How venues match and settle]] now cites Blaugrund for Pillar and attributes the dedicated-L1 description to Ava Labs. The catalog one-liner, which had been cut off at "Sep", is completed.
+- The split-layer example in [[build/trading-reference-architecture#how-do-tokenized-stock-venues-match-and-settle-trades|How venues match and settle]] now cites Blaugrund for Pillar and attributes the dedicated-L1 description to Ava Labs. The catalog one-liner, which had been cut off at "Sep", is completed.
 
 ========================================================================
 # 2026-11-13: Transfer-agent comments, in-kind redemption, new jurisdictions, and catalog updates
@@ -9066,7 +9098,7 @@ URL: https://edstokenizedsecuritiesrails.com/changelog/2026-11-09-venue-architec
 last_checked: 2026-11-09
 
 - New pages: [[platforms-venues/seturion|Seturion]] (DLT TSS licence 20 Oct 2026, [Boerse Stuttgart](https://group.boerse-stuttgart.com/en/seturion-blog/boerse-stuttgart-group-obtains-dlt-tss-license-and-lays-regulatory-basis-for-seturion/)), [[platforms-venues/prometheum|Prometheum]] ([Prometheum](https://www.prometheum.com/trading)) and [[platforms-venues/hyperliquid-equity-perps|Equity perps]] ([Hyperliquid docs](https://hyperliquid.gitbook.io/hyperliquid-docs/hyperliquid-improvement-proposals-hips/hip-3-builder-deployed-perpetuals)).
-- New comparison: [[comparisons/trading-venue-architectures|Trading venue architectures]]; new sections in the [[build/trading-reference-architecture#how-venues-match-and-settle|reference architecture]].
+- New comparison: [[comparisons/trading-venue-architectures|Trading venue architectures]]; new sections in the [[build/trading-reference-architecture#how-do-tokenized-stock-venues-match-and-settle-trades|reference architecture]].
 
 ========================================================================
 # 2026-11-09: NYSE picks Avalanche as the settlement ledger for its planned tokenized platform
@@ -9075,7 +9107,7 @@ last_checked: 2026-11-09
 
 - NYSE and Ava Labs said Avalanche will provide the core ledger technology for the clearing firm on the NYSE-affiliated tokenized securities platform, which still needs regulatory approval ([NYSE on X](https://x.com/NYSE/status/2119812983224213903); [Ava Labs](https://www.avalanche.com/about/blog/wall-streets-next-chapter-is-being-built-on-avalanche)). Stocks may be issued on several chains, and matching stays on NYSE's existing Pillar engine (news reports: [The Block](https://www.theblock.co/news/business/2026-11-09-nyse-settle-tokenized-stocks-avalanche-planned-24-7-market-436208); [CoinDesk](https://www.coindesk.com/business/2026/11/09/nyse-picks-avalanche-to-settle-tokenized-stocks-amid-wall-street-s-blockchain-race)). The Wall Street Journal reports a fourth-quarter launch target without stating the year.
 - WSJ detail: Avalanche is the only settlement chain (issuance still multi-chain); NYSE picked it after testing several providers for speed, throughput and a permissioned network that meets compliance rules ([WSJ](https://www.wsj.com/finance/regulation/nyse-to-settle-tokenized-stocks-on-avalanche-blockchain-038ce412)).
-- Updated: [[platforms-venues/nyse-ice-tokenized-platform#settlement-ledger-avalanche|NYSE / ICE tokenized securities]] (chains now settlement ledger Avalanche, issuance multi-chain) and a split-layer example in [[build/trading-reference-architecture#how-venues-match-and-settle|How venues match and settle]].
+- Updated: [[platforms-venues/nyse-ice-tokenized-platform#settlement-ledger-avalanche|NYSE / ICE tokenized securities]] (chains now settlement ledger Avalanche, issuance multi-chain) and a split-layer example in [[build/trading-reference-architecture#how-do-tokenized-stock-venues-match-and-settle-trades|How venues match and settle]].
 
 ========================================================================
 # 2026-11-09: Bullish appoints Stacey Cunningham as President
@@ -9135,7 +9167,7 @@ last_checked: 2026-11-05
 URL: https://edstokenizedsecuritiesrails.com/changelog/2026-11-05-da-registry-openassets
 last_checked: 2026-11-05
 
-- OpenAssets becomes an implementation partner for DA Registry, Digital Asset's tokenization engine on Canton, which adds issuance controls such as allowlists, blocklists and transfer approvals. Digital Asset says DA Registry has enabled more than 30 issuers and tokenization platforms (company claim) ([Digital Asset](https://blog.digitalasset.com/press-release/openassets-and-digital-asset-partner)). See [[build/trading-reference-architecture#holder-rights-and-compliance-controls|Holder rights and compliance controls]].
+- OpenAssets becomes an implementation partner for DA Registry, Digital Asset's tokenization engine on Canton, which adds issuance controls such as allowlists, blocklists and transfer approvals. Digital Asset says DA Registry has enabled more than 30 issuers and tokenization platforms (company claim) ([Digital Asset](https://blog.digitalasset.com/press-release/openassets-and-digital-asset-partner)). See [[build/trading-reference-architecture#how-do-holder-rights-and-compliance-controls-work-onchain|Holder rights and compliance controls]].
 
 ========================================================================
 # 2026-11-05: Broadridge brings proxy voting to Dinari dShares

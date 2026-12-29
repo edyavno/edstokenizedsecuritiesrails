@@ -133,7 +133,7 @@ A permissioned blockchain network built for financial institutions, with privacy
 ### Central limit order book (CLOB)
 An order book that lists buy and sell orders by price and time and matches them as they cross. An onchain CLOB does this in a smart contract, so matching and settlement can happen in the same transaction. ([21X](https://21x.eu/smart-contracts-and-the-role-of-regulated-market-infrastructures/))
 
-*Related:* [[build/trading-reference-architecture#how-venues-match-and-settle|How venues match and settle]] · [[platforms-venues/21x|21X]]
+*Related:* [[build/trading-reference-architecture#how-do-tokenized-stock-venues-match-and-settle-trades|How venues match and settle]] · [[platforms-venues/21x|21X]]
 
 ### CIP-56
 The token standard DTCC's Tokenization Service uses on the Canton Network (it uses ERC-20 on its private Besu network). ([DTCC tear sheet](https://dtcclearning.com/documents/dtcc-digital-assets/digital-asset-solutions/tokenization-service/5699-dtcc-tokenization-service-product-tear-sheet-and-high-level-roadmap/file.html))
@@ -267,7 +267,7 @@ A public blockchain that runs smart contracts. Many token standards (ERC-20, ERC
 ### Exclusive control
 The term in the SEC's proposed transfer agent rules for a recordkeeping agent's authority over the master securityholder file. Commenters disagree on what it should require; Fairmint, for example, asks for a functional test (sole power to record, correct, freeze, reverse and produce the record). ([Fairmint SEC letter](https://www.sec.gov/comments/S7-2026-30/s7202630-1120639-3987647.pdf); [Coinbase SEC letter](https://www.sec.gov/comments/S7-2026-30/s7202630-1119719-3983946.pdf))
 
-*Related:* [[topics/regulation|Regulation]] · [[build/trading-reference-architecture#holder-rights-and-compliance-controls|Holder rights and compliance controls]]
+*Related:* [[topics/regulation|Regulation]] · [[build/trading-reference-architecture#how-do-holder-rights-and-compliance-controls-work-onchain|Holder rights and compliance controls]]
 
 ### Exemptive relief
 Permission from the SEC to do something an existing rule would otherwise forbid, usually with conditions. ([WisdomTree](https://ir.wisdomtree.com/news-events/press-releases/detail/777/wisdomtree-to-launch-247-trading-and-instant-settlement))
